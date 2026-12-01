@@ -1,0 +1,356 @@
+--- PDF PAGE 1 ---
+Introduction à la recherche et
+Thesis Methodology
+Session 1 (part 2) : General methodology and 
+rules of a research dissertation
+EDHEC Business School
+September-November 2026
+
+
+--- PDF PAGE 2 ---
+3. Structure of the research dissertation
+3.1 Overall Structure
+3.2 Abstract
+3.3 Introduction of the research dissertation
+3.4 Literature Review
+3.5 Conceptual Framework/Model/Methodology
+3.6 Descriptive data and statistics
+3.7 Analysis/Interpretation of Results
+3.8 Conclusion
+4. Form
+4.1. What rules?
+4.2 Graphs
+4.3 Tables
+4.4 Equations
+4.5 Typography
+4.6 Style
+4.7 Bibliographic references
+5. Resources
+
+
+--- PDF PAGE 3 ---
+3. Structure of the research dissertation
+3
+
+
+--- PDF PAGE 4 ---
+1. Cover page
+4
+
+
+--- PDF PAGE 5 ---
+2.
+Acknowledgements
+page
+(professional
+contacts,
+relatives,
+thesis
+director,...);
+3. Contents/plan (with pagination);
+4. Complementary information:
+List of tables (with pagination)
+List of charts (with pagination)
+List of illustrations (with pagination)
+List of acronyms (without pagination)
+5
+
+
+--- PDF PAGE 6 ---
+5. Abstract : it is a synthesis of your research work;
+6. Introduction :
+Background and purpose of the research
+Research question(s)
+Methodology
+Contributions/research results
+Organization of the research dissertation (statement of the plan and the
+different sections)
+6
+
+
+--- PDF PAGE 7 ---
+7. Main body: For instance,
+Literature review (theoretical and/or empirical);
+Conceptual framework/model/methodology;
+Data (operationalization of concepts) and descriptive statistics;
+Analysis/interpretation of results;
+Implications and scope of results.
+8. Conclusion : It’s time to conclude!
+After briefly recalling the question of interest, summarize the main results
+Extension(s)/Possible research agenda
+7
+
+
+--- PDF PAGE 8 ---
+9. Bibliography/References
+10. Tables : Sequentially insert tables
+11. Figures: Sequentially insert figures
+12. Appendices: Allow you to include additional elements (derivations
+of a model, econometric reminders, questionnaires, transcripts of
+interviews, etc.).
+Note : Tables and graphs can also be included in the main text.
+8
+
+
+--- PDF PAGE 9 ---
+4. Form
+9
+
+
+--- PDF PAGE 10 ---
+4.1 Which rules?
+The "tools" of synthesis and visualization: Graphs, Tables;
+The "tools" of explanation and definition: Equations;
+Typography
+Style
+Bibliographic references
+10
+
+
+--- PDF PAGE 11 ---
+4.2 Graphs/Figures
+Each chart is numbered, has a title, a legend and is annotated;
+Graphics must contain all relevant information and must be understood
+independently of the main text;
+The choice and type of charts are fundamental;
+The visual appearance of the graphs (data visualization/DataViz) must be
+taken care of.
+Note: For illustrations (for example, an image), we will make sure to define
+a title and cite the source.
+11
+
+
+--- PDF PAGE 12 ---
+Example
+12
+
+
+--- PDF PAGE 13 ---
+13
+
+
+--- PDF PAGE 14 ---
+Figure 1 : S&P500 index and S&P500 return (in %)
+14
+
+
+--- PDF PAGE 15 ---
+15
+Figure 1 : S&P500 index and S&P500 return (in %)
+Notes : (1) The left (resp., right) scale describes the S&P500 index (resp., S&P500
+simple return). (2) S&P500 return is calculated as the simple return (in %).
+
+
+--- PDF PAGE 16 ---
+Reference in the main text
+The graph shows/underlines/represents that...
+NO!
+Figure 1 shows/underlines/represents that...
+YES!
+Graphics must be systematically referenced in the main text.
+16
+
+
+--- PDF PAGE 17 ---
+4.3 Tables
+• Each table has a title, is annotated and cites the sources;
+• Tables should contain all relevant information and should be understood 
+independently of the main text:
+Specify the method used (e.g. ordinary least squares method or analysis of variance);
+Prefer variable names rather than abbreviations or X1, X2,...
+Explain any transformations (for example, if all variables are in logarithm);
+Specify units of measure (for example, percentage)
+• Tables versus results in the main text:
+For few/simple results (e.g. , a percentage in two groups)                  Main text;
+For more results (for example, descriptive statistics, estimation)                  Tables.
+17
+
+
+--- PDF PAGE 18 ---
+Example
+18
+
+
+--- PDF PAGE 19 ---
+19
+
+
+--- PDF PAGE 20 ---
+20
+Table 1 : Comparison of variation coefficients
+
+
+--- PDF PAGE 21 ---
+21
+Table 1 : Comparison of variation coefficients
+Notes: (1) The period studied is June 2017 - July 2020 (monthly data). (2) The average return shall
+be calculated from a simple arithmetic average for each asset class and shall be annualized. (3)
+Volatility is denied as the average of the standard deviations of the financial assets of each class
+and is annualized. (4) Only corporate and government bonds with a 30-year (maturity) are taken
+into account. Treasury bonds are maturing for 30 days. (5)…
+
+
+--- PDF PAGE 22 ---
+22
+Table 1 : Comparison of variation coefficients 
+Notes: (1) The period studied is June 2017 - July 2020 (monthly data). (2) The average return shall
+be calculated from a simple arithmetic average for each asset class and shall be annualized…
+Source : Calculations of the author/own calculations
+
+
+--- PDF PAGE 23 ---
+4.4 Equations
+Define all the notations to understand the equation;
+If necessary, number the equation and refer to it, mentioning, for example,
+"equation 1 defines the net present value..."
+Select the most relevant equations;
+Derivations (proofs) are usually to be included in an appendix;
+Warning: Avoid copy-paste from .pdf documents or other formats
+(images,...).
+23
+
+
+--- PDF PAGE 24 ---
+Example 1 : 
+The estimating equation of the simple linear regression model is given
+by:
+𝑦௜= 𝛽଴+ 𝛽ଵ𝑥௜ + 𝑢௜
+24
+
+
+--- PDF PAGE 25 ---
+Example 1 (cont’d) : 
+The estimating equation of the simple linear regression model is given
+by:
+𝑦௜= 𝛽଴+ 𝛽ଵ𝑥௜ + 𝑢௜
+where 𝑦௜is the dependent variable for individual i = 1,…,N, 𝑥௜is the
+explanatory variable, 𝛽଴and 𝛽ଵare parameters, 𝑢௜is the error term
+with expectation zero and variance 𝜎ଶ.
+25
+
+
+--- PDF PAGE 26 ---
+26
+Example 2 : 
+Gordon and Shapiro (1959) propose a valuation model in which the
+price is given by:
+𝑃଴=
+𝐷ଵ
+𝑟−𝑔
+where 𝑃଴denotes the theoretical value of the financial asset, , 𝐷ଵthe
+anticipated dividend of the first period, 𝑟the expected (rate of) return
+for the shareholder, and 𝑔the growth rate of gross earnings per share.
+
+
+--- PDF PAGE 27 ---
+4.5 Typography
+Read the document "EDHEC International BBA - Thesis Methodology 2025-2026"
+Typed in line spaced 1.5 on A4 format sheet with margins;
+Text in "justified" format;
+Font (for example, Times new roman) identical for the body of the text, usually size 12;
+Footnotes smaller than the body of the text,
+Same for the explanatory notes of a table, graph,...
+Pagination
+...
+27
+
+
+--- PDF PAGE 28 ---
+4.6 Style
+• Any written document must correctly reflect the ideas, analyses, 
+approach, recommendations.
+• Be precise and rigorous: Avoid
+“Lyrical" sentences!
+Familiar language;
+Sentences that are too long;
+...
+• Check spelling and grammar!
+• Respect copyright (quotes,...).
+• Choice of language: The one in which you write best (unless otherwise 
+stated);
+28
+
+
+--- PDF PAGE 29 ---
+4.7 References
+Read document "EDHEC International BBA - Thesis Methodology 2025-2026"
+Reviews in French
+Name + First name + (year), [Title of article], [Review], [number], [volume],
+[pages]
+Ex. : Pras Bernard (1991), Stratégies génériques et de résistance dans les
+canaux de distribution : Commentaires et Illustrations, Recherche et
+Applications en Marketing, 6, 2, 111-123.
+or
+Pras B. (1991), "Stratégies génériques et de résistance dans les canaux de
+distribution : Commentaires et Illustrations", Recherche et Applications en
+Marketing, 6(2), 111-123.
+29
+
+
+--- PDF PAGE 30 ---
+Review in English : Same with the exception that each keyword is
+written with a capital letter
+Ex. : Blattberg Robert and Subrata Sen (1974), Market Segments and 
+Stochastic Brand Choice Models, Journal of Marketing Research, 13, 1, 
+34-45.
+Books
+[List of authors (including first names)] + (year), [Title (underlined)], 
+[Location of publication], [Name of the publishing company]
+Ex. : Desmet Pierre (1991), Promotion des Ventes : du treize à la 
+douzaine au marketing direct, Paris, Nathan.
+30
+
+
+--- PDF PAGE 31 ---
+Chapters from a collective book :
+[List of authors] + (year), [Title of chapter], [Title of the book 
+(underlined)], [Editors], [volume], [Location], [Name of publishing
+company]
+Tixier Daniel (1989), Marketing direct amont, Encyclopédie de Gestion, 
+2, ed. Patrick Jore et Yves Simon, Paris, Economica, 1738-1753.
+Unpublished papers, conference proceedings, etc : See the document
+« Le mémoire de fin d'études BBA EDHEC »
+Web references:
+[Author(s)], [Title], [Adresse URL], [Consulting date]
+Smith Paul, Les enjeux de l'intelligence articielle, http ://..., accessed
+online March 2020.
+31
+
+
+--- PDF PAGE 32 ---
+References in the main text
+• (Strictly) Less than three authors
+"Pras (1991) shows that..."
+"Blattberg and Subrata (1974) explain..."
+"This point has been studied several times in the literature (Pras, 1991; Nelson and 
+Smith, 1997)"
+• Three authors and more
+"Phillips et al. (2017) emphasize"
+"This argument is highlighted in several articles (Phillips et al., 2017; ...)"
+32
+
+
+--- PDF PAGE 33 ---
+Other tips
+Enclose in quotation marks and mention the reference in parentheses
+when you take the writings of an article, book or other.
+Classify bibliographic references in alphabetical order;
+It is not necessary to distinguish the nature of the reference (French
+journal, book, etc.), except for web resources.
+No need to refer the bibliographic reference in a footnote or in the body
+of the text (except in law)
+33
+
+
+--- PDF PAGE 34 ---
+5. Resources
+34
+
+
+--- PDF PAGE 35 ---
+• Resources available from the BU
+https://accueil-bibliotheque-
+nice.edhec.edu/tutos/bba4_libraries_presentation.pdf
+• Open source software (e.g. R) and those made available to EDHEC;
+• Other sources from your supervisor!
+35

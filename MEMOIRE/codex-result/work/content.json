@@ -1,0 +1,97 @@
+[
+  {
+    "slide": 1,
+    "seconds": 30,
+    "text": [
+      "BACHELOR’S THESIS  /  PRELIMINARY PROPOSAL",
+      "Shadow AI",
+      "Employee initiative or\norganisational risk?",
+      "Performance pressure and the use of\nunapproved generative AI tools",
+      "EDHEC International BBA · Year 4 of 4\nData Analysis & AI Strategy",
+      "RESEARCH PROPOSAL · No data collected",
+      "01"
+    ],
+    "notes_words": 58
+  },
+  {
+    "slide": 2,
+    "seconds": 80,
+    "text": [
+      "01 / INTRODUCTION & RESEARCH QUESTION",
+      "When work pressure meets AI access",
+      "• Employees may seek faster work; organisations must manage data and output risks.\n  (Silic et al., 2025)",
+      "• Shadow AI here: generative AI used for work without organisational approval.",
+      "Concealment = hiding use. Prohibited use of an approved tool = a separate behaviour.\nPersonal accounts and undisclosed use are not automatically unauthorised.",
+      "DEADLINE PRESSURE",
+      "Too little time",
+      "QUANTITATIVE WORKLOAD",
+      "Too much work",
+      "EXPECTED TIME SAVINGS",
+      "A possible motivation",
+      "How is perceived workplace performance pressure associated\nwith employees’ use of unapproved generative AI tools?",
+      "PROPOSED SCOPE · Adult office employees in France · General-purpose generative AI",
+      "02"
+    ],
+    "notes_words": 156
+  },
+  {
+    "slide": 3,
+    "seconds": 95,
+    "text": [
+      "02 / EVIDENCE & NEXT READINGS",
+      "What the literature suggests",
+      "THREE STARTING POINTS",
+      "FIVE PAPERS I WOULD READ NEXT",
+      "Silic et al. (2025)",
+      "• Productivity appeals to employees; governance\n  can lag behind use.",
+      "Mixed methods · Abstract only",
+      "Ogedengbe et al. (2025)",
+      "• Workload is positively associated with Shadow IT.\n  The study does not test generative AI.",
+      "Survey · 345 employees in Nigeria",
+      "Dong et al. (2025)",
+      "• Negative social judgement can encourage\n  concealment; approval is a different issue.",
+      "Experimental preprint · Job applications",
+      "Petersson et al. (2026)",
+      "Shadow AI in Swedish Health Care…",
+      "Halmstad · Qualitative study",
+      "Sposato (2026)",
+      "Shadow AI learning in organisations…",
+      "Zayed · Conceptual paper",
+      "Spector & Jex (1998)",
+      "Development of four self-report measures…",
+      "South Florida · Workload measurement",
+      "Noy & Zhang (2023)",
+      "Experimental evidence on the productivity\neffects of generative artificial intelligence",
+      "Alter (2014)",
+      "Theory of Workarounds",
+      "San Francisco · Theory paper",
+      "SYNTHESIS: work demands, tool access and social judgement may matter; causation remains untested.",
+      "Titles shortened where marked (…) · Full references, university links and access notes supplied separately",
+      "03"
+    ],
+    "notes_words": 176
+  },
+  {
+    "slide": 4,
+    "seconds": 95,
+    "text": [
+      "03 / PROPOSED METHOD",
+      "A feasible study of associations",
+      "Cross-sectional questionnaire → confidential semi-structured interviews",
+      "01",
+      "SURVEY",
+      "Pilot with 10 employees;\naim for 120–150 responses.\n\nDeadline pressure, workload,\nexpected time savings;\nunapproved use in 30 days.\n\nKeep “approval unknown”\nseparate. Include non-users.",
+      "02",
+      "INTERVIEWS",
+      "Aim for 8–10 employees.\nSeparate, unlinked sign-up.\n\nExplore recent decisions,\napproved alternatives,\nrisks and reasons not to use AI.\n\nUse a common interview guide;\ncompare contrasting cases.",
+      "03",
+      "ANALYSIS",
+      "Describe use; examine\nassociations with pressure.\n\nConsider AI experience\nand access to approved tools.\n\nCode interview themes;\ncompare them with survey\npatterns and exceptions.",
+      "Voluntary participation · Anonymous survey · No employer names · Association ≠ causation",
+      "Thank you — discussion: agree on scope, access and measures.",
+      "EDHEC, 2025–2026, pp. 5–7; EDHEC, 2026, Sessions 3–4 · Workload: Spector & Jex (1998)",
+      "04"
+    ],
+    "notes_words": 185
+  }
+]

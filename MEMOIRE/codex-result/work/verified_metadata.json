@@ -1,0 +1,256 @@
+{
+  "10.1002/jsc.2682": {
+    "title": [
+      "From Shadow It to Shadow AI–Threats, Risks and Opportunities for Organizations"
+    ],
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0009-0009-4141-991X",
+        "authenticated-orcid": false,
+        "given": "Mario",
+        "family": "Silic",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Swiss School of Business and Management  Geneva Switzerland"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Dario",
+        "family": "Silic",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Swiss School of Business and Management  Geneva Switzerland"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Kathrin",
+        "family": "Kind‐Trüller",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Cognizant  Zürich Switzerland"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2025,
+          6,
+          24
+        ]
+      ]
+    },
+    "published-online": {
+      "date-parts": [
+        [
+          2025,
+          6,
+          24
+        ]
+      ]
+    },
+    "published-print": null,
+    "container-title": [
+      "Strategic Change"
+    ],
+    "volume": null,
+    "issue": null,
+    "page": null,
+    "article-number": "jsc.2682",
+    "type": "journal-article",
+    "DOI": "10.1002/jsc.2682"
+  },
+  "10.1590/1678-6971/eRAMR250152": {
+    "error": "429 Client Error: Too Many Requests for url: https://api.crossref.org/works/10.1590/1678-6971/eRAMR250152"
+  },
+  "10.2196/93484": {
+    "error": "429 Client Error: Too Many Requests for url: https://api.crossref.org/works/10.2196/93484"
+  },
+  "10.1108/JKM-11-2025-1677": {
+    "error": "429 Client Error: Too Many Requests for url: https://api.crossref.org/works/10.1108/JKM-11-2025-1677"
+  },
+  "10.1037/1076-8998.3.4.356": {
+    "error": "429 Client Error: Too Many Requests for url: https://api.crossref.org/works/10.1037/1076-8998.3.4.356"
+  },
+  "10.1126/science.adh2586": {
+    "title": [
+      "Experimental evidence on the productivity effects of generative artificial intelligence"
+    ],
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0002-7814-5184",
+        "authenticated-orcid": true,
+        "given": "Shakked",
+        "family": "Noy",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Department of Economics, Massachusetts Institute of Technology, Cambridge, MA, USA."
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-7399-0066",
+        "authenticated-orcid": true,
+        "given": "Whitney",
+        "family": "Zhang",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Economics, Massachusetts Institute of Technology, Cambridge, MA, USA."
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2023,
+          7,
+          14
+        ]
+      ]
+    },
+    "published-online": null,
+    "published-print": {
+      "date-parts": [
+        [
+          2023,
+          7,
+          14
+        ]
+      ]
+    },
+    "container-title": [
+      "Science"
+    ],
+    "volume": "381",
+    "issue": "6654",
+    "page": "187-192",
+    "article-number": null,
+    "type": "journal-article",
+    "DOI": "10.1126/science.adh2586"
+  },
+  "10.17705/1CAIS.03455": {
+    "error": "429 Client Error: Too Many Requests for url: https://api.crossref.org/works/10.17705/1CAIS.03455"
+  },
+  "10.2139/ssrn.5410403": {
+    "title": [
+      "&lt;p&gt;Shadow AI Thrives Under Punitive Social Evaluation&lt;b&gt;&lt;/b&gt;&lt;/p&gt;"
+    ],
+    "author": [
+      {
+        "given": "Mengchen",
+        "family": "Dong",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Hiromu",
+        "family": "Yakura",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Omar",
+        "family": "Sherif",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Jean-Francois",
+        "family": "Bonnefon",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Iyad",
+        "family": "Rahwan",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "published-online": null,
+    "published-print": null,
+    "container-title": [],
+    "volume": null,
+    "issue": null,
+    "page": null,
+    "article-number": null,
+    "type": "posted-content",
+    "DOI": "10.2139/ssrn.5410403"
+  }
+}

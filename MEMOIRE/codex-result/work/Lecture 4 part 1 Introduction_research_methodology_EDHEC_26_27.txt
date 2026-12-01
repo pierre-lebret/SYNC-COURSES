@@ -1,0 +1,465 @@
+--- PDF PAGE 1 ---
+Introduction to Research and
+Methodology of the thesis
+Session 4: Some qualitative and quantitative approaches
+Part 1: Questionnaires
+EDHEC Business School
+September-November 2023
+
+
+--- PDF PAGE 2 ---
+Outline of Session 4
+• Group work
+– Correction : Evaluation of the empirical methodology ;
+– Preparation : Final document (group).
+• Some qualitative and quantitative approaches
+– Interviews ;
+– Questionnaires ;
+– Regression models ;
+– To go further...
+• Individual work
+– Discussion : Research themes/questions (individual project)
+
+
+--- PDF PAGE 3 ---
+1. Introduction
+2. The questionnaire development process
+2.1 Overview
+2.2 Information needs
+2.3 Define the type of questions
+2.4 Number and order of questions
+2.5 Pretest and revision of a questionnaire project
+3. Writing the questionnaire
+3.1 Overview
+3.2 The content of questions
+3.3 The format of questions
+3.4 The wording of questions
+4. The dynamics of a questionnaire
+4.1 Overview
+4.2 General recommendations
+4.3 The interaction effects between questions
+
+
+--- PDF PAGE 4 ---
+1. Introduction
+
+
+--- PDF PAGE 5 ---
+1. Introduction
+Survey methods and interviews usually require the implementation
+of a questionnaire. There are different phases :
+• Development process of the questionnaire.
+• Writing the questionnaire ;
+• The dynamics of the questionnaire ;
+• The (collection) media.
+
+
+--- PDF PAGE 6 ---
+From research problem to pretest and validation
+Questionnaire development process
+Identify the research problem
+Translate the problem into information needs
+Translate information needs into variables (questions)
+Define the sample and interview mode
+(see previous sessions)
+Question wording
+Question types
+Response formats
+Questionnaire structure
+Flow
+Number of questions
+Filters
+Pretest
+Adjustments and validation
+
+
+--- PDF PAGE 7 ---
+2. The questionnaire 
+development process
+
+
+--- PDF PAGE 8 ---
+2.1 Overview
+• Identification of information needs ;
+• Definition of the type of questions ;
+• Number and order of questions
+• Pretest and review of a questionnaire project
+
+
+--- PDF PAGE 9 ---
+2.2 Information needs
+• Properly defining the necessary information requires a precise
+analysis of the research question and the emergence of several
+hypotheses ;
+• For example, it is not enough to note that online sales have
+declined and to decide to make a survey focused on the
+"why ?" : it is fundamental to formulate hypotheses about the
+possible causes of this decline (product quality,
+competition ?...) and to develop.
+
+
+--- PDF PAGE 10 ---
+✓It is necessary to think/anticipate about the treatment
+(methodological/empirical design) that will be put in place and
+to check the concordance between the needs and the collection
+of data (including the operationalization of concepts !).
+• There is obviously a link between the desired information and
+the choice of the population/sample that you will study as well
+as the chosen media : Does this population have the
+information you are looking for ? Are there other more reliable
+ways to get this information ?...
+
+
+--- PDF PAGE 11 ---
+2.3 Define the type of questions
+• It will be necessary to translate a research question into several questions that 
+are "measuring instruments" possibly from different themes ;
+• These questions (measuring instruments) should make it possible to
+operationalize the concepts of your research question and therefore should lead 
+to certain observable variables.
+• There are different formulations of the questions to be asked (see below) : for 
+example, open questions versus closed(-ended) questions ;
+• The choice of question format depends, among other things, on how the 
+respondent is communicated, the time allotted,... develop
+
+
+--- PDF PAGE 12 ---
+2.4 Number and order of questions
+• Trade-off between the desire to gather the most in-depth information and 
+the respondent's "weariness" (while controlling for certain respondent 
+biases) !
+• The permissible length of the questionnaire will depend, among other 
+things, on three factors :
+– The place of interview ;
+– The subject studied : a respondent will be all the more willing to devote time as the 
+questionnaire will involve him more particularly.
+– The dynamics of the questionnaire (see below).
+
+
+--- PDF PAGE 13 ---
+2.2 Type of questions
+• Translate the research question into several questions that act as "measuring 
+instruments", possibly grouped by theme.
+• These instruments operationalise the concepts of the research question into 
+observable variables.
+• Questions can take different formats, e.g., open versus closed(-ended) questions 
+(see §3.2).
+• The choice of format depends, among other things, on the administration mode 
+(face-to-face, telephone, online) and on the time available.
+
+
+--- PDF PAGE 14 ---
+2.3 Number and order of questions
+• Trade-off between collecting in-depth information and respondent fatigue, 
+which also increases response biases (see next slides).
+• The acceptable length of the questionnaire depends mainly on three factors:
+– The place and mode of administration;
+– The subject: respondents give more time when the topic concerns them 
+directly;
+– The dynamics of the questionnaire (see §4).
+
+
+--- PDF PAGE 15 ---
+Note: main respondent biases (1/2)
+• Social desirability:
+– Tendency of respondents to present themselves in a favorable light (social 
+norms, social influence);
+– It can be partly controlled by including a social desirability scale in the 
+questionnaire (e.g., Crowne & Marlowe, 1960), by using indirect (e.g., 
+projective) questions, or by adding control questions.
+
+
+--- PDF PAGE 16 ---
+Note: main respondent biases (2/2)
+• Response style: tendency to use certain response options systematically, 
+whatever the content of the question (e.g., on rating scales). It takes two main 
+forms:
+– Acquiescence: systematically agreeing ("yea-saying") or, conversely, 
+disagreeing ("nay-saying");
+– Extreme or midpoint responding: systematically choosing the end points, or 
+the neutral point (and those close to it), of the scale.
+• Mixing positively and negatively worded items helps detect and reduce 
+acquiescence.
+
+
+--- PDF PAGE 17 ---
+2.4 Pretest and revision
+• A pretest must be carried out before administering the questionnaire.
+• It is usually conducted with 10 to 30 respondents from the target 
+population.
+• Its purpose is to check:
+– The organisation of the questionnaire;
+– The understanding of the questions;
+– The absence of bias;
+– The coding and the distribution of responses.
+• Then revise and finalise the questionnaire.
+
+
+--- PDF PAGE 18 ---
+3. Writing the 
+questionnaire
+
+
+--- PDF PAGE 19 ---
+3.1 Content of questions
+• Questions must be relevant!
+• Writing the questionnaire means operationalising the hypotheses of 
+the research question into measuring instruments (structured or 
+unstructured data) suited to the sample, not simply listing the 
+questions you have in mind.
+• Questions generally measure two types of phenomena:
+– Mental/cognitive phenomena: opinions, attitudes, intentions…
+– Behavioural phenomena: declared behaviours (purchase, usage…).
+
+
+--- PDF PAGE 20 ---
+Torgerson's classification
+Torgerson (1958) classifies measurement approaches into three categories, 
+according to what the variation in responses is meant to reveal:
+• Stimulus-centred approach: positions the stimuli (products, brands, statements) 
+on a scale, e.g., judges rating items (Thurstone scaling);
+• Subject-centred approach: positions the respondents, e.g., their attitudes, 
+personality or lifestyle (Likert summated scales);
+• Response approach: positions stimuli and respondents simultaneously, e.g., 
+preference questions capturing the interaction between a respondent and a 
+stimulus.
+Torgerson, W. S. (1958). Theory and Methods of Scaling. New York: Wiley.
+
+
+--- PDF PAGE 21 ---
+3.2 Format of questions
+Three main forms of questions:
+• Open questions with post-coding;
+• Open questions with pre-coding;
+• Closed questions.
+
+
+--- PDF PAGE 22 ---
+Open questions with post-coding
+• Respondents answer freely, in their own words. Example: "Why did you buy this 
+product?"
+• Relevant in an exploratory perspective (e.g., generating hypotheses about 
+purchase motives);
+• Useful when the salience of a phenomenon must be assessed, or when the 
+possible answers are too numerous to be listed in advance.
+
+
+--- PDF PAGE 23 ---
+Open questions with post-coding: disadvantages
+• Answer quality depends on the respondent's willingness to reflect (risk of 
+superficial answers) and ease of expression, oral or written;
+• They lengthen the questionnaire, and respondents tend to shorten their 
+answers as fatigue sets in;
+• Answers must be coded and classified before analysis: time-consuming, with a 
+risk of ambiguity or misinterpretation;
+• Open questions are no substitute for an in-depth interview (see Part 2)!
+
+
+--- PDF PAGE 24 ---
+Open questions with pre-coding
+• Used to reduce post-coding costs when an interviewer administers the 
+questionnaire (face-to-face, telephone).
+• The question remains open for the respondent, but the interviewer codes the 
+answer directly on a pre-established list, with an "Other" category for unexpected 
+answers.
+• Example: "Which sports brands do you know, even if only by name?"
+– Post-coded: no list; answers are coded afterwards;
+– Pre-coded: the interviewer ticks the brands mentioned on a list.
+
+
+--- PDF PAGE 25 ---
+Closed questions
+• Respondents choose one or several answers from a predetermined list, 
+which may include "No opinion" / "Don't know".
+• Simplest form: dichotomous questions (e.g., Yes/No).
+• More advanced forms: attitude/rating scales (see §3.3).
+• Example: "Which of the following sports brands do you know?" (aided recall, 
+versus unaided recall in the open version).
+• Preparation is even more critical: the list of possible answers must be close to 
+exhaustive.
+
+
+--- PDF PAGE 26 ---
+Closed questions: advantages and disadvantages
+Advantages
+• Easier to answer, administer and record;
+• Standardised: the same response options are offered to every respondent, 
+whatever the interviewer;
+• Answers are directly comparable across respondents, a prerequisite for 
+statistical analysis.
+Disadvantages
+• Building a near-exhaustive list of answers can be difficult;
+• Less freedom of response: trade-off between richness of information and 
+ease of data processing.
+
+
+--- PDF PAGE 27 ---
+Note: free-choice (cafeteria) questions
+• Example: "Which of the following reasons for buying this product matter most to 
+you?" or "Of these 10 reasons, which three are the most important to you?"
+• Test the completeness of the list with an "Other (please specify)" category: if it 
+exceeds 5–10% of responses, the list is probably incomplete.
+• The order of presentation influences answers (primacy/recency effects), more 
+strongly among older and less educated respondents: rotate or randomise the order.
+• When the number of answers varies across respondents, statistical processing is 
+more complex (how should each respondent be weighted?).
+• Avoid an overly complex cognitive task!
+
+
+--- PDF PAGE 28 ---
+Open versus closed questions
+• Prefer closed questions, especially when time is short and no text-
+analysis tools (coding, textual analysis) are available.
+• Open questions are exploratory: too many of them usually reflect 
+insufficient preparation of the questionnaire.
+• They can usefully complement closed questions (e.g., to justify a chosen 
+option or a non-response), but use them sparingly!
+
+
+--- PDF PAGE 29 ---
+3.3 Wording of questions
+General principles:
+• Clarity: choose vocabulary suited to the sample, avoid technical jargon and 
+complex syntax (e.g., double-barrelled questions);
+• Answerability: make sure respondents can actually know the answer. For 
+declared behaviours (e.g., consumption of a good), recall is imprecise, 
+especially over long reference periods: use short, clearly defined periods;
+• Neutrality: word questions so as to limit conformity and sensitivity 
+(confidentiality) biases.
+
+
+--- PDF PAGE 30 ---
+Note: main wording biases
+Avoid:
+• Colloquial or jargon terms;
+• Ambiguous, imprecise or vague terms. E.g., frequency adverbs ("often", 
+"frequently") are interpreted differently: prefer precise indications ("once a 
+day"…);
+• Questions that are too long;
+• Overly complex structures: double negatives, double-barrelled questions…
+• Leading or loaded questions. E.g., "Do you think it is important for 
+employees to be fulfilled at work?": the answer is almost always "Yes"!
+
+
+--- PDF PAGE 31 ---
+Measurement scales
+• The "scale" is the textual, numerical or graphic support the respondent uses to answer.
+• Types of scales:
+– Nominal (no order): e.g., gender, socio-professional category;
+– Ordinal (ordered categories): e.g., ranking, level of education;
+– Interval (equal distances between points): Likert, semantic differential (Osgood) and 
+pictorial (e.g., "smiley") scales are strictly ordinal but commonly treated as interval 
+scales;
+– Ratio (true zero): e.g., "What is your monthly net salary?", "How old are you?"
+
+
+--- PDF PAGE 32 ---
+Measuring attitudes and opinions
+Two main approaches:
+• Monadic approach: each object is rated on its own, on a scale expressing the 
+intensity of the judgement;
+• Comparative ("forced-choice") approach: a relative judgement comparing 
+two or more alternatives:
+– Paired comparison;
+– Ranking of several alternatives;
+– Constant-sum scale: allocating a fixed number of points (e.g., 100) among 
+the alternatives.
+
+
+--- PDF PAGE 33 ---
+Designing a scale: key choices
+• Support: verbal, numerical, mixed or graphic;
+• Direction: unipolar or bipolar;
+• Number of points: even (no neutral point) or odd;
+• Symmetry: balanced or unbalanced;
+• Forced or free choice (with or without a "Don't know" option);
+• …
+See Vernette, E. (1991). L'efficacité des instruments d'études : évaluation des échelles de mesure. Recherche et Applications en
+Marketing, 6(2), 43–66.
+
+
+--- PDF PAGE 34 ---
+4. The dynamics of a 
+questionnaire
+
+
+--- PDF PAGE 35 ---
+4.1 Overview
+• A questionnaire is not a simple series of questions: the order of questions 
+plays an essential role.
+• There is no universal rule for sequencing questions, but some 
+recommendations apply (§4.2).
+• They matter most for interviewer-administered questionnaires (face-to-face, 
+telephone). In self-administered questionnaires (postal, online), respondents 
+can read ahead or go back; online, you can impose an order, but consider 
+letting respondents return to earlier questions.
+
+
+--- PDF PAGE 36 ---
+4.2 General recommendations (1/5)
+1. Progressive questioning: the "funnel" technique
+• Start with general, neutral and easy questions to build confidence;
+• Gradually move to more specific and demanding questions, leading the 
+respondent to reflect on the dimensions of the research question;
+• Place sensitive questions (e.g., political opinions) and socio-demographic 
+questions (age, occupation, education…) in the second part, after the core 
+questions (see the fact sheet, 5/5).
+
+
+--- PDF PAGE 37 ---
+4.2 General recommendations (2/5)
+2. The questionnaire plan
+• Build the questionnaire from a logical plan of themes and of the questions 
+related to each theme.
+• Pay attention to interaction effects between questions, within or between 
+themes: halo, contamination and overlap effects (see §4.3).
+• Guide the respondent between themes with transition sentences, e.g., "We 
+will now ask for your views on…"
+
+
+--- PDF PAGE 38 ---
+4.2 General recommendations (3/5)
+3. Filter questions
+• Filter questions route sub-groups of respondents to different questions, depending 
+on their previous answers.
+• Example (coffee consumption): "Q10. Do you drink this brand of coffee? If yes, go to 
+Q11; if no, go to Q15."
+– Consumers are routed to questions on their experience of the brand;
+– Non-consumers to questions on their tastes, motivations, barriers…
+• Online tools automate routing; on paper, keep it simple. Don't turn the 
+questionnaire into a maze!
+
+
+--- PDF PAGE 39 ---
+4.2 General recommendations (4/5)
+4. Control questions
+• For key information, re-ask a question in another form to check the 
+consistency and accuracy of answers (overlap effect, §4.3), e.g., cross-
+tabulating two answers that should be close or identical.
+• Such questions require careful wording, and don't overdo it!
+
+
+--- PDF PAGE 40 ---
+4.2 General recommendations (5/5)
+5. The fact sheet
+• Usually placed at the end of the questionnaire.
+• Describes the respondent's main socio-economic characteristics (gender, age, 
+occupation, income, place of residence…) or those of the firm (turnover, 
+workforce…).
+• Anonymity/confidentiality must be guaranteed unconditionally, and personal 
+data handled in line with the GDPR.
+
+
+--- PDF PAGE 41 ---
+4.3 The interaction effects between questions
+• Halo effect: the overall impression of an object (or the first answers) colours the 
+following specific ratings, so the respondent answers a series of items in the same 
+way. It is amplified when successive scales point in the same direction: vary the 
+direction of scales and the order of items.
+• Contamination effect: a question directly influences the answers to the following 
+ones. E.g., framing an issue in protectionist terms will bias later answers on free 
+trade: change the order of questions, or add a summary question on the 
+respondent's overall position.
+• Overlap effect: a deliberate effect. The same question is asked in slightly different 
+forms at different points, to check what the respondent says and how sensitive 
+the answer is (e.g., opinions).

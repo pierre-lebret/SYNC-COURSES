@@ -1,0 +1,205 @@
+--- PDF PAGE 1 ---
+1/14
+Introduction à la recherche et
+méthodologie du mémoire
+Session 3 : Qualitative and quantitative studiesWhich
+methodologies?
+Supplement 2 : An overview of sampling methods
+EDHEC Business School
+September-November 2023
+
+
+--- PDF PAGE 2 ---
+2/14
+1. Statistical sampling methods
+1.1. Overview
+▶Taking the population of interest, a sample can be achieved
+with
+▶Probabilistic sampling methods : simple random sampling
+(survey), stratied random sampling, cluster sampling,
+multi-stage sampling.
+▶Empirical sampling methods : Quota method, survey of
+volunteers, survey on site,...
+▶The use of a given sampling method depends on several
+factors : cost, allotted time, updating data and statistical
+abilities !
+
+
+--- PDF PAGE 3 ---
+3/14
+1.2. Empirical sampling methods
+Denition
+A sample results from an empirical survey if the inclusion
+probability of each statistical unit of the population in the sample
+is not known a priori.
+Remark : When a population survey list does not exist, one
+generally makes use of empirical sampling methods or
+purposive/subjective/selective sampling methods.
+
+
+--- PDF PAGE 4 ---
+4/14
+Quota methods
+▶It does not require a population survey list (and it is less
+expensive !).
+▶The inclusion of each individual is not done by random
+selection but rather by a purposive/subjective choice.
+Representativeness is subjectively evaluated by this reasoned
+choice.
+▶It is usually based on two, three or more characteristics of
+individuals (statistical units) depending on the theme of the
+study : quotas.
+
+
+--- PDF PAGE 5 ---
+5/14
+Quota method (cont'd)
+▶The general principle is to respect the distribution of certain
+characteristics within the population.
+▶Example : Suppose that the population of interest is the one
+of private businesses. If the sample, as in the population, is
+composed of XX% of businesses of less than 10 employees,
+YY % of businesses with 11 to 50 employees, ...this sample will
+be representative of the population and one might recover the
+same characteristics. The "size" variable is here a quota
+variable.
+
+
+--- PDF PAGE 6 ---
+6/14
+Other empirical sampling methods
+▶Sample-type survey : Choose a group of individuals
+considered as highly representative of the population (e.g.,
+Voters or voters list in polling stations whose results have been
+very close to the nal election results for a long time).
+▶Survey of volunteers : Request to targeted groups or
+individuals to meet (e.g., readers of a newspapers, users of a
+website, ...). Some methodology issues : Representativeness ?
+Potential bias (e.g., selection bias) ?
+▶Sampling on site : Asking about the place of purchase or
+activity (among others). Some methodology issues :
+Representativeness ? Potential bias (e.g., the layout and/or
+times of the interview) ?
+
+
+--- PDF PAGE 7 ---
+7/14
+Remarks :
+1. In contrast to the quota method (under suitable conditions), it
+is very dicult (and even impossible) to generalize the results
+obtained on the sample to the population from voluntary
+surveys or sampling on site
+2. Irrespective of the nature of the sampling method (i.e.,
+empirical or probabilistic), there is a sampling error risk.
+Nevertheless, this is not the unique source of error :
+▶Coverage error : the designated individuals are not interviewed
+or are not identiable ;
+▶Response error : Individuals do not declare the true answer
+(voluntarily or not) ;
+▶Measurement Error : the interviewer did not ask the right
+question(s) to know the exact value of the variable (e.g.,
+wage).
+▶...
+
+
+--- PDF PAGE 8 ---
+8/14
+1.3. Probabilistic sampling methods
+Denition
+A sample results from a probabilistic sampling method if the
+inclusion probability of each statistical unit of the population in
+the sample is non zero and known a priori.
+Remark : A population survey list is necessary.
+
+
+--- PDF PAGE 9 ---
+9/14
+1. Simple random sampling
+▶Generally two procedures can be used :
+▶n random draws with replacement : simple random sampling
+with replacement or simple random sampling with equal
+probabilities ;
+▶n random draws without replacement : simple random
+sampling without replacement or simple random sampling with
+unequal probabilities ;
+▶The set of possible samples is denoted
+Ω= {E1, E2, · · · , EM} .
+▶Characteristics of the sample plan :
+▶All individuals have the same probability of being selected :
+they all have the same probability of inclusion ;
+▶All samples belonging to Ωhave a (same) non-zero known
+selection probability.
+
+
+--- PDF PAGE 10 ---
+10/14
+▶The inclusion probability pi of individual i = probability that
+individual i belongs to the drawn sample = probability to draw
+a sample in which the individual i belongs to.
+▶If n << N, then pi ≃n
+N and probabilities of inclusion with or
+without replacement are almost identical ⇒when the
+sampling rate n/N is small, one proceeds without replacement.
+▶The simple random sampling is the cornerstone of more
+elaborated (probabilistic) sampling techniques.
+
+
+--- PDF PAGE 11 ---
+11/14
+Stratied random sampling
+▶The population is divided into several groups, the so-called
+strata.
+▶Then a simple random sampling is carried out in each stratum.
+▶The choice of the stratication variable(s) is critical !
+▶Example : Suppose that the population is divided into 40% of
+males and 60% of female. If one makes use of the variable
+"gender" as a stratication variable, the sample will reproduce
+the same repartition. This is a so-called proportional stratied
+sampling method (in contrast to a stratied sampling method
+with unequal probabilities).
+
+
+--- PDF PAGE 12 ---
+12/14
+▶Cluster sampling method : The population is divided into
+several sets of individuals, the so-called clusters, and all
+individuals of some selected clusters are drawn.
+▶Multi-stage sampling method : The procedure is the same
+as in the case of a stratied sampling method, with the
+exception that a subsample is drawn from each stratum.
+Remark : Probabilistic sampling methods allow for obtaining (in
+general) representative sample from which one can infer the
+population parameters.
+
+
+--- PDF PAGE 13 ---
+13/14
+Comparison : Political survey for municipal elections
+▶Question and select randomly the individuals of the
+population : simple random sampling ;
+▶Consolidate the population by occupational categories and ask
+random individuals in all socio-professional categories :
+stratied sampling ;
+▶Consolidate the population by occupational categories, select
+some categories, and ask all individuals in these selected
+categories : cluster sampling ;
+▶Consolidate the population by occupational categories, select
+some categories, and draw a sample in each category :
+multi-stage sampling.
+
+
+--- PDF PAGE 14 ---
+14/14
+Other probabilities random sampling methods
+▶Survey with unequal probabilities : Each element of the
+population does not have the same probability 1/N of being
+selecteddierent selection probabilities are used. For
+instance, cities will be chosen in proportion to the number of
+their inhabitants,...
+▶Systematic survey : Systematically collect statistical units
+using a rule of thumb. For instance, one might monitor the
+quality of a play about ten.
+▶Remark : Several of the foregoing methods can be used
+simultaneously. For instance, one can proceed in two steps :
+collect clusters systematically (primary units) then draw a
+sample in each primary unit with a dierent method.

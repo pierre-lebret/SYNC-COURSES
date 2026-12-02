@@ -1,0 +1,134 @@
+00:00:00,080 --> 00:00:32,740 [Loic]
+On voit beaucoup de chiffres, beaucoup d'éléments, mais je, voilà, je comprends un petit peu mieux, en fait, de dire, ben voilà, moi, en tant que patient, je suis face à tel problème, je comprends pas, en fait, ce que dit mon spécialiste de santé. Donc c'est là votre force, c'est avoir cette retranscription et cette, en fait, c'est un interprète, en tout cas. Et ça, ça m'aiderait, en tout cas, pour moi, dans le storytelling que vous mettez en évidence. Donc, je pense que ça, ça permettrait d'avoir un peu plus, dès le départ, de savoir surtout à quel problème on a affaire, de comprendre clairement quel problème vous allez, en fait, 
+
+00:00:34,500 --> 00:00:57,540 [Loic]
+résoudre et comment on va s'y prendre. Sur la vidéo, je pense que ça, c'est bien, mais après, je me posais la question, étant donné qu'il n'y a peut-être pas un crash, en fait, potentiel si vous démontrez, en fait, si vous faites la démonstration en direct, je pense que ça peut être pas mal, peut-être, de faire la démo en direct. Après, peut-être que ça prend aussi beaucoup de temps. 
+
+00:00:57,540 --> 00:01:07,860 [Luba]
+C'est le problème. Là, la vidéo, elle fait une minute quarante-cinq et on a à peine, on a fait l'oral dix-sept minutes. Donc la démo en présentiel, on pourrait la faire, mais dans ce cas-là, en dehors de l'oral. 
+
+00:01:07,860 --> 00:01:08,840 [Loic]
+Ouais, ça prend du temps, OK, d'accord. 
+
+00:01:08,860 --> 00:01:10,520 [Luba]
+Je pense que c'est au moins quatre, cinq minutes. 
+
+00:01:11,300 --> 00:01:26,100 [Loic]
+Ou alors, dans ce cas de figure, soyez prêts si vous aviez peut-être des questions qui descendent en profondeur sur votre solution. Dans ce cas de figure, là, moi, j'ouvre la carte du : je prends le temps, en fait, de proposer la solution et je la présente directement. 
+
+00:01:27,040 --> 00:01:29,180 [Pierre]
+OK, donc on le take dans la... 
+
+00:01:30,340 --> 00:01:41,760 [Loic]
+Dans une seconde partie, la partie question, elle prendrait certainement. À la rigueur, pour maîtriser le temps, je comprends votre argument. Maîtrise du temps, on joue cette carte-là. En revanche, moi, je sortirai cette... 
+
+00:01:41,760 --> 00:01:43,520 [Luba]
+Donc pas de vidéo, mais une présentation à la fin ? 
+
+00:01:43,540 --> 00:02:01,620 [Loic]
+Si, si, si. Oui, si, si. Vous gardez la vidéo. Vous gardez la vidéo. Peut-être, je sais pas si on peut arrêter un tout petit peu plus pour... Et je sais que c'est beaucoup de travail et ça, je remets pas en question. Mais vu de l'extérieur, est-ce qu'il y a un truc qu'on peut fluidifier encore plus cette vidéo qui est encore un peu très... 
+
+00:02:02,280 --> 00:02:02,900 [Luba]
+Vous savez, elle est bonne là. 
+
+00:02:03,840 --> 00:02:04,200 [Loic]
+Comment ? 
+
+00:02:04,220 --> 00:02:05,220 [Luba]
+Elle est bonne là. 
+
+00:02:05,220 --> 00:02:36,480 [Loic]
+Oui, non, non, mais voilà, c'est... En fait, c'est pour ça que je dis, je mets des limites, je comprends la masse de travail que ça représente. Voilà, je me dis : est-ce qu'on peut l'améliorer, cette vidéo, pour pouvoir être beaucoup plus fluide, pour avoir un truc un peu moins métallique que ce qu'on a là aujourd'hui dans ce qui est présenté ? Je pense que là, il y a un gros boulot aussi des uns et des autres d'aller retravailler sur la fluidité dans la façon dont vous présentez. Vous avez deux jours. Donc là, en fait, juste après, vous avez intérêt à le bosser, voilà, parce que là, il faut que ça soit top. 
+
+00:02:37,720 --> 00:02:46,900 [Loic]
+Il y a des éléments après qui arrivent et j'ai bien aimé après me faire dire qu'on a une slide sur tout ce qui est la confiance, tout ce qui est relatif au biais. Ça, c'est pas mal. 
+
+00:02:48,420 --> 00:02:58,560 [Loic]
+Parce que c'était une des questions à un moment donné que je me posais, en fait, comment on travaille sur de la confiance et comment on peut l'accorder vis-à-vis de la structure. Donc voilà. Encore deux minutes. 
+
+00:02:59,680 --> 00:03:50,560 [Loic]
+Ouais. Voilà, donc ça, c'est à mes yeux, je pense qu'il y a encore un travail à mettre en évidence. Vous n'êtes pas obligé de me répondre tout de suite aussi. À un moment donné, vous parliez d'utiliser Hugging Face. Ma question, en fait, directement, c'est surtout : qu'est-ce que vous attendez quand vous mobilisez des systèmes comme Hugging Face ou GitHub, etc., dans votre approche ? Vous n'êtes pas obligé de répondre maintenant, mais voilà, c'est un retour extérieur, en fait, et c'est de se dire que vous pointez des éléments comme ça, voilà. Et je me suis posé la question aussi : pourquoi vous ne parlez pas d'apprentissage fédéré ? En fait, j'ai le sentiment qu'il y a des trucs où vous êtes un peu plus tech, peut-être, que le groupe, comparativement. Je pense que vous devez descendre encore un peu plus en profondeur sur ces sujets pour aller vous amuser un peu plus sur cette approche. C'est pour ça que je pose la question de l'apprentissage fédéré. De nouveau, vous n'êtes pas obligé de répondre là, mais c'est de l'intégrer peut-être pour vous dans deux jours dans la réflexion que vous pourriez mettre en évidence. 
+
+00:03:53,160 --> 00:03:58,840 [Jury 2]
+Alors moi, c'est plus des trucs vraiment précis sur le produit, donc c'est peut-être pas la question, mais j'ai eu du mal à comprendre. 
+
+00:04:00,480 --> 00:04:04,500 [Jury 2]
+La vidéo, elle commence par : le patient reçoit un message avant son rendez-vous. 
+
+00:04:05,520 --> 00:04:24,880 [Jury 2]
+Comment le rendez-vous... Est-ce que c'est le patient qui a admis qu'il avait rendez-vous ? Est-ce que c'est lui qui a notifié ? Est-ce que c'est le docteur, comme il a l'abonnement, qui met les rendez-vous en place et qui fait ses réservations comme ça ? Je n'ai pas compris à quel moment intervient le patient dans son suivi, entre guillemets. À quel moment on lui dit : « Il faut télécharger l'app parce que vous allez recevoir un... » 
+
+00:04:24,880 --> 00:04:29,320 [Luba]
+Il n'y a pas d'application. Justement, en fait, c'est un lien 
+
+00:04:31,480 --> 00:04:34,540 [Luba]
+Next.js, je crois, où il n'y a pas besoin d'application, en fait. 
+
+00:04:34,540 --> 00:04:35,380 [Jury 2]
+Donc c'est un SMS et... 
+
+00:04:35,380 --> 00:04:48,920 [Luba]
+Ouais, un SMS avec un lien, avec une fenêtre individuelle où il n'y a pas besoin d'application. Et justement, en fait, c'est pour ça que si le médecin a l'abonnement et le patient, il n'est pas au courant de la solution, il n'a pas besoin de rien installer, justement, c'est le but. 
+
+00:04:48,920 --> 00:05:20,180 [Jury 2]
+Alors, quid, par contre, côté sécurité, parce que là, on le fait de plus en plus, surtout pour les personnes âgées, on le fait de plus en plus. Enfin, moi, avec mes grands-parents, je leur ai expliqué sur aucun lien par rapport à du médical, etc. Donc, quid de ça ? Ensuite, quid de la barrière technologique par rapport aux médecins ? Moi, désolée, mais tous les médecins auxquels j'ai affaire, c'est : « Ah, il faut que je rentre le truc avec la carte vitale. » Alors, la carte vitale et l'électeur, ils l'ont. Mais alors, la suite de faire ci, faire l'ordonnance, ils font tous encore l'ordonnance sur papier, etc. Je ne sais pas quid de la barrière, etc., voir s'il y a un... 
+
+00:05:20,200 --> 00:05:31,320 [Luba]
+Ben justement, il y a une fonction qu'on n'a pas mise dans la vidéo avec le chatbot IA. Quand le médecin, il dit : « Fais-moi une ordonnance », il a directement le PDF, il clique, c'est ça. Il y a la fonction dans le MVP qui fait la génération directe d'ordonnance. 
+
+00:05:31,840 --> 00:05:32,600 [Loic]
+On peut faire de la formation. 
+
+00:05:32,600 --> 00:05:33,720 [Luba]
+Mais c'est vrai qu'on l'a pas mis, c'est 
+
+00:05:35,340 --> 00:05:35,500 [Luba]
+vrai. 
+
+00:05:35,500 --> 00:05:41,540 [Jury 2]
+Donc ouais, moi, j'avais du mal entre la problématique, c'est : on veut aider le patient parce que quand il ressort de son rendez-vous, il sait pas quoi faire. 
+
+00:05:42,960 --> 00:06:02,140 [Jury 2]
+Il y a la problématique côté médecin de : il faut gagner du temps, etc., parce qu'on n'a pas le truc. Mais du coup, j'ai l'impression qu'il y a les deux problématiques en parallèle. J'ai l'impression que votre produit résout la solution, mais j'arrive pas sur un produit à me dire : « OK, bah moi, personnellement, j'ai l'impression que je vais être côté patient », parce que je suis pas médecin. Donc, j'ai l'impression que ce soit peut-être axé ce truc-là et axé dans 
+
+00:06:03,160 --> 00:06:27,420 [Jury 2]
+cette optique-là de : « Je suis patient, ça va me faciliter toute ma vie de suivi, etc. Ça va me faciliter mon rendez-vous avec le médecin. Je pourrais quand même rajouter un truc, etc., avant le rendez-vous. » Parce que là, d'un coup, j'ai l'impression qu'on reswitch côté médecin où ça va être plus simple, il peut recliquer sur : « Vous avez telle problématique, etc. » Puis bam, on bascule côté médecin. J'ai du mal à... Parce que nous, je pense que sur le jury, on a plus l'avis aussi côté patient. Enfin, moi, le médecin, 
+
+00:06:28,520 --> 00:06:29,940 [Jury 2]
+je connais pas trop son emploi du temps, etc. 
+
+00:06:31,880 --> 00:06:36,380 [Jury 2]
+Donc peut-être avoir qu'un seul axe pendant toute la présentation. Je ne sais pas à quel point... 
+
+00:06:38,200 --> 00:06:55,540 [Loic]
+Ouais, ou alors, en fait, c'est peut-être la façon dont ils le présentent. Ça devrait peut-être le faire. On va revenir. Moi, j'ai noté là ce que tu viens de dire. Toute la logique, pour moi, c'est la logique du parcours patient. Il doit être beaucoup plus clair dans votre cheminement et pourquoi, en fait, quel est l'intérêt ? Suite à tes questions, 
+
+00:06:56,820 --> 00:06:59,400 [Loic]
+c'est en fait de retravailler sur tout ce qui est patient, 
+
+00:07:00,600 --> 00:07:06,840 [Loic]
+patient-reported outcome measure. En fait, la remontée d'informations au préalable du patient pourrait être plus efficace dans la 
+
+00:07:09,120 --> 00:07:12,960 [Loic]
+relation qui s'opère, mais avec les limites aussi qu'il met en évidence. 
+
+00:07:14,760 --> 00:07:15,920 [Luba]
+Ok, super, merci beaucoup. 
+
+00:07:17,160 --> 00:07:34,560 [Loic]
+Je pense qu'il y a encore un vrai travail à faire d'être beaucoup plus structuré encore sur votre produit. Il y a encore du boulot. Là, il reste deux jours. Donc c'est bien, en fait, dans le timing de se dire : « OK, on a ce pitch pour vous obliger là, en deux jours, en fait, cartonner sur le... » 
+
+00:07:34,560 --> 00:07:36,120 [Jury 2]
+Et les garçons, on l'apprend, le pitch. 
+
+00:07:36,240 --> 00:07:36,740 [Loic]
+Oui, oui. 
+
+00:07:36,760 --> 00:07:37,960 [Jury 2]
+Sur les téléphones, c'était pas... 
+
+00:07:38,400 --> 00:07:38,900 [Loic]
+Ouais. 
+
+00:07:38,920 --> 00:07:39,400 [Pierre]
+C'était pas le bon.

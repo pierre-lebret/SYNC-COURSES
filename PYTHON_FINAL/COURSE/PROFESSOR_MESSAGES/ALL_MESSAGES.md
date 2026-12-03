@@ -98,3 +98,17 @@ Wishing you all the best of luck with your revision, and see you next Monday!
 Best regards,
 
 Stéphanie Feghali ~ Ph.D.
+
+---
+
+Dear all,
+
+Please note that the final project is due on December 10th at 11:59 PM.
+
+The project guidelines are available on the dashboard, in the Project folder.
+
+Please plan accordingly, make sure you are well prepared, and submit your project on time.
+
+Best of luck! 😊
+
+S. Feghali ~ Ph.D.

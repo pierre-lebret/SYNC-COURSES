@@ -562,7 +562,10 @@ sns.catplot(data=cs_df, x='Product Type', y='Sale Price', hue='Sex')
 
 # ! Correlation is a statistical measure that describes the strength and direction of a relationship between two variables.
 
-# It ranges from -1 to 1
+# It ranges from -1 to 1:
+
+# Add: 06_Correlation.png
+
 # The most common type is the Pearson correlation coefficient, which measures linear relationships between continuous variables.
 # Correlation does not imply causation — just because two variables are correlated doesn't mean one causes the other.
 
@@ -589,7 +592,7 @@ plt.ylabel('Y Variables')
 print("//////////////////")
 
 ##########################
-# Chapter 3.3: Anova
+# Chapter 3.3: Anova Test
 ##########################
 
 # if p_value < 0.05: reject the null hypothesis (H0) and conclude that there is a significant difference between the groups. Do the tukey test to find out which groups are different from each other.
@@ -605,11 +608,37 @@ anova_table = sm.stats.anova_lm(model, typ=2) # Perform ANOVA on the fitted mode
 
 print(anova_table) # Print the ANOVA table, which includes the sum of squares, degrees of freedom, F-statistic, and p-value for the model.
 
+# 🔹Why use C(education)?
+
+# In the formula 'duration ~ C(education)', the C() tells statsmodels
+# to treat the variable education as categorical, even if:
+# ➢ It’s stored as text (like “primary", “secondary", etc.), or
+# ➢ It’s a number but represents categories, not actual numerical
+# values (like 1 = Primary, 2 = Secondary...).
+# 👉 Without C(), statsmodels might incorrectly treat education as a
+# continuous numeric variable.
+
+##########################
+
 # We use typ=2:
 
 # Type I Sequential sum of squares: order matters (first variable gets credit first).
 # Type II Measures each variable after all others, but ignores interactions. Good when there's no interaction between variables.
 # Type III Measures each variable after all others, including interactions. Often used in factorial designs or unbalanced data.
 
-# PR(>F) == 0.1825, so p_value = 0.1825 > 0.05, we fail to reject the null hypothesis (H0) and conclude that there is not enough evidence to suggest a significant difference in duration between different education levels.
+##########################
 
+# Output:
+
+# PR(>F) == 0.1825, so p_value = 0.1825 > 0.05, we fail to reject the null hypothesis (H0) 
+# and conclude that there is not enough evidence to suggest a significant difference in duration between
+# different education levels.
+
+##########################
+# Chapter 3.4: Tukey Test
+##########################
+
+
+##########################
+# Chapter 3.5: Chi-Square Test
+##########################

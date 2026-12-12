@@ -1,0 +1,146 @@
+Notes midterme:
+
+---
+
+df.iloc[1, 2] => df.iloc[rowID, columnID]
+df.loc[3, "Spend"] => df.loc[rowID, columnKey]
+
+Donc : Store
+
+0       C1  North  Online  120.0       4
+1       C2  South   Store   80.0       2
+2       C3  North  Online    NaN       3
+3       C4   East  Online  200.0       6
+4       C5  South   Store   60.0       1
+5       C6  North   Store  150.0       5
+
+---
+
+sort_values(by="Visits", ascending=False)
+
+ascending = False => Sort in descending order (100000 to 0) head return bigger. 
+ascending=True => Sort in ascending order (0 to 100000) head return smaller.
+
+---
+
+axis=0 => Row
+axis=1 => Column
+
+---
+
+Récupérer uniquement les variables numériques :
+
+df.mean(numeric_only=True)
+
+---
+
+IQR = Q3 - Q1
+lower = Q1 - 1.5 * IQR
+upper = Q3 + 1.5 * IQR
+
+---
+
+Trier par number uniquement:
+
+sleect_dtypes(include=['number'])
+
+---
+
+ANOVA              = Numerical (y) ===> Categorical (groups)              => F, p-value (p < 0.05: the group means differ)
+Chi2               = Categorical ===> Categorical                         => chi2, p-value, dof (p < 0.05: the 2 variables are linked)
+LinearRegression   = Numerical (y) ===> 1 Numerical (X)                   => slope a, intercept b, r² [0, 1]
+    Prédire un nombre à partir de 1 nombre.
+MultipleRegression = Numerical (y) ===> several Numerical (X)             => coefficients, intercept, r² [0, 1]
+    Prédire un nombre à partir de plusieurs nombres.
+LogisticRegression = Categorical yes/no (y) ===> Numerical (X)            => predict_proba / predict (threshold 0.5), confusion matrix, classification report
+    Prédire une catégorie (Oui (1) / Non (1)) => Email spam.
+PCA                = Numerical only, no y (StandardScaler first)          => eigenvalues, explained %, cumulative % -> Kaiser rule (eigenvalue > 1)
+    Choisir les meilleurs variables.
+KMeans             = Numerical only, no y (MinMaxScaler first)            => Elbow method (SSE) -> K, cluster column, groupby('cluster').mean()
+    Regrouper les clients qui se ressemblent.
+---
+
+# 1 - Linear Regression:
+
+# 1. Data preparation:
+
+df.dropna()
+df.select_dtypes(include=['number'])
+df.drop(column=["", ""])
+
+# 2. Build & Train a model
+# 3. Evaluation
+# 4. Prediction
+
+print(slope)
+print(intercept)
+print(r_squared)
+print(y_prediction)
+
+# Interprtation:
+
+# a = slope = 5.96 > 0. So when X (Temperature) increases by 1 unit, Y (Sales) also increases by 5.96 units.
+# b = intercept = b = 35.56 => When X (Temperature) is 0, Y (Sales) is 35.56 units.
+# r² = r_squared = 0.925 => The temperature explains 92.5% of the variation in ice cream sales. The model fits the data well.
+
+# y = ax + b => y = 5.96x + 35.56
+
+On peut prédire avec :
+
+x_new = pd.DataFrame([[10], [30], [40]], columns=x.columns)
+y_new = regressor.predict(x_new)
+
+---
+
+# 2 - Multiple linear Regression:
+
+
+1. Data preparation:
+
+dropna() + select_dtypes()
+
+2.1 - Build & Train the model:
+
+y = df['Price']
+x = df.drop('Price', axis=1)
+
+print("....")
+print(coefficients)
+print(intercept) EX : 321 => b dans y = ax+b
+print(r_squared)  EX : 0.92 => 92% de précision.
+print(y_prediction)
+print(coefficients_df)
+print("....")
+
+---
+
+# 3 - Logistic Regression:
+
+# Logistic Regression → a statistical and machine learning method for classification problems.
+
+# Used to predict a categorical dependent variable (e.g., yes/no, true/false).
+
+# Main purpose: estimate the probability that an event will occur.
+
+# Output: a probability between 0 and 1.
+    # • 0 = negative class (No spam / Legitime transaction)
+    # • 1 = positive class (Spam / Fraudulent transaction)
+
+# Threshold <===> A cutoff point chosen to classify the output (default = 0.5)
+    # • if probability > 0.5 → classify as positive class (1)
+    # • if probability <= 0.5 → classify as negative class (0)
+
+---
+
+# 5 - PCA:
+
+Bien drop les colonnes numbers puis les inutiles 
+
+# pca = PCA() => garde TOUS les components (ici 16, un par variable), aucune réduction.
+#                Quand : on ne sait pas encore combien en garder. On regarde le tableau, puis on choisit avec la règle de Kaiser (eigenvalue > 1).
+# pca = PCA(0.95) => garde le plus petit nombre de components qui expliquent au moins 95 % de la variance. Python choisit le nombre.
+#                Quand : on veut garder un niveau d'information fixé (ex des visages : ~150 components pour 95 %). Même chose que PCA(n_components=0.95).
+# pca = PCA(n_components=2) => garde exactement 2 components, quelle que soit la variance gardée.
+#                Quand : on veut tracer les données sur un graphique en 2D (PC1, PC2).
+
+Kaiser rule : On garde tout ce qui est au dessus de 1.

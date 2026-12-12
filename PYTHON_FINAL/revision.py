@@ -628,12 +628,41 @@ print(anova_table) # Print the ANOVA table, which includes the sum of squares, d
 # and conclude that there is not enough evidence to suggest a significant difference in duration between
 # different education levels.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+print("//////////////////")
 ##########################
 # Chapter 3.4: Tukey Test
 ##########################
 
 # The output helps identify which group pairs have statistically significant
 # differences in their means at α= 0.05.
+
 
 from statsmodels.stats.multicomp import pairwise_tukeyhsd
 
@@ -649,7 +678,6 @@ print(tukey.summary())  # Print the summary of the Tukey HSD test results.
 # ! If 0 is inside the interval => "Reject = False" => There is no significant difference between the two groups.
 
 # On regarde dans le summary pour chaque ligne : p-adj <= 0.05 & reject = True <=====> Significant differences of meandiff units. (x have a lower mean duration(variable2) than y)
-
 # On regarde : meandiff: group2 - group1 = -31,4 & p-value < 0.05 => There is a significant difference between divorced and married individuals in term of duration. Married individuals have a (lower) mean duration by about 31.4 units.
 
 ##########################
@@ -682,7 +710,7 @@ from scipy.stats import chi2_contingency
 
 data = {
     'Gender': ['Male', 'Female', 'Male', 'Female', 'Male', 'Female', 'Female', 'Male', 'Female', 'Male'],
-    'Flavor': ['Chocolate', 'Vanilla', 'Strawberry', 'Chocolate', 'Vanilla', 'Vanilla', 'Strawberry', 'Chocolate', 'Vanilla', 'Srawberry'],
+    'Flavor': ['Chocolate', 'Vanilla', 'Strawberry', 'Chocolate', 'Vanilla', 'Vanilla', 'Strawberry', 'Chocolate', 'Vanilla', 'Strawberry'],
 }
 
 # 1) Create a contingency table (cross-tabulation) to summarize the counts of each combination of Gender and Flavor.
@@ -696,7 +724,7 @@ chi2, p, dof, expected = chi2_contingency(table) # Perform the Chi-square test o
 print("Chi2 Statistic:", chi2) # Print the Chi-square statistic, which measures how much the observed counts deviate from the expected counts under independence.
 print("p-value:", p) # Print the p-value, which indicates the probability of observing the data (or more extreme) if the null hypothesis of independence is true.
 print("Degrees of Freedom:", dof) # Print the degrees of freedom, which is used to determine the critical value for the Chi-square distribution.
-print("Expected Frequencies:")
+print("Expected Frequencies:", expected)
 print(pd.DataFrame(expected, index=table.index, columns=table.columns))
 
 # There is no strong association between gender and ice cream floavor preference in the sample.

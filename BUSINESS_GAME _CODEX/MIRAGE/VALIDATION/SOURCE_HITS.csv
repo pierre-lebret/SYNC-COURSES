@@ -1,0 +1,446 @@
+﻿page,type,match,context
+7,decision,Decisions n° 71 and 75,ges 18 2.1.3. Sales force management (Decisions n° 71 and 75) 19 2.1.4. Traveling and mission expens
+7,decision,"DECISIONS N°11, 21, 31, 41, 51 AND 61","and mission expenses 20 2.2. PRICING (DECISIONS N°11, 21, 31, 41, 51 AND 61) - DISCOUNTS (DECISIONS N° 22, 42 AND 6"
+7,decision,"DECISIONS N° 22, 42 AND 62",", 21, 31, 41, 51 AND 61) - DISCOUNTS (DECISIONS N° 22, 42 AND 62) - SALE REFUSAL 20 2.2.1. Pricing. Disc"
+7,decision,DECISION N° 78,and image policy 21 2.3. ADVERTISING (DECISION N° 78) 22 2.3.1. Persistence and elasticity 2
+7,decision,"DECISIONS N° 12, 23, 32, 43, 52, AND 63","nce and elasticity 22 2.4. PROMOTION (DECISIONS N° 12, 23, 32, 43, 52, AND 63) 22 2.4.1. Customer rebates 22 2.4.2. D"
+7,decision,"Decisions n° 79, 80, 81 and 82","quality 27 3.2.3. Raw material order (Decisions n° 79, 80, 81 and 82) 28 3.2.4. Quantities of raw materials "
+8,decision,Decision n°91,.4. Transfer of original M1 machines (Decision n°91). Payment of the selling price. Suspens
+8,decision,Decisions n°86 and 87, TARGET 35 3.5.1. Operating machines (Decisions n°86 and 87). Staff available – Operational staff (
+8,decision,"Decisions n° 13, 24, 33, 44, 53 and 64","3.4.1) 36 3.5.3. Production decision (Decisions n° 13, 24, 33, 44, 53 and 64) Real production - Capacity overrun 36 "
+8,decision,Decision n°95,1. Evolution of the purchasing power (Decision n°95) – Wage index of the company 40 4.2.2. 
+8,decision,Decision n° 101,ontributions 41 4.3.2. Social effort (Decision n° 101) 41 4.4. PERSONNEL EXPENSES 41 4.4.1. P
+8,decision,Decisions n°101 and 102,ssistance 48 5.2.3. Capital increase (Decisions n°101 and 102) 51 5.3. THE COMPANY INVESTMENTS 53 5.3
+8,decision,Decisions n° 108 to 112,exchange – Stock market transactions (Decisions n° 108 to 112) 53 5.4. SUSPENSION OF PAYMENT - COMPAN
+8,section,§ 3.3.2.1,ff available – Operational staff (cf. § 3.3.2.1& 4.4.1) 35 3.5.2. Theoretical productio
+8,section,§ 3.4.1,acity. Real production capacity. (cf. § 3.4.1) 36 3.5.3. Production decision (Decisio
+8,section,§ 3.3.2.1,"me staff, temporary unemployment (cf. § 3.3.2.1) 41 4.4.2. Cost of overtime (cf. § 3.4."
+8,section,§ 3.4.2.1,.2.1) 41 4.4.2. Cost of overtime (cf. § 3.4.2.1) 42 4.5. ABSENTIEEISM AND BEHAVIOR AT T
+9,decision,DECISIONS N° 73 AND 74,. CODED SURVEYS IN RETURN OF PAYMENT (DECISIONS N° 73 AND 74) 74 7.2.1. Sales force and wages of sal
+9,section,§ 6.2.1.4.3,Recovery of the VAT on purchases (cf. § 6.2.1.4.3) 66 6.5. COST ACCOUNTING. DETAILED ANAL
+11,section,§ 6.4,"aw materials are subject to VAT. (cf. § 6.4). Furthermore, you will find the decisi"
+11,relation,"e applicable VAT (Value-added tax) rate is uniformly 20% of the pre-tax prices. Only the finished goods, new eq","tax purchasing prices. In the game, the applicable VAT (Value-added tax) rate is uniformly 20% of the pre-tax prices. Only the finished goods, new equipment and raw materials are subject to"
+12,section,§ 3.3.1,ufactured with machines M and M1 (cf. § 3.3.1). 1.2.2. Current market of product A Pr
+12,section,§ 2.3,"campaigns for the general public (cf. § 2.3). Until now, advertising pressure has r"
+12,section,§ 2.4,umber of units sold per retailer (cf. § 2.4). Sales promotion is also used in favor
+12,relation,"points of sale (display units, billposting) evaluated proportionately to the number of units sold per retailer (cf. § 2.4)","ted of an advertising operation on the points of sale (display units, billposting) evaluated proportionately to the number of units sold per retailer (cf. § 2.4). Sales promotion is also used in favor "
+13,section,§ 3.3.1,ing tools (lines M and lines M1 - cf. § 3.3.1). They are characterized by a consumpti
+13,section,§ 3.3.1,nd of lines M as products A or B (cf. § 3.3.1). The seasonal effect of product C woul
+14,section,§ 7.2.7,es addressed to the distributors (cf. § 7.2.7). 1.4. Foreign Competition Your industr
+14,section,§ 7.1,"tion on your foreign competitors (cf. § 7.1): each period, average prices charged b"
+14,section,§ 3.2.2.3,gered by manufacturing decisions (cf. § 3.2.2.3). Sales are held exclusively on foreign
+14,section,§ 3.2.2.3,ording to the conditions explained in § 3.2.2.3. It may be economically worthwhile to o
+14,relation,g the overall assessment of the market can be around 25%. The overall volume of B can exceed half the potential," conditions the uncertainty surrounding the overall assessment of the market can be around 25%. The overall volume of B can exceed half the potential of A, and that of C must be much lower "
+14,relation,nderstood (notably in the case where the quality-price ratio of the two series would be too different).,orary discount operation has been misunderstood (notably in the case where the quality-price ratio of the two series would be too different).
+15,section,§ 4.8," strike rate, wage levels, etc. - cf. § 4.8), elements concerning the activity of y"
+15,section,§ 3.2.3,of the chosen supplying contract (cf. § 3.2.3) will be given to you with your results
+15,relation,"l costs, which vary with inflation, will be increasing proportionate to the general price index of the end of the previous","e end of period -4. Each quarter, total costs, which vary with inflation, will be increasing proportionate to the general price index of the end of the previous period. 1.6.2. Raw material prices A cha"
+16,section,§ 4.2,rchasing power of your employees (cf. § 4.2). 1.6.4. Information relating to the co
+16,section,§ 7.1,"dications are free and automatic (cf. § 7.1), others however can be obtained throug"
+16,section,§ 7.2,vices of external research firms (cf. § 7.2).
+16,relation,to all staff will automatically increase which will be proportionate to the general price index of the end of the previous,"ur part, each quarter, the wages paid to all staff will automatically increase which will be proportionate to the general price index of the end of the previous period. To exercise an influence on the "
+18,decision,Decision n° 72,es representatives of the TO channel (Decision n° 72) The sales representatives of the TO ch
+18,decision,decision n°72,"riod, you decide the commission rate (decision n°72 “TO SALES REPRESENTATIVES COMMISSION RAT"
+18,section,§ 4.5.2,ty of your sales representatives (cf. § 4.5.2). It is possible to obtain objective in
+18,section,§ 7.2.1, wage conditions in the industry (cf. § 7.2.1). All wages are subject to social secur
+18,section,§ 4.3.1,to social security contributions (cf. § 4.3.1). 2.1.2.1. Executives and secretaries A
+18,relation,tributions) was 1307.32 €. The commission rate was 0.50% of the pre-tax sales achieved on the TO channel.,ntative (excluding social security contributions) was 1307.32 €. The commission rate was 0.50% of the pre-tax sales achieved on the TO channel.
+19,decision,Decision n° 76,es representatives of the MR channel (Decision n° 76) The sales representatives of the MR ch
+19,decision,decision n° 76,sales representative for the quarter (decision n° 76 “QUARTELY BONUS MR SALES REPRESENTATIVES
+19,decision,Decisions n° 71 and 75,alary. 2.1.3. Sales force management (Decisions n° 71 and 75) 2.1.3.1. Hiring Each sales representat
+19,section,§ 4.5.2,"rience a decreased productivity, (cf. § 4.5.2) strikes or even complete halt of work "
+19,section,§ 4.6,es or even complete halt of work (cf. § 4.6). A sales representative laid off recei
+19,relation,ondition that these lay offs do not affect more than 10% of the total number of sales representatives for each,"out any particular problem under the condition that these lay offs do not affect more than 10% of the total number of sales representatives for each period. Beyond that, it is highly possib"
+20,decision,"Decisions n°11, 21, 31, 41, 51 and 61","he general price index. 2.2. Pricing (Decisions n°11, 21, 31, 41, 51 and 61) - Discounts (Decisions n° 22, 42 and 6"
+20,decision,"Decisions n° 22, 42 and 62",", 21, 31, 41, 51 and 61) - Discounts (Decisions n° 22, 42 and 62) - Sale refusal 2.2.1. Pricing. Discoun"
+20,decision,"decisions n° 22, 42, 62","tage of the average discount offered (decisions n° 22, 42, 62: “MR CHANNEL DISCOUNT”). For you, every"
+20,section,§ 2.2.2,"ransfer price, or net-net price. (cf. § 2.2.2)"
+21,section,§ 7.1,association to all the companies (cf. § 7.1) concerns the catalogue price announced
+22,decision,Decision n° 78,"hort and long term. 2.3. Advertising (Decision n° 78) Traditionally, your industry only unde"
+22,decision,decision n° 78,"advertise, you set an overall budget (decision n° 78 “ADVERTISING BUDGET”). If you wish to ca"
+22,decision,"Decisions n° 12, 23, 32, 43, 52, and 63"," and on each channel. 2.4. Promotion (Decisions n° 12, 23, 32, 43, 52, and 63) In order to give local support to a gi"
+22,decision,"decisions n° 12, 23, 32, 43, 52 and 63","nit sold for a given product-channel (decisions n° 12, 23, 32, 43, 52 and 63: “PROMOTION”). You will only know the c"
+23,decision,"Decisions 14, 25, 34, 45, 54 and 65","e, the differentiator is « quality » (Decisions 14, 25, 34, 45, 54 and 65; cf. § 3.2.2). The second involves excl"
+23,section,§ 3.2.2,"isions 14, 25, 34, 45, 54 and 65; cf. § 3.2.2). The second involves exclusively using"
+23,section,§ 6.1.1.1.1,"mn “Technical External Services” (cf. § 6.1.1.1.1). In cost accounting, this cost will ap"
+23,relation,"rs from suppliers of recycled packaging. For a fee of 2% of the Net Sales Price (excluding tax), these supplier"," your industry has been receiving offers from suppliers of recycled packaging. For a fee of 2% of the Net Sales Price (excluding tax), these suppliers offer to design and provide specific r"
+23,relation,such an initiative could increase sales by at least 10% by enhancing your company’s eco-responsible image. The," is not guaranteed, they estimate that such an initiative could increase sales by at least 10% by enhancing your company’s eco-responsible image. The gap with ordinary products is expected "
+27,decision,"Decisions n° 14, 25, 34, 45, 54 and 65","lity 3.2.2.1. Combination of N and S (Decisions n° 14, 25, 34, 45, 54 and 65) It is up to you to decide of the joint"
+27,decision,"Decisions n° 14, 25, 34, 45, 54 and 65","mposed of S. 3.2.2.2. Quality change (Decisions n° 14, 25, 34, 45, 54 and 65) It is possible to modify the percentag"
+27,relation,"percentage is then equal to 100) or else to use only 50% of N, the other 50% being automatically composed of S.","ce, you can decide to use only N (the percentage is then equal to 100) or else to use only 50% of N, the other 50% being automatically composed of S. 3.2.2.2. Quality change (Decisions n° 1"
+27,relation,one percentage point corresponds to the change from 50 % to 51 % of raw material N). In order not to deceive th," changed (for example, a variation of one percentage point corresponds to the change from 50 % to 51 % of raw material N). In order not to deceive the consumer, it is forbidden to sell"
+28,decision,"Decisions n° 79, 80, 81 and 82","aterial S. 3.2.3. Raw material order (Decisions n° 79, 80, 81 and 82) You can purchase your raw materials in"
+29,relation,er supplier which will have a price markup equal to 50 % of the highest catalogue price of the quarter. These r,sing quantities by ordering from another supplier which will have a price markup equal to 50 % of the highest catalogue price of the quarter. These raw materials are then payable immediatel
+30,section,§ 3.4.4,tes throughout the sales quarter (cf. § 3.4.4). New M1 machines are available on the 
+30,section,§ 3.3.2.2,re available on the market (cf. infra § 3.3.2.2). Keep in mind that since the productio
+30,section,§ 3.5,orkers in temporary unemployment (cf. § 3.5) The permanent production staff of the 
+30,section,§ 4.2.2.2, also includes supervisory staff (cf. § 4.2.2.2). The number of supervisors does not va
+30,section,§ 4.2.2.2, with the wage index of the firm (cf. § 4.2.2.2). According to the changes in the econo
+31,decision,Decision n° 94,fluid in period 0. 3.3.2.2.1. Hiring (Decision n° 94) New workers are recruited at the begin
+31,decision,Decision N° 94,shops M1 and M2. 3.3.2.2.3. Lay offs (Decision N° 94) The laws enforced in the game do not c
+31,section,§ 4.7,paid vacation 117.6 (21% of 560 - see § 4.7 and the results of period 0) Workshops 
+31,section,§ 4.6,mployment in an excessive manner (cf. § 4.6).
+31,relation,lowing full time equivalent: On paid vacation 117.6 (21% of 560 - see § 4.7 and the results of period 0) Worksh, 560 workers and is divided in the following full time equivalent: On paid vacation 117.6 (21% of 560 - see § 4.7 and the results of period 0) Workshops M: 200; Workshops M1: 242.4. Each op
+31,relation,for seasonal and temporary workers represents 17.6/560 = 3.14% of the number of permanent workers. This figure, of 17.6 equivalent full-time workers for seasonal and temporary workers represents 17.6/560 = 3.14% of the number of permanent workers. This figure is displayed in Gene Info of Q-1. 3.3.2.
+31,relation,ates that laying off workers cannot affect more than 10% of your staff for each quarter. Over this amount might, the traditions of your industry indicates that laying off workers cannot affect more than 10% of your staff for each quarter. Over this amount might lead to strikes whose consequences rema
+32,section,§ 3.4.3,d. An adequate maintenance level (cf. § 3.4.3) prevents capacity loss from one period
+32,section,§ 4.5,an attempt to reduce absenteeism (cf. § 4.5) but since it would be unrealistic to c
+32,section,§ 4.4.2,time – Maximum overtime capacity (cf. § 4.4.2) You can increase your production capac
+32,relation,"factory do not allow operating the workshops beyond 30% of their normal use. Consequently, the maximum theoret","achines. The current structures of the factory do not allow operating the workshops beyond 30% of their normal use. Consequently, the maximum theoretical capacity including overtime of M1 o"
+32,relation,capacity including overtime of M1 or M2 machines is 30% superior to the maximum theoretical capacity excluding," Consequently, the maximum theoretical capacity including overtime of M1 or M2 machines is 30% superior to the maximum theoretical capacity excluding overtime. In order to go from the theor"
+32,relation,me can be undertaken without exceeding the limit of 30 % of normal working hours (assuming the quarterly workin,potential strikes. Resorting to overtime can be undertaken without exceeding the limit of 30 % of normal working hours (assuming the quarterly working time of an employee is the legal rulin
+33,decision,Decisions n° 89 and 90, Acquisition of new production lines (Decisions n° 89 and 90) The purchase of new M1 or M2 machines 
+33,section,§ 3.5,hen your production requirements (cf. § 3.5) exceed the theoretical capacity exclud
+33,section,§ 3.4.3, been compensated by maintenance (see § 3.4.3) and all the machines are not put into 
+33,relation,"and payable on delivery. The applicable VAT rate is 20%, and the VAT can be recovered one quarter after paymen","al one quarter after signing the order and payable on delivery. The applicable VAT rate is 20%, and the VAT can be recovered one quarter after payment. No credit can be obtained from the su"
+34,decision,Decision n° 86,"ction capacity. 3.4.3.2. Maintenance (Decision n° 86) You can decide, with the means of a “m"
+34,decision,decision n° 86,hich is to be signed for each period (decision n° 86 “MAINTENANCE CONTRACT SIGNATURE”). When 
+34,decision,Decision n°91,.4. Transfer of original M1 machines (Decision n°91). Payment of the selling price. Suspens
+34,section,§ 6.1.2.3.2,venues on financial operations » (cf. § 6.1.2.3.2). It appears on screen 3 (Revenues) und
+34,relation,ional machine M1 or M2 undergoes a production loss of 5% per quarter which bears direct consequences on its max,"and M2 Due to wear and tear, an operational machine M1 or M2 undergoes a production loss of 5% per quarter which bears direct consequences on its maximum theoretical production capacity. Th"
+34,relation,inactive during a quarter also undergoes a decline of 5% of its initial production capacity. 3.4.3.2. Maintenan,"urns out that a machine which remains inactive during a quarter also undergoes a decline of 5% of its initial production capacity. 3.4.3.2. Maintenance (Decision n° 86) You can decide, with"
+34,relation,"ivity level of your M1 or M2 machines by compensating 5% reduction per quarter. Nonetheless, you may not, throu","nance” budget, to maintain the productivity level of your M1 or M2 machines by compensating 5% reduction per quarter. Nonetheless, you may not, through this maintenance effort, increase the"
+34,relation,your machines at the end of the period is equal to 100 % of the capacity at the beginning of the period. But on,"ot, are retained. The capacity of all your machines at the end of the period is equal to 100 % of the capacity at the beginning of the period. But only the cost of maintenance undertaken on"
+34,relation,"1 and M2 machines would, in the following period be 95 % of that of the previous period whether they were opera","e contract, the capacity of all your M1 and M2 machines would, in the following period be 95 % of that of the previous period whether they were operating or not. M machines do not require m"
+35,decision,Decisions n°86 and 87,l strikes. 3.5.1. Operating machines (Decisions n°86 and 87). Staff available – Operational staff (
+35,section,§ 6.1.1.5.2,penses in financial operations » (cf. § 6.1.1.5.2). It appears on screen 2 (Expenses) und
+35,section,§ 6.2.1.1,s relevant to gross values (see below § 6.2.1.1) show that M1 machines were put into se
+35,section,§ 3.4.3.1," period 0 would be greater (see supra § 3.4.3.1). Traditionally, the textile factories "
+35,section,§ 3.3.2.1,ff available – Operational staff (cf. § 3.3.2.1& 4.4.1)
+35,relation,t 2536 (M machine) + 5400 (M1 machine) + 1084 (Others) = 9020 KE). The equipment was depreciated to 55% of its,"ice equipment (initial total investment 2536 (M machine) + 5400 (M1 machine) + 1084 (Others) = 9020 KE). The equipment was depreciated to 55% of its initial value, when the decision to sell"
+35,relation,ore the sale. Their overall depreciation has reached 50% of their initial value at the time of re-sale. Thus th,depreciation expense for period -1 before the sale. Their overall depreciation has reached 50% of their initial value at the time of re-sale. Thus their residual book value was 50% of their
+35,relation,eir residual book value was 50% of their initial value which is 135 KE. a value that a, value at the time of re-sale. Thus their residual book value was 50% of their initial value which is 135 KE. a value that appears in the account of P -1 supports e
+35,relation,"em transfer assets on screen details of charges (2x135 = KE 270). The proceeds of the sale, or 128 KE (2X64, cf","ccount of P -1 supports exceptional item transfer assets on screen details of charges (2x135 = KE 270). The proceeds of the sale, or 128 KE (2X64, cf note conditions of P-1 for the process "
+35,relation,"machines. At the beginning of period 0, they were of 50% of their initial value (based on a linear book depreci","g M1 machines in period 0 are all old machines. At the beginning of period 0, they were of 50% of their initial value (based on a linear book depreciation) with an average capacity of 61731"
+35,relation,"ation) with an average capacity of 617310 / 18 = 34,295 units per machine (see Gener Info screen). Know"," value (based on a linear book depreciation) with an average capacity of 617310 / 18 = 34,295 units per machine (see Gener Info screen). Knowing that their initial capacity was 65,0"
+36,decision,"Decisions n° 13, 24, 33, 44, 53 and 64","name RCi. 3.5.3. Production decision (Decisions n° 13, 24, 33, 44, 53 and 64) Real production - Capacity overrun Con"
+36,section,§ 4.7,"leave which they are entitled to (cf. § 4.7). Thus, if N is the number of permanent"
+36,section,§ 3.4.1,acity. Real production capacity. (cf. § 3.4.1) The maximum theoretical capacity exclu
+36,section,§ 3.4.3,during the previous period (cf. supra § 3.4.3). Assume the staff absenteeism rate is 
+36,relation,kers available for production on M1 and M2 machines Na = (N(1- pvr) - 200) workers. The number of M1 or M2 mach,s N(1- pvr). Let Na represents the workers available for production on M1 and M2 machines Na = (N(1- pvr) - 200) workers. The number of M1 or M2 machines that you decide to put in to operat
+36,relation,"e production of the quarter, i.e. Nn equal to (M1 + M2) x 20. If the number of workers necessary Nn is superior t","at you will actually need to ensure the production of the quarter, i.e. Nn equal to (M1 + M2) x 20. If the number of workers necessary Nn is superior to the number of permanent workers availa"
+36,relation,"TC2 is equal to that of the previous period, minus a 5 % percentage assuming you have not undertaken maintenanc","ting machines M1 and M2, i.e. TC1 and TC2 is equal to that of the previous period, minus a 5 % percentage assuming you have not undertaken maintenance during the previous period (cf. supra "
+36,relation,"ty including overtime of active lines cannot exceed 1.3 x TCi, and that the workers cannot do more than 30 % over","er that the maximum theoretical capacity including overtime of active lines cannot exceed 1.3 x TCi, and that the workers cannot do more than 30 % overtime, whether it is due to scheduling or"
+36,relation,condition that the required surplus does not exceed 30 % of maximum capacity excluding overtime while taking in,he required production only under the condition that the required surplus does not exceed 30 % of maximum capacity excluding overtime while taking into account of absenteeism occurs during 
+36,relation,ng overtime on lines M1 and M2 is thus [N(1-pvr) - 200] x (1-ta) x 1.3 without strikes.,vailability capable of working including overtime on lines M1 and M2 is thus [N(1-pvr) - 200] x (1-ta) x 1.3 without strikes.
+39,section,§ 2.1.1,"Department. The Sales Department (cf. § 2.1.1) is composed of the Sales Manager, two "
+39,section,§ 3.3.2,ariat. The Production Department (cf. § 3.3.2) is composed of permanent workers as we
+39,section,§ 2.1.3,re or fire sales representatives (cf. § 2.1.3) and personnel (cf. § 3.3.2.2). However
+39,section,§ 3.3.2.2,"ives (cf. § 2.1.3) and personnel (cf. § 3.3.2.2). However, you cannot directly exercise"
+39,section,§ 7.2.6,d of administrative productivity (cf. § 7.2.6). Only the staff workers undergo period
+39,section,§ 3.3.2.2.2,s undergo periodical retirements (cf. § 3.3.2.2.2). Depending on your decisions regarding
+39,section,§ 3.4.1,"egarding the production capacity (cf. § 3.4.1), and the availability of your permanen"
+39,section,§ 4.4.1.2,spended but not terminated (cf. infra § 4.4.1.2). According to your decisions concernin
+39,section,§ 3.4.2.1," decisions concerning production (cf. § 3.4.2.1), the workers present in your workshops"
+39,section,§ 4.4.2,"asonal) will work overtime (cf. infra § 4.4.2). At the end of period 0, your company "
+39,section,§ 3.4.1,ns regarding production capacity (cf. § 3.4.1) and the availability of your permanent
+40,decision,decision n°95,"you dispose of a particular decision: decision n°95 “VARIATION OF THE PURCHASING POWER”, the"
+40,decision,Decision n°95,1. Evolution of the purchasing power (Decision n°95) – Wage index of the company In the abs
+40,decision,decision n° 95," or, to limit their purchasing power (decision n° 95 “VARIATION OF THE BUYING POWER”). The wa"
+40,section,§ 2.1.2,ion of the sales representatives (cf. § 2.1.2) through bonuses (MR channel) or commis
+40,section,§ 4.5,ncing a decrease in productivity (cf. § 4.5) or even potential strikes. (cf. infra 
+40,section,§ 4.6,or even potential strikes. (cf. infra § 4.6). 4.2.2. Payment of the Staff All the w
+40,section,§ 2.1.2,mpany. 4.2.2.1. Sales Department (cf. § 2.1.2) The executives from the sales force (S
+40,section,§ 2.1.2.2, 1 307.32 €. The commission rate (cf. § 2.1.2.2) granted since that period has been 0.5
+40,section,§ 2.1.2.3,y bonus can be added to this pay (cf. § 2.1.2.3). The MR network sales representatives 
+40,section,§ 3.3.2,. 4.2.2.2. Production Department (cf. § 3.3.2 and § 4.4) The monthly salary excluding
+40,section,§ 4.4,roduction Department (cf. § 3.3.2 and § 4.4) The monthly salary excluding overtime 
+40,relation,ges paid to all your staff will automatically increase proportionately to the general price index at the end of the previou,"chasing power for each quarter, the wages paid to all your staff will automatically increase proportionately to the general price index at the end of the previous period. You can decide, either to impr"
+40,relation,(cf. § 2.1.2.2) granted since that period has been 0.50% of the pre-tax turnover reached on the TO channel. The,e was 1 307.32 €. The commission rate (cf. § 2.1.2.2) granted since that period has been 0.50% of the pre-tax turnover reached on the TO channel. The MR channel sales representatives receiv
+41,decision,Decision n° 101,bution is 45 %. 4.3.2. Social effort (Decision n° 101) In addition to salary-related decision
+41,decision,decision n° 101,lated as a percentage of the payroll (decision n° 101 “SOCIAL EFFORT”). The social effort repr
+41,section,§ 4.4,ge of a permanent employee (cf. infra § 4.4). 4.2.2.3. Administrative Department Th
+41,section,§ 3.3.2.1,"me staff, temporary unemployment (cf. § 3.3.2.1) Before resorting to seasonal staff or "
+41,section,§ 4.1.2,al or part time staff (cf. also supra § 4.1.2) If the number of M1 and M2 machines re
+41,relation,"riod 0, the rate of social security contribution is 45 %. 4.3.2. Social effort (Decision n° 101) In addition to"," or by the collective agreement. In period 0, the rate of social security contribution is 45 %. 4.3.2. Social effort (Decision n° 101) In addition to salary-related decisions, you can grant"
+41,relation,e average wage of a seasonal or part time worker is 150% of the wage of a permanent company worker. Remember th,"during which he or she is employed, the average wage of a seasonal or part time worker is 150% of the wage of a permanent company worker. Remember that seasonal or part time staff is like t"
+41,relation,The cost of temporary unemployed worker is equal to 50 % of the wage of a normal worker. In addition to this,e to resume work during that quarter. The cost of temporary unemployed worker is equal to 50 % of the wage of a normal worker. In addition to this
+42,section,§ 3.4.2.1,pection. 4.4.2. Cost of overtime (cf. § 3.4.2.1) You schedule overtime when the product
+42,section,§ 4.8,ted mostly by the social indexes (cf. § 4.8). 4.5.2. Sales representatives The sale
+42,relation,as compensation on lines M1 and M2 can never exceed 30% of the normal working hours. By applying the collectiv,"cuted by the staff after scheduling or as compensation on lines M1 and M2 can never exceed 30% of the normal working hours. By applying the collective agreement of the textile industry, the"
+42,relation,"ollows: - For the fraction of overtime not exceeding 10%, there is a 20% increase of the normal hourly cost. -","e cost of overtime is established as follows: - For the fraction of overtime not exceeding 10%, there is a 20% increase of the normal hourly cost. - For the fraction of overtime included be"
+42,relation,"For the fraction of overtime included between 10% and 30% of the normal working hours, there is increase","increase of the normal hourly cost. - For the fraction of overtime included between 10% and 30% of the normal working hours, there is increase of 30% of the hourly cost. 4.5. Absente"
+42,relation,of 30% of the hourly cost. 4.5. Absenteeism and behavior at t,"ormal working hours, there is increase of 30% of the hourly cost. 4.5. Absenteeism and behavior at the workplace 4.5.1. Personnel Personnel "
+43,section,§ 7.1,r free by your trade association (cf. § 7.1). It’s obvious that your staff is also 
+43,relation,yee vacations is stable. The rate of paid leave is 3.5 % of the legal working hours during the first quarter (p,"cation. The annual allocation of employee vacations is stable. The rate of paid leave is 3.5 % of the legal working hours during the first quarter (periods -3, 1 and 5), 4 % during the seco"
+43,relation,"eriods -3, 1 and 5), 4 % during the second quarter (periods -2, 2 and 6), 21 %","king hours during the first quarter (periods -3, 1 and 5), 4 % during the second quarter (periods -2, 2 and 6), 21 % during the third quarter (periods 3 and "
+43,relation,"ing the third quarter (periods 3 and 7) and around 4.5 % during the last quarter (periods 0, 4 and 8). The staf","uarter (periods -2, 2 and 6), 21 % during the third quarter (periods 3 and 7) and around 4.5 % during the last quarter (periods 0, 4 and 8). The staff therefore disposes of an average payro"
+43,relation,f therefore disposes of an average payroll of 8.25% attributed to paid leave. A wise distribution of paid,"quarter (periods 0, 4 and 8). The staff therefore disposes of an average payroll of 8.25% attributed to paid leave. A wise distribution of paid holiday leaves for each quarter enables "
+44,section,§ 7.2,resentatives of your competitors (cf. § 7.2). Naturally the sales representatives o
+46,decision,Decision n° 105,d resale value. 5.1.1.1.4. Dividends (Decision n° 105) The company can decide on the distribu
+46,section,§ 5.3.2.1, the case of a special regulation (cf § 5.3.2.1). 5.1.1.1. The registered share capital
+46,section,§ 5.3.2.2,ed in the following period (cf. infra § 5.3.2.2). 5.1.1.1.3. Stock market performance i
+46,relation,of the dividends during a period Q to a maximum of 10 % of the provisions which appear in the last balance she,"on in the game limits the distribution of the dividends during a period Q to a maximum of 10 % of the provisions which appear in the last balance sheet (published at the end of period Q-1),"
+47,section,§ 5.3.2,elling shares at the market rate (cf. § 5.3.2). It can also resort to public savings 
+47,section,§ 5.2.3, proceeding to capital increases (cf. § 5.2.3). All stock market operations are done 
+47,relation,tive penalties. All acquisitions that are more than 10 % of the registered share capital of a company are the s,ure of safeguard and impose administrative penalties. All acquisitions that are more than 10 % of the registered share capital of a company are the subject of publication in the M.C.S.E.O. 
+47,relation,pal forbids all acquisition of holdings of more than 30% of the registered capital of a rival firm. 5.1.2. Bank,f the economic concentration in principal forbids all acquisition of holdings of more than 30% of the registered capital of a rival firm. 5.1.2. Banks The banking sector offers you five typ
+48,decision,Decision n° 104,rcial discount for immediate payment (Decision n° 104) Your customers normally pay you in 90 
+48,section,§ 5.2.2.1.3, you cannot prepay it in advance (cf. § 5.2.2.1.3). A
+48,relation,The company then undergoes a surplus cost equal to 50% of the highest catalogue price of the quarter. Spot pu,The company then undergoes a surplus cost equal to 50% of the highest catalogue price of the quarter. Spot purchases are payable immediately. In case
+48,relation,n 90 days (with an outstanding payment rate of around 1% of the net pre-tax turnover in period 0). You can howe,"104) Your customers normally pay you in 90 days (with an outstanding payment rate of around 1% of the net pre-tax turnover in period 0). You can however, offer a discount for cash payment w"
+48,relation,"nted bills of exchange (drafts), or bank discounts are proportionate to the short term rate. The overdraft has an interest","ost of an overdraft and that of discounted bills of exchange (drafts), or bank discounts are proportionate to the short term rate. The overdraft has an interest equal to twice the short term rate. The "
+48,relation,t. The total amount of long term loans cannot exceed 40% of the amount of equity capital entered in the last pu,"f the loan, up to eight periods at most. The total amount of long term loans cannot exceed 40% of the amount of equity capital entered in the last published balance sheet. The maximum amoun"
+48,relation,"000 Euros capital per quarter), with an interest of 10% per year (2.5% per quarter on the outstanding amounts","able over 10 years (at the rate of 100 000 Euros capital per quarter), with an interest of 10% per year (2.5% per quarter on the outstanding amounts owed). This loan is the only one to be e"
+49,decision,Decisions n° 93 and 94,f 18% per year. 5.2.2.1.2. Mechanism (Decisions n° 93 and 94) and accounting effects The long term l
+49,decision,Decision n° 106, account. 5.2.2.1.3. Early repayment (Decision n° 106) Due to the variations of the interest 
+49,decision,decision n° 106,o repay early the last loan borrowed (decision n° 106 “EARLY REPAYMENT”: cf. infra § 5.2.3). I
+49,decision,Decision n° 103,"Mobilization of debts (Bank discount: Decision n° 103) - Discount rate Your company can, if i"
+49,section,§ 5.2.3,n n° 106 “EARLY REPAYMENT”: cf. infra § 5.2.3). If you use this option (for instance 
+49,section,§ 5.2.2.1.1,s that the banks can allow (cf. supra § 5.2.2.1.1). 5.2.2.2. Short term banking assistanc
+49,section,§ 5.2.2.3,ained by the FIN007 agency (cf. infra § 5.2.2.3) The amount of discounted bills appears
+49,relation,8 periods was borrowed during period -3 at a rate of 18% per year. 5.2.2.1.2. Mechanism (Decisions n° 93 and 94,2 000 K€ long term loan over 8 periods was borrowed during period -3 at a rate of 18% per year. 5.2.2.1.2. Mechanism (Decisions n° 93 and 94) and accounting effects The long term l
+49,relation,"ional cost for anticipated reimbursement amounting to 1% of the outstanding capital, multiplied by the number o","se), you will have to sustain an additional cost for anticipated reimbursement amounting to 1% of the outstanding capital, multiplied by the number of periods normally remaining. This penal"
+49,relation,its banker for a maximum quarterly discount equal to 50% of its turnover. This rate will remain valid by tacit,company has obtained the agreement of its banker for a maximum quarterly discount equal to 50% of its turnover. This rate will remain valid by tacit agreement as long as the banker will not
+50,decision,Decision n° 102,5.2.2.2.2. Short term loan (Decision n° 102) The short term loan (loan for one quar
+50,decision,decision 122,ollection forecast is entered as your decision 122 in « Total Collections ». The eventual r
+50,section,§ 5.4,ave to file for bankruptcy (cf. infra § 5.4). 5.2.2.3. Adjustment of the interest r
+50,relation,e immediately upon request. Its amount is limited to 50% of the total amount of the stocks of finished goods an,oan (loan for one quarter) is available immediately upon request. Its amount is limited to 50% of the total amount of the stocks of finished goods and raw materials listed in the last publi
+50,relation,memo. The first is a structural ratio; the second is a ratio of flows and the third strives at assessing the managemen,al importance in establishment of the memo. The first is a structural ratio; the second is a ratio of flows and the third strives at assessing the management’s capacity to control its future by me
+50,relation,t Structure» ratio is the Equity capital of the period divided by the Total Liabilities. The value of Equity capital app,tructure » ratio The R1 « Balance Sheet Structure» ratio is the Equity capital of the period divided by the Total Liabilities. The value of Equity capital appears on screen 4 under « Balance Sheet »
+50,relation,2 « Circulation of Finished Goods Stock » ratio is the ratio of the average stock of finished goods (open inventory +, of Finished Goods Stock » ratio The R2 « Circulation of Finished Goods Stock » ratio is the ratio of the average stock of finished goods (open inventory + closing inventory divided by 2) of the p
+50,relation,closing inventory divided by 2) of the period divided by the Net Pre-Tax Turnover. This ratio expresses the rot,k of finished goods (open inventory + closing inventory divided by 2) of the period divided by the Net Pre-Tax Turnover. This ratio expresses the rotation of finished goods. The values of I
+51,decision,decision 123,bursement forecast is entered as your decision 123 in « Total disbursements ». The eventual
+51,decision,Decisions n°101 and 102,"s / premium. 5.2.3. Capital increase (Decisions n°101 and 102) To consolidate its own capital stock, "
+51,relation,g Ratio Value Rating R1 R1 > 50 1 R2 R2 < 10 1 33 < R1 ≤ 50 2 10 ≤ R2 < 50 2 R1 ≤ 33 3 R2 ≥ 50 3 R3 R3 < 10 0.5,wing partial rating: Ratio Value Rating Ratio Value Rating R1 R1 > 50 1 R2 R2 < 10 1 33 < R1 ≤ 50 2 10 ≤ R2 < 50 2 R1 ≤ 33 3 R2 ≥ 50 3 R3 R3 < 10 0.5 R4 R4 < 10 0.5 10 ≤ R3 < 33 1 10 ≤ R4 <
+51,relation,R4 R4 < 10 0.5 10 ≤ R3 < 33 1 10 ≤ R4 < 33 1 R3 ≥ 33 1.5 R4 ≥ 33 1.5 The FIN007 notation is the sum of a,0 2 R1 ≤ 33 3 R2 ≥ 50 3 R3 R3 < 10 0.5 R4 R4 < 10 0.5 10 ≤ R3 < 33 1 10 ≤ R4 < 33 1 R3 ≥ 33 1.5 R4 ≥ 33 1.5 The FIN007 notation is the sum of all four partial ratings. The market agre
+51,relation,condary market. The issuing firm sustains a fixed cost proportional to the number of shares offered on the market. In the,"g company, they can buy them on the secondary market. The issuing firm sustains a fixed cost proportional to the number of shares offered on the market. In the game, the result of a capital increase i"
+51,relation,ered at the time of a capital increase cannot exceed 20% of the total number of shares previously issued by the,increase. The number of new shares offered at the time of a capital increase cannot exceed 20% of the total number of shares previously issued by the issuing firm at the launch of the opera
+52,section,§ 5.4, purchased by public authorities (cf. § 5.4) If a company is driven to significant 
+52,relation,"al increase sustains fixed issuing costs amounting to 6% of the issuing value of the proposed shares, regardles","osts The company proceeding to a capital increase sustains fixed issuing costs amounting to 6% of the issuing value of the proposed shares, regardless of the outcome of the operation. In th"
+52,relation,"as an amount equal to the number of shares subscribed multiplied by the issuing price. On the balance sheet, the registere","“CAPITAL INCREASE” of the collections, as an amount equal to the number of shares subscribed multiplied by the issuing price. On the balance sheet, the registered share capital is increased by the amou"
+52,relation,ium” will increased by the number of shares subscribed multiplied by the difference between issuing price and nominal price, of the subscribed shares. “share premium” will increased by the number of shares subscribed multiplied by the difference between issuing price and nominal price. 5.2.3.3.3. Subscription rights The com
+53,decision,Decisions n° 108 to 112,exchange – Stock market transactions (Decisions n° 108 to 112) A company can buy stocks from competin
+53,section,§ 5.2.2.3.3,y the FIN007 rating agency (cf. Supra § 5.2.2.3.3). The resale of short-term receipts app
+53,section,§ 5.2.2.3.3,y the FIN007 rating agency (cf. Supra § 5.2.2.3.3). The purchases and sales of short-term
+53,relation,wing period. This interest is paid at a rate that is 80% of the basic rate of short term loans of the resale pe, the interest is paid during the following period. This interest is paid at a rate that is 80% of the basic rate of short term loans of the resale period. The purchases appear in the treasu
+53,relation,ge of registered share capital held does not exceed 30 % of total shares of the competing firms. Yet you only h,om competing companies if the percentage of registered share capital held does not exceed 30 % of total shares of the competing firms. Yet you only have a minority of shares and the stock y
+53,relation,"ase amount of a share cannot exceed, over a period, 15 % of the registered share capital of the targeted firm.","shares. In addition, the maximum purchase amount of a share cannot exceed, over a period, 15 % of the registered share capital of the targeted firm. In case of non-compliance of this regula"
+53,relation,400 000€ (value P-3). News of purchasing more than 10 % of the stock of a firm is subject to publication in th,d to inflict a penalty which can reach 400 000€ (value P-3). News of purchasing more than 10 % of the stock of a firm is subject to publication in the stock market newsletter (screen 13). T
+54,relation,published automatically as long as a firm controls 10% or more of the registered share capital of another. Ta,published automatically as long as a firm controls 10% or more of the registered share capital of another. Takeovers (which occur when a company buys
+54,relation,keovers (which occur when a company buys more than 30 % of the capital) are forbidden by the rules implemented,egistered share capital of another. Takeovers (which occur when a company buys more than 30 % of the capital) are forbidden by the rules implemented in the game. Stock market regulation li
+54,relation,that no one can buy or sell in one period more than 15% of the shares of another firm. If such were to be the,"arket regulation results from the fact that no one can buy or sell in one period more than 15% of the shares of another firm. If such were to be the case, the transactions would be frozen a"
+54,relation,"case, the transactions would be frozen at 15% without the prejudice of the penalty which the M.C.S.E"," another firm. If such were to be the case, the transactions would be frozen at 15% without the prejudice of the penalty which the M.C.S.E.O. could inflict. Naturally, this measu"
+55,section,§ 5.2.2.2.3,Your automatic overdraft facility(cf. § 5.2.2.2.3) can automatically be terminated by you
+57,section,§ 7.2,ded surveys in return of payment (cf. § 7.2) varies with the general price index. •
+57,section,§ 3.4.3,ts beginning of the period level (cf. § 3.4.3) is 9 000 € in period -3; it varies wit
+57,section,§ 6.4.1,al Services is not subject to VAT (cf § 6.4.1). 6.1.1.1.2. “EXTERNAL ADMINISTRATIVE S
+57,section,§ 2.3,hich you decide the total amount (cf. § 2.3). The advertising budget of period -3 i
+57,relation,"e index. • Energy expenses of the manufacturing lines, proportional to production. The energy consumed per manufactured un","This item varies with the general price index. • Energy expenses of the manufacturing lines, proportional to production. The energy consumed per manufactured unit was 1€ in period -3 and varies with t"
+57,relation,"sts of subcontracting the packaging of finished goods, proportional to production. The packaging cost per manufactured uni","ies with the general price index. • Costs of subcontracting the packaging of finished goods, proportional to production. The packaging cost per manufactured unit was 0.60€ in period -3 and varies with"
+58,section,§ 2.4,t per unit sold for each product (cf. § 2.4). The promotional unit cost is of 0.60€
+58,section,§ 2.1.4.2, 2 400 € per person in period -3 (cf. § 2.1.4.2). This base evolves with the general pr
+58,section,§ 2.1.3.1,of the new sales representatives (cf. § 2.1.3.1) and of the new permanent workers (cf. 
+58,section,§ 3.3.2.2.1,"and of the new permanent workers (cf. § 3.3.2.2.1). In period -3, the hiring cost is of 1"
+58,section,§ 6.4.1,ve Services is not subject to VAT (cf § 6.4.1). 6.1.1.1.3. “TRANSPORT AND TRAVELING” 
+58,section,§ 2.1.4.1,f 3600 € per person in period -3 (cf. § 2.1.4.1). This base varies with the general pri
+58,section,§ 6.4.1,irage they are not subject to VAT (cf § 6.4.1). 6.1.1.2. “TAXES AND DUTIES” account T
+58,relation,"uring costs (consumable materials, workshop expenses), proportional to production. The variable cost of production per uni","neral price index. • Variable manufacturing costs (consumable materials, workshop expenses), proportional to production. The variable cost of production per unit manufactured (0.20€ in period -3) vari"
+58,relation,"general price index. • Transportations costs on sales, proportional to the sales reached on the distribution network (TO o"," period -3. This item varies with the general price index. • Transportations costs on sales, proportional to the sales reached on the distribution network (TO or MR). The unit costs of transportation "
+59,section,§ 2.1.2.2,ou decided the commission amount (cf. § 2.1.2.2). The monthly fixed salary of a TO sale
+59,section,§ 4.2.1,ries with the company wage index (cf. § 4.2.1). The commission in period -3 amounts t
+59,section,§ 2.1.2.3,s representative for the quarter (cf. § 2.1.2.3). The fixed monthly salary is equal to 
+59,section,§ 2.1.2.1,"sales department management team (cf. § 2.1.2.1), amounting to a total quarterly payrol"
+59,section,§ 2.1.3.1,of the new sales representatives (cf. § 2.1.3.1) amounting to 800 € per sales represent
+59,section,§ 4.2.2.2, the production managerial staff (cf. § 4.2.2.2) for a quarterly payroll of 292 555.04 
+59,section,§ 4.2.2.3,inistrative department personnel (cf. § 4.2.2.3) for a total quarterly payroll is 752 0
+59,section,§ 3.3.2.2, as retirement and severance pay (cf. § 3.3.2.2) and layoffs of sales representatives m
+59,section,§ 2.1.3.2,les representatives may be added (cf. § 2.1.3.2). 6.1.1.3.2. “WELFARE COSTS” This accou
+59,section,§ 4.3.1,"nt represents the labor expenses (cf. § 4.3.1), namely, in period -3, 45% of the tota"
+59,section,§ 4.3.2,ges that you can grant the staff (cf. § 4.3.2) are subject to this cost. No social ad
+59,section,§ 4.7," of paid vacation of the quarter (cf. § 4.7), your firm takes on the cumulative pro"
+59,relation,f. § 4.2.1). The commission in period -3 amounts to 0.5% of pre-sales tax (cf. decisions period -3). The firm h, varies with the company wage index (cf. § 4.2.1). The commission in period -3 amounts to 0.5% of pre-sales tax (cf. decisions period -3). The firm had 35 TO sales representatives in period
+59,relation,"labor expenses (cf. § 4.3.1), namely, in period -3, 45% of the total company payroll. Both direct and indirect","ARE COSTS” This account represents the labor expenses (cf. § 4.3.1), namely, in period -3, 45% of the total company payroll. Both direct and indirect advantages that you can grant the staff"
+59,relation,Each quarter your firm records a sum representing 8.25 % of the total welfare expenses (including social securi,"TION TO PROVISIONS FOR PAID VACATION” Each quarter your firm records a sum representing 8.25 % of the total welfare expenses (including social security contributions), regardless of the act"
+60,section,§ 5.2.1.3,"to customers who pay immediately (cf. § 5.2.1.3), the premium discounted bills (cf. § 5"
+60,section,§ 5.2.2.2.1,"3), the premium discounted bills (cf. § 5.2.2.2.1), in addition to any premium on early r"
+60,section,§ 5.2.2.1.3,arly repayment of long term loans cf. § 5.2.2.1.3). 6.1.1.5. “EXCEPTIONAL EXPENSES” accou
+60,relation,following: The allocation of provisions expense is 8.25% of the payroll (including social security contribution,e over the year. The mechanism is the following: The allocation of provisions expense is 8.25% of the payroll (including social security contributions) per period. The recovery on the provi
+60,relation,"s) per period. The recovery on the provision is 3.5% in periods 1 and 5, 4% in periods 2 and 6, and 21% in","including social security contributions) per period. The recovery on the provision is 3.5% in periods 1 and 5, 4% in periods 2 and 6, and 21% in periods 3 and 7. The normal rate for the"
+60,relation,"he normal rate for the periods 0, 4 and 8 is around 4.5%, but it depends on the balance of the allocation provi","2 and 6, and 21% in periods 3 and 7. The normal rate for the periods 0, 4 and 8 is around 4.5%, but it depends on the balance of the allocation provision after recording periods 0, 4 and 8."
+60,relation,"riods 0, 4 and 8. In period 0, the actual rate was 3.58%, which has enabled the company to have access to the 5","llocation provision after recording periods 0, 4 and 8. In period 0, the actual rate was 3.58%, which has enabled the company to have access to the 560 permanent workers necessary for produ"
+60,relation,ry to resort to seasonal workers in period 0. Thus 4.75% (8.25% of allocation minus 3.5% of recovery) of the pa,nes. Therefore it has not been necessary to resort to seasonal workers in period 0. Thus 4.75% (8.25% of allocation minus 3.5% of recovery) of the payroll (including social security contrib
+60,relation,"VACATION” in liabilities of the balance sheet, and 4.25% for periods 2 and 6. In periods 3 and 7, 12,75 % of th","ds 1 and 5 go to “PROVISIONS FOR PAID VACATION” in liabilities of the balance sheet, and 4.25% for periods 2 and 6. In periods 3 and 7, 12,75 % of the payroll expenses are recovered on the "
+60,relation,"For quarters 0, 4 and 8, the allocation is always 8.25 % of the payroll expenses. Except in special cases (corr","” in the assets of the balance sheet. For quarters 0, 4 and 8, the allocation is always 8.25 % of the payroll expenses. Except in special cases (corresponding to a very particular and abnor"
+60,relation,"unt which appears in the advance account. The balance, divided by the wage costs, determines the rate of paid vacation o","this allocation is superior to the amount which appears in the advance account. The balance, divided by the wage costs, determines the rate of paid vacation of the periods 0, 4 and 8. This balance a"
+60,relation,e unredeemable. They are evaluated for each period at 1% of the turnover taxes attained during the previous qua,rs the losses on debts that have become unredeemable. They are evaluated for each period at 1% of the turnover taxes attained during the previous quarter. The VAT on unredeemable debts is p
+61,section,§ 5.3.2.3,"ncerning all the portfolio stock; cf. § 5.3.2.3). Indeed, if the account “REASSESSMENT "
+61,section,§ 5.2.3.3,s of the result of the operation (cf. § 5.2.3.3). 6.1.1.5.3. “TAX ON CORPORATE GAINS OR
+61,section,§ 6.1.2.3.3,appear as an exceptional revenue (cf. § 6.1.2.3.3). The reimbursement has then taken plac
+61,section,§ 2.2,ebates granted to the MR channel (cf. § 2.2). This account naturally excludes tax. 
+61,section,§ 3.2.2.3,s includes balances if necessary (cf. § 3.2.2.3) and the eventual sales under contract.
+61,section,§ 5.1.1.1.3,the portfolio of purchased stock (cf. § 5.1.1.1.3) with the exception of the sale of the 
+61,section,§ 6.1.2.3.2, sale of the subscription rights (cf. § 6.1.2.3.2). The “OTHER FINANCIAL REVENUES” sectio
+61,section,§ 6.2.1.2,"ng 2 % per period, i.e. 29 600 € (cf. § 6.2.1.2), and the interest of the potential sho"
+61,section,§ 5.3.1, short term loans for the period (cf. § 5.3.1).
+61,relation,"r a single fiscal year. They contractually amount to 6 % of the issuing price of the shares offered, regardless","eriod, those costs are written off over a single fiscal year. They contractually amount to 6 % of the issuing price of the shares offered, regardless of the result of the operation (cf. § 5"
+61,relation,"ES” This account includes corporate tax at a rate of 50% at the beginning of the game. In case of gains, the ta","S OR RECOVERY OF THE PROVISION FOR TAXES” This account includes corporate tax at a rate of 50% at the beginning of the game. In case of gains, the tax is paid directly during the period as "
+61,relation,"riod. In period 1, the corporate tax rate goes from 50 % to 34 %. 6.1.2. Revenue accounts 6.1.2.1. “REVENUE” ac","ent has then taken place during the period. In period 1, the corporate tax rate goes from 50 % to 34 %. 6.1.2. Revenue accounts 6.1.2.1. “REVENUE” account The account “PRE-TAX SALES” includ"
+61,relation,"the respect of the obvious balance: Closing Inventory = Open inventory + Production – Sales, which becomes Pro","n the finished goods inventory enables the respect of the obvious balance: Closing Inventory = Open inventory + Production – Sales, which becomes Production = Sales + (Closing Inventory - O"
+61,relation,duction = Sales + (Closing Inventory - Open inventory). The sale," Production – Sales, which becomes Production = Sales + (Closing Inventory - Open inventory). The sales line represents the production sold an"
+61,relation,"n granted to a company from another sector, yielding 2 % per period, i.e. 29 600 € (cf. § 6.2.1.2), and the int","interest received on a 1 480 000 € loan granted to a company from another sector, yielding 2 % per period, i.e. 29 600 € (cf. § 6.2.1.2), and the interest of the potential short term invest"
+61,relation,"rt term investments (short-term receipts), yielding 80 % of the rate of short term loans for the period (cf. §"," and the interest of the potential short term investments (short-term receipts), yielding 80 % of the rate of short term loans for the period (cf. § 5.3.1)."
+62,section,§ 6.1.1.5.3,wed based on the annual earnings (cf. § 6.1.1.5.3). Due to the losses suffered over the y
+62,relation,"arly depreciable over 20 years, i.e. at a rate of 1.25 % per quarter. All other assets are linearly amortized o","t. Depreciation Constructions are linearly depreciable over 20 years, i.e. at a rate of 1.25 % per quarter. All other assets are linearly amortized over 5 years at a rate of 5 % per quarter"
+62,relation,ver 5 years at a rate of 5 % per quarter. Land is not depreciable. Buildings (with, other assets are linearly amortized over 5 years at a rate of 5 % per quarter. Land is not depreciable. Buildings (with a gross value of 6 719 000 €) have a qua
+62,relation,"hines (workshops M, M1 and M2), in other words, 127+270=397K€ in P -3, is attributed to production costs and ot","st accounting, the depreciation of machines (workshops M, M1 and M2), in other words, 127+270=397K€ in P -3, is attributed to production costs and other depreciations appear in the administ"
+62,relation,al allocation and amortization in P -3 equal to 397+164=561K€. (“OTHER COSTS”). The company is not considering," in the administrative costs for a total allocation and amortization in P -3 equal to 397+164=561K€. (“OTHER COSTS”). The company is not considering any new investments in buildings, office"
+63,section,§ 5.3.2.3,ck market rate of the given time (cf. § 5.3.2.3). 6.2.1.3. Inventory account The raw ma
+63,section,§ 5.2.2.2.1," whichever reason (drafted bills, cf. § 5.2.2.2.1; immediate payment with discount, cf. §"
+63,section,§ 5.2.1.3," immediate payment with discount, cf. § 5.2.1.3; sales during clearance, cf. § 3.2.2.3)"
+63,section,§ 3.2.2.3," 5.2.1.3; sales during clearance, cf. § 3.2.2.3). 6.2.1.4.2. “ADVANCES ON PAID VACATION"
+63,section,§ 6.1.1.3,4.2. “ADVANCES ON PAID VACATION” (cf. § 6.1.1.3) This account is linked to the “PROVISI
+63,section,§ 6.4.3,VAT on purchases to be recovered (cf. § 6.4.3). The VAT paid on the purchases is reco
+63,section,§ 5.3.1,nds) and any short-term receipts (cf. § 5.3.1). 6.2.2. Liabilities 6.2.2.1. Equity ca
+63,relation,"oad as part of an assistance agreement, at a rate of 2 % per quarter. The repayment is not expected before 4 ye","1 480 000 € loan to a company from abroad as part of an assistance agreement, at a rate of 2 % per quarter. The repayment is not expected before 4 years and it cannot be requested before th"
+64,section,§ 5.1.1.1.1, into 750 000 shares of 20-euros (cf. § 5.1.1.1.1and § 5.2.3.3.2). 6.2.2.1.2. “SHARE PREM
+64,section,§ 5.2.3.3.2,hares of 20-euros (cf. § 5.1.1.1.1and § 5.2.3.3.2). 6.2.2.1.2. “SHARE PREMIEUM” This acco
+64,section,§ 5.2.3.3.2, nominal value of the new shares (cf. § 5.2.3.3.2). 6.2.2.1.3. “RESERVES” At each period 
+64,section,§ 5.1.1.1.4, dividends decided over period Q (cf. § 5.1.1.1.4). 6.2.2.1.4. “RESERVE OF REASSESSMENT O
+64,section,§ 5.3.2.3, the assets of the balance sheet (cf. § 5.3.2.3). 6.2.2.1.5. “RESULT OF THE PERIOD” The
+64,section,§6.1.1.5.3,ter payment of the corporate tax (cf. §6.1.1.5.3). The result which is placed in reserve
+64,section,§ 6.2.2.1.3,” of the following quarter (cf. supra § 6.2.2.1.3). 6.2.2.2. Bank indebtedness accounts T
+64,section,§ 5.2.2.1,onsidered to be a long term loan (cf. § 5.2.2.1). A constant fraction of the loan princ
+64,section,§ 5.2.2.1,one period after being requested (cf. § 5.2.2.1). 6.2.2.2.2. “SHORT TERM LOANS AND OVER
+64,section,§ 5.2.2.2.2, OVERDRAFTS” The short term loan (cf. § 5.2.2.2.2) is payable in one quarter and therefor
+64,section,§ 5.2.2.2.3,The same goes for the overdraft. (cf. § 5.2.2.2.3). Bear in mind that short term loans ar
+65,section,§ 6.4.2,achieved during the past quarter (cf. § 6.4.2). Bear in mind that the VAT on the debt
+65,section,§ 6.1.1.3,ISION FOR PAID VACATION” account (cf. § 6.1.1.3). The movements on this account corresp
+65,section,§ 5.1,"vestments in short-term receipts (cf. § 5.1). You will find in the appendix, an exa"
+65,section,§ 6.2.2.3.2.1,"FISCAL DEBTS” of the liabilities (cf. § 6.2.2.3.2.1). During the following period, this amo"
+65,section,§ 6.1.1.5.1,VAT on debts that is uncollected (cf. § 6.1.1.5.1) is paid to the State.
+65,relation,p in mind that the VAT rate applicable is uniformly 20 % on pre-tax prices. This rate is unique: it applies to,re therefore not subjected to VAT. Keep in mind that the VAT rate applicable is uniformly 20 % on pre-tax prices. This rate is unique: it applies to all the stages of the economic network. 
+66,section,§ 6.2.1.4.3,Recovery of the VAT on purchases (cf. § 6.2.1.4.3) The recovery of the VAT on purchases i
+66,section,§ 6.2.1.4.3,S” account of the balance sheet - cf. § 6.2.1.4.3) is calculated from the sum following a
+66,relation,enting the amount INCLUDING TAX. The VAT represents 20 % of the pre-tax amount that is to say 16.66 % of the am,"easury of the period Q-1, a sum representing the amount INCLUDING TAX. The VAT represents 20 % of the pre-tax amount that is to say 16.66 % of the amount INCLUDING TAX. 6.5. Cost accounting"
+66,relation,"s and welfare costs paid, that is to say 3 365 + 1 514 = 4 879 K€. This amount, which is the payroll of the per","d is the amount of the wages & salaries and welfare costs paid, that is to say 3 365 + 1 514 = 4 879 K€. This amount, which is the payroll of the period, can be found on the « Treasury » sc"
+67,section,§ 4.7,"+4n, 4% in 2+4n, and 21 % in 3+4n, cf § 4.7). The recovery of provision is then equ"
+67,relation,"f wages and charges of that period, i.e. 3 365 + 1 514 = 4 879 K€. The right for paid vacation is represented b","id leave of the period is the amount of wages and charges of that period, i.e. 3 365 + 1 514 = 4 879 K€. The right for paid vacation is represented by the paid vacation allowance at a rate "
+67,relation,"y the paid vacation allowance at a rate of 8.25%, i.e. 4879 x 0.0825 = 403 K€. As a first step, this al","ght for paid vacation is represented by the paid vacation allowance at a rate of 8.25%, i.e. 4879 x 0.0825 = 403 K€. As a first step, this allowance should be entered a liability in"
+67,relation,"ion») Therefore, it remained to take in P0 : 403 – 225 = 178 K€. This 178 K€ amount of acquired and not yet use","Debts », under « Account on paid vacation») Therefore, it remained to take in P0 : 403 – 225 = 178 K€. This 178 K€ amount of acquired and not yet used (company debt) was, in fact, immediate"
+67,relation,"er since the actual rate of paid vacation is known (3.5% in 1+4n, 4% in 2+4n, and 21 % in 3+4n, cf § 4.7). The","4 or 8), the calculation is even simpler since the actual rate of paid vacation is known (3.5% in 1+4n, 4% in 2+4n, and 21 % in 3+4n, cf § 4.7). The recovery of provision is then equal to t"
+67,relation,"(wages and salaries + social security contributions), multiplied by the rate of paid vacation taken during the period. The","hen equal to the payroll of the period (wages and salaries + social security contributions), multiplied by the rate of paid vacation taken during the period. The balance is then recorded in the balance"
+67,relation,"of the period (4 879 K€ in P0), i.e. for P0: 178/4 879 x 100 = 3.6%. It is precisely the rounded rate which appe","(178 K€ in P0) from the payroll amount of the period (4 879 K€ in P0), i.e. for P0: 178/4 879 x 100 = 3.6%. It is precisely the rounded rate which appears on screen 10 « General Information»."
+67,relation,en 10 « General Information». From the moment where 3.6% of the disbursements for personnel costs of the period,the rounded rate which appears on screen 10 « General Information». From the moment where 3.6% of the disbursements for personnel costs of the period 0 correspond to work not performed (bal
+67,relation,ired during the period a right to paid vacation of 8.25% of the payroll (work done for which payment is postpon,"id vacation), while the staff has acquired during the period a right to paid vacation of 8.25% of the payroll (work done for which payment is postponed). It is obvious that in comparison wi"
+67,relation,e end of the period -3). The rounded difference is 8.25% – 3.6% = 4.6 %. To obtain the actual company personnel,ncelled the advance that existed at the end of the period -3). The rounded difference is 8.25% – 3.6% = 4.6 %. To obtain the actual company personnel expenses of period 0 from the disbursem
+69,relation,nits of ACT for a value of 5466 K€ (5 466 000/ 420 000 = 13.01). If you add the 120 000 units of BGS which cost," one can see a production of 420 000 units of ACT for a value of 5466 K€ (5 466 000/ 420 000 = 13.01). If you add the 120 000 units of BGS which cost 14.28 € per unit to produce, i.e. 1 714"
+69,relation,ock available for sale was therefore 474 194 + 420 000 = 894 194 units which value at 6 009 + 5 466 = 11 475 K€,"added to the opening inventory. The stock available for sale was therefore 474 194 + 420 000 = 894 194 units which value at 6 009 + 5 466 = 11 475 K€, with a unit value of 11425 000 / 894 1"
+69,relation,", with a unit value of 11425 000 / 894 194 = 12.83 €. This value of 12.83 € which is repeated on th","ich value at 6 009 + 5 466 = 11 475 K€, with a unit value of 11425 000 / 894 194 = 12.83 €. This value of 12.83 € which is repeated on the « Result / revenues» screen to determi"
+69,relation,"1 887 000 / 560 876 (467154 unit ACT + 93722 unit BGS = 560876 unit total sold cf screen « Stocks », i.e. 3.37","ive cost per product sold is therefore 1 887 000 / 560 876 (467154 unit ACT + 93722 unit BGS = 560876 unit total sold cf screen « Stocks », i.e. 3.37 €, repeated on the « Result / revenues "
+70,section,§ 6.1.1.1,"t of these three accounts is detailed § 6.1.1.1, 6.1.1.2 and 6.1.1.3. The figures for p"
+70,section,§ 6.1.1.1.3," « Transportation and Traveling », cf § 6.1.1.1.3 and 6.5.2.5). Value in P-3 : 136 K€ - M"
+70,section,§ 6.1.1.1.3,"(« Transportation and Traveling », cf § 6.1.1.1.3 and 6.5.2.5). Value in P-3 : 137 K€ - D"
+70,section,§ 6.1.1.1.2,"xternal Administrative Services », cf § 6.1.1.1.2 and 6.5.2.5). Value in P-3 : 91 K€ Tota"
+70,relation,eous expenses (fees) 85 - Energy manufacturing lines (1 x 470) 470 - Packaging (0.6 x 470) 282 - Surveys and cons,nd overhead departments 76 - Miscellaneous expenses (fees) 85 - Energy manufacturing lines (1 x 470) 470 - Packaging (0.6 x 470) 282 - Surveys and consulting (ABC: 10 + 10 + 2) 22 - Maintenan
+70,relation,ulting (ABC: 10 + 10 + 2) 22 - Maintenance (15 x 9) 135 - Royalties of styling agencies 0 Total (K€) 1 0,ing (0.6 x 470) 282 - Surveys and consulting (ABC: 10 + 10 + 2) 22 - Maintenance (15 x 9) 135 - Royalties of styling agencies 0 Total (K€) 1 070 External Administrative Services (K€)
+70,relation,ative Services (K€) - Advertising 200 - Promotion (0.60 X 568.487) 341 - Miscellaneous management expenses 97 - V, 0 Total (K€) 1 070 External Administrative Services (K€) - Advertising 200 - Promotion (0.60 X 568.487) 341 - Miscellaneous management expenses 97 - Varying manufacturing costs (0.2 x 470) 9
+70,relation,arying manufacturing costs (0.2 x 470) 94 - Sales department mission expenses (2.4 x 38),scellaneous management expenses 97 - Varying manufacturing costs (0.2 x 470) 94 - Sales department mission expenses (2.4 x 38) (daily allowance of the sales representa
+70,relation,xpenses of the new sales representatives and workers (1 x 6 + 0 x 0.4) 6 Total (K€) 829 Transportation and Travel,e sales representatives) 91 - Hiring expenses of the new sales representatives and workers (1 x 6 + 0 x 0.4) 6 Total (K€) 829 Transportation and Traveling (K€) - Traveling of sales department
+70,relation,"ing (K€) - Traveling of sales department (3,6 x 38) (mileage allowance of the sales representatives) 13","tal (K€) 829 Transportation and Traveling (K€) - Traveling of sales department (3,6 x 38) (mileage allowance of the sales representatives) 137 - Traveling of workers and administrat"
+70,relation,and administrative staff 24 - Transports on sales (0.24 x 568.487) 136 Total (K€) 297 Total other expenses (1 070,entatives) 137 - Traveling of workers and administrative staff 24 - Transports on sales (0.24 x 568.487) 136 Total (K€) 297 Total other expenses (1 070 + 829 + 297) 2 196 6.5.2.5. Other comme
+70,relation,.5). Value in P-3 : 91 K€ Total in P-3: 136 + 137 + 91 = 364 K€,"e Services », cf § 6.1.1.1.2 and 6.5.2.5). Value in P-3 : 91 K€ Total in P-3: 136 + 137 + 91 = 364 K€"
+71,section,§ 6.1.1.1.1," (« External Technical Services », cf § 6.1.1.1.1 and 6.5.2.4). Value in P -3 : 470 K€ - "
+71,section,§ 6.1.1.1.1,"g (« External Technical Services», cf § 6.1.1.1.1 and 6.5.2.4). Value in P -3 : 282 K€ - "
+71,section,§ 6.1.1.1.2,"External Administrative Services», cf § 6.1.1.1.2 and 6.5.2.4). Value in P -3 : 94 K€ Tot"
+71,section,§ 6.1.1.1.1,"s (« External Technical Services», cf § 6.1.1.1.1 and 6.5.2.4). - Miscellaneous expenses "
+71,section,§ 6.1.1.1.1," ((« External Technical Services», cf § 6.1.1.1.1 and 6.5.2.4). - Hiring expenses of the "
+71,section,§ 6.1.1.1.2,"xternal Administrative Services », cf § 6.1.1.1.2 and 6.5.2.4). - Miscellaneous managemen"
+71,section,§ 6.1.1.1.2,"External Administrative Services», cf § 6.1.1.1.2 and 6.5.2.4). - Allocation to the depre"
+71,section,§ 6.2.1.1,ts (materials and vehicles) (cf infra § 6.2.1.1) - Transportation and traveling of the 
+71,section,§ 6.1.1.1.3,"staff (« Transport and traveling», cf § 6.1.1.1.3 and 2.1.4.1). 6.5.2.8. Financial expens"
+71,relation,). Value in P -3 : 94 K€ Total in P -3: 470 + 282 + 94 = 846 K€ 6.5.2.7. Other administrative expenses This cum," Services», cf § 6.1.1.1.2 and 6.5.2.4). Value in P -3 : 94 K€ Total in P -3: 470 + 282 + 94 = 846 K€ 6.5.2.7. Other administrative expenses This cumulated account on the « Operation / reve"
+72,relation,"», the total contribution, i.e. the unit contribution multiplied by the number of units sold, first enables to cover the f","In the approach named « direct costing », the total contribution, i.e. the unit contribution multiplied by the number of units sold, first enables to cover the fixed costs and then supply the profit ac"
+74,decision,Decisions n° 73 and 74,. Coded surveys in return of payment (Decisions n° 73 and 74) You can also obtain coded surveys that
+74,decision,decisions n°73 and 74,mpetitors. You order them by entering decisions n°73 and 74 (“CODED SURVEYS”). The price of these s
+75,decision,decision 73,"sheet. For Surveys A, B C and D go to decision 73. For E, F and G go to decision 74. For "
+75,decision,decision 74," to decision 73. For E, F and G go to decision 74. For instance, indicating ACD to decisi"
+75,decision,decision 73,"n 74. For instance, indicating ACD to decision 73 and E to decision 74 enables you to obta"
+75,decision,decision 74,ndicating ACD to decision 73 and E to decision 74 enables you to obtain the results of sur
+75,relation,concerned costs during the period of the survey is 12 %. The additional productivity gain is 1 percentage poin,the R.A.P.T. The reduction rate of the concerned costs during the period of the survey is 12 %. The additional productivity gain is 1 percentage point per period from the following period. 
+76,decision,decision n° 73 and 74,in “NO” in the boxes “Coded surveys” (decision n° 73 and 74). DO NOT LEAVE THEM BLANK. 7.3. The bal
+76,section,§ 5.1.1.1.3,lated and displayed from period 0 (cf § 5.1.1.1.3). In case a firm buys up over 10% of th
+76,relation,"riod 0 (cf § 5.1.1.1.3). In case a firm buys up over 10% of the capital of another firm, the amount of stock wi"," also calculated and displayed from period 0 (cf § 5.1.1.1.3). In case a firm buys up over 10% of the capital of another firm, the amount of stock will also appear on this screen. You are r"
+76,relation,screen. You are reminded that the strict equality of 10% is not considered as crossing a threshold and does not,unt of stock will also appear on this screen. You are reminded that the strict equality of 10% is not considered as crossing a threshold and does not therefore result in the obligation of a
+78,relation,"sion n° Varies with Wording Value in €.,in units or in % Marketing (in period -3, A TO only) 1.1 11 Pre-tax sel","ix 1 : Figures of period – 3 § n° Decision n° Varies with Wording Value in €.,in units or in % Marketing (in period -3, A TO only) 1.1 11 Pre-tax selling price, product A TO 17.90 € 3.2.2 1"
+78,relation,product A TO 17.90 € 3.2.2 14 Quality of product A TO (% of material N) 100.00 % 1.1 VAT rate on sales (% pre-t,"O only) 1.1 11 Pre-tax selling price, product A TO 17.90 € 3.2.2 14 Quality of product A TO (% of material N) 100.00 % 1.1 VAT rate on sales (% pre-tax price) 20.00 % 1.1 Number of units so"
+78,relation,"ax price) 20.00 % 1.1 Number of units sold, product A TO 568 487 u. 1.1","00.00 % 1.1 VAT rate on sales (% pre-tax price) 20.00 % 1.1 Number of units sold, product A TO 568 487 u. 1.1 Pre-tax sales of the firm 10 179 917.00 "
+78,relation,Rate of employer’s social security contributions 45.00% 4.3.2 95 Additional social advantages (% payroll) 0.00,nel (excluding employer charges) 4.3.1 Rate of employer’s social security contributions 45.00% 4.3.2 95 Additional social advantages (% payroll) 0.00 % 4.1.1 71 Number of TO salespeople 35 
+78,relation,% 4.1.1 71 Number of TO salespeople 35 4.1.1 Number of s,nal social advantages (% payroll) 0.00 % 4.1.1 71 Number of TO salespeople 35 4.1.1 Number of salespeople hired 0 4.1.1 Number of perma
+78,relation,le 1 307.32 € 2.1.2.2 72 Commission of TO salespeople (% of the pre-tax sales TO) 0.50% 2.1.3.1 GPI Hiring expe,Monthly fixed salary of a TO salespeople 1 307.32 € 2.1.2.2 72 Commission of TO salespeople (% of the pre-tax sales TO) 0.50% 2.1.3.1 GPI Hiring expenses per salesperson 1 000.00 € 2.1.3.1 
+78,relation,00.00 € 4.4.1.1 Additional cost of seasonal staff 50.00% 4.4.1.2 Compensation rate of temporary unemployment 50,2.2.1 GPI Hiring expenses per worker 400.00 € 4.4.1.1 Additional cost of seasonal staff 50.00% 4.4.1.2 Compensation rate of temporary unemployment 50.00% 4.4.2 Additional cost of overtime. 
+78,relation,.00% 4.4.2 Additional cost of overtime. (from 0 % to 10 %) 4.4.2 Additional cost of overtime. (from 10 %,tion rate of temporary unemployment 50.00% 4.4.2 Additional cost of overtime. (from 0 % to 10 %) 4.4.2 Additional cost of overtime. (from 10 % to 30 %)
+78,relation,to 30 %),dditional cost of overtime. (from 10 % to 30 %)
+79,relation,"sion n° Varies with Wording Value in €.,in units or in % • Production Department Supervisors 4.2.2.2 GCI Quarte","§ n° Decision n° Varies with Wording Value in €.,in units or in % • Production Department Supervisors 4.2.2.2 GCI Quarterly wages of supervisors 292 555.02 € • "
+79,relation,Additional cost purchase materials on spot market 50.00% • Machines 3.4.2.2 GPI Pre-tax purchasing price of a n,ufacture one unit pdt C 10 u. 3.2.3.3 Additional cost purchase materials on spot market 50.00% • Machines 3.4.2.2 GPI Pre-tax purchasing price of a new machine M1 270 000.00 € 3.4.2.2 Capac
+79,relation,0 u. 3.4.3.2 Production capacity M1 beginning per. -2 (% per. 0) 100% 3.5 Production (product A TO) 470 000 u.,capacity M1 beginning period -3 685 900 u. 3.4.3.2 Production capacity M1 beginning per. -2 (% per. 0) 100% 3.5 Production (product A TO) 470 000 u. External technical services 6.1.1.1.1 GP
+79,relation,ual value) 5.2.2.1 4 000 000 € loan over 10 years 10.00%,channel 0.10 € / u. Interest rate (annual value) 5.2.2.1 4 000 000 € loan over 10 years 10.00%
+80,relation,"sion n° Varies with Wording Value in €.,in units or in % 5.2.2.1 sit. Long term loan 18.00% 5.2.2.2.2 sit. Shor","§ n° Decision n° Varies with Wording Value in €.,in units or in % 5.2.2.1 sit. Long term loan 18.00% 5.2.2.2.2 sit. Short term loan 17.00% 6.2.1.2 1 48 0000 € l"
+80,relation,t term loan 17.00% 6.2.1.2 1 48 0000 € loan 8.00% Financing costs compared to the short term loan rate 5,g term loan 18.00% 5.2.2.2.2 sit. Short term loan 17.00% 6.2.1.2 1 48 0000 € loan 8.00% Financing costs compared to the short term loan rate 5.2.2.2.1 Bank discount 90.00% 5.2.2.2.3 
+80,relation,.2.2.2.1 Bank discount 90.00% 5.2.2.2.3 Overdraft 200.00% Bills for discount 5.2.2.2,compared to the short term loan rate 5.2.2.2.1 Bank discount 90.00% 5.2.2.2.3 Overdraft 200.00% Bills for discount 5.2.2.2.1 97 % of the turnover drafted 0% 5.2.2
+80,relation,.1 97 % of the turnover drafted 0% 5.2.2.2.1 sit. Maximum amount of bills which can be dr,aft 200.00% Bills for discount 5.2.2.2.1 97 % of the turnover drafted 0% 5.2.2.2.1 sit. Maximum amount of bills which can be drafted (% of the turnover) 50.00% 5.2.2.2
+80,relation,afted (% of the turnover) 50.00% 5.2.2.2.1 Amount of drafts 0 Note : GPI* : General pri,aximum amount of bills which can be drafted (% of the turnover) 50.00% 5.2.2.2.1 Amount of drafts 0 Note : GPI* : General price index - GCI** : General company index
+81,relation,ecisions (machines and materials) PURCHASE 92 Price Q-1 x GPIQ Order Delivery Collections. VAT MACHINES 93 Use M1,d Q Period Q+1 Period Q+2 Production decisions (machines and materials) PURCHASE 92 Price Q-1 x GPIQ Order Delivery Collections. VAT MACHINES 93 Use M1 AND M2 Disbursement SALES 91 Price Q Sa
+81,relation,ERIALS to Delivery CONTRACT 83 Use PURCHASE A Price Q-1 x 1.5 Order Collections. VAT MATERIALS Delivery SPOT Disb,rder Disbursement Collections. VAT MATERIALS to Delivery CONTRACT 83 Use PURCHASE A Price Q-1 x 1.5 Order Collections. VAT MATERIALS Delivery SPOT Disbursement Company personnel management de
+87,relation,for bank loans taken during the period has reached 18 % for the long term and 17 % for the short term loans. T,72 000 Euros per unit. The annual rate for bank loans taken during the period has reached 18 % for the long term and 17 % for the short term loans. The amount of bills drafted is 50 % for t
+87,relation,he amount of bills drafted is 50 % for the short term outstanding debt of customers.,m and 17 % for the short term loans. The amount of bills drafted is 50 % for the short term outstanding debt of customers.
+88,relation,for loans taken out during the period have reached 19 % for long term as well as for the short term loans.,r unit. The basic annual banking rates for loans taken out during the period have reached 19 % for long term as well as for the short term loans.
+89,relation,e for loans taken out during the period has reached 21 % for the long term and 22 % for the short term loans.,per unit. The basic annual banking rate for loans taken out during the period has reached 21 % for the long term and 22 % for the short term loans.
+90,relation,rates for loans taken out during the period reached 22 % for the long term and 24 % for the short term.,os per unit. The basic annual banking rates for loans taken out during the period reached 22 % for the long term and 24 % for the short term.
+91,relation,ct your administrator professor. MIRAGE UNIVERSE N FIRM X PERIOD X Statement entry of decisions for period X WARN,"mputer. If you have any trouble, contact your administrator professor. MIRAGE UNIVERSE N FIRM X PERIOD X Statement entry of decisions for period X WARNING: In case of dissimilarities between "
+92,relation,housands of units ) KU E 14 Quality of product ATO (in % of raw material N entering into the composition of one,€/U 13 Production of product ATO (in thousands of units ) KU E 14 Quality of product ATO (in % of raw material N entering into the composition of one unit ) % 15 Recycled Packaging for prod
+92,relation,"unit ) % 15 Recycled Packaging for product ATO (Type in ""yes"" o","N entering into the composition of one unit ) % 15 Recycled Packaging for product ATO (Type in ""yes"" or ""no"") (yes or no) 21 Selling price tar"
+92,relation,granted to supermarkets on the sale of product AMR (in % of the unit price ) % 23 Promotion of product AMR (in,ct AMR (in € per unit ) €/U 22 Rebate granted to supermarkets on the sale of product AMR (in % of the unit price ) % 23 Promotion of product AMR (in € per unit sold ) €/U 24 Production of p
+92,relation,n thousands of units) KU 25 Quality of product AMR (in % of raw material N entering into the composition of one, ) €/U 24 Production of product AMR (in thousands of units) KU 25 Quality of product AMR (in % of raw material N entering into the composition of one unit) % 26 Recycled Packaging for produ
+92,relation,"unit) % 26 Recycled Packaging for product AMR (Type in ""yes"" o","N entering into the composition of one unit) % 26 Recycled Packaging for product AMR (Type in ""yes"" or ""no"") (yes or no) 31 Selling price of "
+92,relation,n thousands of units) KU 34 Quality of product BTO (in % of raw material N entering into the composition of one, ) €/U 33 Production of product BTO (in thousands of units) KU 34 Quality of product BTO (in % of raw material N entering into the composition of one unit) % 35 Recycled Packaging for produ
+92,relation,"unit) % 35 Recycled Packaging for product BTO (Type in ""yes"" o","N entering into the composition of one unit) % 35 Recycled Packaging for product BTO (Type in ""yes"" or ""no"") (yes or no) Legend : €:Euros U. "
+93,relation,granted to supermarkets on the sale of product BMR (in % of the unit price ) % 43 Promotion of product BMR (en,uct BMR (en € par unit) €/U 42 Rebate granted to supermarkets on the sale of product BMR (in % of the unit price ) % 43 Promotion of product BMR (en € par unit sold) €/U 44 Production of pr
+93,relation,thousands of units ) KU 45 Quality of product BMR (in % of raw material N entering into the composition of one,) €/U 44 Production of product BMR (in thousands of units ) KU 45 Quality of product BMR (in % of raw material N entering into the composition of one unit ) % 46 Recycled Packaging for prod
+93,relation,"unit ) % 46 Recycled Packaging for product BMR (Type in ""yes"" o","N entering into the composition of one unit ) % 46 Recycled Packaging for product BMR (Type in ""yes"" or ""no"") (yes or no) 51 Selling price of "
+93,relation,thousands of units ) KU 54 Quality of product CTO (in % of raw material N entering into the composition of one,) €/U 53 Production of product CTO (in thousands of units ) KU 54 Quality of product CTO (in % of raw material N entering into the composition of one unit ) % 55 Recycled Packaging for prod
+93,relation,"unit ) % 55 Recycled Packaging for product CTO (Type in ""yes"" o","N entering into the composition of one unit ) % 55 Recycled Packaging for product CTO (Type in ""yes"" or ""no"") (yes or no) 61 Selling price of "
+93,relation,granted to supermarkets on the sale of product CMR (in % of the unit price ) % 63 Promotion of product CMR (in,ct CMR (in € per unit ) €/U 62 Rebate granted to supermarkets on the sale of product CMR (in % of the unit price ) % 63 Promotion of product CMR (in € per unit sold ) €/U 64 Production of p
+93,relation,thousands of units ) KU 65 Quality of product CMR (in % of raw material N entering into the composition of one,) €/U 64 Production of product CMR (in thousands of units ) KU 65 Quality of product CMR (in % of raw material N entering into the composition of one unit ) % 66 Recycled Packaging for prod
+93,relation,"unit ) % 66 Recycled Packaging for product CMR (Type in ""yes"" o","N entering into the composition of one unit ) % 66 Recycled Packaging for product CMR (Type in ""yes"" or ""no"") (yes or no) Legend : €:Euros U. "
+94,section,§ 7.2.1,") • (Refer to the participant manual, § 7.2.1 to 7.2.4). (Code Letters) Type in“no“ i"
+94,section,§ 7.2.1," G) (Refer to the participant manual, § 7.2.1 to 7.2.7) (Code Letters) Type in“no“ if"
+94,relation,e sales representatives of the traditional network (in % of pre-tax sales) % 73 Code of the survey against paym,Percentage of commission granted to the sales representatives of the traditional network (in % of pre-tax sales) % 73 Code of the survey against payment wished for (from A to D) • (Refer to
+95,relation,"tive otherwise) U 95 Variation of the buying power (in % of variation, positive in case of increase, negative o"," off (in positive units if hired, negative otherwise) U 95 Variation of the buying power (in % of variation, positive in case of increase, negative otherwise) % Type in“no“ if you do not wa"
+95,relation,therwise) % Type in“no“ if you do not want any of those surveys 96,"sitive in case of increase, negative otherwise) % Type in“no“ if you do not want any of those surveys 96 Research and Development (in thousands "
+95,relation,r of quarters.) periods (0 to 8) 101 Social effort (in % of the payroll) % 102 Amount of the short term loan ta,the long term loan taken out (in number of quarters.) periods (0 to 8) 101 Social effort (in % of the payroll) % 102 Amount of the short term loan taken out (in thousands of euros) K€ 103 B
+95,relation,count granted to customers paying immediately (rate in % of the sale undertaken with the customer) % 105 Global,f euros) K€ 104 Rate of commercial discount granted to customers paying immediately (rate in % of the sale undertaken with the customer) % 105 Global amount of dividends distributed (in tho
+98,relation,ENTERING DECISIONS OF FIRM X Period -3 Period -2 Period -1 Period 0 11 Selling price,ENTERING DECISIONS OF FIRM X Period -3 Period -2 Period -1 Period 0 11 Selling price A TO (€/Unit) 17.90 18.00 19.60 20.60 1
+98,relation,Production A TO (KU) 470 200 250 420 14 Quality A TO (%) 100 100 100 100 15 Recycled packaging A TO (Yes or No,n A TO (€/Unit) 0.60 0.40 0.40 0.30 13 Production A TO (KU) 470 200 250 420 14 Quality A TO (%) 100 100 100 100 15 Recycled packaging A TO (Yes or No) NO NO NO NO 21 Price list A MR (€/Unit
+98,relation,list A MR (€/Unit) 0.00 0.00 0.00 0.00 22 Rebate A MR (%) 0.00 0.00 0.00 0.00 23 Promotion A MR (€/U) 0.00 0.00,A TO (Yes or No) NO NO NO NO 21 Price list A MR (€/Unit) 0.00 0.00 0.00 0.00 22 Rebate A MR (%) 0.00 0.00 0.00 0.00 23 Promotion A MR (€/U) 0.00 0.00 0.00 0.00 24 Production A MR (%) 0 0 0 
+98,relation,0.00 0.00 24 Production A MR (%) 0 0 0 0 25 Quality A MR (%) 0 0 0 0 26 Recycled packa,0.00 23 Promotion A MR (€/U) 0.00 0.00 0.00 0.00 24 Production A MR (%) 0 0 0 0 25 Quality A MR (%) 0 0 0 0 26 Recycled packaging A MR (Yes or No) NO NO NO NO 31 Sel
+98,relation,0.00 33 Production B TO (KU) 0 0 0 0 34 Quality B TO (%) 0 0 0 0 35 Recycled packaging B TO (Yes or No) NO NO,Promotion B TO (€/Unit) 0.00 0.00 0.00 0.00 33 Production B TO (KU) 0 0 0 0 34 Quality B TO (%) 0 0 0 0 35 Recycled packaging B TO (Yes or No) NO NO NO NO 41 Price list B MR (€/Unit) 0.00 2
+98,relation,t B MR (€/Unit) 0.00 20.00 21.40 22.40 42 Rebate B MR (%) 0.00 6.00 6.50 7.00 43 Promotion B MR (€/U) 0.00 0.60,O (Yes or No) NO NO NO NO 41 Price list B MR (€/Unit) 0.00 20.00 21.40 22.40 42 Rebate B MR (%) 0.00 6.00 6.50 7.00 43 Promotion B MR (€/U) 0.00 0.60 0.40 0.80 44 Production B MR (KU) 0 375
+98,relation,44 Production B MR (KU) 0 375 160 120 45 Quality B MR (%) 0 50 50 50 46 Recycled packaging B MR (Yes or No) NO,motion B MR (€/U) 0.00 0.60 0.40 0.80 44 Production B MR (KU) 0 375 160 120 45 Quality B MR (%) 0 50 50 50 46 Recycled packaging B MR (Yes or No) NO NO NO NO 51 Selling price C CI (€/Unit) 
+98,relation,0.00 53 Production C CI (KU) 0 0 0 0 54 Quality C CI (%) 0 0 0 0 55 Recycled packaging C CI (Yes or No) NO NO,Promotion C CI (€/Unit) 0.00 0.00 0.00 0.00 53 Production C CI (KU) 0 0 0 0 54 Quality C CI (%) 0 0 0 0 55 Recycled packaging C CI (Yes or No) NO NO NO NO 61 Price list C MR (€/Unit) 0.00 0
+98,relation,list C MR (€/Unit) 0.00 0.00 0.00 0.00 62 Rebate C MR (%) 0.00 0.00 0.00 0.00 63 Promotion C MR (€/U) 0.00 0.00,C CI (Yes or No) NO NO NO NO 61 Price list C MR (€/Unit) 0.00 0.00 0.00 0.00 62 Rebate C MR (%) 0.00 0.00 0.00 0.00 63 Promotion C MR (€/U) 0.00 0.00 0.00 0.00 64 Production C MR (KU) 0 0 0
+98,relation,0.00 64 Production C MR (KU) 0 0 0 0 65 Quality C MR (%) 0 0 0 0 66 Recycled packaging C MR (Yes or No) NO NO,63 Promotion C MR (€/U) 0.00 0.00 0.00 0.00 64 Production C MR (KU) 0 0 0 0 65 Quality C MR (%) 0 0 0 0 66 Recycled packaging C MR (Yes or No) NO NO NO NO 71 Number of Sales representatives
+98,relation,"Sales representatives TO 35 35 35 35 72 Commission TO (% of sales 0.50 0.50 0.50 0.50 73 Coded Surveys (A to D,"," (Yes or No) NO NO NO NO 71 Number of Sales representatives TO 35 35 35 35 72 Commission TO (% of sales 0.50 0.50 0.50 0.50 73 Coded Surveys (A to D, or NO) ABC ABC ABC ABC 74 Coded Surveys"
+99,relation,ENTERING DECISIONS OF FIRM X Period -3 Period -2 Period -1 Period 0 76 Quarterly bon,ENTERING DECISIONS OF FIRM X Period -3 Period -2 Period -1 Period 0 76 Quarterly bonus MR (€/Sales representative) 0 600 600
+99,relation,off. Blue collars (U) 0 0 0 0 95 Variat. Buying Power (%) 0.00 0.00 1.00 2.00 96 Research & Development (K€) 0,s of Machines M2 (U) 0 0 0 0 94 Hir/L-off. Blue collars (U) 0 0 0 0 95 Variat. Buying Power (%) 0.00 0.00 1.00 2.00 96 Research & Development (K€) 0 0 0 0 97 Long term Loan (K€) 2 000 0 0 0
+99,relation,98 Nb of Quarters (1 to 8) 8 0 0 0 101 Social effort (%) 0 0 0 0 102 Short term Loan (K€) 0 0 0 0 103 Bills di,0 0 97 Long term Loan (K€) 2 000 0 0 0 98 Nb of Quarters (1 to 8) 8 0 0 0 101 Social effort (%) 0 0 0 0 102 Short term Loan (K€) 0 0 0 0 103 Bills discounted (drafts) (K€) 0 0 0 0 104 Disco
+99,relation,fts) (K€) 0 0 0 0 104 Discount Rate immediate payment (%) 3.00 0.00 4.50 7.50 105 Dividends (K€) 300 400 400 20,(K€) 0 0 0 0 103 Bills discounted (drafts) (K€) 0 0 0 0 104 Discount Rate immediate payment (%) 3.00 0.00 4.50 7.50 105 Dividends (K€) 300 400 400 200 106 Refund last loan (Yes or No) NO NO
+139,decision,Dec. 78,"s Recording: 62, 6.2.1.1 ADVERTISING: Dec. 78 C ""EXTERNAL ADMINISTRATIVE SERVICES "": 5"
+141,decision,Dec. 98,"RCIAL DISCOUNT FOR IMMEDIATE PAYMENT: Dec. 98 C ""CASH SALES INCLUDING TAX QUARTER Q"" C"
+145,relation,"Dividend per share: 46, 5.1.1.1.4 Stock superior to 10%: 47, 5.1.1.2 Current capital increase: 46, 5.1.1.1.2 ;","arket performance index: 46, 5.1.1.1.3 Dividend per share: 46, 5.1.1.1.4 Stock superior to 10%: 47, 5.1.1.2 Current capital increase: 46, 5.1.1.1.2 ; 46, 5.1.1.1.3 + Information on the comp"
+146,decision,Dec. 41,"-> COMPANY WAGE EARNERS Blue collars (Dec. 41): 31, 3.3.2.2.3 SALES REPRESENTATIVES: "
+147,decision,Dec. 88,SECOND HAND MACHINES (RESALE): Dec. 88 C “EXCEPTIONAL REVENUES ON FINANCIAL OPE
+147,decision,Dec. 85,"dure: 34, 3.4.4 -> SALES MAINTENANCE: Dec. 85 C ""EXTERNAL TECHNICAL SERVICES"": 57, 6.1"
+151,decision,Dec. 86 and 87,"tivity: 33, 3.4.3 -> MAINTENANCE Use (Dec. 86 and 87)"
+152,decision,"Dec. 13, 24, 33, 44, 53 and 54","UCTION DECISION PRODUCTION DECISIONS: Dec. 13, 24, 33, 44, 53 and 54 Methodology and constraints: 35, 3.5 PR"
+153,decision,"Dec. 12, 23, 32, 43, 52 and 63","PROMOTION: Dec. 12, 23, 32, 43, 52 and 63 C ""EXTERNAL ADMINISTRATIVE SERVICES"": 5"
+153,decision,"Dec. 14, 25, 34, 45, 54 and 65","F SHARES Q QUALITY OF FINISHED GOODS: Dec. 14, 25, 34, 45, 54 and 65 -> RAW MATERIALS Combination raw materi"
+156,decision,Dec. 76,"payment: 19, 2.1.2.3 Quarterly bonus (Dec. 76): 19, 2.1.2.3 Transfer from one distrib"
+157,decision,"Dec. 11, 31 and 51",", 2.2 Selling price for TO retailers (Dec. 11, 31 and 51): 11, 1.1 Selling price for Supermarket"
+157,decision,"Dec. 21, 41 and 61",", 1.1 Selling price for Supermarkets (Dec. 21, 41 and 61): 20, 2.2 -> REBATES Rebates: 20, 2.2 R"
+157,decision,"Dec. 22, 42 and 62"," -> REBATES Rebates: 20, 2.2 Rebates (Dec. 22, 42 and 62): 20, 2.2 Clearance sales: 28, 3.2.2.3 "
+157,decision,Dec. 96,"ition: 52, 5.2.3.3.2 SHORT TERM LOAN: Dec. 96"
+158,decision,Dec. 106,"gning orders of purchase and of sale (Dec. 106 and following): 54, 5.3.2.2 Orders for t"
+159,relation,"53, 5.3.2.1 Announcement of stock purchasing beyond 10%: 47, 5.1.1.2 -> M.C.S.E.O. -> AVAILABLE INFORMATION (S","ry market (prohibition): 47, 5.1.1.2 ; 53, 5.3.2.1 Announcement of stock purchasing beyond 10%: 47, 5.1.1.2 -> M.C.S.E.O. -> AVAILABLE INFORMATION (Stock market information) + Dividends -> "
+162,decision,Dec. 41,": 43, 4.8.2 + Staff movements Hiring (Dec. 41): 31, 3.3.2.2.1 Recourse to seasonal st"
+162,decision,Dec. 41,"y unemployment: 30, 3.3.2.1 Lay offs (Dec. 41): 31, 3.3.2.2.3 Retirement: 31, 3.3.2.2"

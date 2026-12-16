@@ -1,0 +1,6458 @@
+[
+  {
+    "decision_id": 11,
+    "official_name": "Selling price of product ATO",
+    "description": "Selling price of product ATO (in € per unit )",
+    "unit": "€/U",
+    "source_page": 92,
+    "department": "Marketing",
+    "prerequisites": [
+      "product-channel"
+    ],
+    "constraints": [
+      "identical product → same catalogue price across channels"
+    ],
+    "dependencies": [
+      12,
+      13,
+      14,
+      15,
+      21,
+      22,
+      104
+    ],
+    "operational_effects": [
+      "demand, image"
+    ],
+    "financial_effects": [
+      "net sales, VAT"
+    ],
+    "accounting_effects": [
+      "Sales, exclusive of tax"
+    ],
+    "risks": [
+      "stock depletion, channel transfer, elasticity unknown"
+    ],
+    "time_lags": [
+      "Q sale",
+      "Q+1 standard collection and VAT"
+    ],
+    "input_type": "number",
+    "minimum": null,
+    "maximum": null,
+    "default_value": null,
+    "applicable_products": [
+      "A"
+    ],
+    "applicable_channels": [
+      "TO"
+    ],
+    "source_references": [
+      {
+        "page": 92,
+        "section": "Model of decision sheets"
+      },
+      {
+        "page": 98,
+        "section": "Past decisions"
+      },
+      {
+        "page": 20,
+        "section": "2.2.1"
+      },
+      {
+        "page": 21,
+        "section": "2.2.2"
+      },
+      {
+        "page": 21,
+        "section": "2.2.3"
+      },
+      {
+        "page": 21,
+        "section": "2.2.6"
+      },
+      {
+        "page": 24,
+        "section": "2.9.2"
+      },
+      {
+        "page": 65,
+        "section": "6.4.2"
+      }
+    ],
+    "verification_status": "sheet and history matched",
+    "review_note": null,
+    "metadata": "Sheet wording retained in description, name and unit normalized. Relationships, applicability and effects are navigation metadata. Zero duration is a form bound, not a valid new contract.",
+    "lag_ids": [
+      "T33"
+    ],
+    "edge_ids": [
+      "E001"
+    ]
+  },
+  {
+    "decision_id": 12,
+    "official_name": "Promotion of product ATO",
+    "description": "Promotion of product ATO (in € per unit sold )",
+    "unit": "€/U",
+    "source_page": 92,
+    "department": "Marketing",
+    "prerequisites": [
+      "product-channel"
+    ],
+    "constraints": [
+      "per unit sold"
+    ],
+    "dependencies": [
+      11,
+      13,
+      14,
+      15,
+      78,
+      79
+    ],
+    "operational_effects": [
+      "local sales support"
+    ],
+    "financial_effects": [
+      "variable commercial cost"
+    ],
+    "accounting_effects": [
+      "External Administrative Services"
+    ],
+    "risks": [
+      "unknown elasticity"
+    ],
+    "time_lags": [
+      "Q sales"
+    ],
+    "input_type": "number",
+    "minimum": null,
+    "maximum": null,
+    "default_value": null,
+    "applicable_products": [
+      "A"
+    ],
+    "applicable_channels": [
+      "TO"
+    ],
+    "source_references": [
+      {
+        "page": 92,
+        "section": "Model of decision sheets"
+      },
+      {
+        "page": 98,
+        "section": "Past decisions"
+      },
+      {
+        "page": 22,
+        "section": "2.4"
+      },
+      {
+        "page": 21,
+        "section": "2.2.5"
+      },
+      {
+        "page": 57,
+        "section": "6.1.1.1.2"
+      }
+    ],
+    "verification_status": "sheet and history matched",
+    "review_note": null,
+    "metadata": "Sheet wording retained in description, name and unit normalized. Relationships, applicability and effects are navigation metadata. Zero duration is a form bound, not a valid new contract.",
+    "lag_ids": [
+      "T33"
+    ],
+    "edge_ids": [
+      "E002"
+    ]
+  },
+  {
+    "decision_id": 13,
+    "official_name": "Production of product ATO",
+    "description": "Production of product ATO (in thousands of units )",
+    "unit": "KU",
+    "source_page": 92,
+    "department": "Purchases & manufacturing",
+    "prerequisites": [
+      "M, M1 for A/B or M2 for C"
+    ],
+    "constraints": [
+      "30% overtime ceiling",
+      "see §3.5.3 for restrictions",
+      "channel-specific packaging, no repackaging across channels"
+    ],
+    "dependencies": [
+      11,
+      12,
+      14,
+      15,
+      80,
+      81,
+      82,
+      83,
+      86,
+      89,
+      90,
+      94
+    ],
+    "operational_effects": [
+      "RM consumption, available FG"
+    ],
+    "financial_effects": [
+      "labor, procurement and finance"
+    ],
+    "accounting_effects": [
+      "production costs, inventory"
+    ],
+    "risks": [
+      "shortage, spot purchases, strikes, excess FG"
+    ],
+    "time_lags": [
+      "Q production",
+      "contract payments Q+1",
+      "input VAT Q+2 for normal RM"
+    ],
+    "input_type": "number",
+    "minimum": null,
+    "maximum": null,
+    "default_value": null,
+    "applicable_products": [
+      "A"
+    ],
+    "applicable_channels": [
+      "TO"
+    ],
+    "source_references": [
+      {
+        "page": 92,
+        "section": "Model of decision sheets"
+      },
+      {
+        "page": 98,
+        "section": "Past decisions"
+      },
+      {
+        "page": 29,
+        "section": "3.2.4"
+      },
+      {
+        "page": 29,
+        "section": "3.3.1"
+      },
+      {
+        "page": 32,
+        "section": "3.4.2.1"
+      },
+      {
+        "page": 35,
+        "section": "3.5.1"
+      },
+      {
+        "page": 36,
+        "section": "3.5.2"
+      },
+      {
+        "page": 36,
+        "section": "3.5.3"
+      },
+      {
+        "page": 42,
+        "section": "4.4.2"
+      },
+      {
+        "page": 68,
+        "section": "6.5.2.2"
+      },
+      {
+        "page": 13,
+        "section": "1.3.1"
+      }
+    ],
+    "verification_status": "sheet and history matched, review",
+    "review_note": "isolated E following KU on p.92",
+    "metadata": "Sheet wording retained in description, name and unit normalized. Relationships, applicability and effects are navigation metadata. Zero duration is a form bound, not a valid new contract.",
+    "lag_ids": [
+      "T23"
+    ],
+    "edge_ids": [
+      "E013"
+    ]
+  },
+  {
+    "decision_id": 14,
+    "official_name": "Quality of product ATO",
+    "description": "Quality of product ATO (in % of raw material N entering into the composition of one unit )",
+    "unit": "%",
+    "source_page": 92,
+    "department": "Purchases & manufacturing",
+    "prerequisites": [
+      "check stock quality"
+    ],
+    "constraints": [
+      "change >10 percentage points → clearance of existing stock"
+    ],
+    "dependencies": [
+      11,
+      12,
+      13,
+      15,
+      80,
+      82
+    ],
+    "operational_effects": [
+      "N/S mix, differentiation"
+    ],
+    "financial_effects": [
+      "unit cost and clearance receipts"
+    ],
+    "accounting_effects": [
+      "inventory, clearance sales"
+    ],
+    "risks": [
+      "uncontrolled clearance price"
+    ],
+    "time_lags": [
+      "Q",
+      "image may persist"
+    ],
+    "input_type": "number",
+    "minimum": 0,
+    "maximum": 100,
+    "default_value": null,
+    "applicable_products": [
+      "A"
+    ],
+    "applicable_channels": [
+      "TO"
+    ],
+    "source_references": [
+      {
+        "page": 92,
+        "section": "Model of decision sheets"
+      },
+      {
+        "page": 98,
+        "section": "Past decisions"
+      },
+      {
+        "page": 23,
+        "section": "2.6"
+      },
+      {
+        "page": 27,
+        "section": "3.2.2.1"
+      },
+      {
+        "page": 27,
+        "section": "3.2.2.2"
+      },
+      {
+        "page": 28,
+        "section": "3.2.2.3"
+      },
+      {
+        "page": 68,
+        "section": "6.5.2.2"
+      }
+    ],
+    "verification_status": "sheet and history matched",
+    "review_note": null,
+    "metadata": "Sheet wording retained in description, name and unit normalized. Relationships, applicability and effects are navigation metadata. Zero duration is a form bound, not a valid new contract.",
+    "lag_ids": [
+      "T24"
+    ],
+    "edge_ids": [
+      "E005",
+      "E009",
+      "E010"
+    ]
+  },
+  {
+    "decision_id": 15,
+    "official_name": "Recycled Packaging for product ATO",
+    "description": "Recycled Packaging for product ATO (Type in \"yes\" or \"no\")",
+    "unit": "(yes or no)",
+    "source_page": 92,
+    "department": "Marketing",
+    "prerequisites": [
+      "product-channel"
+    ],
+    "constraints": [
+      "all sales including opening stock while active"
+    ],
+    "dependencies": [
+      11,
+      12,
+      13,
+      14
+    ],
+    "operational_effects": [
+      "image, potential demand"
+    ],
+    "financial_effects": [
+      "2% of net selling price excl. tax"
+    ],
+    "accounting_effects": [
+      "Technical External Services and Other Administrative Expenses per p.23, check historical Style label"
+    ],
+    "risks": [
+      "supplier estimate not guaranteed"
+    ],
+    "time_lags": [
+      "Q royalties on sales",
+      "partial impact at launch and carry-over on termination"
+    ],
+    "input_type": "yes/no",
+    "minimum": null,
+    "maximum": null,
+    "default_value": null,
+    "applicable_products": [
+      "A"
+    ],
+    "applicable_channels": [
+      "TO"
+    ],
+    "source_references": [
+      {
+        "page": 92,
+        "section": "Model of decision sheets"
+      },
+      {
+        "page": 98,
+        "section": "Past decisions"
+      },
+      {
+        "page": 23,
+        "section": "2.6"
+      },
+      {
+        "page": 44,
+        "section": "4.8.5"
+      },
+      {
+        "page": 57,
+        "section": "6.1.1.1.1"
+      }
+    ],
+    "verification_status": "sheet and history matched",
+    "review_note": null,
+    "metadata": "Sheet wording retained in description, name and unit normalized. Relationships, applicability and effects are navigation metadata. Zero duration is a form bound, not a valid new contract.",
+    "lag_ids": [
+      "T25"
+    ],
+    "edge_ids": [
+      "E006"
+    ]
+  },
+  {
+    "decision_id": 21,
+    "official_name": "Selling price tariff of product AMR",
+    "description": "Selling price tariff of product AMR (in € per unit )",
+    "unit": "€/U",
+    "source_page": 92,
+    "department": "Marketing",
+    "prerequisites": [
+      "product-channel"
+    ],
+    "constraints": [
+      "identical product → same catalogue price across channels"
+    ],
+    "dependencies": [
+      11,
+      22,
+      23,
+      24,
+      25,
+      26,
+      104
+    ],
+    "operational_effects": [
+      "demand, image"
+    ],
+    "financial_effects": [
+      "net sales, VAT"
+    ],
+    "accounting_effects": [
+      "Sales, exclusive of tax"
+    ],
+    "risks": [
+      "stock depletion, channel transfer, elasticity unknown"
+    ],
+    "time_lags": [
+      "Q sale",
+      "Q+1 standard collection and VAT"
+    ],
+    "input_type": "number",
+    "minimum": null,
+    "maximum": null,
+    "default_value": null,
+    "applicable_products": [
+      "A"
+    ],
+    "applicable_channels": [
+      "MR"
+    ],
+    "source_references": [
+      {
+        "page": 92,
+        "section": "Model of decision sheets"
+      },
+      {
+        "page": 98,
+        "section": "Past decisions"
+      },
+      {
+        "page": 20,
+        "section": "2.2.1"
+      },
+      {
+        "page": 21,
+        "section": "2.2.2"
+      },
+      {
+        "page": 21,
+        "section": "2.2.3"
+      },
+      {
+        "page": 21,
+        "section": "2.2.6"
+      },
+      {
+        "page": 24,
+        "section": "2.9.2"
+      },
+      {
+        "page": 65,
+        "section": "6.4.2"
+      }
+    ],
+    "verification_status": "sheet and history matched",
+    "review_note": null,
+    "metadata": "Sheet wording retained in description, name and unit normalized. Relationships, applicability and effects are navigation metadata. Zero duration is a form bound, not a valid new contract.",
+    "lag_ids": [
+      "T33"
+    ],
+    "edge_ids": [
+      "E001"
+    ]
+  },
+  {
+    "decision_id": 22,
+    "official_name": "Rebate granted to supermarkets on the sale of product AMR",
+    "description": "Rebate granted to supermarkets on the sale of product AMR (in % of the unit price )",
+    "unit": "%",
+    "source_page": 92,
+    "department": "Marketing",
+    "prerequisites": [
+      "MR"
+    ],
+    "constraints": [
+      "order size justification"
+    ],
+    "dependencies": [
+      21,
+      23,
+      24,
+      25,
+      26
+    ],
+    "operational_effects": [
+      "net price"
+    ],
+    "financial_effects": [
+      "rebate in addition to negotiated discount"
+    ],
+    "accounting_effects": [
+      "Discounts on sales"
+    ],
+    "risks": [
+      "net-net price not known ex ante"
+    ],
+    "time_lags": [
+      "Q",
+      "quarterly rebate"
+    ],
+    "input_type": "number",
+    "minimum": null,
+    "maximum": null,
+    "default_value": null,
+    "applicable_products": [
+      "A"
+    ],
+    "applicable_channels": [
+      "MR"
+    ],
+    "source_references": [
+      {
+        "page": 92,
+        "section": "Model of decision sheets"
+      },
+      {
+        "page": 98,
+        "section": "Past decisions"
+      },
+      {
+        "page": 20,
+        "section": "2.2.1"
+      },
+      {
+        "page": 21,
+        "section": "2.2.2"
+      },
+      {
+        "page": 21,
+        "section": "2.2.5"
+      },
+      {
+        "page": 61,
+        "section": "6.1.2.1"
+      }
+    ],
+    "verification_status": "sheet and history matched",
+    "review_note": null,
+    "metadata": "Sheet wording retained in description, name and unit normalized. Relationships, applicability and effects are navigation metadata. Zero duration is a form bound, not a valid new contract.",
+    "lag_ids": [
+      "T33"
+    ],
+    "edge_ids": []
+  },
+  {
+    "decision_id": 23,
+    "official_name": "Promotion of product AMR",
+    "description": "Promotion of product AMR (in € per unit sold )",
+    "unit": "€/U",
+    "source_page": 92,
+    "department": "Marketing",
+    "prerequisites": [
+      "product-channel"
+    ],
+    "constraints": [
+      "per unit sold"
+    ],
+    "dependencies": [
+      21,
+      22,
+      24,
+      25,
+      26,
+      78,
+      79
+    ],
+    "operational_effects": [
+      "local sales support"
+    ],
+    "financial_effects": [
+      "variable commercial cost"
+    ],
+    "accounting_effects": [
+      "External Administrative Services"
+    ],
+    "risks": [
+      "unknown elasticity"
+    ],
+    "time_lags": [
+      "Q sales"
+    ],
+    "input_type": "number",
+    "minimum": null,
+    "maximum": null,
+    "default_value": null,
+    "applicable_products": [
+      "A"
+    ],
+    "applicable_channels": [
+      "MR"
+    ],
+    "source_references": [
+      {
+        "page": 92,
+        "section": "Model of decision sheets"
+      },
+      {
+        "page": 98,
+        "section": "Past decisions"
+      },
+      {
+        "page": 22,
+        "section": "2.4"
+      },
+      {
+        "page": 21,
+        "section": "2.2.5"
+      },
+      {
+        "page": 57,
+        "section": "6.1.1.1.2"
+      }
+    ],
+    "verification_status": "sheet and history matched",
+    "review_note": null,
+    "metadata": "Sheet wording retained in description, name and unit normalized. Relationships, applicability and effects are navigation metadata. Zero duration is a form bound, not a valid new contract.",
+    "lag_ids": [
+      "T33"
+    ],
+    "edge_ids": [
+      "E002"
+    ]
+  },
+  {
+    "decision_id": 24,
+    "official_name": "Production of product AMR",
+    "description": "Production of product AMR (in thousands of units)",
+    "unit": "KU",
+    "source_page": 92,
+    "department": "Purchases & manufacturing",
+    "prerequisites": [
+      "M, M1 for A/B or M2 for C"
+    ],
+    "constraints": [
+      "30% overtime ceiling",
+      "see §3.5.3 for restrictions",
+      "channel-specific packaging, no repackaging across channels"
+    ],
+    "dependencies": [
+      21,
+      22,
+      23,
+      25,
+      26,
+      80,
+      81,
+      82,
+      83,
+      86,
+      89,
+      90,
+      94
+    ],
+    "operational_effects": [
+      "RM consumption, available FG"
+    ],
+    "financial_effects": [
+      "labor, procurement and finance"
+    ],
+    "accounting_effects": [
+      "production costs, inventory"
+    ],
+    "risks": [
+      "shortage, spot purchases, strikes, excess FG"
+    ],
+    "time_lags": [
+      "Q production",
+      "contract payments Q+1",
+      "input VAT Q+2 for normal RM"
+    ],
+    "input_type": "number",
+    "minimum": null,
+    "maximum": null,
+    "default_value": null,
+    "applicable_products": [
+      "A"
+    ],
+    "applicable_channels": [
+      "MR"
+    ],
+    "source_references": [
+      {
+        "page": 92,
+        "section": "Model of decision sheets"
+      },
+      {
+        "page": 98,
+        "section": "Past decisions"
+      },
+      {
+        "page": 29,
+        "section": "3.2.4"
+      },
+      {
+        "page": 29,
+        "section": "3.3.1"
+      },
+      {
+        "page": 32,
+        "section": "3.4.2.1"
+      },
+      {
+        "page": 35,
+        "section": "3.5.1"
+      },
+      {
+        "page": 36,
+        "section": "3.5.2"
+      },
+      {
+        "page": 36,
+        "section": "3.5.3"
+      },
+      {
+        "page": 42,
+        "section": "4.4.2"
+      },
+      {
+        "page": 68,
+        "section": "6.5.2.2"
+      },
+      {
+        "page": 13,
+        "section": "1.3.1"
+      }
+    ],
+    "verification_status": "sheet and history matched, review",
+    "review_note": "% on p.98 versus KU on p.92",
+    "metadata": "Sheet wording retained in description, name and unit normalized. Relationships, applicability and effects are navigation metadata. Zero duration is a form bound, not a valid new contract.",
+    "lag_ids": [
+      "T23"
+    ],
+    "edge_ids": [
+      "E013"
+    ]
+  },
+  {
+    "decision_id": 25,
+    "official_name": "Quality of product AMR",
+    "description": "Quality of product AMR (in % of raw material N entering into the composition of one unit)",
+    "unit": "%",
+    "source_page": 92,
+    "department": "Purchases & manufacturing",
+    "prerequisites": [
+      "check stock quality"
+    ],
+    "constraints": [
+      "change >10 percentage points → clearance of existing stock"
+    ],
+    "dependencies": [
+      21,
+      22,
+      23,
+      24,
+      26,
+      80,
+      82
+    ],
+    "operational_effects": [
+      "N/S mix, differentiation"
+    ],
+    "financial_effects": [
+      "unit cost and clearance receipts"
+    ],
+    "accounting_effects": [
+      "inventory, clearance sales"
+    ],
+    "risks": [
+      "uncontrolled clearance price"
+    ],
+    "time_lags": [
+      "Q",
+      "image may persist"
+    ],
+    "input_type": "number",
+    "minimum": 0,
+    "maximum": 100,
+    "default_value": null,
+    "applicable_products": [
+      "A"
+    ],
+    "applicable_channels": [
+      "MR"
+    ],
+    "source_references": [
+      {
+        "page": 92,
+        "section": "Model of decision sheets"
+      },
+      {
+        "page": 98,
+        "section": "Past decisions"
+      },
+      {
+        "page": 23,
+        "section": "2.6"
+      },
+      {
+        "page": 27,
+        "section": "3.2.2.1"
+      },
+      {
+        "page": 27,
+        "section": "3.2.2.2"
+      },
+      {
+        "page": 28,
+        "section": "3.2.2.3"
+      },
+      {
+        "page": 68,
+        "section": "6.5.2.2"
+      }
+    ],
+    "verification_status": "sheet and history matched",
+    "review_note": null,
+    "metadata": "Sheet wording retained in description, name and unit normalized. Relationships, applicability and effects are navigation metadata. Zero duration is a form bound, not a valid new contract.",
+    "lag_ids": [
+      "T24"
+    ],
+    "edge_ids": [
+      "E005",
+      "E009",
+      "E010"
+    ]
+  },
+  {
+    "decision_id": 26,
+    "official_name": "Recycled Packaging for product AMR",
+    "description": "Recycled Packaging for product AMR (Type in \"yes\" or \"no\")",
+    "unit": "(yes or no)",
+    "source_page": 92,
+    "department": "Marketing",
+    "prerequisites": [
+      "product-channel"
+    ],
+    "constraints": [
+      "all sales including opening stock while active"
+    ],
+    "dependencies": [
+      21,
+      22,
+      23,
+      24,
+      25
+    ],
+    "operational_effects": [
+      "image, potential demand"
+    ],
+    "financial_effects": [
+      "2% of net selling price excl. tax"
+    ],
+    "accounting_effects": [
+      "Technical External Services and Other Administrative Expenses per p.23, check historical Style label"
+    ],
+    "risks": [
+      "supplier estimate not guaranteed"
+    ],
+    "time_lags": [
+      "Q royalties on sales",
+      "partial impact at launch and carry-over on termination"
+    ],
+    "input_type": "yes/no",
+    "minimum": null,
+    "maximum": null,
+    "default_value": null,
+    "applicable_products": [
+      "A"
+    ],
+    "applicable_channels": [
+      "MR"
+    ],
+    "source_references": [
+      {
+        "page": 92,
+        "section": "Model of decision sheets"
+      },
+      {
+        "page": 98,
+        "section": "Past decisions"
+      },
+      {
+        "page": 23,
+        "section": "2.6"
+      },
+      {
+        "page": 44,
+        "section": "4.8.5"
+      },
+      {
+        "page": 57,
+        "section": "6.1.1.1.1"
+      }
+    ],
+    "verification_status": "sheet and history matched",
+    "review_note": null,
+    "metadata": "Sheet wording retained in description, name and unit normalized. Relationships, applicability and effects are navigation metadata. Zero duration is a form bound, not a valid new contract.",
+    "lag_ids": [
+      "T25"
+    ],
+    "edge_ids": [
+      "E006"
+    ]
+  },
+  {
+    "decision_id": 31,
+    "official_name": "Selling price of product BTO",
+    "description": "Selling price of product BTO (in € per unit )",
+    "unit": "€/U",
+    "source_page": 92,
+    "department": "Marketing",
+    "prerequisites": [
+      "product-channel"
+    ],
+    "constraints": [
+      "identical product → same catalogue price across channels"
+    ],
+    "dependencies": [
+      32,
+      33,
+      34,
+      35,
+      41,
+      42,
+      104
+    ],
+    "operational_effects": [
+      "demand, image"
+    ],
+    "financial_effects": [
+      "net sales, VAT"
+    ],
+    "accounting_effects": [
+      "Sales, exclusive of tax"
+    ],
+    "risks": [
+      "stock depletion, channel transfer, elasticity unknown"
+    ],
+    "time_lags": [
+      "Q sale",
+      "Q+1 standard collection and VAT"
+    ],
+    "input_type": "number",
+    "minimum": null,
+    "maximum": null,
+    "default_value": null,
+    "applicable_products": [
+      "B"
+    ],
+    "applicable_channels": [
+      "TO"
+    ],
+    "source_references": [
+      {
+        "page": 92,
+        "section": "Model of decision sheets"
+      },
+      {
+        "page": 98,
+        "section": "Past decisions"
+      },
+      {
+        "page": 20,
+        "section": "2.2.1"
+      },
+      {
+        "page": 21,
+        "section": "2.2.2"
+      },
+      {
+        "page": 21,
+        "section": "2.2.3"
+      },
+      {
+        "page": 21,
+        "section": "2.2.6"
+      },
+      {
+        "page": 24,
+        "section": "2.9.2"
+      },
+      {
+        "page": 65,
+        "section": "6.4.2"
+      }
+    ],
+    "verification_status": "sheet and history matched",
+    "review_note": null,
+    "metadata": "Sheet wording retained in description, name and unit normalized. Relationships, applicability and effects are navigation metadata. Zero duration is a form bound, not a valid new contract.",
+    "lag_ids": [
+      "T33"
+    ],
+    "edge_ids": [
+      "E001"
+    ]
+  },
+  {
+    "decision_id": 32,
+    "official_name": "Promotion of product BTO",
+    "description": "Promotion of product BTO (in € per unit sold )",
+    "unit": "€/U",
+    "source_page": 92,
+    "department": "Marketing",
+    "prerequisites": [
+      "product-channel"
+    ],
+    "constraints": [
+      "per unit sold"
+    ],
+    "dependencies": [
+      31,
+      33,
+      34,
+      35,
+      78,
+      79
+    ],
+    "operational_effects": [
+      "local sales support"
+    ],
+    "financial_effects": [
+      "variable commercial cost"
+    ],
+    "accounting_effects": [
+      "External Administrative Services"
+    ],
+    "risks": [
+      "unknown elasticity"
+    ],
+    "time_lags": [
+      "Q sales"
+    ],
+    "input_type": "number",
+    "minimum": null,
+    "maximum": null,
+    "default_value": null,
+    "applicable_products": [
+      "B"
+    ],
+    "applicable_channels": [
+      "TO"
+    ],
+    "source_references": [
+      {
+        "page": 92,
+        "section": "Model of decision sheets"
+      },
+      {
+        "page": 98,
+        "section": "Past decisions"
+      },
+      {
+        "page": 22,
+        "section": "2.4"
+      },
+      {
+        "page": 21,
+        "section": "2.2.5"
+      },
+      {
+        "page": 57,
+        "section": "6.1.1.1.2"
+      }
+    ],
+    "verification_status": "sheet and history matched",
+    "review_note": null,
+    "metadata": "Sheet wording retained in description, name and unit normalized. Relationships, applicability and effects are navigation metadata. Zero duration is a form bound, not a valid new contract.",
+    "lag_ids": [
+      "T33"
+    ],
+    "edge_ids": [
+      "E002"
+    ]
+  },
+  {
+    "decision_id": 33,
+    "official_name": "Production of product BTO",
+    "description": "Production of product BTO (in thousands of units)",
+    "unit": "KU",
+    "source_page": 92,
+    "department": "Purchases & manufacturing",
+    "prerequisites": [
+      "M, M1 for A/B or M2 for C"
+    ],
+    "constraints": [
+      "30% overtime ceiling",
+      "see §3.5.3 for restrictions",
+      "channel-specific packaging, no repackaging across channels"
+    ],
+    "dependencies": [
+      31,
+      32,
+      34,
+      35,
+      80,
+      81,
+      82,
+      83,
+      86,
+      89,
+      90,
+      94
+    ],
+    "operational_effects": [
+      "RM consumption, available FG"
+    ],
+    "financial_effects": [
+      "labor, procurement and finance"
+    ],
+    "accounting_effects": [
+      "production costs, inventory"
+    ],
+    "risks": [
+      "shortage, spot purchases, strikes, excess FG"
+    ],
+    "time_lags": [
+      "Q production",
+      "contract payments Q+1",
+      "input VAT Q+2 for normal RM"
+    ],
+    "input_type": "number",
+    "minimum": null,
+    "maximum": null,
+    "default_value": null,
+    "applicable_products": [
+      "B"
+    ],
+    "applicable_channels": [
+      "TO"
+    ],
+    "source_references": [
+      {
+        "page": 92,
+        "section": "Model of decision sheets"
+      },
+      {
+        "page": 98,
+        "section": "Past decisions"
+      },
+      {
+        "page": 29,
+        "section": "3.2.4"
+      },
+      {
+        "page": 29,
+        "section": "3.3.1"
+      },
+      {
+        "page": 32,
+        "section": "3.4.2.1"
+      },
+      {
+        "page": 35,
+        "section": "3.5.1"
+      },
+      {
+        "page": 36,
+        "section": "3.5.2"
+      },
+      {
+        "page": 36,
+        "section": "3.5.3"
+      },
+      {
+        "page": 42,
+        "section": "4.4.2"
+      },
+      {
+        "page": 68,
+        "section": "6.5.2.2"
+      },
+      {
+        "page": 13,
+        "section": "1.3.1"
+      }
+    ],
+    "verification_status": "sheet and history matched",
+    "review_note": null,
+    "metadata": "Sheet wording retained in description, name and unit normalized. Relationships, applicability and effects are navigation metadata. Zero duration is a form bound, not a valid new contract.",
+    "lag_ids": [
+      "T23"
+    ],
+    "edge_ids": [
+      "E013"
+    ]
+  },
+  {
+    "decision_id": 34,
+    "official_name": "Quality of product BTO",
+    "description": "Quality of product BTO (in % of raw material N entering into the composition of one unit)",
+    "unit": "%",
+    "source_page": 92,
+    "department": "Purchases & manufacturing",
+    "prerequisites": [
+      "check stock quality"
+    ],
+    "constraints": [
+      "change >10 percentage points → clearance of existing stock"
+    ],
+    "dependencies": [
+      31,
+      32,
+      33,
+      35,
+      80,
+      82
+    ],
+    "operational_effects": [
+      "N/S mix, differentiation"
+    ],
+    "financial_effects": [
+      "unit cost and clearance receipts"
+    ],
+    "accounting_effects": [
+      "inventory, clearance sales"
+    ],
+    "risks": [
+      "uncontrolled clearance price"
+    ],
+    "time_lags": [
+      "Q",
+      "image may persist"
+    ],
+    "input_type": "number",
+    "minimum": 0,
+    "maximum": 100,
+    "default_value": null,
+    "applicable_products": [
+      "B"
+    ],
+    "applicable_channels": [
+      "TO"
+    ],
+    "source_references": [
+      {
+        "page": 92,
+        "section": "Model of decision sheets"
+      },
+      {
+        "page": 98,
+        "section": "Past decisions"
+      },
+      {
+        "page": 23,
+        "section": "2.6"
+      },
+      {
+        "page": 27,
+        "section": "3.2.2.1"
+      },
+      {
+        "page": 27,
+        "section": "3.2.2.2"
+      },
+      {
+        "page": 28,
+        "section": "3.2.2.3"
+      },
+      {
+        "page": 68,
+        "section": "6.5.2.2"
+      }
+    ],
+    "verification_status": "sheet and history matched",
+    "review_note": null,
+    "metadata": "Sheet wording retained in description, name and unit normalized. Relationships, applicability and effects are navigation metadata. Zero duration is a form bound, not a valid new contract.",
+    "lag_ids": [
+      "T24"
+    ],
+    "edge_ids": [
+      "E005",
+      "E009",
+      "E010"
+    ]
+  },
+  {
+    "decision_id": 35,
+    "official_name": "Recycled Packaging for product BTO",
+    "description": "Recycled Packaging for product BTO (Type in \"yes\" or \"no\")",
+    "unit": "(yes or no)",
+    "source_page": 92,
+    "department": "Marketing",
+    "prerequisites": [
+      "product-channel"
+    ],
+    "constraints": [
+      "all sales including opening stock while active"
+    ],
+    "dependencies": [
+      31,
+      32,
+      33,
+      34
+    ],
+    "operational_effects": [
+      "image, potential demand"
+    ],
+    "financial_effects": [
+      "2% of net selling price excl. tax"
+    ],
+    "accounting_effects": [
+      "Technical External Services and Other Administrative Expenses per p.23, check historical Style label"
+    ],
+    "risks": [
+      "supplier estimate not guaranteed"
+    ],
+    "time_lags": [
+      "Q royalties on sales",
+      "partial impact at launch and carry-over on termination"
+    ],
+    "input_type": "yes/no",
+    "minimum": null,
+    "maximum": null,
+    "default_value": null,
+    "applicable_products": [
+      "B"
+    ],
+    "applicable_channels": [
+      "TO"
+    ],
+    "source_references": [
+      {
+        "page": 92,
+        "section": "Model of decision sheets"
+      },
+      {
+        "page": 98,
+        "section": "Past decisions"
+      },
+      {
+        "page": 23,
+        "section": "2.6"
+      },
+      {
+        "page": 44,
+        "section": "4.8.5"
+      },
+      {
+        "page": 57,
+        "section": "6.1.1.1.1"
+      }
+    ],
+    "verification_status": "sheet and history matched",
+    "review_note": null,
+    "metadata": "Sheet wording retained in description, name and unit normalized. Relationships, applicability and effects are navigation metadata. Zero duration is a form bound, not a valid new contract.",
+    "lag_ids": [
+      "T25"
+    ],
+    "edge_ids": [
+      "E006"
+    ]
+  },
+  {
+    "decision_id": 41,
+    "official_name": "Selling price tariff of product BMR",
+    "description": "Selling price tariff of product BMR (en € par unit)",
+    "unit": "€/U",
+    "source_page": 93,
+    "department": "Marketing",
+    "prerequisites": [
+      "product-channel"
+    ],
+    "constraints": [
+      "identical product → same catalogue price across channels"
+    ],
+    "dependencies": [
+      31,
+      42,
+      43,
+      44,
+      45,
+      46,
+      104
+    ],
+    "operational_effects": [
+      "demand, image"
+    ],
+    "financial_effects": [
+      "net sales, VAT"
+    ],
+    "accounting_effects": [
+      "Sales, exclusive of tax"
+    ],
+    "risks": [
+      "stock depletion, channel transfer, elasticity unknown"
+    ],
+    "time_lags": [
+      "Q sale",
+      "Q+1 standard collection and VAT"
+    ],
+    "input_type": "number",
+    "minimum": null,
+    "maximum": null,
+    "default_value": null,
+    "applicable_products": [
+      "B"
+    ],
+    "applicable_channels": [
+      "MR"
+    ],
+    "source_references": [
+      {
+        "page": 93,
+        "section": "Model of decision sheets"
+      },
+      {
+        "page": 98,
+        "section": "Past decisions"
+      },
+      {
+        "page": 20,
+        "section": "2.2.1"
+      },
+      {
+        "page": 21,
+        "section": "2.2.2"
+      },
+      {
+        "page": 21,
+        "section": "2.2.3"
+      },
+      {
+        "page": 21,
+        "section": "2.2.6"
+      },
+      {
+        "page": 24,
+        "section": "2.9.2"
+      },
+      {
+        "page": 65,
+        "section": "6.4.2"
+      }
+    ],
+    "verification_status": "sheet and history matched",
+    "review_note": null,
+    "metadata": "Sheet wording retained in description, name and unit normalized. Relationships, applicability and effects are navigation metadata. Zero duration is a form bound, not a valid new contract.",
+    "lag_ids": [
+      "T33"
+    ],
+    "edge_ids": [
+      "E001"
+    ]
+  },
+  {
+    "decision_id": 42,
+    "official_name": "Rebate granted to supermarkets on the sale of product BMR",
+    "description": "Rebate granted to supermarkets on the sale of product BMR (in % of the unit price )",
+    "unit": "%",
+    "source_page": 93,
+    "department": "Marketing",
+    "prerequisites": [
+      "MR"
+    ],
+    "constraints": [
+      "order size justification"
+    ],
+    "dependencies": [
+      41,
+      43,
+      44,
+      45,
+      46
+    ],
+    "operational_effects": [
+      "net price"
+    ],
+    "financial_effects": [
+      "rebate in addition to negotiated discount"
+    ],
+    "accounting_effects": [
+      "Discounts on sales"
+    ],
+    "risks": [
+      "net-net price not known ex ante"
+    ],
+    "time_lags": [
+      "Q",
+      "quarterly rebate"
+    ],
+    "input_type": "number",
+    "minimum": null,
+    "maximum": null,
+    "default_value": null,
+    "applicable_products": [
+      "B"
+    ],
+    "applicable_channels": [
+      "MR"
+    ],
+    "source_references": [
+      {
+        "page": 93,
+        "section": "Model of decision sheets"
+      },
+      {
+        "page": 98,
+        "section": "Past decisions"
+      },
+      {
+        "page": 20,
+        "section": "2.2.1"
+      },
+      {
+        "page": 21,
+        "section": "2.2.2"
+      },
+      {
+        "page": 21,
+        "section": "2.2.5"
+      },
+      {
+        "page": 61,
+        "section": "6.1.2.1"
+      }
+    ],
+    "verification_status": "sheet and history matched",
+    "review_note": null,
+    "metadata": "Sheet wording retained in description, name and unit normalized. Relationships, applicability and effects are navigation metadata. Zero duration is a form bound, not a valid new contract.",
+    "lag_ids": [
+      "T33"
+    ],
+    "edge_ids": []
+  },
+  {
+    "decision_id": 43,
+    "official_name": "Promotion of product BMR",
+    "description": "Promotion of product BMR (en € par unit sold)",
+    "unit": "€/U",
+    "source_page": 93,
+    "department": "Marketing",
+    "prerequisites": [
+      "product-channel"
+    ],
+    "constraints": [
+      "per unit sold"
+    ],
+    "dependencies": [
+      41,
+      42,
+      44,
+      45,
+      46,
+      78,
+      79
+    ],
+    "operational_effects": [
+      "local sales support"
+    ],
+    "financial_effects": [
+      "variable commercial cost"
+    ],
+    "accounting_effects": [
+      "External Administrative Services"
+    ],
+    "risks": [
+      "unknown elasticity"
+    ],
+    "time_lags": [
+      "Q sales"
+    ],
+    "input_type": "number",
+    "minimum": null,
+    "maximum": null,
+    "default_value": null,
+    "applicable_products": [
+      "B"
+    ],
+    "applicable_channels": [
+      "MR"
+    ],
+    "source_references": [
+      {
+        "page": 93,
+        "section": "Model of decision sheets"
+      },
+      {
+        "page": 98,
+        "section": "Past decisions"
+      },
+      {
+        "page": 22,
+        "section": "2.4"
+      },
+      {
+        "page": 21,
+        "section": "2.2.5"
+      },
+      {
+        "page": 57,
+        "section": "6.1.1.1.2"
+      }
+    ],
+    "verification_status": "sheet and history matched",
+    "review_note": null,
+    "metadata": "Sheet wording retained in description, name and unit normalized. Relationships, applicability and effects are navigation metadata. Zero duration is a form bound, not a valid new contract.",
+    "lag_ids": [
+      "T33"
+    ],
+    "edge_ids": [
+      "E002"
+    ]
+  },
+  {
+    "decision_id": 44,
+    "official_name": "Production of product BMR",
+    "description": "Production of product BMR (in thousands of units )",
+    "unit": "KU",
+    "source_page": 93,
+    "department": "Purchases & manufacturing",
+    "prerequisites": [
+      "M, M1 for A/B or M2 for C"
+    ],
+    "constraints": [
+      "30% overtime ceiling",
+      "see §3.5.3 for restrictions",
+      "channel-specific packaging, no repackaging across channels"
+    ],
+    "dependencies": [
+      41,
+      42,
+      43,
+      45,
+      46,
+      80,
+      81,
+      82,
+      83,
+      86,
+      89,
+      90,
+      94
+    ],
+    "operational_effects": [
+      "RM consumption, available FG"
+    ],
+    "financial_effects": [
+      "labor, procurement and finance"
+    ],
+    "accounting_effects": [
+      "production costs, inventory"
+    ],
+    "risks": [
+      "shortage, spot purchases, strikes, excess FG"
+    ],
+    "time_lags": [
+      "Q production",
+      "contract payments Q+1",
+      "input VAT Q+2 for normal RM"
+    ],
+    "input_type": "number",
+    "minimum": null,
+    "maximum": null,
+    "default_value": null,
+    "applicable_products": [
+      "B"
+    ],
+    "applicable_channels": [
+      "MR"
+    ],
+    "source_references": [
+      {
+        "page": 93,
+        "section": "Model of decision sheets"
+      },
+      {
+        "page": 98,
+        "section": "Past decisions"
+      },
+      {
+        "page": 29,
+        "section": "3.2.4"
+      },
+      {
+        "page": 29,
+        "section": "3.3.1"
+      },
+      {
+        "page": 32,
+        "section": "3.4.2.1"
+      },
+      {
+        "page": 35,
+        "section": "3.5.1"
+      },
+      {
+        "page": 36,
+        "section": "3.5.2"
+      },
+      {
+        "page": 36,
+        "section": "3.5.3"
+      },
+      {
+        "page": 42,
+        "section": "4.4.2"
+      },
+      {
+        "page": 68,
+        "section": "6.5.2.2"
+      },
+      {
+        "page": 13,
+        "section": "1.3.1"
+      }
+    ],
+    "verification_status": "sheet and history matched",
+    "review_note": null,
+    "metadata": "Sheet wording retained in description, name and unit normalized. Relationships, applicability and effects are navigation metadata. Zero duration is a form bound, not a valid new contract.",
+    "lag_ids": [
+      "T23"
+    ],
+    "edge_ids": [
+      "E013"
+    ]
+  },
+  {
+    "decision_id": 45,
+    "official_name": "Quality of product BMR",
+    "description": "Quality of product BMR (in % of raw material N entering into the composition of one unit )",
+    "unit": "%",
+    "source_page": 93,
+    "department": "Purchases & manufacturing",
+    "prerequisites": [
+      "check stock quality"
+    ],
+    "constraints": [
+      "change >10 percentage points → clearance of existing stock"
+    ],
+    "dependencies": [
+      41,
+      42,
+      43,
+      44,
+      46,
+      80,
+      82
+    ],
+    "operational_effects": [
+      "N/S mix, differentiation"
+    ],
+    "financial_effects": [
+      "unit cost and clearance receipts"
+    ],
+    "accounting_effects": [
+      "inventory, clearance sales"
+    ],
+    "risks": [
+      "uncontrolled clearance price"
+    ],
+    "time_lags": [
+      "Q",
+      "image may persist"
+    ],
+    "input_type": "number",
+    "minimum": 0,
+    "maximum": 100,
+    "default_value": null,
+    "applicable_products": [
+      "B"
+    ],
+    "applicable_channels": [
+      "MR"
+    ],
+    "source_references": [
+      {
+        "page": 93,
+        "section": "Model of decision sheets"
+      },
+      {
+        "page": 98,
+        "section": "Past decisions"
+      },
+      {
+        "page": 23,
+        "section": "2.6"
+      },
+      {
+        "page": 27,
+        "section": "3.2.2.1"
+      },
+      {
+        "page": 27,
+        "section": "3.2.2.2"
+      },
+      {
+        "page": 28,
+        "section": "3.2.2.3"
+      },
+      {
+        "page": 68,
+        "section": "6.5.2.2"
+      }
+    ],
+    "verification_status": "sheet and history matched",
+    "review_note": null,
+    "metadata": "Sheet wording retained in description, name and unit normalized. Relationships, applicability and effects are navigation metadata. Zero duration is a form bound, not a valid new contract.",
+    "lag_ids": [
+      "T24"
+    ],
+    "edge_ids": [
+      "E005",
+      "E009",
+      "E010"
+    ]
+  },
+  {
+    "decision_id": 46,
+    "official_name": "Recycled Packaging for product BMR",
+    "description": "Recycled Packaging for product BMR (Type in \"yes\" or \"no\")",
+    "unit": "(yes or no)",
+    "source_page": 93,
+    "department": "Marketing",
+    "prerequisites": [
+      "product-channel"
+    ],
+    "constraints": [
+      "all sales including opening stock while active"
+    ],
+    "dependencies": [
+      41,
+      42,
+      43,
+      44,
+      45
+    ],
+    "operational_effects": [
+      "image, potential demand"
+    ],
+    "financial_effects": [
+      "2% of net selling price excl. tax"
+    ],
+    "accounting_effects": [
+      "Technical External Services and Other Administrative Expenses per p.23, check historical Style label"
+    ],
+    "risks": [
+      "supplier estimate not guaranteed"
+    ],
+    "time_lags": [
+      "Q royalties on sales",
+      "partial impact at launch and carry-over on termination"
+    ],
+    "input_type": "yes/no",
+    "minimum": null,
+    "maximum": null,
+    "default_value": null,
+    "applicable_products": [
+      "B"
+    ],
+    "applicable_channels": [
+      "MR"
+    ],
+    "source_references": [
+      {
+        "page": 93,
+        "section": "Model of decision sheets"
+      },
+      {
+        "page": 98,
+        "section": "Past decisions"
+      },
+      {
+        "page": 23,
+        "section": "2.6"
+      },
+      {
+        "page": 44,
+        "section": "4.8.5"
+      },
+      {
+        "page": 57,
+        "section": "6.1.1.1.1"
+      }
+    ],
+    "verification_status": "sheet and history matched",
+    "review_note": null,
+    "metadata": "Sheet wording retained in description, name and unit normalized. Relationships, applicability and effects are navigation metadata. Zero duration is a form bound, not a valid new contract.",
+    "lag_ids": [
+      "T25"
+    ],
+    "edge_ids": [
+      "E006"
+    ]
+  },
+  {
+    "decision_id": 51,
+    "official_name": "Selling price of product CTO",
+    "description": "Selling price of product CTO (in € per unit )",
+    "unit": "€/U",
+    "source_page": 93,
+    "department": "Marketing",
+    "prerequisites": [
+      "product-channel",
+      "C currently unavailable for manufacture. Check future notice and M2"
+    ],
+    "constraints": [
+      "identical product → same catalogue price across channels"
+    ],
+    "dependencies": [
+      52,
+      53,
+      54,
+      55,
+      61,
+      62,
+      93,
+      96,
+      104
+    ],
+    "operational_effects": [
+      "demand, image"
+    ],
+    "financial_effects": [
+      "net sales, VAT"
+    ],
+    "accounting_effects": [
+      "Sales, exclusive of tax"
+    ],
+    "risks": [
+      "stock depletion, channel transfer, elasticity unknown"
+    ],
+    "time_lags": [
+      "Q sale",
+      "Q+1 standard collection and VAT"
+    ],
+    "input_type": "number",
+    "minimum": null,
+    "maximum": null,
+    "default_value": null,
+    "applicable_products": [
+      "C"
+    ],
+    "applicable_channels": [
+      "TO"
+    ],
+    "source_references": [
+      {
+        "page": 93,
+        "section": "Model of decision sheets"
+      },
+      {
+        "page": 98,
+        "section": "Past decisions"
+      },
+      {
+        "page": 20,
+        "section": "2.2.1"
+      },
+      {
+        "page": 21,
+        "section": "2.2.2"
+      },
+      {
+        "page": 21,
+        "section": "2.2.3"
+      },
+      {
+        "page": 21,
+        "section": "2.2.6"
+      },
+      {
+        "page": 24,
+        "section": "2.9.2"
+      },
+      {
+        "page": 65,
+        "section": "6.4.2"
+      },
+      {
+        "page": 13,
+        "section": "1.3.2.2"
+      },
+      {
+        "page": 29,
+        "section": "3.3.1"
+      }
+    ],
+    "verification_status": "sheet and history matched, review",
+    "review_note": "CI printed in history instead of TO",
+    "metadata": "Sheet wording retained in description, name and unit normalized. Relationships, applicability and effects are navigation metadata. Zero duration is a form bound, not a valid new contract.",
+    "lag_ids": [
+      "T33"
+    ],
+    "edge_ids": [
+      "E001"
+    ]
+  },
+  {
+    "decision_id": 52,
+    "official_name": "Promotion of product CTO",
+    "description": "Promotion of product CTO (in € per unit sold )",
+    "unit": "€/U",
+    "source_page": 93,
+    "department": "Marketing",
+    "prerequisites": [
+      "product-channel",
+      "C currently unavailable for manufacture. Check future notice and M2"
+    ],
+    "constraints": [
+      "per unit sold"
+    ],
+    "dependencies": [
+      51,
+      53,
+      54,
+      55,
+      78,
+      79,
+      93,
+      96
+    ],
+    "operational_effects": [
+      "local sales support"
+    ],
+    "financial_effects": [
+      "variable commercial cost"
+    ],
+    "accounting_effects": [
+      "External Administrative Services"
+    ],
+    "risks": [
+      "unknown elasticity"
+    ],
+    "time_lags": [
+      "Q sales"
+    ],
+    "input_type": "number",
+    "minimum": null,
+    "maximum": null,
+    "default_value": null,
+    "applicable_products": [
+      "C"
+    ],
+    "applicable_channels": [
+      "TO"
+    ],
+    "source_references": [
+      {
+        "page": 93,
+        "section": "Model of decision sheets"
+      },
+      {
+        "page": 98,
+        "section": "Past decisions"
+      },
+      {
+        "page": 22,
+        "section": "2.4"
+      },
+      {
+        "page": 21,
+        "section": "2.2.5"
+      },
+      {
+        "page": 57,
+        "section": "6.1.1.1.2"
+      },
+      {
+        "page": 13,
+        "section": "1.3.2.2"
+      },
+      {
+        "page": 29,
+        "section": "3.3.1"
+      }
+    ],
+    "verification_status": "sheet and history matched, review",
+    "review_note": "CI printed in history instead of TO",
+    "metadata": "Sheet wording retained in description, name and unit normalized. Relationships, applicability and effects are navigation metadata. Zero duration is a form bound, not a valid new contract.",
+    "lag_ids": [
+      "T33"
+    ],
+    "edge_ids": [
+      "E002"
+    ]
+  },
+  {
+    "decision_id": 53,
+    "official_name": "Production of product CTO",
+    "description": "Production of product CTO (in thousands of units )",
+    "unit": "KU",
+    "source_page": 93,
+    "department": "Purchases & manufacturing",
+    "prerequisites": [
+      "M, M1 for A/B or M2 for C",
+      "C currently unavailable for manufacture. Check future notice and M2"
+    ],
+    "constraints": [
+      "30% overtime ceiling",
+      "see §3.5.3 for restrictions",
+      "channel-specific packaging, no repackaging across channels"
+    ],
+    "dependencies": [
+      51,
+      52,
+      54,
+      55,
+      80,
+      81,
+      82,
+      83,
+      86,
+      89,
+      90,
+      93,
+      94,
+      96
+    ],
+    "operational_effects": [
+      "RM consumption, available FG"
+    ],
+    "financial_effects": [
+      "labor, procurement and finance"
+    ],
+    "accounting_effects": [
+      "production costs, inventory"
+    ],
+    "risks": [
+      "shortage, spot purchases, strikes, excess FG"
+    ],
+    "time_lags": [
+      "Q production",
+      "contract payments Q+1",
+      "input VAT Q+2 for normal RM"
+    ],
+    "input_type": "number",
+    "minimum": null,
+    "maximum": null,
+    "default_value": null,
+    "applicable_products": [
+      "C"
+    ],
+    "applicable_channels": [
+      "TO"
+    ],
+    "source_references": [
+      {
+        "page": 93,
+        "section": "Model of decision sheets"
+      },
+      {
+        "page": 98,
+        "section": "Past decisions"
+      },
+      {
+        "page": 29,
+        "section": "3.2.4"
+      },
+      {
+        "page": 29,
+        "section": "3.3.1"
+      },
+      {
+        "page": 32,
+        "section": "3.4.2.1"
+      },
+      {
+        "page": 35,
+        "section": "3.5.1"
+      },
+      {
+        "page": 36,
+        "section": "3.5.2"
+      },
+      {
+        "page": 36,
+        "section": "3.5.3"
+      },
+      {
+        "page": 42,
+        "section": "4.4.2"
+      },
+      {
+        "page": 68,
+        "section": "6.5.2.2"
+      },
+      {
+        "page": 13,
+        "section": "1.3.2.2"
+      },
+      {
+        "page": 13,
+        "section": "1.3.1"
+      }
+    ],
+    "verification_status": "sheet and history matched, review",
+    "review_note": "CI printed in history instead of TO",
+    "metadata": "Sheet wording retained in description, name and unit normalized. Relationships, applicability and effects are navigation metadata. Zero duration is a form bound, not a valid new contract.",
+    "lag_ids": [
+      "T23"
+    ],
+    "edge_ids": [
+      "E013"
+    ]
+  },
+  {
+    "decision_id": 54,
+    "official_name": "Quality of product CTO",
+    "description": "Quality of product CTO (in % of raw material N entering into the composition of one unit )",
+    "unit": "%",
+    "source_page": 93,
+    "department": "Purchases & manufacturing",
+    "prerequisites": [
+      "check stock quality",
+      "C currently unavailable for manufacture. Check future notice and M2"
+    ],
+    "constraints": [
+      "change >10 percentage points → clearance of existing stock"
+    ],
+    "dependencies": [
+      51,
+      52,
+      53,
+      55,
+      80,
+      82,
+      93,
+      96
+    ],
+    "operational_effects": [
+      "N/S mix, differentiation"
+    ],
+    "financial_effects": [
+      "unit cost and clearance receipts"
+    ],
+    "accounting_effects": [
+      "inventory, clearance sales"
+    ],
+    "risks": [
+      "uncontrolled clearance price"
+    ],
+    "time_lags": [
+      "Q",
+      "image may persist"
+    ],
+    "input_type": "number",
+    "minimum": 0,
+    "maximum": 100,
+    "default_value": null,
+    "applicable_products": [
+      "C"
+    ],
+    "applicable_channels": [
+      "TO"
+    ],
+    "source_references": [
+      {
+        "page": 93,
+        "section": "Model of decision sheets"
+      },
+      {
+        "page": 98,
+        "section": "Past decisions"
+      },
+      {
+        "page": 23,
+        "section": "2.6"
+      },
+      {
+        "page": 27,
+        "section": "3.2.2.1"
+      },
+      {
+        "page": 27,
+        "section": "3.2.2.2"
+      },
+      {
+        "page": 28,
+        "section": "3.2.2.3"
+      },
+      {
+        "page": 68,
+        "section": "6.5.2.2"
+      },
+      {
+        "page": 13,
+        "section": "1.3.2.2"
+      },
+      {
+        "page": 29,
+        "section": "3.3.1"
+      }
+    ],
+    "verification_status": "sheet and history matched, review",
+    "review_note": "CI printed in history instead of TO",
+    "metadata": "Sheet wording retained in description, name and unit normalized. Relationships, applicability and effects are navigation metadata. Zero duration is a form bound, not a valid new contract.",
+    "lag_ids": [
+      "T24"
+    ],
+    "edge_ids": [
+      "E005",
+      "E009",
+      "E010"
+    ]
+  },
+  {
+    "decision_id": 55,
+    "official_name": "Recycled Packaging for product CTO",
+    "description": "Recycled Packaging for product CTO (Type in \"yes\" or \"no\")",
+    "unit": "(yes or no)",
+    "source_page": 93,
+    "department": "Marketing",
+    "prerequisites": [
+      "product-channel",
+      "C currently unavailable for manufacture. Check future notice and M2"
+    ],
+    "constraints": [
+      "all sales including opening stock while active"
+    ],
+    "dependencies": [
+      51,
+      52,
+      53,
+      54,
+      93,
+      96
+    ],
+    "operational_effects": [
+      "image, potential demand"
+    ],
+    "financial_effects": [
+      "2% of net selling price excl. tax"
+    ],
+    "accounting_effects": [
+      "Technical External Services and Other Administrative Expenses per p.23, check historical Style label"
+    ],
+    "risks": [
+      "supplier estimate not guaranteed"
+    ],
+    "time_lags": [
+      "Q royalties on sales",
+      "partial impact at launch and carry-over on termination"
+    ],
+    "input_type": "yes/no",
+    "minimum": null,
+    "maximum": null,
+    "default_value": null,
+    "applicable_products": [
+      "C"
+    ],
+    "applicable_channels": [
+      "TO"
+    ],
+    "source_references": [
+      {
+        "page": 93,
+        "section": "Model of decision sheets"
+      },
+      {
+        "page": 98,
+        "section": "Past decisions"
+      },
+      {
+        "page": 23,
+        "section": "2.6"
+      },
+      {
+        "page": 44,
+        "section": "4.8.5"
+      },
+      {
+        "page": 57,
+        "section": "6.1.1.1.1"
+      },
+      {
+        "page": 13,
+        "section": "1.3.2.2"
+      },
+      {
+        "page": 29,
+        "section": "3.3.1"
+      }
+    ],
+    "verification_status": "sheet and history matched, review",
+    "review_note": "CI printed in history instead of TO",
+    "metadata": "Sheet wording retained in description, name and unit normalized. Relationships, applicability and effects are navigation metadata. Zero duration is a form bound, not a valid new contract.",
+    "lag_ids": [
+      "T25"
+    ],
+    "edge_ids": [
+      "E006"
+    ]
+  },
+  {
+    "decision_id": 61,
+    "official_name": "Selling price of product CMR",
+    "description": "Selling price of product CMR (in € per unit )",
+    "unit": "€/U",
+    "source_page": 93,
+    "department": "Marketing",
+    "prerequisites": [
+      "product-channel",
+      "C currently unavailable for manufacture. Check future notice and M2"
+    ],
+    "constraints": [
+      "identical product → same catalogue price across channels"
+    ],
+    "dependencies": [
+      51,
+      62,
+      63,
+      64,
+      65,
+      66,
+      93,
+      96,
+      104
+    ],
+    "operational_effects": [
+      "demand, image"
+    ],
+    "financial_effects": [
+      "net sales, VAT"
+    ],
+    "accounting_effects": [
+      "Sales, exclusive of tax"
+    ],
+    "risks": [
+      "stock depletion, channel transfer, elasticity unknown"
+    ],
+    "time_lags": [
+      "Q sale",
+      "Q+1 standard collection and VAT"
+    ],
+    "input_type": "number",
+    "minimum": null,
+    "maximum": null,
+    "default_value": null,
+    "applicable_products": [
+      "C"
+    ],
+    "applicable_channels": [
+      "MR"
+    ],
+    "source_references": [
+      {
+        "page": 93,
+        "section": "Model of decision sheets"
+      },
+      {
+        "page": 98,
+        "section": "Past decisions"
+      },
+      {
+        "page": 20,
+        "section": "2.2.1"
+      },
+      {
+        "page": 21,
+        "section": "2.2.2"
+      },
+      {
+        "page": 21,
+        "section": "2.2.3"
+      },
+      {
+        "page": 21,
+        "section": "2.2.6"
+      },
+      {
+        "page": 24,
+        "section": "2.9.2"
+      },
+      {
+        "page": 65,
+        "section": "6.4.2"
+      },
+      {
+        "page": 13,
+        "section": "1.3.2.2"
+      },
+      {
+        "page": 29,
+        "section": "3.3.1"
+      }
+    ],
+    "verification_status": "sheet and history matched",
+    "review_note": null,
+    "metadata": "Sheet wording retained in description, name and unit normalized. Relationships, applicability and effects are navigation metadata. Zero duration is a form bound, not a valid new contract.",
+    "lag_ids": [
+      "T33"
+    ],
+    "edge_ids": [
+      "E001"
+    ]
+  },
+  {
+    "decision_id": 62,
+    "official_name": "Rebate granted to supermarkets on the sale of product CMR",
+    "description": "Rebate granted to supermarkets on the sale of product CMR (in % of the unit price )",
+    "unit": "%",
+    "source_page": 93,
+    "department": "Marketing",
+    "prerequisites": [
+      "MR",
+      "C currently unavailable for manufacture. Check future notice and M2"
+    ],
+    "constraints": [
+      "order size justification"
+    ],
+    "dependencies": [
+      61,
+      63,
+      64,
+      65,
+      66,
+      93,
+      96
+    ],
+    "operational_effects": [
+      "net price"
+    ],
+    "financial_effects": [
+      "rebate in addition to negotiated discount"
+    ],
+    "accounting_effects": [
+      "Discounts on sales"
+    ],
+    "risks": [
+      "net-net price not known ex ante"
+    ],
+    "time_lags": [
+      "Q",
+      "quarterly rebate"
+    ],
+    "input_type": "number",
+    "minimum": null,
+    "maximum": null,
+    "default_value": null,
+    "applicable_products": [
+      "C"
+    ],
+    "applicable_channels": [
+      "MR"
+    ],
+    "source_references": [
+      {
+        "page": 93,
+        "section": "Model of decision sheets"
+      },
+      {
+        "page": 98,
+        "section": "Past decisions"
+      },
+      {
+        "page": 20,
+        "section": "2.2.1"
+      },
+      {
+        "page": 21,
+        "section": "2.2.2"
+      },
+      {
+        "page": 21,
+        "section": "2.2.5"
+      },
+      {
+        "page": 61,
+        "section": "6.1.2.1"
+      },
+      {
+        "page": 13,
+        "section": "1.3.2.2"
+      },
+      {
+        "page": 29,
+        "section": "3.3.1"
+      }
+    ],
+    "verification_status": "sheet and history matched",
+    "review_note": null,
+    "metadata": "Sheet wording retained in description, name and unit normalized. Relationships, applicability and effects are navigation metadata. Zero duration is a form bound, not a valid new contract.",
+    "lag_ids": [
+      "T33"
+    ],
+    "edge_ids": []
+  },
+  {
+    "decision_id": 63,
+    "official_name": "Promotion of product CMR",
+    "description": "Promotion of product CMR (in € per unit sold )",
+    "unit": "€/U",
+    "source_page": 93,
+    "department": "Marketing",
+    "prerequisites": [
+      "product-channel",
+      "C currently unavailable for manufacture. Check future notice and M2"
+    ],
+    "constraints": [
+      "per unit sold"
+    ],
+    "dependencies": [
+      61,
+      62,
+      64,
+      65,
+      66,
+      78,
+      79,
+      93,
+      96
+    ],
+    "operational_effects": [
+      "local sales support"
+    ],
+    "financial_effects": [
+      "variable commercial cost"
+    ],
+    "accounting_effects": [
+      "External Administrative Services"
+    ],
+    "risks": [
+      "unknown elasticity"
+    ],
+    "time_lags": [
+      "Q sales"
+    ],
+    "input_type": "number",
+    "minimum": null,
+    "maximum": null,
+    "default_value": null,
+    "applicable_products": [
+      "C"
+    ],
+    "applicable_channels": [
+      "MR"
+    ],
+    "source_references": [
+      {
+        "page": 93,
+        "section": "Model of decision sheets"
+      },
+      {
+        "page": 98,
+        "section": "Past decisions"
+      },
+      {
+        "page": 22,
+        "section": "2.4"
+      },
+      {
+        "page": 21,
+        "section": "2.2.5"
+      },
+      {
+        "page": 57,
+        "section": "6.1.1.1.2"
+      },
+      {
+        "page": 13,
+        "section": "1.3.2.2"
+      },
+      {
+        "page": 29,
+        "section": "3.3.1"
+      }
+    ],
+    "verification_status": "sheet and history matched",
+    "review_note": null,
+    "metadata": "Sheet wording retained in description, name and unit normalized. Relationships, applicability and effects are navigation metadata. Zero duration is a form bound, not a valid new contract.",
+    "lag_ids": [
+      "T33"
+    ],
+    "edge_ids": [
+      "E002"
+    ]
+  },
+  {
+    "decision_id": 64,
+    "official_name": "Production of product CMR",
+    "description": "Production of product CMR (in thousands of units )",
+    "unit": "KU",
+    "source_page": 93,
+    "department": "Purchases & manufacturing",
+    "prerequisites": [
+      "M, M1 for A/B or M2 for C",
+      "C currently unavailable for manufacture. Check future notice and M2"
+    ],
+    "constraints": [
+      "30% overtime ceiling",
+      "see §3.5.3 for restrictions",
+      "channel-specific packaging, no repackaging across channels"
+    ],
+    "dependencies": [
+      61,
+      62,
+      63,
+      65,
+      66,
+      80,
+      81,
+      82,
+      83,
+      86,
+      89,
+      90,
+      93,
+      94,
+      96
+    ],
+    "operational_effects": [
+      "RM consumption, available FG"
+    ],
+    "financial_effects": [
+      "labor, procurement and finance"
+    ],
+    "accounting_effects": [
+      "production costs, inventory"
+    ],
+    "risks": [
+      "shortage, spot purchases, strikes, excess FG"
+    ],
+    "time_lags": [
+      "Q production",
+      "contract payments Q+1",
+      "input VAT Q+2 for normal RM"
+    ],
+    "input_type": "number",
+    "minimum": null,
+    "maximum": null,
+    "default_value": null,
+    "applicable_products": [
+      "C"
+    ],
+    "applicable_channels": [
+      "MR"
+    ],
+    "source_references": [
+      {
+        "page": 93,
+        "section": "Model of decision sheets"
+      },
+      {
+        "page": 98,
+        "section": "Past decisions"
+      },
+      {
+        "page": 29,
+        "section": "3.2.4"
+      },
+      {
+        "page": 29,
+        "section": "3.3.1"
+      },
+      {
+        "page": 32,
+        "section": "3.4.2.1"
+      },
+      {
+        "page": 35,
+        "section": "3.5.1"
+      },
+      {
+        "page": 36,
+        "section": "3.5.2"
+      },
+      {
+        "page": 36,
+        "section": "3.5.3"
+      },
+      {
+        "page": 42,
+        "section": "4.4.2"
+      },
+      {
+        "page": 68,
+        "section": "6.5.2.2"
+      },
+      {
+        "page": 13,
+        "section": "1.3.2.2"
+      },
+      {
+        "page": 13,
+        "section": "1.3.1"
+      }
+    ],
+    "verification_status": "sheet and history matched, review",
+    "review_note": "Index pp. 152 uses 54.",
+    "metadata": "Sheet wording retained in description, name and unit normalized. Relationships, applicability and effects are navigation metadata. Zero duration is a form bound, not a valid new contract.",
+    "index_discrepancy": {
+      "index_pages": [
+        152
+      ],
+      "printed_number": "54"
+    },
+    "lag_ids": [
+      "T23"
+    ],
+    "edge_ids": [
+      "E013"
+    ]
+  },
+  {
+    "decision_id": 65,
+    "official_name": "Quality of product CMR",
+    "description": "Quality of product CMR (in % of raw material N entering into the composition of one unit )",
+    "unit": "%",
+    "source_page": 93,
+    "department": "Purchases & manufacturing",
+    "prerequisites": [
+      "check stock quality",
+      "C currently unavailable for manufacture. Check future notice and M2"
+    ],
+    "constraints": [
+      "change >10 percentage points → clearance of existing stock"
+    ],
+    "dependencies": [
+      61,
+      62,
+      63,
+      64,
+      66,
+      80,
+      82,
+      93,
+      96
+    ],
+    "operational_effects": [
+      "N/S mix, differentiation"
+    ],
+    "financial_effects": [
+      "unit cost and clearance receipts"
+    ],
+    "accounting_effects": [
+      "inventory, clearance sales"
+    ],
+    "risks": [
+      "uncontrolled clearance price"
+    ],
+    "time_lags": [
+      "Q",
+      "image may persist"
+    ],
+    "input_type": "number",
+    "minimum": 0,
+    "maximum": 100,
+    "default_value": null,
+    "applicable_products": [
+      "C"
+    ],
+    "applicable_channels": [
+      "MR"
+    ],
+    "source_references": [
+      {
+        "page": 93,
+        "section": "Model of decision sheets"
+      },
+      {
+        "page": 98,
+        "section": "Past decisions"
+      },
+      {
+        "page": 23,
+        "section": "2.6"
+      },
+      {
+        "page": 27,
+        "section": "3.2.2.1"
+      },
+      {
+        "page": 27,
+        "section": "3.2.2.2"
+      },
+      {
+        "page": 28,
+        "section": "3.2.2.3"
+      },
+      {
+        "page": 68,
+        "section": "6.5.2.2"
+      },
+      {
+        "page": 13,
+        "section": "1.3.2.2"
+      },
+      {
+        "page": 29,
+        "section": "3.3.1"
+      }
+    ],
+    "verification_status": "sheet and history matched",
+    "review_note": null,
+    "metadata": "Sheet wording retained in description, name and unit normalized. Relationships, applicability and effects are navigation metadata. Zero duration is a form bound, not a valid new contract.",
+    "lag_ids": [
+      "T24"
+    ],
+    "edge_ids": [
+      "E005",
+      "E009",
+      "E010"
+    ]
+  },
+  {
+    "decision_id": 66,
+    "official_name": "Recycled Packaging for product CMR",
+    "description": "Recycled Packaging for product CMR (Type in \"yes\" or \"no\")",
+    "unit": "(yes or no)",
+    "source_page": 93,
+    "department": "Marketing",
+    "prerequisites": [
+      "product-channel",
+      "C currently unavailable for manufacture. Check future notice and M2"
+    ],
+    "constraints": [
+      "all sales including opening stock while active"
+    ],
+    "dependencies": [
+      61,
+      62,
+      63,
+      64,
+      65,
+      93,
+      96
+    ],
+    "operational_effects": [
+      "image, potential demand"
+    ],
+    "financial_effects": [
+      "2% of net selling price excl. tax"
+    ],
+    "accounting_effects": [
+      "Technical External Services and Other Administrative Expenses per p.23, check historical Style label"
+    ],
+    "risks": [
+      "supplier estimate not guaranteed"
+    ],
+    "time_lags": [
+      "Q royalties on sales",
+      "partial impact at launch and carry-over on termination"
+    ],
+    "input_type": "yes/no",
+    "minimum": null,
+    "maximum": null,
+    "default_value": null,
+    "applicable_products": [
+      "C"
+    ],
+    "applicable_channels": [
+      "MR"
+    ],
+    "source_references": [
+      {
+        "page": 93,
+        "section": "Model of decision sheets"
+      },
+      {
+        "page": 98,
+        "section": "Past decisions"
+      },
+      {
+        "page": 23,
+        "section": "2.6"
+      },
+      {
+        "page": 44,
+        "section": "4.8.5"
+      },
+      {
+        "page": 57,
+        "section": "6.1.1.1.1"
+      },
+      {
+        "page": 13,
+        "section": "1.3.2.2"
+      },
+      {
+        "page": 29,
+        "section": "3.3.1"
+      }
+    ],
+    "verification_status": "sheet and history matched",
+    "review_note": null,
+    "metadata": "Sheet wording retained in description, name and unit normalized. Relationships, applicability and effects are navigation metadata. Zero duration is a form bound, not a valid new contract.",
+    "lag_ids": [
+      "T25"
+    ],
+    "edge_ids": [
+      "E006"
+    ]
+  },
+  {
+    "decision_id": 71,
+    "official_name": "Number of sales representatives on the traditional network",
+    "description": "Number of sales representatives on the traditional network (in units)",
+    "unit": "U",
+    "source_page": 94,
+    "department": "Marketing",
+    "prerequisites": [
+      "current staff, TO training",
+      "MR only after a quarter on TO. Transfers effective immediately, see p.19 §2.1.3.3"
+    ],
+    "constraints": [
+      "check transfers and mandatory training"
+    ],
+    "dependencies": [
+      72,
+      76,
+      95
+    ],
+    "operational_effects": [
+      "sales coverage"
+    ],
+    "financial_effects": [
+      "payroll, travel, hiring and severance"
+    ],
+    "accounting_effects": [
+      "Personnel expenses, External Administrative Services"
+    ],
+    "risks": [
+      "layoffs above 10% and productivity"
+    ],
+    "time_lags": [
+      "Q staff and training",
+      "Q+1 full network availability"
+    ],
+    "input_type": "integer",
+    "minimum": null,
+    "maximum": null,
+    "default_value": null,
+    "applicable_products": [],
+    "applicable_channels": [
+      "TO"
+    ],
+    "source_references": [
+      {
+        "page": 94,
+        "section": "Model of decision sheets"
+      },
+      {
+        "page": 98,
+        "section": "Past decisions"
+      },
+      {
+        "page": 19,
+        "section": "2.1.3"
+      },
+      {
+        "page": 19,
+        "section": "2.1.3.1"
+      },
+      {
+        "page": 19,
+        "section": "2.1.3.2"
+      },
+      {
+        "page": 20,
+        "section": "2.1.3.5"
+      },
+      {
+        "page": 42,
+        "section": "4.5.2"
+      },
+      {
+        "page": 58,
+        "section": "6.1.1.3"
+      },
+      {
+        "page": 19,
+        "section": "2.1.3.3"
+      }
+    ],
+    "verification_status": "sheet and history matched",
+    "review_note": null,
+    "metadata": "Sheet wording retained in description, name and unit normalized. Relationships, applicability and effects are navigation metadata. Zero duration is a form bound, not a valid new contract.",
+    "lag_ids": [
+      "T06",
+      "T07"
+    ],
+    "edge_ids": [
+      "E004",
+      "E070",
+      "E072"
+    ]
+  },
+  {
+    "decision_id": 72,
+    "official_name": "Percentage of commission granted to the sales representatives of the traditional network",
+    "description": "Percentage of commission granted to the sales representatives of the traditional network (in % of pre-tax sales)",
+    "unit": "%",
+    "source_page": 94,
+    "department": "Marketing",
+    "prerequisites": [
+      "TO"
+    ],
+    "constraints": [
+      "% TO sales before tax"
+    ],
+    "dependencies": [
+      71,
+      95
+    ],
+    "operational_effects": [
+      "sales remuneration"
+    ],
+    "financial_effects": [
+      "variable payroll"
+    ],
+    "accounting_effects": [
+      "Personnel expenses"
+    ],
+    "risks": [
+      "behavior at work"
+    ],
+    "time_lags": [
+      "Q"
+    ],
+    "input_type": "number",
+    "minimum": null,
+    "maximum": null,
+    "default_value": null,
+    "applicable_products": [],
+    "applicable_channels": [
+      "TO"
+    ],
+    "source_references": [
+      {
+        "page": 94,
+        "section": "Model of decision sheets"
+      },
+      {
+        "page": 98,
+        "section": "Past decisions"
+      },
+      {
+        "page": 18,
+        "section": "2.1.2.2"
+      },
+      {
+        "page": 40,
+        "section": "4.2.2"
+      },
+      {
+        "page": 58,
+        "section": "6.1.1.3"
+      }
+    ],
+    "verification_status": "sheet and history matched",
+    "review_note": null,
+    "metadata": "Sheet wording retained in description, name and unit normalized. Relationships, applicability and effects are navigation metadata. Zero duration is a form bound, not a valid new contract.",
+    "lag_ids": [],
+    "edge_ids": []
+  },
+  {
+    "decision_id": 73,
+    "official_name": "Code of the survey against payment wished for (from A to D) •",
+    "description": "Code of the survey against payment wished for (from A to D) • (Refer to the participant manual, § 7.2.1 to 7.2.4). Type in“no“ if you do not want any of those surveys",
+    "unit": "(Code Letters)",
+    "source_page": 94,
+    "department": "Competition",
+    "prerequisites": [],
+    "constraints": [
+      "A–D or NO"
+    ],
+    "dependencies": [
+      71,
+      75,
+      78,
+      79
+    ],
+    "operational_effects": [
+      "survey results"
+    ],
+    "financial_effects": [
+      "GPI-linked fee"
+    ],
+    "accounting_effects": [
+      "External Technical Services"
+    ],
+    "risks": [
+      "survey costs"
+    ],
+    "time_lags": [
+      "Q order and payment"
+    ],
+    "input_type": "letters",
+    "minimum": null,
+    "maximum": null,
+    "default_value": null,
+    "applicable_products": [],
+    "applicable_channels": [],
+    "source_references": [
+      {
+        "page": 94,
+        "section": "Model of decision sheets"
+      },
+      {
+        "page": 98,
+        "section": "Past decisions"
+      },
+      {
+        "page": 74,
+        "section": "7.2"
+      },
+      {
+        "page": 75,
+        "section": "7.2.8"
+      },
+      {
+        "page": 75,
+        "section": "7.2.6"
+      },
+      {
+        "page": 57,
+        "section": "6.1.1.1.1"
+      }
+    ],
+    "verification_status": "sheet and history matched",
+    "review_note": null,
+    "metadata": "Sheet wording retained in description, name and unit normalized. Relationships, applicability and effects are navigation metadata. Zero duration is a form bound, not a valid new contract.",
+    "lag_ids": [
+      "T21"
+    ],
+    "edge_ids": [
+      "E093"
+    ]
+  },
+  {
+    "decision_id": 74,
+    "official_name": "Code of the survey against payment wished for (from E to G)",
+    "description": "Code of the survey against payment wished for (from E to G) (Refer to the participant manual, § 7.2.1 to 7.2.7) Type in“no“ if you do not want any of those surveys",
+    "unit": "(Code Letters)",
+    "source_page": 94,
+    "department": "Competition",
+    "prerequisites": [],
+    "constraints": [
+      "E–G or NO",
+      "F only once"
+    ],
+    "dependencies": [
+      71,
+      75,
+      78,
+      79
+    ],
+    "operational_effects": [
+      "survey results, productivity for F"
+    ],
+    "financial_effects": [
+      "GPI-linked fee"
+    ],
+    "accounting_effects": [
+      "External Technical Services"
+    ],
+    "risks": [
+      "repeated F, survey costs"
+    ],
+    "time_lags": [
+      "Q order and payment",
+      "F structural effects"
+    ],
+    "input_type": "letters",
+    "minimum": null,
+    "maximum": null,
+    "default_value": null,
+    "applicable_products": [],
+    "applicable_channels": [],
+    "source_references": [
+      {
+        "page": 94,
+        "section": "Model of decision sheets"
+      },
+      {
+        "page": 98,
+        "section": "Past decisions"
+      },
+      {
+        "page": 74,
+        "section": "7.2"
+      },
+      {
+        "page": 75,
+        "section": "7.2.8"
+      },
+      {
+        "page": 75,
+        "section": "7.2.6"
+      },
+      {
+        "page": 57,
+        "section": "6.1.1.1.1"
+      }
+    ],
+    "verification_status": "sheet and history matched",
+    "review_note": null,
+    "metadata": "Sheet wording retained in description, name and unit normalized. Relationships, applicability and effects are navigation metadata. Zero duration is a form bound, not a valid new contract.",
+    "lag_ids": [
+      "T21",
+      "T31"
+    ],
+    "edge_ids": [
+      "E061",
+      "E094"
+    ]
+  },
+  {
+    "decision_id": 75,
+    "official_name": "Number of sales representatives on the supermarket network",
+    "description": "Number of sales representatives on the supermarket network (in units)",
+    "unit": "U",
+    "source_page": 94,
+    "department": "Marketing",
+    "prerequisites": [
+      "current staff, TO training",
+      "MR only after a quarter on TO. Transfers effective immediately, see p.19 §2.1.3.3"
+    ],
+    "constraints": [
+      "check transfers and mandatory training"
+    ],
+    "dependencies": [
+      72,
+      76,
+      95
+    ],
+    "operational_effects": [
+      "sales coverage"
+    ],
+    "financial_effects": [
+      "payroll, travel, hiring and severance"
+    ],
+    "accounting_effects": [
+      "Personnel expenses, External Administrative Services"
+    ],
+    "risks": [
+      "layoffs above 10% and productivity"
+    ],
+    "time_lags": [
+      "Q staff and training",
+      "Q+1 full network availability"
+    ],
+    "input_type": "integer",
+    "minimum": null,
+    "maximum": null,
+    "default_value": null,
+    "applicable_products": [],
+    "applicable_channels": [
+      "MR"
+    ],
+    "source_references": [
+      {
+        "page": 94,
+        "section": "Model of decision sheets"
+      },
+      {
+        "page": 98,
+        "section": "Past decisions"
+      },
+      {
+        "page": 19,
+        "section": "2.1.3"
+      },
+      {
+        "page": 19,
+        "section": "2.1.3.1"
+      },
+      {
+        "page": 19,
+        "section": "2.1.3.2"
+      },
+      {
+        "page": 20,
+        "section": "2.1.3.5"
+      },
+      {
+        "page": 42,
+        "section": "4.5.2"
+      },
+      {
+        "page": 58,
+        "section": "6.1.1.3"
+      },
+      {
+        "page": 19,
+        "section": "2.1.3.3"
+      }
+    ],
+    "verification_status": "sheet and history matched",
+    "review_note": null,
+    "metadata": "Sheet wording retained in description, name and unit normalized. Relationships, applicability and effects are navigation metadata. Zero duration is a form bound, not a valid new contract.",
+    "lag_ids": [
+      "T06",
+      "T07"
+    ],
+    "edge_ids": [
+      "E004",
+      "E071",
+      "E073"
+    ]
+  },
+  {
+    "decision_id": 76,
+    "official_name": "Quarterly bonus granted to each sales representative of the supermarket network",
+    "description": "Quarterly bonus granted to each sales representative of the supermarket network (in € per sales representative)",
+    "unit": "€",
+    "source_page": 94,
+    "department": "Marketing",
+    "prerequisites": [
+      "MR"
+    ],
+    "constraints": [
+      "€ per representative per quarter"
+    ],
+    "dependencies": [
+      75,
+      95
+    ],
+    "operational_effects": [
+      "sales remuneration"
+    ],
+    "financial_effects": [
+      "quarterly bonus"
+    ],
+    "accounting_effects": [
+      "Personnel expenses"
+    ],
+    "risks": [
+      "recurring bonus expectations"
+    ],
+    "time_lags": [
+      "renew each Q"
+    ],
+    "input_type": "number",
+    "minimum": null,
+    "maximum": null,
+    "default_value": null,
+    "applicable_products": [],
+    "applicable_channels": [
+      "MR"
+    ],
+    "source_references": [
+      {
+        "page": 94,
+        "section": "Model of decision sheets"
+      },
+      {
+        "page": 99,
+        "section": "Past decisions"
+      },
+      {
+        "page": 19,
+        "section": "2.1.2.3"
+      },
+      {
+        "page": 40,
+        "section": "4.2.2"
+      },
+      {
+        "page": 58,
+        "section": "6.1.1.3"
+      }
+    ],
+    "verification_status": "sheet and history matched",
+    "review_note": null,
+    "metadata": "Sheet wording retained in description, name and unit normalized. Relationships, applicability and effects are navigation metadata. Zero duration is a form bound, not a valid new contract.",
+    "lag_ids": [
+      "T30"
+    ],
+    "edge_ids": []
+  },
+  {
+    "decision_id": 78,
+    "official_name": "Budget allocated advertising TO",
+    "description": "Budget allocated advertising TO (in thousands of euros)",
+    "unit": "K€",
+    "source_page": 94,
+    "department": "Marketing",
+    "prerequisites": [
+      "check channel on sheet"
+    ],
+    "constraints": [
+      "K€ budget"
+    ],
+    "dependencies": [
+      12,
+      23,
+      32,
+      43,
+      52,
+      63
+    ],
+    "operational_effects": [
+      "awareness and image"
+    ],
+    "financial_effects": [
+      "advertising budget"
+    ],
+    "accounting_effects": [
+      "External Administrative Services"
+    ],
+    "risks": [
+      "unknown response"
+    ],
+    "time_lags": [
+      "Q plus persistence"
+    ],
+    "input_type": "number",
+    "minimum": null,
+    "maximum": null,
+    "default_value": null,
+    "applicable_products": [],
+    "applicable_channels": [
+      "TO"
+    ],
+    "source_references": [
+      {
+        "page": 94,
+        "section": "Model of decision sheets"
+      },
+      {
+        "page": 99,
+        "section": "Past decisions"
+      },
+      {
+        "page": 22,
+        "section": "2.3"
+      },
+      {
+        "page": 24,
+        "section": "2.8"
+      },
+      {
+        "page": 57,
+        "section": "6.1.1.1.2"
+      }
+    ],
+    "verification_status": "sheet and history matched, review",
+    "review_note": "§2.3 global budget vs separate fields",
+    "metadata": "Sheet wording retained in description, name and unit normalized. Relationships, applicability and effects are navigation metadata. Zero duration is a form bound, not a valid new contract.",
+    "lag_ids": [],
+    "edge_ids": [
+      "E003"
+    ]
+  },
+  {
+    "decision_id": 79,
+    "official_name": "Budget allocated advertising MR",
+    "description": "Budget allocated advertising MR (in thousands of euros)",
+    "unit": "K€",
+    "source_page": 94,
+    "department": "Marketing",
+    "prerequisites": [
+      "check channel on sheet"
+    ],
+    "constraints": [
+      "K€ budget"
+    ],
+    "dependencies": [
+      12,
+      23,
+      32,
+      43,
+      52,
+      63
+    ],
+    "operational_effects": [
+      "awareness and image"
+    ],
+    "financial_effects": [
+      "advertising budget"
+    ],
+    "accounting_effects": [
+      "External Administrative Services"
+    ],
+    "risks": [
+      "unknown response"
+    ],
+    "time_lags": [
+      "Q plus persistence"
+    ],
+    "input_type": "number",
+    "minimum": null,
+    "maximum": null,
+    "default_value": null,
+    "applicable_products": [],
+    "applicable_channels": [
+      "MR"
+    ],
+    "source_references": [
+      {
+        "page": 94,
+        "section": "Model of decision sheets"
+      },
+      {
+        "page": 99,
+        "section": "Past decisions"
+      },
+      {
+        "page": 22,
+        "section": "2.3"
+      },
+      {
+        "page": 24,
+        "section": "2.8"
+      },
+      {
+        "page": 57,
+        "section": "6.1.1.1.2"
+      }
+    ],
+    "verification_status": "sheet and history matched, review",
+    "review_note": "§3.2.3 lists 79–82 for raw materials",
+    "metadata": "Sheet wording retained in description, name and unit normalized. Relationships, applicability and effects are navigation metadata. Zero duration is a form bound, not a valid new contract.",
+    "lag_ids": [],
+    "edge_ids": [
+      "E003"
+    ]
+  },
+  {
+    "decision_id": 80,
+    "official_name": "Quantity of raw material N ordered per period",
+    "description": "Quantity of raw material N ordered per period (in thousands of units )",
+    "unit": "KU",
+    "source_page": 94,
+    "department": "Purchases & manufacturing",
+    "prerequisites": [
+      "previous price grid, outstanding deliveries"
+    ],
+    "constraints": [
+      "1–4 periods per active contract",
+      "each order adds a contract",
+      "no resale of surplus raw material"
+    ],
+    "dependencies": [
+      13,
+      24,
+      33,
+      44,
+      53,
+      64,
+      81
+    ],
+    "operational_effects": [
+      "N/S supply"
+    ],
+    "financial_effects": [
+      "supplier payments and VAT"
+    ],
+    "accounting_effects": [
+      "RM inventory, Supplier debts"
+    ],
+    "risks": [
+      "cumulative orders, spot, termination charges"
+    ],
+    "time_lags": [
+      "Q first delivery",
+      "for each delivery D, payment D+1 and VAT D+2"
+    ],
+    "input_type": "number",
+    "minimum": null,
+    "maximum": null,
+    "default_value": null,
+    "applicable_products": [],
+    "applicable_channels": [],
+    "source_references": [
+      {
+        "page": 94,
+        "section": "Model of decision sheets"
+      },
+      {
+        "page": 99,
+        "section": "Past decisions"
+      },
+      {
+        "page": 15,
+        "section": "1.6.2"
+      },
+      {
+        "page": 28,
+        "section": "3.2.3"
+      },
+      {
+        "page": 28,
+        "section": "3.2.3.1"
+      },
+      {
+        "page": 28,
+        "section": "3.2.3.2"
+      },
+      {
+        "page": 29,
+        "section": "3.2.3.3"
+      },
+      {
+        "page": 29,
+        "section": "3.2.3.4"
+      },
+      {
+        "page": 48,
+        "section": "5.2.1.2"
+      },
+      {
+        "page": 66,
+        "section": "6.4.3"
+      }
+    ],
+    "verification_status": "sheet and history matched, review",
+    "review_note": "§3.2.3 lists 79–82 vs 80–83",
+    "metadata": "Sheet wording retained in description, name and unit normalized. Relationships, applicability and effects are navigation metadata. Zero duration is a form bound, not a valid new contract.",
+    "lag_ids": [
+      "T03"
+    ],
+    "edge_ids": [
+      "E012",
+      "E065"
+    ]
+  },
+  {
+    "decision_id": 81,
+    "official_name": "Duration of the supply contract",
+    "description": "Duration of the supply contract (in number of periods, 4 at the most)",
+    "unit": "periods (0 to 4)",
+    "source_page": 94,
+    "department": "Purchases & manufacturing",
+    "prerequisites": [
+      "previous price grid, outstanding deliveries"
+    ],
+    "constraints": [
+      "1–4 periods per active contract",
+      "each order adds a contract",
+      "no resale of surplus raw material"
+    ],
+    "dependencies": [
+      13,
+      24,
+      33,
+      44,
+      53,
+      64,
+      80
+    ],
+    "operational_effects": [
+      "N/S supply"
+    ],
+    "financial_effects": [
+      "supplier payments and VAT"
+    ],
+    "accounting_effects": [
+      "RM inventory, Supplier debts"
+    ],
+    "risks": [
+      "cumulative orders, spot, termination charges"
+    ],
+    "time_lags": [
+      "Q first delivery",
+      "for each delivery D, payment D+1 and VAT D+2"
+    ],
+    "input_type": "integer",
+    "minimum": 0,
+    "maximum": 4,
+    "default_value": null,
+    "applicable_products": [],
+    "applicable_channels": [],
+    "source_references": [
+      {
+        "page": 94,
+        "section": "Model of decision sheets"
+      },
+      {
+        "page": 99,
+        "section": "Past decisions"
+      },
+      {
+        "page": 15,
+        "section": "1.6.2"
+      },
+      {
+        "page": 28,
+        "section": "3.2.3"
+      },
+      {
+        "page": 28,
+        "section": "3.2.3.1"
+      },
+      {
+        "page": 28,
+        "section": "3.2.3.2"
+      },
+      {
+        "page": 29,
+        "section": "3.2.3.3"
+      },
+      {
+        "page": 29,
+        "section": "3.2.3.4"
+      },
+      {
+        "page": 48,
+        "section": "5.2.1.2"
+      },
+      {
+        "page": 66,
+        "section": "6.4.3"
+      }
+    ],
+    "verification_status": "sheet and history matched, review",
+    "review_note": "§3.2.3 lists 79–82 vs 80–83",
+    "metadata": "Sheet wording retained in description, name and unit normalized. Relationships, applicability and effects are navigation metadata. Zero duration is a form bound, not a valid new contract.",
+    "lag_ids": [
+      "T03"
+    ],
+    "edge_ids": [
+      "E012",
+      "E066"
+    ]
+  },
+  {
+    "decision_id": 82,
+    "official_name": "Quantity of raw material S ordered per period",
+    "description": "Quantity of raw material S ordered per period (in thousands of units )",
+    "unit": "KU",
+    "source_page": 94,
+    "department": "Purchases & manufacturing",
+    "prerequisites": [
+      "previous price grid, outstanding deliveries"
+    ],
+    "constraints": [
+      "1–4 periods per active contract",
+      "each order adds a contract",
+      "no resale of surplus raw material"
+    ],
+    "dependencies": [
+      13,
+      24,
+      33,
+      44,
+      53,
+      64,
+      83
+    ],
+    "operational_effects": [
+      "N/S supply"
+    ],
+    "financial_effects": [
+      "supplier payments and VAT"
+    ],
+    "accounting_effects": [
+      "RM inventory, Supplier debts"
+    ],
+    "risks": [
+      "cumulative orders, spot, termination charges"
+    ],
+    "time_lags": [
+      "Q first delivery",
+      "for each delivery D, payment D+1 and VAT D+2"
+    ],
+    "input_type": "number",
+    "minimum": null,
+    "maximum": null,
+    "default_value": null,
+    "applicable_products": [],
+    "applicable_channels": [],
+    "source_references": [
+      {
+        "page": 94,
+        "section": "Model of decision sheets"
+      },
+      {
+        "page": 99,
+        "section": "Past decisions"
+      },
+      {
+        "page": 15,
+        "section": "1.6.2"
+      },
+      {
+        "page": 28,
+        "section": "3.2.3"
+      },
+      {
+        "page": 28,
+        "section": "3.2.3.1"
+      },
+      {
+        "page": 28,
+        "section": "3.2.3.2"
+      },
+      {
+        "page": 29,
+        "section": "3.2.3.3"
+      },
+      {
+        "page": 29,
+        "section": "3.2.3.4"
+      },
+      {
+        "page": 48,
+        "section": "5.2.1.2"
+      },
+      {
+        "page": 66,
+        "section": "6.4.3"
+      }
+    ],
+    "verification_status": "sheet and history matched, review",
+    "review_note": "§3.2.3 lists 79–82 vs 80–83",
+    "metadata": "Sheet wording retained in description, name and unit normalized. Relationships, applicability and effects are navigation metadata. Zero duration is a form bound, not a valid new contract.",
+    "lag_ids": [
+      "T03"
+    ],
+    "edge_ids": [
+      "E012",
+      "E067"
+    ]
+  },
+  {
+    "decision_id": 83,
+    "official_name": "Duration of the supply contract",
+    "description": "Duration of the supply contract (in number of periods, 4 at the most)",
+    "unit": "periods (0 to 4)",
+    "source_page": 94,
+    "department": "Purchases & manufacturing",
+    "prerequisites": [
+      "previous price grid, outstanding deliveries"
+    ],
+    "constraints": [
+      "1–4 periods per active contract",
+      "each order adds a contract",
+      "no resale of surplus raw material"
+    ],
+    "dependencies": [
+      13,
+      24,
+      33,
+      44,
+      53,
+      64,
+      82
+    ],
+    "operational_effects": [
+      "N/S supply"
+    ],
+    "financial_effects": [
+      "supplier payments and VAT"
+    ],
+    "accounting_effects": [
+      "RM inventory, Supplier debts"
+    ],
+    "risks": [
+      "cumulative orders, spot, termination charges"
+    ],
+    "time_lags": [
+      "Q first delivery",
+      "for each delivery D, payment D+1 and VAT D+2"
+    ],
+    "input_type": "integer",
+    "minimum": 0,
+    "maximum": 4,
+    "default_value": null,
+    "applicable_products": [],
+    "applicable_channels": [],
+    "source_references": [
+      {
+        "page": 94,
+        "section": "Model of decision sheets"
+      },
+      {
+        "page": 99,
+        "section": "Past decisions"
+      },
+      {
+        "page": 15,
+        "section": "1.6.2"
+      },
+      {
+        "page": 28,
+        "section": "3.2.3"
+      },
+      {
+        "page": 28,
+        "section": "3.2.3.1"
+      },
+      {
+        "page": 28,
+        "section": "3.2.3.2"
+      },
+      {
+        "page": 29,
+        "section": "3.2.3.3"
+      },
+      {
+        "page": 29,
+        "section": "3.2.3.4"
+      },
+      {
+        "page": 48,
+        "section": "5.2.1.2"
+      },
+      {
+        "page": 66,
+        "section": "6.4.3"
+      }
+    ],
+    "verification_status": "sheet and history matched, review",
+    "review_note": "§3.2.3 lists 79–82 vs 80–83",
+    "metadata": "Sheet wording retained in description, name and unit normalized. Relationships, applicability and effects are navigation metadata. Zero duration is a form bound, not a valid new contract.",
+    "lag_ids": [
+      "T03"
+    ],
+    "edge_ids": [
+      "E012",
+      "E068"
+    ]
+  },
+  {
+    "decision_id": 86,
+    "official_name": "Signature of the maintenance contract for the period",
+    "description": "Signature of the maintenance contract for the period (Type in \"yes\" or \"no\")",
+    "unit": "(yes or no)",
+    "source_page": 94,
+    "department": "Purchases & manufacturing",
+    "prerequisites": [
+      "M1/M2 fleet"
+    ],
+    "constraints": [
+      "quarterly signature",
+      "no capacity improvement"
+    ],
+    "dependencies": [
+      89,
+      90
+    ],
+    "operational_effects": [
+      "maintenance covers active and inactive lines"
+    ],
+    "financial_effects": [
+      "only active lines charged"
+    ],
+    "accounting_effects": [
+      "External Technical Services"
+    ],
+    "risks": [
+      "5% capacity reduction if omitted"
+    ],
+    "time_lags": [
+      "Q cost",
+      "Q+1 capacity"
+    ],
+    "input_type": "yes/no",
+    "minimum": null,
+    "maximum": null,
+    "default_value": null,
+    "applicable_products": [],
+    "applicable_channels": [],
+    "source_references": [
+      {
+        "page": 94,
+        "section": "Model of decision sheets"
+      },
+      {
+        "page": 99,
+        "section": "Past decisions"
+      },
+      {
+        "page": 34,
+        "section": "3.4.3.1"
+      },
+      {
+        "page": 34,
+        "section": "3.4.3.2"
+      },
+      {
+        "page": 57,
+        "section": "6.1.1.1.1"
+      }
+    ],
+    "verification_status": "sheet and history matched, review",
+    "review_note": "§3.5.1 lists 86/87 for active lines Index pp. 147 uses 85.",
+    "metadata": "Sheet wording retained in description, name and unit normalized. Relationships, applicability and effects are navigation metadata. Zero duration is a form bound, not a valid new contract.",
+    "index_discrepancy": {
+      "index_pages": [
+        147
+      ],
+      "printed_number": "85"
+    },
+    "lag_ids": [
+      "T22"
+    ],
+    "edge_ids": [
+      "E022"
+    ]
+  },
+  {
+    "decision_id": 87,
+    "official_name": "Water and Solvent Recycling Budget",
+    "description": "Water and Solvent Recycling Budget (in thousands of euros)",
+    "unit": "K€",
+    "source_page": 94,
+    "department": "CSR",
+    "prerequisites": [],
+    "constraints": [
+      "budget in K€"
+    ],
+    "dependencies": [],
+    "operational_effects": [
+      "CSR context, mechanism unspecified"
+    ],
+    "financial_effects": [
+      "budget"
+    ],
+    "accounting_effects": [],
+    "risks": [
+      "no documented response function"
+    ],
+    "time_lags": [],
+    "input_type": "number",
+    "minimum": null,
+    "maximum": null,
+    "default_value": null,
+    "applicable_products": [],
+    "applicable_channels": [],
+    "source_references": [
+      {
+        "page": 94,
+        "section": "Model of decision sheets"
+      },
+      {
+        "page": 99,
+        "section": "Past decisions"
+      },
+      {
+        "page": 27,
+        "section": "3.1"
+      },
+      {
+        "page": 44,
+        "section": "4.8.5"
+      }
+    ],
+    "verification_status": "sheet and history matched, review",
+    "review_note": "§3.5.1 lists 86/87 for active lines CSR link is thematic. No quantified impact supplied.",
+    "metadata": "Sheet wording retained in description, name and unit normalized. Relationships, applicability and effects are navigation metadata. Zero duration is a form bound, not a valid new contract.",
+    "lag_ids": [],
+    "edge_ids": []
+  },
+  {
+    "decision_id": 88,
+    "official_name": "Budget for Suitable Adjustments",
+    "description": "Budget for Suitable Adjustments (in thousands of euros)",
+    "unit": "K€",
+    "source_page": 94,
+    "department": "CSR",
+    "prerequisites": [],
+    "constraints": [
+      "budget in K€"
+    ],
+    "dependencies": [],
+    "operational_effects": [
+      "CSR context, mechanism unspecified"
+    ],
+    "financial_effects": [
+      "budget"
+    ],
+    "accounting_effects": [],
+    "risks": [
+      "no documented response function"
+    ],
+    "time_lags": [],
+    "input_type": "number",
+    "minimum": null,
+    "maximum": null,
+    "default_value": null,
+    "applicable_products": [],
+    "applicable_channels": [],
+    "source_references": [
+      {
+        "page": 94,
+        "section": "Model of decision sheets"
+      },
+      {
+        "page": 99,
+        "section": "Past decisions"
+      },
+      {
+        "page": 27,
+        "section": "3.1"
+      },
+      {
+        "page": 44,
+        "section": "4.8.5"
+      }
+    ],
+    "verification_status": "sheet and history matched, review",
+    "review_note": "no quantitative function given CSR link is thematic. No quantified impact supplied.",
+    "metadata": "Sheet wording retained in description, name and unit normalized. Relationships, applicability and effects are navigation metadata. Zero duration is a form bound, not a valid new contract.",
+    "lag_ids": [],
+    "edge_ids": []
+  },
+  {
+    "decision_id": 89,
+    "official_name": "Number of M1 machines operational",
+    "description": "Number of M1 machines operational (in units)",
+    "unit": "U",
+    "source_page": 94,
+    "department": "Purchases & manufacturing",
+    "prerequisites": [
+      "available machines and workshop M"
+    ],
+    "constraints": [
+      "20 workers per active line"
+    ],
+    "dependencies": [
+      86,
+      91,
+      92,
+      93,
+      94
+    ],
+    "operational_effects": [
+      "capacity, seasonal work or temporary unemployment"
+    ],
+    "financial_effects": [
+      "payroll, maintenance"
+    ],
+    "accounting_effects": [
+      "manufacturing labor"
+    ],
+    "risks": [
+      "attendance, overtime eligibility"
+    ],
+    "time_lags": [
+      "Q"
+    ],
+    "input_type": "integer",
+    "minimum": null,
+    "maximum": null,
+    "default_value": null,
+    "applicable_products": [
+      "A",
+      "B"
+    ],
+    "applicable_channels": [],
+    "source_references": [
+      {
+        "page": 94,
+        "section": "Model of decision sheets"
+      },
+      {
+        "page": 99,
+        "section": "Past decisions"
+      },
+      {
+        "page": 29,
+        "section": "3.3.1"
+      },
+      {
+        "page": 33,
+        "section": "3.4.2.3"
+      },
+      {
+        "page": 35,
+        "section": "3.5.1"
+      },
+      {
+        "page": 36,
+        "section": "3.5.3"
+      },
+      {
+        "page": 41,
+        "section": "4.4.1"
+      }
+    ],
+    "verification_status": "sheet and history matched, review",
+    "review_note": "§3.4.2.2 and §3.5.1 conflict with the sheet Index pp. 151 uses 86/87.",
+    "metadata": "Sheet wording retained in description, name and unit normalized. Relationships, applicability and effects are navigation metadata. Zero duration is a form bound, not a valid new contract.",
+    "index_discrepancy": {
+      "index_pages": [
+        151
+      ],
+      "printed_number": "86/87"
+    },
+    "lag_ids": [
+      "T26"
+    ],
+    "edge_ids": [
+      "E023"
+    ]
+  },
+  {
+    "decision_id": 90,
+    "official_name": "Number of M2 machines operational",
+    "description": "Number of M2 machines operational (in units)",
+    "unit": "U",
+    "source_page": 94,
+    "department": "Purchases & manufacturing",
+    "prerequisites": [
+      "available machines and workshop M"
+    ],
+    "constraints": [
+      "20 workers per active line"
+    ],
+    "dependencies": [
+      86,
+      91,
+      92,
+      93,
+      94
+    ],
+    "operational_effects": [
+      "capacity, seasonal work or temporary unemployment"
+    ],
+    "financial_effects": [
+      "payroll, maintenance"
+    ],
+    "accounting_effects": [
+      "manufacturing labor"
+    ],
+    "risks": [
+      "attendance, overtime eligibility"
+    ],
+    "time_lags": [
+      "Q"
+    ],
+    "input_type": "integer",
+    "minimum": null,
+    "maximum": null,
+    "default_value": null,
+    "applicable_products": [
+      "C"
+    ],
+    "applicable_channels": [],
+    "source_references": [
+      {
+        "page": 94,
+        "section": "Model of decision sheets"
+      },
+      {
+        "page": 99,
+        "section": "Past decisions"
+      },
+      {
+        "page": 29,
+        "section": "3.3.1"
+      },
+      {
+        "page": 33,
+        "section": "3.4.2.3"
+      },
+      {
+        "page": 35,
+        "section": "3.5.1"
+      },
+      {
+        "page": 36,
+        "section": "3.5.3"
+      },
+      {
+        "page": 41,
+        "section": "4.4.1"
+      }
+    ],
+    "verification_status": "sheet and history matched, review",
+    "review_note": "§3.4.2.2 and §3.5.1 conflict with the sheet Index pp. 151 uses 86/87.",
+    "metadata": "Sheet wording retained in description, name and unit normalized. Relationships, applicability and effects are navigation metadata. Zero duration is a form bound, not a valid new contract.",
+    "index_discrepancy": {
+      "index_pages": [
+        151
+      ],
+      "printed_number": "86/87"
+    },
+    "lag_ids": [
+      "T26"
+    ],
+    "edge_ids": [
+      "E023"
+    ]
+  },
+  {
+    "decision_id": 91,
+    "official_name": "Number of original M1 machines on sale",
+    "description": "Number of original M1 machines on sale (in units)",
+    "unit": "U",
+    "source_page": 94,
+    "department": "Purchases & manufacturing",
+    "prerequisites": [
+      "original M1"
+    ],
+    "constraints": [
+      "no resale of new M1/M2",
+      "no second-hand buying"
+    ],
+    "dependencies": [
+      89,
+      92
+    ],
+    "operational_effects": [
+      "lower future capacity"
+    ],
+    "financial_effects": [
+      "cash, no VAT"
+    ],
+    "accounting_effects": [
+      "exceptional result and residual value"
+    ],
+    "risks": [
+      "loss on disposal"
+    ],
+    "time_lags": [
+      "Q use and proceeds",
+      "Q+1 unavailable"
+    ],
+    "input_type": "integer",
+    "minimum": null,
+    "maximum": null,
+    "default_value": null,
+    "applicable_products": [
+      "A",
+      "B"
+    ],
+    "applicable_channels": [],
+    "source_references": [
+      {
+        "page": 94,
+        "section": "Model of decision sheets"
+      },
+      {
+        "page": 99,
+        "section": "Past decisions"
+      },
+      {
+        "page": 34,
+        "section": "3.4.4"
+      },
+      {
+        "page": 35,
+        "section": "3.4.5"
+      },
+      {
+        "page": 62,
+        "section": "6.2.1.1"
+      },
+      {
+        "page": 65,
+        "section": "6.4.1"
+      }
+    ],
+    "verification_status": "sheet and history matched, review",
+    "review_note": "Index pp. 147 uses 88.",
+    "metadata": "Sheet wording retained in description, name and unit normalized. Relationships, applicability and effects are navigation metadata. Zero duration is a form bound, not a valid new contract.",
+    "index_discrepancy": {
+      "index_pages": [
+        147
+      ],
+      "printed_number": "88"
+    },
+    "lag_ids": [
+      "T02"
+    ],
+    "edge_ids": [
+      "E064"
+    ]
+  },
+  {
+    "decision_id": 92,
+    "official_name": "Number of machines M1 bought",
+    "description": "Number of machines M1 bought (in units)",
+    "unit": "U",
+    "source_page": 95,
+    "department": "Purchases & manufacturing",
+    "prerequisites": [
+      "delivery funding, staffing"
+    ],
+    "constraints": [
+      "no supplier credit"
+    ],
+    "dependencies": [
+      86,
+      89,
+      90,
+      94,
+      97,
+      102
+    ],
+    "operational_effects": [
+      "new capacity"
+    ],
+    "financial_effects": [
+      "cash including VAT"
+    ],
+    "accounting_effects": [
+      "fixed assets and depreciation"
+    ],
+    "risks": [
+      "inflation, idle lines"
+    ],
+    "time_lags": [
+      "Q order",
+      "Q+1 delivery, use, payment",
+      "Q+2 VAT"
+    ],
+    "input_type": "integer",
+    "minimum": null,
+    "maximum": null,
+    "default_value": null,
+    "applicable_products": [
+      "A",
+      "B"
+    ],
+    "applicable_channels": [],
+    "source_references": [
+      {
+        "page": 95,
+        "section": "Model of decision sheets"
+      },
+      {
+        "page": 99,
+        "section": "Past decisions"
+      },
+      {
+        "page": 29,
+        "section": "3.3.1"
+      },
+      {
+        "page": 33,
+        "section": "3.4.2.2"
+      },
+      {
+        "page": 62,
+        "section": "6.2.1.1"
+      },
+      {
+        "page": 66,
+        "section": "6.4.3"
+      }
+    ],
+    "verification_status": "sheet and history matched, review",
+    "review_note": "§3.4.2.2 and §3.5.1 conflict with the sheet Index pp. 146 uses 89/90.",
+    "metadata": "Sheet wording retained in description, name and unit normalized. Relationships, applicability and effects are navigation metadata. Zero duration is a form bound, not a valid new contract.",
+    "index_discrepancy": {
+      "index_pages": [
+        146
+      ],
+      "printed_number": "89/90"
+    },
+    "lag_ids": [
+      "T01"
+    ],
+    "edge_ids": [
+      "E019",
+      "E062"
+    ]
+  },
+  {
+    "decision_id": 93,
+    "official_name": "Number of machines M2 bought",
+    "description": "Number of machines M2 bought (in units)",
+    "unit": "U",
+    "source_page": 95,
+    "department": "Purchases & manufacturing",
+    "prerequisites": [
+      "delivery funding, staffing"
+    ],
+    "constraints": [
+      "no supplier credit"
+    ],
+    "dependencies": [
+      86,
+      89,
+      90,
+      94,
+      97,
+      102
+    ],
+    "operational_effects": [
+      "new capacity"
+    ],
+    "financial_effects": [
+      "cash including VAT"
+    ],
+    "accounting_effects": [
+      "fixed assets and depreciation"
+    ],
+    "risks": [
+      "inflation, idle lines"
+    ],
+    "time_lags": [
+      "Q order",
+      "Q+1 delivery, use, payment",
+      "Q+2 VAT"
+    ],
+    "input_type": "integer",
+    "minimum": null,
+    "maximum": null,
+    "default_value": null,
+    "applicable_products": [
+      "C"
+    ],
+    "applicable_channels": [],
+    "source_references": [
+      {
+        "page": 95,
+        "section": "Model of decision sheets"
+      },
+      {
+        "page": 99,
+        "section": "Past decisions"
+      },
+      {
+        "page": 29,
+        "section": "3.3.1"
+      },
+      {
+        "page": 33,
+        "section": "3.4.2.2"
+      },
+      {
+        "page": 62,
+        "section": "6.2.1.1"
+      },
+      {
+        "page": 66,
+        "section": "6.4.3"
+      }
+    ],
+    "verification_status": "sheet and history matched, review",
+    "review_note": "§3.4.2.2 and §3.5.1 conflict with the sheet §5.2.2.1.2 lists 93/94 vs 97/98 Index pp. 146 uses 89/90.",
+    "metadata": "Sheet wording retained in description, name and unit normalized. Relationships, applicability and effects are navigation metadata. Zero duration is a form bound, not a valid new contract.",
+    "index_discrepancy": {
+      "index_pages": [
+        146
+      ],
+      "printed_number": "89/90"
+    },
+    "lag_ids": [
+      "T01"
+    ],
+    "edge_ids": [
+      "E019",
+      "E063"
+    ]
+  },
+  {
+    "decision_id": 94,
+    "official_name": "Number of blue collars hired or laid off",
+    "description": "Number of blue collars hired or laid off (in positive units if hired, negative otherwise)",
+    "unit": "U",
+    "source_page": 95,
+    "department": "Human resources",
+    "prerequisites": [
+      "previous payroll and retirements"
+    ],
+    "constraints": [
+      "signed change",
+      "keep layoff justification"
+    ],
+    "dependencies": [
+      89,
+      90,
+      95,
+      101
+    ],
+    "operational_effects": [
+      "permanent staff, seasonal gap"
+    ],
+    "financial_effects": [
+      "severance, hiring, payroll"
+    ],
+    "accounting_effects": [
+      "personnel and external services"
+    ],
+    "risks": [
+      "appeal, strike risk above the empirical 10% quarterly layoff threshold, retirement wording p.31"
+    ],
+    "time_lags": [
+      "Q immediate",
+      "Q+1 legal finality subject to appeal"
+    ],
+    "input_type": "signed number",
+    "minimum": null,
+    "maximum": null,
+    "default_value": null,
+    "applicable_products": [],
+    "applicable_channels": [],
+    "source_references": [
+      {
+        "page": 95,
+        "section": "Model of decision sheets"
+      },
+      {
+        "page": 99,
+        "section": "Past decisions"
+      },
+      {
+        "page": 31,
+        "section": "3.3.2.2.1"
+      },
+      {
+        "page": 31,
+        "section": "3.3.2.2.2"
+      },
+      {
+        "page": 31,
+        "section": "3.3.2.2.3"
+      },
+      {
+        "page": 35,
+        "section": "3.5.1"
+      },
+      {
+        "page": 41,
+        "section": "4.4.1"
+      }
+    ],
+    "verification_status": "sheet and history matched, review",
+    "review_note": "§5.2.2.1.2 lists 93/94 vs 97/98 Index pp. 144, 146, 162 uses 91 or 41.",
+    "metadata": "Sheet wording retained in description, name and unit normalized. Relationships, applicability and effects are navigation metadata. Zero duration is a form bound, not a valid new contract.",
+    "index_discrepancy": {
+      "index_pages": [
+        144,
+        146,
+        162
+      ],
+      "printed_number": "91 or 41"
+    },
+    "lag_ids": [
+      "T05",
+      "T07"
+    ],
+    "edge_ids": [
+      "E027",
+      "E069",
+      "E074"
+    ]
+  },
+  {
+    "decision_id": 95,
+    "official_name": "Variation of the buying power",
+    "description": "Variation of the buying power (in % of variation, positive in case of increase, negative otherwise)",
+    "unit": "%",
+    "source_page": 95,
+    "department": "Human resources",
+    "prerequisites": [
+      "wage index and GPI"
+    ],
+    "constraints": [
+      "signed %"
+    ],
+    "dependencies": [
+      71,
+      75,
+      94,
+      101
+    ],
+    "operational_effects": [
+      "purchasing power"
+    ],
+    "financial_effects": [
+      "indexed payroll"
+    ],
+    "accounting_effects": [
+      "Personnel expenses"
+    ],
+    "risks": [
+      "unrest and staff cost"
+    ],
+    "time_lags": [
+      "Q, wage base carries forward"
+    ],
+    "input_type": "signed number",
+    "minimum": null,
+    "maximum": null,
+    "default_value": null,
+    "applicable_products": [],
+    "applicable_channels": [],
+    "source_references": [
+      {
+        "page": 95,
+        "section": "Model of decision sheets"
+      },
+      {
+        "page": 99,
+        "section": "Past decisions"
+      },
+      {
+        "page": 16,
+        "section": "1.6.3"
+      },
+      {
+        "page": 40,
+        "section": "4.2.1"
+      },
+      {
+        "page": 42,
+        "section": "4.6"
+      },
+      {
+        "page": 58,
+        "section": "6.1.1.3"
+      }
+    ],
+    "verification_status": "sheet and history matched, review",
+    "review_note": "Appendix 1 assigns social advantages to 95. Stray survey text p.95 Index pp. 148, 153, 161 uses 92.",
+    "metadata": "Sheet wording retained in description, name and unit normalized. Relationships, applicability and effects are navigation metadata. Zero duration is a form bound, not a valid new contract.",
+    "index_discrepancy": {
+      "index_pages": [
+        148,
+        153,
+        161
+      ],
+      "printed_number": "92"
+    },
+    "lag_ids": [
+      "T35"
+    ],
+    "edge_ids": [
+      "E037"
+    ]
+  },
+  {
+    "decision_id": 96,
+    "official_name": "Research and Development",
+    "description": "Research and Development (in thousands of euros)",
+    "unit": "K€",
+    "source_page": 95,
+    "department": "R&D",
+    "prerequisites": [],
+    "constraints": [
+      "await release conditions for C"
+    ],
+    "dependencies": [
+      53,
+      64,
+      93
+    ],
+    "operational_effects": [
+      "R&D context"
+    ],
+    "financial_effects": [
+      "budget"
+    ],
+    "accounting_effects": [],
+    "risks": [
+      "access criteria unknown"
+    ],
+    "time_lags": [],
+    "input_type": "number",
+    "minimum": null,
+    "maximum": null,
+    "default_value": null,
+    "applicable_products": [],
+    "applicable_channels": [],
+    "source_references": [
+      {
+        "page": 95,
+        "section": "Model of decision sheets"
+      },
+      {
+        "page": 99,
+        "section": "Past decisions"
+      },
+      {
+        "page": 13,
+        "section": "1.3.2.2"
+      },
+      {
+        "page": 29,
+        "section": "3.3.1"
+      },
+      {
+        "page": 44,
+        "section": "4.8.6"
+      }
+    ],
+    "verification_status": "sheet and history matched, review",
+    "review_note": "launch criteria withheld",
+    "metadata": "Sheet wording retained in description, name and unit normalized. Relationships, applicability and effects are navigation metadata. Zero duration is a form bound, not a valid new contract.",
+    "lag_ids": [],
+    "edge_ids": [
+      "E017"
+    ]
+  },
+  {
+    "decision_id": 97,
+    "official_name": "Amount of the long term loan taken out",
+    "description": "Amount of the long term loan taken out (in thousands of euros)",
+    "unit": "K€",
+    "source_page": 95,
+    "department": "Finance",
+    "prerequisites": [
+      "equity, open loans, Messages"
+    ],
+    "constraints": [
+      "40% equity total LT",
+      "4 concurrent plus exceptional",
+      "up to 8 periods"
+    ],
+    "dependencies": [
+      98,
+      102,
+      106,
+      123,
+      124
+    ],
+    "operational_effects": [
+      "future financing"
+    ],
+    "financial_effects": [
+      "principal and interest"
+    ],
+    "accounting_effects": [
+      "Long term debt, Financial expenses"
+    ],
+    "risks": [
+      "delay and borrowing headroom"
+    ],
+    "time_lags": [
+      "Q request",
+      "Q+1 receipt",
+      "Q+2 first payment"
+    ],
+    "input_type": "number",
+    "minimum": null,
+    "maximum": null,
+    "default_value": null,
+    "applicable_products": [],
+    "applicable_channels": [],
+    "source_references": [
+      {
+        "page": 95,
+        "section": "Model of decision sheets"
+      },
+      {
+        "page": 99,
+        "section": "Past decisions"
+      },
+      {
+        "page": 48,
+        "section": "5.2.2.1.1"
+      },
+      {
+        "page": 49,
+        "section": "5.2.2.1.2"
+      },
+      {
+        "page": 49,
+        "section": "5.2.2.1.4"
+      },
+      {
+        "page": 50,
+        "section": "5.2.2.3"
+      }
+    ],
+    "verification_status": "sheet and history matched, review",
+    "review_note": "§5.2.2.1.2 lists 93/94 vs 97/98 Index pp. 146 uses 93/94.",
+    "metadata": "Sheet wording retained in description, name and unit normalized. Relationships, applicability and effects are navigation metadata. Zero duration is a form bound, not a valid new contract.",
+    "index_discrepancy": {
+      "index_pages": [
+        146
+      ],
+      "printed_number": "93/94"
+    },
+    "lag_ids": [
+      "T13"
+    ],
+    "edge_ids": [
+      "E055",
+      "E077"
+    ]
+  },
+  {
+    "decision_id": 98,
+    "official_name": "Duration of the long term loan taken out",
+    "description": "Duration of the long term loan taken out (in number of quarters.)",
+    "unit": "periods (0 to 8)",
+    "source_page": 95,
+    "department": "Finance",
+    "prerequisites": [
+      "equity, open loans, Messages"
+    ],
+    "constraints": [
+      "40% equity total LT",
+      "4 concurrent plus exceptional",
+      "up to 8 periods"
+    ],
+    "dependencies": [
+      97,
+      102,
+      106,
+      123,
+      124
+    ],
+    "operational_effects": [
+      "future financing"
+    ],
+    "financial_effects": [
+      "principal and interest"
+    ],
+    "accounting_effects": [
+      "Long term debt, Financial expenses"
+    ],
+    "risks": [
+      "delay and borrowing headroom"
+    ],
+    "time_lags": [
+      "Q request",
+      "Q+1 receipt",
+      "Q+2 first payment"
+    ],
+    "input_type": "integer",
+    "minimum": 0,
+    "maximum": 8,
+    "default_value": null,
+    "applicable_products": [],
+    "applicable_channels": [],
+    "source_references": [
+      {
+        "page": 95,
+        "section": "Model of decision sheets"
+      },
+      {
+        "page": 99,
+        "section": "Past decisions"
+      },
+      {
+        "page": 48,
+        "section": "5.2.2.1.1"
+      },
+      {
+        "page": 49,
+        "section": "5.2.2.1.2"
+      },
+      {
+        "page": 49,
+        "section": "5.2.2.1.4"
+      },
+      {
+        "page": 50,
+        "section": "5.2.2.3"
+      }
+    ],
+    "verification_status": "sheet and history matched, review",
+    "review_note": "§5.2.2.1.2 lists 93/94 vs 97/98 Index pp. 146 uses 93/94.",
+    "metadata": "Sheet wording retained in description, name and unit normalized. Relationships, applicability and effects are navigation metadata. Zero duration is a form bound, not a valid new contract.",
+    "index_discrepancy": {
+      "index_pages": [
+        146
+      ],
+      "printed_number": "93/94"
+    },
+    "lag_ids": [
+      "T13"
+    ],
+    "edge_ids": [
+      "E055",
+      "E078"
+    ]
+  },
+  {
+    "decision_id": 101,
+    "official_name": "Social effort",
+    "description": "Social effort (in % of the payroll)",
+    "unit": "%",
+    "source_page": 95,
+    "department": "Human resources",
+    "prerequisites": [],
+    "constraints": [
+      "no negative percentage",
+      "cumulative"
+    ],
+    "dependencies": [
+      94,
+      95
+    ],
+    "operational_effects": [
+      "social benefits"
+    ],
+    "financial_effects": [
+      "% payroll"
+    ],
+    "accounting_effects": [
+      "Personnel expenses"
+    ],
+    "risks": [
+      "future committed cost"
+    ],
+    "time_lags": [
+      "Q and later"
+    ],
+    "input_type": "number",
+    "minimum": 0,
+    "maximum": null,
+    "default_value": null,
+    "applicable_products": [],
+    "applicable_channels": [],
+    "source_references": [
+      {
+        "page": 95,
+        "section": "Model of decision sheets"
+      },
+      {
+        "page": 99,
+        "section": "Past decisions"
+      },
+      {
+        "page": 41,
+        "section": "4.3.1"
+      },
+      {
+        "page": 41,
+        "section": "4.3.2"
+      },
+      {
+        "page": 44,
+        "section": "4.8.5"
+      },
+      {
+        "page": 58,
+        "section": "6.1.1.3"
+      }
+    ],
+    "verification_status": "sheet and history matched, review",
+    "review_note": "§5.2.3 labels issue 101/102. Appendix 1 lists 95 for social advantages Index pp. 158 uses 95.",
+    "metadata": "Sheet wording retained in description, name and unit normalized. Relationships, applicability and effects are navigation metadata. Zero duration is a form bound, not a valid new contract.",
+    "index_discrepancy": {
+      "index_pages": [
+        158
+      ],
+      "printed_number": "95"
+    },
+    "lag_ids": [
+      "T27"
+    ],
+    "edge_ids": []
+  },
+  {
+    "decision_id": 102,
+    "official_name": "Amount of the short term loan taken out",
+    "description": "Amount of the short term loan taken out (in thousands of euros)",
+    "unit": "K€",
+    "source_page": 95,
+    "department": "Finance",
+    "prerequisites": [
+      "last balance sheet"
+    ],
+    "constraints": [
+      "50% of FG + RM value"
+    ],
+    "dependencies": [
+      97,
+      103,
+      123,
+      124
+    ],
+    "operational_effects": [
+      "liquidity"
+    ],
+    "financial_effects": [
+      "one-quarter debt"
+    ],
+    "accounting_effects": [
+      "Short term debt, Financial expenses"
+    ],
+    "risks": [
+      "debt + overdraft limit"
+    ],
+    "time_lags": [
+      "Q draw",
+      "Q+1 repayment and interest"
+    ],
+    "input_type": "number",
+    "minimum": null,
+    "maximum": null,
+    "default_value": null,
+    "applicable_products": [],
+    "applicable_channels": [],
+    "source_references": [
+      {
+        "page": 95,
+        "section": "Model of decision sheets"
+      },
+      {
+        "page": 99,
+        "section": "Past decisions"
+      },
+      {
+        "page": 50,
+        "section": "5.2.2.2.2"
+      },
+      {
+        "page": 50,
+        "section": "5.2.2.2.3"
+      },
+      {
+        "page": 50,
+        "section": "5.2.2.3"
+      },
+      {
+        "page": 55,
+        "section": "5.4"
+      }
+    ],
+    "verification_status": "sheet and history matched, review",
+    "review_note": "§5.2.3 labels issue 101/102 Index pp. 157 uses 96.",
+    "metadata": "Sheet wording retained in description, name and unit normalized. Relationships, applicability and effects are navigation metadata. Zero duration is a form bound, not a valid new contract.",
+    "index_discrepancy": {
+      "index_pages": [
+        157
+      ],
+      "printed_number": "96"
+    },
+    "lag_ids": [
+      "T14"
+    ],
+    "edge_ids": [
+      "E054",
+      "E079"
+    ]
+  },
+  {
+    "decision_id": 103,
+    "official_name": "Bill of exchange (draft) discounted by the bank",
+    "description": "Bill of exchange (draft) discounted by the bank (in thousands of euros)",
+    "unit": "K€",
+    "source_page": 95,
+    "department": "Finance",
+    "prerequisites": [
+      "eligible bills"
+    ],
+    "constraints": [
+      "bank ceiling, 50% in P0 until changed"
+    ],
+    "dependencies": [
+      102,
+      104,
+      123
+    ],
+    "operational_effects": [
+      "faster collections"
+    ],
+    "financial_effects": [
+      "0.9 × basic ST rate"
+    ],
+    "accounting_effects": [
+      "gross collection, Financial expenses"
+    ],
+    "risks": [
+      "bank ceiling can change"
+    ],
+    "time_lags": [
+      "Q collection",
+      "Q+1 sales VAT"
+    ],
+    "input_type": "number",
+    "minimum": null,
+    "maximum": null,
+    "default_value": null,
+    "applicable_products": [],
+    "applicable_channels": [],
+    "source_references": [
+      {
+        "page": 95,
+        "section": "Model of decision sheets"
+      },
+      {
+        "page": 99,
+        "section": "Past decisions"
+      },
+      {
+        "page": 49,
+        "section": "5.2.2.2.1"
+      },
+      {
+        "page": 48,
+        "section": "5.2.2"
+      },
+      {
+        "page": 65,
+        "section": "6.4.2"
+      }
+    ],
+    "verification_status": "sheet and history matched, review",
+    "review_note": "Appendix 1 and index also use 97 Index pp. 140 uses 97.",
+    "metadata": "Sheet wording retained in description, name and unit normalized. Relationships, applicability and effects are navigation metadata. Zero duration is a form bound, not a valid new contract.",
+    "index_discrepancy": {
+      "index_pages": [
+        140
+      ],
+      "printed_number": "97"
+    },
+    "lag_ids": [
+      "T10"
+    ],
+    "edge_ids": [
+      "E075"
+    ]
+  },
+  {
+    "decision_id": 104,
+    "official_name": "Rate of commercial discount granted to customers paying immediately",
+    "description": "Rate of commercial discount granted to customers paying immediately (rate in % of the sale undertaken with the customer)",
+    "unit": "%",
+    "source_page": 95,
+    "department": "Finance",
+    "prerequisites": [
+      "customer acceptance"
+    ],
+    "constraints": [
+      "% of debt"
+    ],
+    "dependencies": [
+      103,
+      123
+    ],
+    "operational_effects": [
+      "cash customer payment"
+    ],
+    "financial_effects": [
+      "discount cost"
+    ],
+    "accounting_effects": [
+      "gross collection, Financial expenses"
+    ],
+    "risks": [
+      "take-up unknown"
+    ],
+    "time_lags": [
+      "Q immediate collection",
+      "Q+1 VAT"
+    ],
+    "input_type": "number",
+    "minimum": null,
+    "maximum": null,
+    "default_value": null,
+    "applicable_products": [],
+    "applicable_channels": [],
+    "source_references": [
+      {
+        "page": 95,
+        "section": "Model of decision sheets"
+      },
+      {
+        "page": 99,
+        "section": "Past decisions"
+      },
+      {
+        "page": 48,
+        "section": "5.2.1.3"
+      },
+      {
+        "page": 65,
+        "section": "6.4.2"
+      }
+    ],
+    "verification_status": "sheet and history matched, review",
+    "review_note": "check index against sheet Index pp. 141, 145 uses 98.",
+    "metadata": "Sheet wording retained in description, name and unit normalized. Relationships, applicability and effects are navigation metadata. Zero duration is a form bound, not a valid new contract.",
+    "index_discrepancy": {
+      "index_pages": [
+        141,
+        145
+      ],
+      "printed_number": "98"
+    },
+    "lag_ids": [
+      "T11"
+    ],
+    "edge_ids": [
+      "E076"
+    ]
+  },
+  {
+    "decision_id": 105,
+    "official_name": "Global amount of dividends distributed",
+    "description": "Global amount of dividends distributed (in thousands of euros)",
+    "unit": "K€",
+    "source_page": 95,
+    "department": "Finance",
+    "prerequisites": [
+      "Q-1 balance and result"
+    ],
+    "constraints": [
+      "check 10% base and wording p.46"
+    ],
+    "dependencies": [
+      107,
+      124
+    ],
+    "operational_effects": [
+      "distribution"
+    ],
+    "financial_effects": [
+      "cash out"
+    ],
+    "accounting_effects": [
+      "equity, outside income statement"
+    ],
+    "risks": [
+      "cash shortfall"
+    ],
+    "time_lags": [
+      "Q declaration and payment"
+    ],
+    "input_type": "number",
+    "minimum": null,
+    "maximum": null,
+    "default_value": null,
+    "applicable_products": [],
+    "applicable_channels": [],
+    "source_references": [
+      {
+        "page": 95,
+        "section": "Model of decision sheets"
+      },
+      {
+        "page": 99,
+        "section": "Past decisions"
+      },
+      {
+        "page": 46,
+        "section": "5.1.1.1.4"
+      },
+      {
+        "page": 64,
+        "section": "6.2.2.1.3"
+      }
+    ],
+    "verification_status": "sheet and history matched, review",
+    "review_note": "Index pp. 142 uses 49.",
+    "metadata": "Sheet wording retained in description, name and unit normalized. Relationships, applicability and effects are navigation metadata. Zero duration is a form bound, not a valid new contract.",
+    "index_discrepancy": {
+      "index_pages": [
+        142
+      ],
+      "printed_number": "49"
+    },
+    "lag_ids": [
+      "T20"
+    ],
+    "edge_ids": [
+      "E059",
+      "E092"
+    ]
+  },
+  {
+    "decision_id": 106,
+    "official_name": "Early repayment of the last L.T. loan taken out",
+    "description": "Early repayment of the last L.T. loan taken out (Type in “yes“ or “no“)",
+    "unit": "(yes or no)",
+    "source_page": 95,
+    "department": "Finance",
+    "prerequisites": [
+      "last eligible LT loan"
+    ],
+    "constraints": [
+      "pre −3 borrowing excluded"
+    ],
+    "dependencies": [
+      97,
+      98,
+      107
+    ],
+    "operational_effects": [
+      "release debt capacity"
+    ],
+    "financial_effects": [
+      "early repayment penalty"
+    ],
+    "accounting_effects": [
+      "Financial expenses"
+    ],
+    "risks": [
+      "penalty versus saved interest"
+    ],
+    "time_lags": [
+      "penalty in repayment period"
+    ],
+    "input_type": "yes/no",
+    "minimum": null,
+    "maximum": null,
+    "default_value": null,
+    "applicable_products": [],
+    "applicable_channels": [],
+    "source_references": [
+      {
+        "page": 95,
+        "section": "Model of decision sheets"
+      },
+      {
+        "page": 99,
+        "section": "Past decisions"
+      },
+      {
+        "page": 49,
+        "section": "5.2.2.1.3"
+      },
+      {
+        "page": 49,
+        "section": "5.2.2.1.4"
+      }
+    ],
+    "verification_status": "sheet and history matched, review",
+    "review_note": "Index pp. 143 uses 100.",
+    "metadata": "Sheet wording retained in description, name and unit normalized. Relationships, applicability and effects are navigation metadata. Zero duration is a form bound, not a valid new contract.",
+    "index_discrepancy": {
+      "index_pages": [
+        143
+      ],
+      "printed_number": "100"
+    },
+    "lag_ids": [
+      "T34"
+    ],
+    "edge_ids": []
+  },
+  {
+    "decision_id": 107,
+    "official_name": "Number of new shares on offer",
+    "description": "Number of new shares on offer (in thousands of units)",
+    "unit": "KU",
+    "source_page": 95,
+    "department": "Finance",
+    "prerequisites": [
+      "M.C.S.E.O. visa and memo"
+    ],
+    "constraints": [
+      "price ≥ nominal",
+      "new shares ≤20% previously issued",
+      "price of stock ≥ nominal"
+    ],
+    "dependencies": [
+      106,
+      108,
+      123,
+      124
+    ],
+    "operational_effects": [
+      "all or none"
+    ],
+    "financial_effects": [
+      "6% fee even on subscription failure"
+    ],
+    "accounting_effects": [
+      "capital, premium, exceptional expenses"
+    ],
+    "risks": [
+      "failure, dilution"
+    ],
+    "time_lags": [
+      "Q request",
+      "Q+1 issue if authorized"
+    ],
+    "input_type": "number",
+    "minimum": null,
+    "maximum": null,
+    "default_value": null,
+    "applicable_products": [],
+    "applicable_channels": [],
+    "source_references": [
+      {
+        "page": 95,
+        "section": "Model of decision sheets"
+      },
+      {
+        "page": 99,
+        "section": "Past decisions"
+      },
+      {
+        "page": 51,
+        "section": "5.2.3.1"
+      },
+      {
+        "page": 52,
+        "section": "5.2.3.2"
+      },
+      {
+        "page": 52,
+        "section": "5.2.3.3.1"
+      },
+      {
+        "page": 52,
+        "section": "5.2.3.3.2"
+      },
+      {
+        "page": 52,
+        "section": "5.2.3.3.3"
+      }
+    ],
+    "verification_status": "sheet and history matched, review",
+    "review_note": "§5.2.3 lists 101/102 vs 107/108 Index pp. 140 uses 101/102.",
+    "metadata": "Sheet wording retained in description, name and unit normalized. Relationships, applicability and effects are navigation metadata. Zero duration is a form bound, not a valid new contract.",
+    "index_discrepancy": {
+      "index_pages": [
+        140
+      ],
+      "printed_number": "101/102"
+    },
+    "lag_ids": [
+      "T17"
+    ],
+    "edge_ids": [
+      "E060",
+      "E080"
+    ]
+  },
+  {
+    "decision_id": 108,
+    "official_name": "Issue price proposed for one share",
+    "description": "Issue price proposed for one share (in euros per share)",
+    "unit": "€./share",
+    "source_page": 95,
+    "department": "Finance",
+    "prerequisites": [
+      "M.C.S.E.O. visa and memo"
+    ],
+    "constraints": [
+      "price ≥ nominal",
+      "new shares ≤20% previously issued",
+      "price of stock ≥ nominal",
+      "minimum applies to an active issue only, P0 has no offer"
+    ],
+    "dependencies": [
+      106,
+      107,
+      123,
+      124
+    ],
+    "operational_effects": [
+      "all or none"
+    ],
+    "financial_effects": [
+      "6% fee even on subscription failure"
+    ],
+    "accounting_effects": [
+      "capital, premium, exceptional expenses"
+    ],
+    "risks": [
+      "failure, dilution"
+    ],
+    "time_lags": [
+      "Q request",
+      "Q+1 issue if authorized"
+    ],
+    "input_type": "number",
+    "minimum": 20,
+    "maximum": null,
+    "default_value": null,
+    "applicable_products": [],
+    "applicable_channels": [],
+    "source_references": [
+      {
+        "page": 95,
+        "section": "Model of decision sheets"
+      },
+      {
+        "page": 99,
+        "section": "Past decisions"
+      },
+      {
+        "page": 51,
+        "section": "5.2.3.1"
+      },
+      {
+        "page": 52,
+        "section": "5.2.3.2"
+      },
+      {
+        "page": 52,
+        "section": "5.2.3.3.1"
+      },
+      {
+        "page": 52,
+        "section": "5.2.3.3.2"
+      },
+      {
+        "page": 52,
+        "section": "5.2.3.3.3"
+      }
+    ],
+    "verification_status": "sheet and history matched, review",
+    "review_note": "§5.2.3 lists 101/102 vs 107/108 Index pp. 140 uses 101/102.",
+    "metadata": "Sheet wording retained in description, name and unit normalized. Relationships, applicability and effects are navigation metadata. Zero duration is a form bound, not a valid new contract.",
+    "index_discrepancy": {
+      "index_pages": [
+        140
+      ],
+      "printed_number": "101/102"
+    },
+    "lag_ids": [
+      "T17"
+    ],
+    "edge_ids": [
+      "E060",
+      "E081"
+    ]
+  },
+  {
+    "decision_id": 121,
+    "official_name": "Pre-tax sales planned for the following period",
+    "description": "Pre-tax sales planned for the following period (in thousands of euros)",
+    "unit": "K€",
+    "source_page": 96,
+    "department": "Finance",
+    "prerequisites": [],
+    "constraints": [
+      "following period on sheet"
+    ],
+    "dependencies": [
+      123,
+      124
+    ],
+    "operational_effects": [
+      "forecast only"
+    ],
+    "financial_effects": [],
+    "accounting_effects": [],
+    "risks": [
+      "check conflict of IDs p.50"
+    ],
+    "time_lags": [
+      "Q entry for Q+1 on sheet"
+    ],
+    "input_type": "number",
+    "minimum": null,
+    "maximum": null,
+    "default_value": null,
+    "applicable_products": [],
+    "applicable_channels": [],
+    "source_references": [
+      {
+        "page": 96,
+        "section": "Model of decision sheets"
+      },
+      {
+        "page": 99,
+        "section": "Past decisions"
+      },
+      {
+        "page": 50,
+        "section": "5.2.2.3.3"
+      }
+    ],
+    "verification_status": "sheet and history matched",
+    "review_note": null,
+    "metadata": "Sheet wording retained in description, name and unit normalized. Relationships, applicability and effects are navigation metadata. Zero duration is a form bound, not a valid new contract.",
+    "lag_ids": [
+      "T28"
+    ],
+    "edge_ids": []
+  },
+  {
+    "decision_id": 122,
+    "official_name": "Result planned for the following period",
+    "description": "Result planned for the following period (in thousands of euros)",
+    "unit": "K€",
+    "source_page": 96,
+    "department": "Finance",
+    "prerequisites": [],
+    "constraints": [
+      "following period on sheet"
+    ],
+    "dependencies": [
+      123,
+      124
+    ],
+    "operational_effects": [
+      "forecast only"
+    ],
+    "financial_effects": [],
+    "accounting_effects": [],
+    "risks": [
+      "check conflict of IDs p.50"
+    ],
+    "time_lags": [
+      "Q entry for Q+1 on sheet"
+    ],
+    "input_type": "number",
+    "minimum": null,
+    "maximum": null,
+    "default_value": null,
+    "applicable_products": [],
+    "applicable_channels": [],
+    "source_references": [
+      {
+        "page": 96,
+        "section": "Model of decision sheets"
+      },
+      {
+        "page": 99,
+        "section": "Past decisions"
+      },
+      {
+        "page": 50,
+        "section": "5.2.2.3.3"
+      }
+    ],
+    "verification_status": "sheet and history matched, review",
+    "review_note": "forecast references pp.50–51 vs 96",
+    "metadata": "Sheet wording retained in description, name and unit normalized. Relationships, applicability and effects are navigation metadata. Zero duration is a form bound, not a valid new contract.",
+    "lag_ids": [
+      "T28"
+    ],
+    "edge_ids": []
+  },
+  {
+    "decision_id": 123,
+    "official_name": "Total Collections planned for the following period",
+    "description": "Total Collections planned for the following period (in thousands of euros)",
+    "unit": "K€",
+    "source_page": 96,
+    "department": "Finance",
+    "prerequisites": [
+      "treasury plan"
+    ],
+    "constraints": [
+      "verify forecast IDs pp.50–51 vs 96"
+    ],
+    "dependencies": [
+      97,
+      102,
+      103,
+      104,
+      105,
+      107
+    ],
+    "operational_effects": [
+      "forecast comparison"
+    ],
+    "financial_effects": [
+      "FIN007 loan rates"
+    ],
+    "accounting_effects": [],
+    "risks": [
+      "definition of ratios, numbering"
+    ],
+    "time_lags": [
+      "Q forecast for Q+1 on sheet",
+      "FIN007 effective P2"
+    ],
+    "input_type": "number",
+    "minimum": null,
+    "maximum": null,
+    "default_value": null,
+    "applicable_products": [],
+    "applicable_channels": [],
+    "source_references": [
+      {
+        "page": 96,
+        "section": "Model of decision sheets"
+      },
+      {
+        "page": 99,
+        "section": "Past decisions"
+      },
+      {
+        "page": 50,
+        "section": "5.2.2.3.3"
+      },
+      {
+        "page": 51,
+        "section": "5.2.2.3.4"
+      },
+      {
+        "page": 53,
+        "section": "5.3.1"
+      },
+      {
+        "page": 65,
+        "section": "6.3"
+      }
+    ],
+    "verification_status": "sheet and history matched, review",
+    "review_note": "forecast references pp.50–51 vs 96",
+    "metadata": "Sheet wording retained in description, name and unit normalized. Relationships, applicability and effects are navigation metadata. Zero duration is a form bound, not a valid new contract.",
+    "lag_ids": [
+      "T28",
+      "T29"
+    ],
+    "edge_ids": [
+      "E051"
+    ]
+  },
+  {
+    "decision_id": 124,
+    "official_name": "Total disbursements planned for the following period",
+    "description": "Total disbursements planned for the following period (in thousands of euros)",
+    "unit": "K€",
+    "source_page": 96,
+    "department": "Finance",
+    "prerequisites": [
+      "treasury plan"
+    ],
+    "constraints": [
+      "verify forecast IDs pp.50–51 vs 96"
+    ],
+    "dependencies": [
+      97,
+      102,
+      103,
+      104,
+      105,
+      107
+    ],
+    "operational_effects": [
+      "forecast comparison"
+    ],
+    "financial_effects": [
+      "FIN007 loan rates"
+    ],
+    "accounting_effects": [],
+    "risks": [
+      "definition of ratios, numbering"
+    ],
+    "time_lags": [
+      "Q forecast for Q+1 on sheet",
+      "FIN007 effective P2"
+    ],
+    "input_type": "number",
+    "minimum": null,
+    "maximum": null,
+    "default_value": null,
+    "applicable_products": [],
+    "applicable_channels": [],
+    "source_references": [
+      {
+        "page": 96,
+        "section": "Model of decision sheets"
+      },
+      {
+        "page": 99,
+        "section": "Past decisions"
+      },
+      {
+        "page": 50,
+        "section": "5.2.2.3.3"
+      },
+      {
+        "page": 51,
+        "section": "5.2.2.3.4"
+      },
+      {
+        "page": 53,
+        "section": "5.3.1"
+      },
+      {
+        "page": 65,
+        "section": "6.3"
+      }
+    ],
+    "verification_status": "sheet and history matched, review",
+    "review_note": "forecast references pp.50–51 vs 96",
+    "metadata": "Sheet wording retained in description, name and unit normalized. Relationships, applicability and effects are navigation metadata. Zero duration is a form bound, not a valid new contract.",
+    "lag_ids": [
+      "T28",
+      "T29"
+    ],
+    "edge_ids": [
+      "E051"
+    ]
+  },
+  {
+    "decision_id": 131,
+    "official_name": "Number of shares of firm 1 bought or sold",
+    "description": "Number of shares of firm 1 bought or sold (in positive units in case of purchase, negative otherwise)",
+    "unit": "U",
+    "source_page": 96,
+    "department": "Finance",
+    "prerequisites": [
+      "verify authorization, holding and target"
+    ],
+    "constraints": [
+      "no self-control",
+      "15% per period",
+      "30% holding",
+      "prohibited P1"
+    ],
+    "dependencies": [
+      105,
+      123,
+      124
+    ],
+    "operational_effects": [
+      "purchase or sale"
+    ],
+    "financial_effects": [
+      "cash settlement"
+    ],
+    "accounting_effects": [
+      "portfolio, revaluation, realized gain/loss"
+    ],
+    "risks": [
+      "sanctions, rationing, publication threshold"
+    ],
+    "time_lags": [
+      "Q market, payment and delivery at end of period"
+    ],
+    "input_type": "signed number",
+    "minimum": null,
+    "maximum": null,
+    "default_value": null,
+    "applicable_products": [],
+    "applicable_channels": [],
+    "source_references": [
+      {
+        "page": 96,
+        "section": "Model of decision sheets"
+      },
+      {
+        "page": 99,
+        "section": "Past decisions"
+      },
+      {
+        "page": 53,
+        "section": "5.3.2.1"
+      },
+      {
+        "page": 54,
+        "section": "5.3.2.2"
+      },
+      {
+        "page": 54,
+        "section": "5.3.2.3"
+      },
+      {
+        "page": 76,
+        "section": "7.4"
+      }
+    ],
+    "verification_status": "sheet and history matched, review",
+    "review_note": "§5.3.2 lists 108–112 and p.96 warns of prohibition Index pp. 158 uses 106 and following.",
+    "metadata": "Sheet wording retained in description, name and unit normalized. Relationships, applicability and effects are navigation metadata. Zero duration is a form bound, not a valid new contract.",
+    "index_discrepancy": {
+      "index_pages": [
+        158
+      ],
+      "printed_number": "106 and following"
+    },
+    "lag_ids": [
+      "T18",
+      "T19"
+    ],
+    "edge_ids": [
+      "E082",
+      "E087"
+    ]
+  },
+  {
+    "decision_id": 132,
+    "official_name": "Number of shares of firm 2 bought or sold",
+    "description": "Number of shares of firm 2 bought or sold ((in positive units in case of purchase, negative otherwise)",
+    "unit": "U",
+    "source_page": 96,
+    "department": "Finance",
+    "prerequisites": [
+      "verify authorization, holding and target"
+    ],
+    "constraints": [
+      "no self-control",
+      "15% per period",
+      "30% holding",
+      "prohibited P1"
+    ],
+    "dependencies": [
+      105,
+      123,
+      124
+    ],
+    "operational_effects": [
+      "purchase or sale"
+    ],
+    "financial_effects": [
+      "cash settlement"
+    ],
+    "accounting_effects": [
+      "portfolio, revaluation, realized gain/loss"
+    ],
+    "risks": [
+      "sanctions, rationing, publication threshold"
+    ],
+    "time_lags": [
+      "Q market, payment and delivery at end of period"
+    ],
+    "input_type": "signed number",
+    "minimum": null,
+    "maximum": null,
+    "default_value": null,
+    "applicable_products": [],
+    "applicable_channels": [],
+    "source_references": [
+      {
+        "page": 96,
+        "section": "Model of decision sheets"
+      },
+      {
+        "page": 99,
+        "section": "Past decisions"
+      },
+      {
+        "page": 53,
+        "section": "5.3.2.1"
+      },
+      {
+        "page": 54,
+        "section": "5.3.2.2"
+      },
+      {
+        "page": 54,
+        "section": "5.3.2.3"
+      },
+      {
+        "page": 76,
+        "section": "7.4"
+      }
+    ],
+    "verification_status": "sheet and history matched, review",
+    "review_note": "§5.3.2 lists 108–112 and p.96 warns of prohibition Index pp. 158 uses 106 and following.",
+    "metadata": "Sheet wording retained in description, name and unit normalized. Relationships, applicability and effects are navigation metadata. Zero duration is a form bound, not a valid new contract.",
+    "index_discrepancy": {
+      "index_pages": [
+        158
+      ],
+      "printed_number": "106 and following"
+    },
+    "lag_ids": [
+      "T18",
+      "T19"
+    ],
+    "edge_ids": [
+      "E083",
+      "E088"
+    ]
+  },
+  {
+    "decision_id": 133,
+    "official_name": "Number of shares of firm 3 bought or sold",
+    "description": "Number of shares of firm 3 bought or sold (in positive units in case of purchase, negative otherwise)",
+    "unit": "U",
+    "source_page": 96,
+    "department": "Finance",
+    "prerequisites": [
+      "verify authorization, holding and target"
+    ],
+    "constraints": [
+      "no self-control",
+      "15% per period",
+      "30% holding",
+      "prohibited P1"
+    ],
+    "dependencies": [
+      105,
+      123,
+      124
+    ],
+    "operational_effects": [
+      "purchase or sale"
+    ],
+    "financial_effects": [
+      "cash settlement"
+    ],
+    "accounting_effects": [
+      "portfolio, revaluation, realized gain/loss"
+    ],
+    "risks": [
+      "sanctions, rationing, publication threshold"
+    ],
+    "time_lags": [
+      "Q market, payment and delivery at end of period"
+    ],
+    "input_type": "signed number",
+    "minimum": null,
+    "maximum": null,
+    "default_value": null,
+    "applicable_products": [],
+    "applicable_channels": [],
+    "source_references": [
+      {
+        "page": 96,
+        "section": "Model of decision sheets"
+      },
+      {
+        "page": 99,
+        "section": "Past decisions"
+      },
+      {
+        "page": 53,
+        "section": "5.3.2.1"
+      },
+      {
+        "page": 54,
+        "section": "5.3.2.2"
+      },
+      {
+        "page": 54,
+        "section": "5.3.2.3"
+      },
+      {
+        "page": 76,
+        "section": "7.4"
+      }
+    ],
+    "verification_status": "sheet and history matched, review",
+    "review_note": "§5.3.2 lists 108–112 and p.96 warns of prohibition Index pp. 158 uses 106 and following.",
+    "metadata": "Sheet wording retained in description, name and unit normalized. Relationships, applicability and effects are navigation metadata. Zero duration is a form bound, not a valid new contract.",
+    "index_discrepancy": {
+      "index_pages": [
+        158
+      ],
+      "printed_number": "106 and following"
+    },
+    "lag_ids": [
+      "T18",
+      "T19"
+    ],
+    "edge_ids": [
+      "E084",
+      "E089"
+    ]
+  },
+  {
+    "decision_id": 134,
+    "official_name": "Number of shares of firm 4 bought or sold",
+    "description": "Number of shares of firm 4 bought or sold (in positive units in case of purchase, negative otherwise)",
+    "unit": "U",
+    "source_page": 96,
+    "department": "Finance",
+    "prerequisites": [
+      "verify authorization, holding and target"
+    ],
+    "constraints": [
+      "no self-control",
+      "15% per period",
+      "30% holding",
+      "prohibited P1"
+    ],
+    "dependencies": [
+      105,
+      123,
+      124
+    ],
+    "operational_effects": [
+      "purchase or sale"
+    ],
+    "financial_effects": [
+      "cash settlement"
+    ],
+    "accounting_effects": [
+      "portfolio, revaluation, realized gain/loss"
+    ],
+    "risks": [
+      "sanctions, rationing, publication threshold"
+    ],
+    "time_lags": [
+      "Q market, payment and delivery at end of period"
+    ],
+    "input_type": "signed number",
+    "minimum": null,
+    "maximum": null,
+    "default_value": null,
+    "applicable_products": [],
+    "applicable_channels": [],
+    "source_references": [
+      {
+        "page": 96,
+        "section": "Model of decision sheets"
+      },
+      {
+        "page": 99,
+        "section": "Past decisions"
+      },
+      {
+        "page": 53,
+        "section": "5.3.2.1"
+      },
+      {
+        "page": 54,
+        "section": "5.3.2.2"
+      },
+      {
+        "page": 54,
+        "section": "5.3.2.3"
+      },
+      {
+        "page": 76,
+        "section": "7.4"
+      }
+    ],
+    "verification_status": "sheet and history matched, review",
+    "review_note": "§5.3.2 lists 108–112 and p.96 warns of prohibition Index pp. 158 uses 106 and following.",
+    "metadata": "Sheet wording retained in description, name and unit normalized. Relationships, applicability and effects are navigation metadata. Zero duration is a form bound, not a valid new contract.",
+    "index_discrepancy": {
+      "index_pages": [
+        158
+      ],
+      "printed_number": "106 and following"
+    },
+    "lag_ids": [
+      "T18",
+      "T19"
+    ],
+    "edge_ids": [
+      "E085",
+      "E090"
+    ]
+  },
+  {
+    "decision_id": 135,
+    "official_name": "Number of shares of firm 5 bought or sold",
+    "description": "Number of shares of firm 5 bought or sold (in positive units in case of purchase, negative otherwise)",
+    "unit": "U",
+    "source_page": 96,
+    "department": "Finance",
+    "prerequisites": [
+      "verify authorization, holding and target"
+    ],
+    "constraints": [
+      "no self-control",
+      "15% per period",
+      "30% holding",
+      "prohibited P1"
+    ],
+    "dependencies": [
+      105,
+      123,
+      124
+    ],
+    "operational_effects": [
+      "purchase or sale"
+    ],
+    "financial_effects": [
+      "cash settlement"
+    ],
+    "accounting_effects": [
+      "portfolio, revaluation, realized gain/loss"
+    ],
+    "risks": [
+      "sanctions, rationing, publication threshold"
+    ],
+    "time_lags": [
+      "Q market, payment and delivery at end of period"
+    ],
+    "input_type": "signed number",
+    "minimum": null,
+    "maximum": null,
+    "default_value": null,
+    "applicable_products": [],
+    "applicable_channels": [],
+    "source_references": [
+      {
+        "page": 96,
+        "section": "Model of decision sheets"
+      },
+      {
+        "page": 99,
+        "section": "Past decisions"
+      },
+      {
+        "page": 53,
+        "section": "5.3.2.1"
+      },
+      {
+        "page": 54,
+        "section": "5.3.2.2"
+      },
+      {
+        "page": 54,
+        "section": "5.3.2.3"
+      },
+      {
+        "page": 76,
+        "section": "7.4"
+      }
+    ],
+    "verification_status": "sheet and history matched, review",
+    "review_note": "§5.3.2 lists 108–112 and p.96 warns of prohibition Index pp. 158 uses 106 and following.",
+    "metadata": "Sheet wording retained in description, name and unit normalized. Relationships, applicability and effects are navigation metadata. Zero duration is a form bound, not a valid new contract.",
+    "index_discrepancy": {
+      "index_pages": [
+        158
+      ],
+      "printed_number": "106 and following"
+    },
+    "lag_ids": [
+      "T18",
+      "T19"
+    ],
+    "edge_ids": [
+      "E086",
+      "E091"
+    ]
+  }
+]

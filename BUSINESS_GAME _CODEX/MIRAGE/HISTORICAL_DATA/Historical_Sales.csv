@@ -1,0 +1,37 @@
+﻿period,metric,value,raw_value,unit,source_page,source_section,extraction_method,verification_status,company,product,channel,series
+-11,"A sales, approximate",505,505,KU,12,1.2.2.1,native layout,approximate as printed,X,A,TO,approximate
+-10,"A sales, approximate",421,421,KU,12,1.2.2.1,native layout,approximate as printed,X,A,TO,approximate
+-9,"A sales, approximate",338,338,KU,12,1.2.2.1,native layout,approximate as printed,X,A,TO,approximate
+-8,"A sales, approximate",436,436,KU,12,1.2.2.1,native layout,approximate as printed,X,A,TO,approximate
+-7,"A sales, approximate",532,532,KU,12,1.2.2.1,native layout,approximate as printed,X,A,TO,approximate
+-6,"A sales, approximate",443,443,KU,12,1.2.2.1,native layout,approximate as printed,X,A,TO,approximate
+-5,"A sales, approximate",354,354,KU,12,1.2.2.1,native layout,approximate as printed,X,A,TO,approximate
+-4,"A sales, approximate",451,451,KU,12,1.2.2.1,native layout,approximate as printed,X,A,TO,approximate
+-3,"A sales, approximate",568,568,KU,12,1.2.2.1,native layout,approximate as printed,X,A,TO,approximate
+-2,"A sales, approximate",506,506,KU,12,1.2.2.1,native layout,approximate as printed,X,A,TO,approximate
+-1,"A sales, approximate",385,385,KU,12,1.2.2.1,native layout,approximate as printed,X,A,TO,approximate
+0,"A sales, approximate",467,467,KU,12,1.2.2.1,native layout,approximate as printed,X,A,TO,approximate
+-3,Sales (U),568487,"568,487",U,106,Stocks,glyph OCR 134/105 + layout,dual glyph check,1,A,TO,screen
+-3,Sales (U),0,0,U,106,Stocks,glyph OCR 134/105 + layout,dual glyph check,1,B,TO,screen
+-3,Sales (U),0,0,U,106,Stocks,glyph OCR 134/105 + layout,dual glyph check,1,C,TO,screen
+-3,Sales (U),0,0,U,106,Stocks,glyph OCR 134/105 + layout,dual glyph check,1,A,MR,screen
+-3,Sales (U),0,0,U,106,Stocks,glyph OCR 134/105 + layout,dual glyph check,1,B,MR,screen
+-3,Sales (U),0,0,U,106,Stocks,glyph OCR 134/105 + layout,dual glyph check,1,C,MR,screen
+-2,Sales (U),505850,"505,850",U,115,Stocks,glyph OCR 134/105 + layout,dual glyph check,1,A,TO,screen
+-2,Sales (U),0,0,U,115,Stocks,glyph OCR 134/105 + layout,dual glyph check,1,B,TO,screen
+-2,Sales (U),0,0,U,115,Stocks,glyph OCR 134/105 + layout,dual glyph check,1,C,TO,screen
+-2,Sales (U),0,0,U,115,Stocks,glyph OCR 134/105 + layout,dual glyph check,1,A,MR,screen
+-2,Sales (U),19743,"19,743",U,115,Stocks,glyph OCR 134/105 + layout,dual glyph check,1,B,MR,screen
+-2,Sales (U),0,0,U,115,Stocks,glyph OCR 134/105 + layout,dual glyph check,1,C,MR,screen
+-1,Sales (U),385018,"385,018",U,124,Stocks,glyph OCR 134/105 + layout,dual glyph check,1,A,TO,screen
+-1,Sales (U),0,0,U,124,Stocks,glyph OCR 134/105 + layout,dual glyph check,1,B,TO,screen
+-1,Sales (U),0,0,U,124,Stocks,glyph OCR 134/105 + layout,dual glyph check,1,C,TO,screen
+-1,Sales (U),0,0,U,124,Stocks,glyph OCR 134/105 + layout,dual glyph check,1,A,MR,screen
+-1,Sales (U),106854,"106,854",U,124,Stocks,glyph OCR 134/105 + layout,dual glyph check,1,B,MR,screen
+-1,Sales (U),0,0,U,124,Stocks,glyph OCR 134/105 + layout,dual glyph check,1,C,MR,screen
+0,Sales (U),467154,"467,154",U,133,Stocks,glyph OCR 134/105 + layout,dual glyph check,1,A,TO,screen
+0,Sales (U),0,0,U,133,Stocks,glyph OCR 134/105 + layout,dual glyph check,1,B,TO,screen
+0,Sales (U),0,0,U,133,Stocks,glyph OCR 134/105 + layout,dual glyph check,1,C,TO,screen
+0,Sales (U),0,0,U,133,Stocks,glyph OCR 134/105 + layout,dual glyph check,1,A,MR,screen
+0,Sales (U),93722,"93,722",U,133,Stocks,glyph OCR 134/105 + layout,dual glyph check,1,B,MR,screen
+0,Sales (U),0,0,U,133,Stocks,glyph OCR 134/105 + layout,dual glyph check,1,C,MR,screen

@@ -1,0 +1,105 @@
+﻿question_id,question
+Q001,Combien de firmes compte normalement un univers et quelles variantes sont évoquées ?
+Q002,Que désignent TO et MR ?
+Q003,Sur quelle zone géographique l’entreprise peut-elle vendre ses produits en temps normal ?
+Q004,Quelle matière est naturelle et comment les matières se combinent-elles ?
+Q005,Quel atelier est commun aux trois produits ?
+Q006,Où trouve-t-on la valeur du cours de l’action de la période précédente ?
+Q007,Quel service fournit les comptes annuels des autres entreprises ?
+Q008,À quoi correspond l’enquête A ?
+Q009,Combien de points de vente TO le manuel mentionne-t-il environ ?
+Q010,Quelle est la base temporelle du General Price Index et du Wage index ?
+Q011,Quels prix et capacités de référence des lignes neuves le manuel donne-t-il en P−3 ?
+Q012,"Quels sont les taux de congés pour P1, P2 et P3 ?"
+Q013,Quel taux de cotisations est indiqué en P0 ?
+Q014,Quels sont les taux bancaires de base du mémo P0 ?
+Q015,Quel est le prix HT de N pour 2 700 KU par trimestre et 3 périodes dans la grille de fin P0 ?
+Q016,Quelle part du chiffre d’affaires est admise pour l’escompte bancaire en P0 ?
+Q017,Un produit identique peut-il avoir deux prix catalogue différents selon le réseau ?
+Q018,Que signifie la qualité 65 dans la feuille ?
+Q019,Comment la production requise déclenche-t-elle des heures supplémentaires ?
+Q020,Comment le jeu détermine-t-il l’emploi saisonnier ?
+Q021,Quels salariés doivent passer par le réseau TO avant d’aller en MR ?
+Q022,Peut-on réduire l’effort social cumulé par une valeur négative ?
+Q023,Quelle méthode de valorisation du stock établit le résultat fiscal ?
+Q024,Pourquoi le montant Sales (KE) de Stocks ne représente-t-il pas le chiffre d’affaires ?
+Q025,À quelle condition une coopération entre concurrents pourrait-elle devenir négociable ?
+Q026,Une variation de qualité de 50 à 60 impose-t-elle le déstockage ?
+Q027,La revente à perte est-elle interdite de la même façon au fabricant et au distributeur ?
+Q028,Peut-on ne rien produire sur un réseau mais refuser des commandes alors que le stock existe ?
+Q029,Une M1 neuve peut-elle être revendue après une seule période ?
+Q030,Le contrat d’entretien facture-t-il les lignes inactives ?
+Q031,La pénalité de remboursement anticipé permet-elle de solder l’emprunt antérieur à P−3 ?
+Q032,Un impayé client annule-t-il la TVA de la vente ?
+Q033,Quels contrôles relier avant de proposer la production de C ?
+Q034,Quel effet combiné aurait une baisse de qualité de B-MR de 50 à 35 avec un stock existant ?
+Q035,Comment une rupture de N se répercute-t-elle sur le plan de financement ?
+Q036,Comment distinguer une dépense de promotion du coût de l’emballage recyclé ?
+Q037,Quelles données de clôture déterminent les possibilités de nouveaux emprunts ?
+Q038,Que faut-il rapprocher pour expliquer la différence entre la trésorerie et le résultat P0 ?
+Q039,"Si les taux de base montent, FIN007 s’applique-t-il aussi au découvert et aux effets escomptés ?"
+Q040,Pourquoi une augmentation de volumes peut-elle dégrader la trésorerie malgré une marge positive ?
+Q041,"Quels champs règlent le prix, le rabais et la promotion de B-MR ?"
+Q042,Où saisir la production C-MR et dans quelle unité si elle est autorisée ?
+Q043,"Comment renseigner les sondages A, C et G ?"
+Q044,Quels numéros distinguent la quantité et la durée de S ?
+Q045,Quelles décisions distinguent utilisation et achat des machines ?
+Q046,Comment saisir le licenciement de huit ouvriers ?
+Q047,Quels champs utiliser pour demander 1 500 K€ de prêt long sur six trimestres ?
+Q048,Quels champs correspondent aux encaissements et décaissements prévus ?
+Q049,Quel est le plafond ST brut calculé depuis les stocks publiés P0 ?
+Q050,Quelle marge LT ressort des comptes P0 avant autres engagements ?
+Q051,Quel serait le coût de remboursement anticipé d’un prêt éligible de 1 500 K€ restant dû pendant six trimestres ?
+Q052,Quelle charge annuelle de taux s’applique au découvert si le taux de base ST vaut 24 % ?
+Q053,"Pour une émission autorisée de 100 000 titres à 25 € qui ne trouve aucun souscripteur, quels frais restent dus ?"
+Q054,Quel est R1 à partir du bilan P0 ?
+Q055,Quel est R2 en P0 ?
+Q056,"Pour 180 000 € de charges fixes, un prix net de 20 € et un coût variable de 14 €, quel point mort ?"
+Q057,Combien d’unités de matières faut-il pour 100 KU de A et 50 KU de B ?
+Q058,Quels besoins N et S pour 120 000 unités B à 50 % ?
+Q059,"Combien de postes requièrent 17 M1 et aucune M2, M inclus ?"
+Q060,"Avec 560 permanents, 21 % en congé et 13 M1 actives, quel renfort théorique ?"
+Q061,Quelle capacité de la flotte P0 correspond à 17 lignes actives sur 18 identiques ?
+Q062,"Si TCi vaut 100 000 U et l’absentéisme 7 %, quelle est RCi ?"
+Q063,"Sans entretien, quelle capacité subsiste au trimestre suivant sur 200 000 U initiales sans variation de parc ?"
+Q064,"Quel coût total pour 20 heures supplémentaires sur 100 heures normales à 10 €/h, si elles sont autorisées ?"
+Q065,Une M2 commandée en Q devient-elle utilisable avant son paiement ?
+Q066,Quels délais pour un achat normal de N livré en Q ?
+Q067,Une M1 vendue en Q est-elle encore productive ce trimestre ?
+Q068,Quand débute le remboursement d’un LT demandé en Q ?
+Q069,Quand un emprunt ST demandé en Q est-il remboursé ?
+Q070,Quand l’entreprise connaît-elle le succès d’une augmentation de capital ?
+Q071,Quand les ouvriers embauchés et les nouveaux vendeurs deviennent-ils opérationnels ?
+Q072,Une vente avec paiement immédiat accélère-t-elle aussi la TVA ?
+Q073,Quels sont les résultats nets des périodes −3 à 0 et leur somme sur les nombres affichés ?
+Q074,Le bilan de P−2 est-il équilibré ?
+Q075,Quelle est la trésorerie nette au bilan P0 et pourquoi vérifier l’annexe ?
+Q076,Quelles ventes en unités B-MR ont été observées de P−2 à P0 ?
+Q077,Retrouver le stock final de A-TO en P0.
+Q078,Retrouver le stock final de S en P0.
+Q079,Quel écart apparaît entre le mémo P−1 et la vente de deux M1 ?
+Q080,Comparer le prix net choisi de B-MR en P0 à son tarif et sa remise.
+Q081,Faut-il renouveler à l’identique la commande S en P1 pour garantir la dernière livraison ?
+Q082,Comment comparer achat d’une M1 et heures supplémentaires pour un pic en Q ?
+Q083,Comment évaluer l’opportunité de l’étude F ?
+Q084,Comment tester un lancement A-MR sans supposer les volumes ?
+Q085,Comment comparer ST et escompte bancaire pour couvrir une tension immédiate ?
+Q086,Quels tests mener avant une distribution de dividendes malgré le bénéfice P0 ?
+Q087,Comment vérifier qu’une réduction de prix peut être rentable ?
+Q088,Comment préparer une stratégie sociale face au trimestre de congés élevé ?
+Q089,Quelle est la valeur exacte de l’élasticité-prix de A-TO en P1 ?
+Q090,Quel budget minimum D96 garantit l’accès à C et à quelle date ?
+Q091,Quel pourcentage exact de clients acceptera en P1 un escompte de 5 % ?
+Q092,Quelle sera la demande exacte de B-MR de notre principal concurrent en P2 ?
+Q093,Quelle formule interne agrège les actions de RSE dans un score précis ?
+Q094,Quel prix exact offrira le discounter après un changement de 20 points ?
+Q095,Quels seront les taux LT et ST en P1 si seul le mémo P0 est disponible ?
+Q096,Quel est le cours certain de l’action de Firm 3 à la clôture de P1 ?
+Q097,"Puisque les 18 M1 historiques produisent chacune 65 000 U, la capacité de P0 vaut-elle 1 170 000 U ?"
+Q098,Pourquoi soustraire la promotion du prix net-net pour déterminer le plancher légal du distributeur ?
+Q099,Le recyclage garantit-il 10 % de ventes supplémentaires dès le premier trimestre ?
+Q100,"Comme le contrat de 1 000 KU sur quatre trimestres livre 250 KU par trimestre, doit-on le saisir chaque fois ?"
+Q101,"Les actionnaires ayant toujours le droit d’acheter leurs propres titres, quelle quantité la société peut-elle racheter en P1 ?"
+Q102,"Puisque les cellules historiques de prévision sont à zéro, quelles ventes l’équipe avait-elle prévues ?"
+Q103,La p. 83 établit-elle une trésorerie nette officielle de −873 K€ pour l’état initial ?
+Q104,Le taux de 50 % sur les bénéfices s’applique-t-il pendant toute la simulation ?

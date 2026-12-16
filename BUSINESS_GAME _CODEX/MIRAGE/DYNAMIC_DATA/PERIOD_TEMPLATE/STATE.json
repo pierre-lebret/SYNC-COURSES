@@ -1,0 +1,27 @@
+{
+  "current_period": null,
+  "company": null,
+  "source": null,
+  "scope": null,
+  "finance": {},
+  "machines": {},
+  "personnel": {},
+  "raw_materials": {},
+  "product_channels": {},
+  "economic_indicators": [],
+  "previous_decisions": {},
+  "commitments": [],
+  "investments_in_progress": {},
+  "official_updates": [],
+  "unresolved": [],
+  "marketing": {},
+  "observation_schema": {
+    "value": null,
+    "period": null,
+    "unit": null,
+    "source_page": null,
+    "source_section": null,
+    "verification_status": null,
+    "applies_period": null
+  }
+}

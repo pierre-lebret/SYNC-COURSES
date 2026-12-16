@@ -1,0 +1,301 @@
+﻿period,company,decision_id,printed_label,raw_value,value,code,unit,source_page,source_section,extraction_method,verification_status,product,channel,official_name,sheet_page,review_note
+-3,X,11,Selling price A TO (€/Unit),17.90,17.9,,€/U,98,Past decisions,native layout,as printed,A,TO,Selling price of product ATO,92,
+-2,X,11,Selling price A TO (€/Unit),18.00,18.0,,€/U,98,Past decisions,native layout,as printed,A,TO,Selling price of product ATO,92,
+-1,X,11,Selling price A TO (€/Unit),19.60,19.6,,€/U,98,Past decisions,native layout,as printed,A,TO,Selling price of product ATO,92,
+0,X,11,Selling price A TO (€/Unit),20.60,20.6,,€/U,98,Past decisions,native layout,as printed,A,TO,Selling price of product ATO,92,
+-3,X,12,Promotion A TO (€/Unit),0.60,0.6,,€/U,98,Past decisions,native layout,as printed,A,TO,Promotion of product ATO,92,
+-2,X,12,Promotion A TO (€/Unit),0.40,0.4,,€/U,98,Past decisions,native layout,as printed,A,TO,Promotion of product ATO,92,
+-1,X,12,Promotion A TO (€/Unit),0.40,0.4,,€/U,98,Past decisions,native layout,as printed,A,TO,Promotion of product ATO,92,
+0,X,12,Promotion A TO (€/Unit),0.30,0.3,,€/U,98,Past decisions,native layout,as printed,A,TO,Promotion of product ATO,92,
+-3,X,13,Production A TO (KU),470,470,,KU,98,Past decisions,native layout,as printed,A,TO,Production of product ATO,92,isolated E following KU on p.92
+-2,X,13,Production A TO (KU),200,200,,KU,98,Past decisions,native layout,as printed,A,TO,Production of product ATO,92,isolated E following KU on p.92
+-1,X,13,Production A TO (KU),250,250,,KU,98,Past decisions,native layout,as printed,A,TO,Production of product ATO,92,isolated E following KU on p.92
+0,X,13,Production A TO (KU),420,420,,KU,98,Past decisions,native layout,as printed,A,TO,Production of product ATO,92,isolated E following KU on p.92
+-3,X,14,Quality A TO (%),100,100,,%,98,Past decisions,native layout,as printed,A,TO,Quality of product ATO,92,
+-2,X,14,Quality A TO (%),100,100,,%,98,Past decisions,native layout,as printed,A,TO,Quality of product ATO,92,
+-1,X,14,Quality A TO (%),100,100,,%,98,Past decisions,native layout,as printed,A,TO,Quality of product ATO,92,
+0,X,14,Quality A TO (%),100,100,,%,98,Past decisions,native layout,as printed,A,TO,Quality of product ATO,92,
+-3,X,15,Recycled packaging A TO (Yes or No),NO,,NO,(yes or no),98,Past decisions,native layout,as printed,A,TO,Recycled Packaging for product ATO,92,
+-2,X,15,Recycled packaging A TO (Yes or No),NO,,NO,(yes or no),98,Past decisions,native layout,as printed,A,TO,Recycled Packaging for product ATO,92,
+-1,X,15,Recycled packaging A TO (Yes or No),NO,,NO,(yes or no),98,Past decisions,native layout,as printed,A,TO,Recycled Packaging for product ATO,92,
+0,X,15,Recycled packaging A TO (Yes or No),NO,,NO,(yes or no),98,Past decisions,native layout,as printed,A,TO,Recycled Packaging for product ATO,92,
+-3,X,21,Price list A MR (€/Unit),0.00,0.0,,€/U,98,Past decisions,native layout,as printed,A,MR,Selling price tariff of product AMR,92,
+-2,X,21,Price list A MR (€/Unit),0.00,0.0,,€/U,98,Past decisions,native layout,as printed,A,MR,Selling price tariff of product AMR,92,
+-1,X,21,Price list A MR (€/Unit),0.00,0.0,,€/U,98,Past decisions,native layout,as printed,A,MR,Selling price tariff of product AMR,92,
+0,X,21,Price list A MR (€/Unit),0.00,0.0,,€/U,98,Past decisions,native layout,as printed,A,MR,Selling price tariff of product AMR,92,
+-3,X,22,Rebate A MR (%),0.00,0.0,,%,98,Past decisions,native layout,as printed,A,MR,Rebate granted to supermarkets on the sale of product AMR,92,
+-2,X,22,Rebate A MR (%),0.00,0.0,,%,98,Past decisions,native layout,as printed,A,MR,Rebate granted to supermarkets on the sale of product AMR,92,
+-1,X,22,Rebate A MR (%),0.00,0.0,,%,98,Past decisions,native layout,as printed,A,MR,Rebate granted to supermarkets on the sale of product AMR,92,
+0,X,22,Rebate A MR (%),0.00,0.0,,%,98,Past decisions,native layout,as printed,A,MR,Rebate granted to supermarkets on the sale of product AMR,92,
+-3,X,23,Promotion A MR (€/U),0.00,0.0,,€/U,98,Past decisions,native layout,as printed,A,MR,Promotion of product AMR,92,
+-2,X,23,Promotion A MR (€/U),0.00,0.0,,€/U,98,Past decisions,native layout,as printed,A,MR,Promotion of product AMR,92,
+-1,X,23,Promotion A MR (€/U),0.00,0.0,,€/U,98,Past decisions,native layout,as printed,A,MR,Promotion of product AMR,92,
+0,X,23,Promotion A MR (€/U),0.00,0.0,,€/U,98,Past decisions,native layout,as printed,A,MR,Promotion of product AMR,92,
+-3,X,24,Production A MR (%),0,0,,KU,98,Past decisions,native layout,as printed,A,MR,Production of product AMR,92,% on p.98 versus KU on p.92
+-2,X,24,Production A MR (%),0,0,,KU,98,Past decisions,native layout,as printed,A,MR,Production of product AMR,92,% on p.98 versus KU on p.92
+-1,X,24,Production A MR (%),0,0,,KU,98,Past decisions,native layout,as printed,A,MR,Production of product AMR,92,% on p.98 versus KU on p.92
+0,X,24,Production A MR (%),0,0,,KU,98,Past decisions,native layout,as printed,A,MR,Production of product AMR,92,% on p.98 versus KU on p.92
+-3,X,25,Quality A MR (%),0,0,,%,98,Past decisions,native layout,as printed,A,MR,Quality of product AMR,92,
+-2,X,25,Quality A MR (%),0,0,,%,98,Past decisions,native layout,as printed,A,MR,Quality of product AMR,92,
+-1,X,25,Quality A MR (%),0,0,,%,98,Past decisions,native layout,as printed,A,MR,Quality of product AMR,92,
+0,X,25,Quality A MR (%),0,0,,%,98,Past decisions,native layout,as printed,A,MR,Quality of product AMR,92,
+-3,X,26,Recycled packaging A MR (Yes or No),NO,,NO,(yes or no),98,Past decisions,native layout,as printed,A,MR,Recycled Packaging for product AMR,92,
+-2,X,26,Recycled packaging A MR (Yes or No),NO,,NO,(yes or no),98,Past decisions,native layout,as printed,A,MR,Recycled Packaging for product AMR,92,
+-1,X,26,Recycled packaging A MR (Yes or No),NO,,NO,(yes or no),98,Past decisions,native layout,as printed,A,MR,Recycled Packaging for product AMR,92,
+0,X,26,Recycled packaging A MR (Yes or No),NO,,NO,(yes or no),98,Past decisions,native layout,as printed,A,MR,Recycled Packaging for product AMR,92,
+-3,X,31,Selling price B TO (€/Unit),0.00,0.0,,€/U,98,Past decisions,native layout,as printed,B,TO,Selling price of product BTO,92,
+-2,X,31,Selling price B TO (€/Unit),0.00,0.0,,€/U,98,Past decisions,native layout,as printed,B,TO,Selling price of product BTO,92,
+-1,X,31,Selling price B TO (€/Unit),0.00,0.0,,€/U,98,Past decisions,native layout,as printed,B,TO,Selling price of product BTO,92,
+0,X,31,Selling price B TO (€/Unit),0.00,0.0,,€/U,98,Past decisions,native layout,as printed,B,TO,Selling price of product BTO,92,
+-3,X,32,Promotion B TO (€/Unit),0.00,0.0,,€/U,98,Past decisions,native layout,as printed,B,TO,Promotion of product BTO,92,
+-2,X,32,Promotion B TO (€/Unit),0.00,0.0,,€/U,98,Past decisions,native layout,as printed,B,TO,Promotion of product BTO,92,
+-1,X,32,Promotion B TO (€/Unit),0.00,0.0,,€/U,98,Past decisions,native layout,as printed,B,TO,Promotion of product BTO,92,
+0,X,32,Promotion B TO (€/Unit),0.00,0.0,,€/U,98,Past decisions,native layout,as printed,B,TO,Promotion of product BTO,92,
+-3,X,33,Production B TO (KU),0,0,,KU,98,Past decisions,native layout,as printed,B,TO,Production of product BTO,92,
+-2,X,33,Production B TO (KU),0,0,,KU,98,Past decisions,native layout,as printed,B,TO,Production of product BTO,92,
+-1,X,33,Production B TO (KU),0,0,,KU,98,Past decisions,native layout,as printed,B,TO,Production of product BTO,92,
+0,X,33,Production B TO (KU),0,0,,KU,98,Past decisions,native layout,as printed,B,TO,Production of product BTO,92,
+-3,X,34,Quality B TO (%),0,0,,%,98,Past decisions,native layout,as printed,B,TO,Quality of product BTO,92,
+-2,X,34,Quality B TO (%),0,0,,%,98,Past decisions,native layout,as printed,B,TO,Quality of product BTO,92,
+-1,X,34,Quality B TO (%),0,0,,%,98,Past decisions,native layout,as printed,B,TO,Quality of product BTO,92,
+0,X,34,Quality B TO (%),0,0,,%,98,Past decisions,native layout,as printed,B,TO,Quality of product BTO,92,
+-3,X,35,Recycled packaging B TO (Yes or No),NO,,NO,(yes or no),98,Past decisions,native layout,as printed,B,TO,Recycled Packaging for product BTO,92,
+-2,X,35,Recycled packaging B TO (Yes or No),NO,,NO,(yes or no),98,Past decisions,native layout,as printed,B,TO,Recycled Packaging for product BTO,92,
+-1,X,35,Recycled packaging B TO (Yes or No),NO,,NO,(yes or no),98,Past decisions,native layout,as printed,B,TO,Recycled Packaging for product BTO,92,
+0,X,35,Recycled packaging B TO (Yes or No),NO,,NO,(yes or no),98,Past decisions,native layout,as printed,B,TO,Recycled Packaging for product BTO,92,
+-3,X,41,Price list B MR (€/Unit),0.00,0.0,,€/U,98,Past decisions,native layout,as printed,B,MR,Selling price tariff of product BMR,93,
+-2,X,41,Price list B MR (€/Unit),20.00,20.0,,€/U,98,Past decisions,native layout,as printed,B,MR,Selling price tariff of product BMR,93,
+-1,X,41,Price list B MR (€/Unit),21.40,21.4,,€/U,98,Past decisions,native layout,as printed,B,MR,Selling price tariff of product BMR,93,
+0,X,41,Price list B MR (€/Unit),22.40,22.4,,€/U,98,Past decisions,native layout,as printed,B,MR,Selling price tariff of product BMR,93,
+-3,X,42,Rebate B MR (%),0.00,0.0,,%,98,Past decisions,native layout,as printed,B,MR,Rebate granted to supermarkets on the sale of product BMR,93,
+-2,X,42,Rebate B MR (%),6.00,6.0,,%,98,Past decisions,native layout,as printed,B,MR,Rebate granted to supermarkets on the sale of product BMR,93,
+-1,X,42,Rebate B MR (%),6.50,6.5,,%,98,Past decisions,native layout,as printed,B,MR,Rebate granted to supermarkets on the sale of product BMR,93,
+0,X,42,Rebate B MR (%),7.00,7.0,,%,98,Past decisions,native layout,as printed,B,MR,Rebate granted to supermarkets on the sale of product BMR,93,
+-3,X,43,Promotion B MR (€/U),0.00,0.0,,€/U,98,Past decisions,native layout,as printed,B,MR,Promotion of product BMR,93,
+-2,X,43,Promotion B MR (€/U),0.60,0.6,,€/U,98,Past decisions,native layout,as printed,B,MR,Promotion of product BMR,93,
+-1,X,43,Promotion B MR (€/U),0.40,0.4,,€/U,98,Past decisions,native layout,as printed,B,MR,Promotion of product BMR,93,
+0,X,43,Promotion B MR (€/U),0.80,0.8,,€/U,98,Past decisions,native layout,as printed,B,MR,Promotion of product BMR,93,
+-3,X,44,Production B MR (KU),0,0,,KU,98,Past decisions,native layout,as printed,B,MR,Production of product BMR,93,
+-2,X,44,Production B MR (KU),375,375,,KU,98,Past decisions,native layout,as printed,B,MR,Production of product BMR,93,
+-1,X,44,Production B MR (KU),160,160,,KU,98,Past decisions,native layout,as printed,B,MR,Production of product BMR,93,
+0,X,44,Production B MR (KU),120,120,,KU,98,Past decisions,native layout,as printed,B,MR,Production of product BMR,93,
+-3,X,45,Quality B MR (%),0,0,,%,98,Past decisions,native layout,as printed,B,MR,Quality of product BMR,93,
+-2,X,45,Quality B MR (%),50,50,,%,98,Past decisions,native layout,as printed,B,MR,Quality of product BMR,93,
+-1,X,45,Quality B MR (%),50,50,,%,98,Past decisions,native layout,as printed,B,MR,Quality of product BMR,93,
+0,X,45,Quality B MR (%),50,50,,%,98,Past decisions,native layout,as printed,B,MR,Quality of product BMR,93,
+-3,X,46,Recycled packaging B MR (Yes or No),NO,,NO,(yes or no),98,Past decisions,native layout,as printed,B,MR,Recycled Packaging for product BMR,93,
+-2,X,46,Recycled packaging B MR (Yes or No),NO,,NO,(yes or no),98,Past decisions,native layout,as printed,B,MR,Recycled Packaging for product BMR,93,
+-1,X,46,Recycled packaging B MR (Yes or No),NO,,NO,(yes or no),98,Past decisions,native layout,as printed,B,MR,Recycled Packaging for product BMR,93,
+0,X,46,Recycled packaging B MR (Yes or No),NO,,NO,(yes or no),98,Past decisions,native layout,as printed,B,MR,Recycled Packaging for product BMR,93,
+-3,X,51,Selling price C CI (€/Unit),0.00,0.0,,€/U,98,Past decisions,native layout,as printed,C,TO,Selling price of product CTO,93,CI printed in history instead of TO
+-2,X,51,Selling price C CI (€/Unit),0.00,0.0,,€/U,98,Past decisions,native layout,as printed,C,TO,Selling price of product CTO,93,CI printed in history instead of TO
+-1,X,51,Selling price C CI (€/Unit),0.00,0.0,,€/U,98,Past decisions,native layout,as printed,C,TO,Selling price of product CTO,93,CI printed in history instead of TO
+0,X,51,Selling price C CI (€/Unit),0.00,0.0,,€/U,98,Past decisions,native layout,as printed,C,TO,Selling price of product CTO,93,CI printed in history instead of TO
+-3,X,52,Promotion C CI (€/Unit),0.00,0.0,,€/U,98,Past decisions,native layout,as printed,C,TO,Promotion of product CTO,93,CI printed in history instead of TO
+-2,X,52,Promotion C CI (€/Unit),0.00,0.0,,€/U,98,Past decisions,native layout,as printed,C,TO,Promotion of product CTO,93,CI printed in history instead of TO
+-1,X,52,Promotion C CI (€/Unit),0.00,0.0,,€/U,98,Past decisions,native layout,as printed,C,TO,Promotion of product CTO,93,CI printed in history instead of TO
+0,X,52,Promotion C CI (€/Unit),0.00,0.0,,€/U,98,Past decisions,native layout,as printed,C,TO,Promotion of product CTO,93,CI printed in history instead of TO
+-3,X,53,Production C CI (KU),0,0,,KU,98,Past decisions,native layout,as printed,C,TO,Production of product CTO,93,CI printed in history instead of TO
+-2,X,53,Production C CI (KU),0,0,,KU,98,Past decisions,native layout,as printed,C,TO,Production of product CTO,93,CI printed in history instead of TO
+-1,X,53,Production C CI (KU),0,0,,KU,98,Past decisions,native layout,as printed,C,TO,Production of product CTO,93,CI printed in history instead of TO
+0,X,53,Production C CI (KU),0,0,,KU,98,Past decisions,native layout,as printed,C,TO,Production of product CTO,93,CI printed in history instead of TO
+-3,X,54,Quality C CI (%),0,0,,%,98,Past decisions,native layout,as printed,C,TO,Quality of product CTO,93,CI printed in history instead of TO
+-2,X,54,Quality C CI (%),0,0,,%,98,Past decisions,native layout,as printed,C,TO,Quality of product CTO,93,CI printed in history instead of TO
+-1,X,54,Quality C CI (%),0,0,,%,98,Past decisions,native layout,as printed,C,TO,Quality of product CTO,93,CI printed in history instead of TO
+0,X,54,Quality C CI (%),0,0,,%,98,Past decisions,native layout,as printed,C,TO,Quality of product CTO,93,CI printed in history instead of TO
+-3,X,55,Recycled packaging C CI (Yes or No),NO,,NO,(yes or no),98,Past decisions,native layout,as printed,C,TO,Recycled Packaging for product CTO,93,CI printed in history instead of TO
+-2,X,55,Recycled packaging C CI (Yes or No),NO,,NO,(yes or no),98,Past decisions,native layout,as printed,C,TO,Recycled Packaging for product CTO,93,CI printed in history instead of TO
+-1,X,55,Recycled packaging C CI (Yes or No),NO,,NO,(yes or no),98,Past decisions,native layout,as printed,C,TO,Recycled Packaging for product CTO,93,CI printed in history instead of TO
+0,X,55,Recycled packaging C CI (Yes or No),NO,,NO,(yes or no),98,Past decisions,native layout,as printed,C,TO,Recycled Packaging for product CTO,93,CI printed in history instead of TO
+-3,X,61,Price list C MR (€/Unit),0.00,0.0,,€/U,98,Past decisions,native layout,as printed,C,MR,Selling price of product CMR,93,
+-2,X,61,Price list C MR (€/Unit),0.00,0.0,,€/U,98,Past decisions,native layout,as printed,C,MR,Selling price of product CMR,93,
+-1,X,61,Price list C MR (€/Unit),0.00,0.0,,€/U,98,Past decisions,native layout,as printed,C,MR,Selling price of product CMR,93,
+0,X,61,Price list C MR (€/Unit),0.00,0.0,,€/U,98,Past decisions,native layout,as printed,C,MR,Selling price of product CMR,93,
+-3,X,62,Rebate C MR (%),0.00,0.0,,%,98,Past decisions,native layout,as printed,C,MR,Rebate granted to supermarkets on the sale of product CMR,93,
+-2,X,62,Rebate C MR (%),0.00,0.0,,%,98,Past decisions,native layout,as printed,C,MR,Rebate granted to supermarkets on the sale of product CMR,93,
+-1,X,62,Rebate C MR (%),0.00,0.0,,%,98,Past decisions,native layout,as printed,C,MR,Rebate granted to supermarkets on the sale of product CMR,93,
+0,X,62,Rebate C MR (%),0.00,0.0,,%,98,Past decisions,native layout,as printed,C,MR,Rebate granted to supermarkets on the sale of product CMR,93,
+-3,X,63,Promotion C MR (€/U),0.00,0.0,,€/U,98,Past decisions,native layout,as printed,C,MR,Promotion of product CMR,93,
+-2,X,63,Promotion C MR (€/U),0.00,0.0,,€/U,98,Past decisions,native layout,as printed,C,MR,Promotion of product CMR,93,
+-1,X,63,Promotion C MR (€/U),0.00,0.0,,€/U,98,Past decisions,native layout,as printed,C,MR,Promotion of product CMR,93,
+0,X,63,Promotion C MR (€/U),0.00,0.0,,€/U,98,Past decisions,native layout,as printed,C,MR,Promotion of product CMR,93,
+-3,X,64,Production C MR (KU),0,0,,KU,98,Past decisions,native layout,as printed,C,MR,Production of product CMR,93,Index pp. 152 uses 54.
+-2,X,64,Production C MR (KU),0,0,,KU,98,Past decisions,native layout,as printed,C,MR,Production of product CMR,93,Index pp. 152 uses 54.
+-1,X,64,Production C MR (KU),0,0,,KU,98,Past decisions,native layout,as printed,C,MR,Production of product CMR,93,Index pp. 152 uses 54.
+0,X,64,Production C MR (KU),0,0,,KU,98,Past decisions,native layout,as printed,C,MR,Production of product CMR,93,Index pp. 152 uses 54.
+-3,X,65,Quality C MR (%),0,0,,%,98,Past decisions,native layout,as printed,C,MR,Quality of product CMR,93,
+-2,X,65,Quality C MR (%),0,0,,%,98,Past decisions,native layout,as printed,C,MR,Quality of product CMR,93,
+-1,X,65,Quality C MR (%),0,0,,%,98,Past decisions,native layout,as printed,C,MR,Quality of product CMR,93,
+0,X,65,Quality C MR (%),0,0,,%,98,Past decisions,native layout,as printed,C,MR,Quality of product CMR,93,
+-3,X,66,Recycled packaging C MR (Yes or No),NO,,NO,(yes or no),98,Past decisions,native layout,as printed,C,MR,Recycled Packaging for product CMR,93,
+-2,X,66,Recycled packaging C MR (Yes or No),NO,,NO,(yes or no),98,Past decisions,native layout,as printed,C,MR,Recycled Packaging for product CMR,93,
+-1,X,66,Recycled packaging C MR (Yes or No),NO,,NO,(yes or no),98,Past decisions,native layout,as printed,C,MR,Recycled Packaging for product CMR,93,
+0,X,66,Recycled packaging C MR (Yes or No),NO,,NO,(yes or no),98,Past decisions,native layout,as printed,C,MR,Recycled Packaging for product CMR,93,
+-3,X,71,Number of Sales representatives TO,35,35,,U,98,Past decisions,native layout,as printed,,TO,Number of sales representatives on the traditional network,94,
+-2,X,71,Number of Sales representatives TO,35,35,,U,98,Past decisions,native layout,as printed,,TO,Number of sales representatives on the traditional network,94,
+-1,X,71,Number of Sales representatives TO,35,35,,U,98,Past decisions,native layout,as printed,,TO,Number of sales representatives on the traditional network,94,
+0,X,71,Number of Sales representatives TO,35,35,,U,98,Past decisions,native layout,as printed,,TO,Number of sales representatives on the traditional network,94,
+-3,X,72,Commission TO (% of sales,0.50,0.5,,%,98,Past decisions,native layout,as printed,,TO,Percentage of commission granted to the sales representatives of the traditional network,94,
+-2,X,72,Commission TO (% of sales,0.50,0.5,,%,98,Past decisions,native layout,as printed,,TO,Percentage of commission granted to the sales representatives of the traditional network,94,
+-1,X,72,Commission TO (% of sales,0.50,0.5,,%,98,Past decisions,native layout,as printed,,TO,Percentage of commission granted to the sales representatives of the traditional network,94,
+0,X,72,Commission TO (% of sales,0.50,0.5,,%,98,Past decisions,native layout,as printed,,TO,Percentage of commission granted to the sales representatives of the traditional network,94,
+-3,X,73,"Coded Surveys (A to D, or NO)",ABC,,ABC,(Code Letters),98,Past decisions,native layout,as printed,,,Code of the survey against payment wished for (from A to D) •,94,
+-2,X,73,"Coded Surveys (A to D, or NO)",ABC,,ABC,(Code Letters),98,Past decisions,native layout,as printed,,,Code of the survey against payment wished for (from A to D) •,94,
+-1,X,73,"Coded Surveys (A to D, or NO)",ABC,,ABC,(Code Letters),98,Past decisions,native layout,as printed,,,Code of the survey against payment wished for (from A to D) •,94,
+0,X,73,"Coded Surveys (A to D, or NO)",ABC,,ABC,(Code Letters),98,Past decisions,native layout,as printed,,,Code of the survey against payment wished for (from A to D) •,94,
+-3,X,74,"Coded Surveys (E to G, or NO)",NO,,NO,(Code Letters),98,Past decisions,native layout,as printed,,,Code of the survey against payment wished for (from E to G),94,
+-2,X,74,"Coded Surveys (E to G, or NO)",NO,,NO,(Code Letters),98,Past decisions,native layout,as printed,,,Code of the survey against payment wished for (from E to G),94,
+-1,X,74,"Coded Surveys (E to G, or NO)",NO,,NO,(Code Letters),98,Past decisions,native layout,as printed,,,Code of the survey against payment wished for (from E to G),94,
+0,X,74,"Coded Surveys (E to G, or NO)",NO,,NO,(Code Letters),98,Past decisions,native layout,as printed,,,Code of the survey against payment wished for (from E to G),94,
+-3,X,75,Number of Sales representatives MR,0,0,,U,98,Past decisions,native layout,as printed,,MR,Number of sales representatives on the supermarket network,94,
+-2,X,75,Number of Sales representatives MR,6,6,,U,98,Past decisions,native layout,as printed,,MR,Number of sales representatives on the supermarket network,94,
+-1,X,75,Number of Sales representatives MR,12,12,,U,98,Past decisions,native layout,as printed,,MR,Number of sales representatives on the supermarket network,94,
+0,X,75,Number of Sales representatives MR,12,12,,U,98,Past decisions,native layout,as printed,,MR,Number of sales representatives on the supermarket network,94,
+-3,X,76,Quarterly bonus MR (€/Sales representative),0,0,,€,99,Past decisions,native layout,as printed,,MR,Quarterly bonus granted to each sales representative of the supermarket network,94,
+-2,X,76,Quarterly bonus MR (€/Sales representative),600,600,,€,99,Past decisions,native layout,as printed,,MR,Quarterly bonus granted to each sales representative of the supermarket network,94,
+-1,X,76,Quarterly bonus MR (€/Sales representative),600,600,,€,99,Past decisions,native layout,as printed,,MR,Quarterly bonus granted to each sales representative of the supermarket network,94,
+0,X,76,Quarterly bonus MR (€/Sales representative),600,600,,€,99,Past decisions,native layout,as printed,,MR,Quarterly bonus granted to each sales representative of the supermarket network,94,
+-3,X,78,Advertising TO (K€),200,200,,K€,99,Past decisions,native layout,as printed,,TO,Budget allocated advertising TO,94,§2.3 global budget vs separate fields
+-2,X,78,Advertising TO (K€),400,400,,K€,99,Past decisions,native layout,as printed,,TO,Budget allocated advertising TO,94,§2.3 global budget vs separate fields
+-1,X,78,Advertising TO (K€),400,400,,K€,99,Past decisions,native layout,as printed,,TO,Budget allocated advertising TO,94,§2.3 global budget vs separate fields
+0,X,78,Advertising TO (K€),400,400,,K€,99,Past decisions,native layout,as printed,,TO,Budget allocated advertising TO,94,§2.3 global budget vs separate fields
+-3,X,79,Advertising MR (K€),0,0,,K€,99,Past decisions,native layout,as printed,,MR,Budget allocated advertising MR,94,§3.2.3 lists 79–82 for raw materials
+-2,X,79,Advertising MR (K€),0,0,,K€,99,Past decisions,native layout,as printed,,MR,Budget allocated advertising MR,94,§3.2.3 lists 79–82 for raw materials
+-1,X,79,Advertising MR (K€),0,0,,K€,99,Past decisions,native layout,as printed,,MR,Budget allocated advertising MR,94,§3.2.3 lists 79–82 for raw materials
+0,X,79,Advertising MR (K€),0,0,,K€,99,Past decisions,native layout,as printed,,MR,Budget allocated advertising MR,94,§3.2.3 lists 79–82 for raw materials
+-3,X,80,Orders Material N (KU),3 000,3000,,KU,99,Past decisions,native layout,as printed,,,Quantity of raw material N ordered per period,94,§3.2.3 lists 79–82 vs 80–83
+-2,X,80,Orders Material N (KU),0,0,,KU,99,Past decisions,native layout,as printed,,,Quantity of raw material N ordered per period,94,§3.2.3 lists 79–82 vs 80–83
+-1,X,80,Orders Material N (KU),0,0,,KU,99,Past decisions,native layout,as printed,,,Quantity of raw material N ordered per period,94,§3.2.3 lists 79–82 vs 80–83
+0,X,80,Orders Material N (KU),0,0,,KU,99,Past decisions,native layout,as printed,,,Quantity of raw material N ordered per period,94,§3.2.3 lists 79–82 vs 80–83
+-3,X,81,Duration of the contract 1 to 4,4,4,,periods (0 to 4),99,Past decisions,native layout,as printed,,,Duration of the supply contract,94,§3.2.3 lists 79–82 vs 80–83
+-2,X,81,Duration of the contract 1 to 4,0,0,,periods (0 to 4),99,Past decisions,native layout,as printed,,,Duration of the supply contract,94,§3.2.3 lists 79–82 vs 80–83
+-1,X,81,Duration of the contract 1 to 4,0,0,,periods (0 to 4),99,Past decisions,native layout,as printed,,,Duration of the supply contract,94,§3.2.3 lists 79–82 vs 80–83
+0,X,81,Duration of the contract 1 to 4,0,0,,periods (0 to 4),99,Past decisions,native layout,as printed,,,Duration of the supply contract,94,§3.2.3 lists 79–82 vs 80–83
+-3,X,82,Orders Material S (KU),0,0,,KU,99,Past decisions,native layout,as printed,,,Quantity of raw material S ordered per period,94,§3.2.3 lists 79–82 vs 80–83
+-2,X,82,Orders Material S (KU),2 000,2000,,KU,99,Past decisions,native layout,as printed,,,Quantity of raw material S ordered per period,94,§3.2.3 lists 79–82 vs 80–83
+-1,X,82,Orders Material S (KU),0,0,,KU,99,Past decisions,native layout,as printed,,,Quantity of raw material S ordered per period,94,§3.2.3 lists 79–82 vs 80–83
+0,X,82,Orders Material S (KU),0,0,,KU,99,Past decisions,native layout,as printed,,,Quantity of raw material S ordered per period,94,§3.2.3 lists 79–82 vs 80–83
+-3,X,83,Duration of the contract 1 to 4,0,0,,periods (0 to 4),99,Past decisions,native layout,as printed,,,Duration of the supply contract,94,§3.2.3 lists 79–82 vs 80–83
+-2,X,83,Duration of the contract 1 to 4,4,4,,periods (0 to 4),99,Past decisions,native layout,as printed,,,Duration of the supply contract,94,§3.2.3 lists 79–82 vs 80–83
+-1,X,83,Duration of the contract 1 to 4,0,0,,periods (0 to 4),99,Past decisions,native layout,as printed,,,Duration of the supply contract,94,§3.2.3 lists 79–82 vs 80–83
+0,X,83,Duration of the contract 1 to 4,0,0,,periods (0 to 4),99,Past decisions,native layout,as printed,,,Duration of the supply contract,94,§3.2.3 lists 79–82 vs 80–83
+-3,X,86,Maintenance (Yes or No),OUI,,OUI,(yes or no),99,Past decisions,native layout,as printed,,,Signature of the maintenance contract for the period,94,§3.5.1 lists 86/87 for active lines Index pp. 147 uses 85.
+-2,X,86,Maintenance (Yes or No),OUI,,OUI,(yes or no),99,Past decisions,native layout,as printed,,,Signature of the maintenance contract for the period,94,§3.5.1 lists 86/87 for active lines Index pp. 147 uses 85.
+-1,X,86,Maintenance (Yes or No),OUI,,OUI,(yes or no),99,Past decisions,native layout,as printed,,,Signature of the maintenance contract for the period,94,§3.5.1 lists 86/87 for active lines Index pp. 147 uses 85.
+0,X,86,Maintenance (Yes or No),OUI,,OUI,(yes or no),99,Past decisions,native layout,as printed,,,Signature of the maintenance contract for the period,94,§3.5.1 lists 86/87 for active lines Index pp. 147 uses 85.
+-3,X,87,Recycling Budget (K€),0,0,,K€,99,Past decisions,native layout,as printed,,,Water and Solvent Recycling Budget,94,§3.5.1 lists 86/87 for active lines CSR link is thematic. No quantified impact supplied.
+-2,X,87,Recycling Budget (K€),0,0,,K€,99,Past decisions,native layout,as printed,,,Water and Solvent Recycling Budget,94,§3.5.1 lists 86/87 for active lines CSR link is thematic. No quantified impact supplied.
+-1,X,87,Recycling Budget (K€),0,0,,K€,99,Past decisions,native layout,as printed,,,Water and Solvent Recycling Budget,94,§3.5.1 lists 86/87 for active lines CSR link is thematic. No quantified impact supplied.
+0,X,87,Recycling Budget (K€),0,0,,K€,99,Past decisions,native layout,as printed,,,Water and Solvent Recycling Budget,94,§3.5.1 lists 86/87 for active lines CSR link is thematic. No quantified impact supplied.
+-3,X,88,Suitable Adjustments (K€),0,0,,K€,99,Past decisions,native layout,as printed,,,Budget for Suitable Adjustments,94,no quantitative function given CSR link is thematic. No quantified impact supplied.
+-2,X,88,Suitable Adjustments (K€),0,0,,K€,99,Past decisions,native layout,as printed,,,Budget for Suitable Adjustments,94,no quantitative function given CSR link is thematic. No quantified impact supplied.
+-1,X,88,Suitable Adjustments (K€),0,0,,K€,99,Past decisions,native layout,as printed,,,Budget for Suitable Adjustments,94,no quantitative function given CSR link is thematic. No quantified impact supplied.
+0,X,88,Suitable Adjustments (K€),0,0,,K€,99,Past decisions,native layout,as printed,,,Budget for Suitable Adjustments,94,no quantitative function given CSR link is thematic. No quantified impact supplied.
+-3,X,89,Machines M1 Operational (U),15,15,,U,99,Past decisions,native layout,as printed,,,Number of M1 machines operational,94,§3.4.2.2 and §3.5.1 conflict with the sheet Index pp. 151 uses 86/87.
+-2,X,89,Machines M1 Operational (U),18,18,,U,99,Past decisions,native layout,as printed,,,Number of M1 machines operational,94,§3.4.2.2 and §3.5.1 conflict with the sheet Index pp. 151 uses 86/87.
+-1,X,89,Machines M1 Operational (U),13,13,,U,99,Past decisions,native layout,as printed,,,Number of M1 machines operational,94,§3.4.2.2 and §3.5.1 conflict with the sheet Index pp. 151 uses 86/87.
+0,X,89,Machines M1 Operational (U),17,17,,U,99,Past decisions,native layout,as printed,,,Number of M1 machines operational,94,§3.4.2.2 and §3.5.1 conflict with the sheet Index pp. 151 uses 86/87.
+-3,X,90,Machines M2 Operational (U),0,0,,U,99,Past decisions,native layout,as printed,C,,Number of M2 machines operational,94,§3.4.2.2 and §3.5.1 conflict with the sheet Index pp. 151 uses 86/87.
+-2,X,90,Machines M2 Operational (U),0,0,,U,99,Past decisions,native layout,as printed,C,,Number of M2 machines operational,94,§3.4.2.2 and §3.5.1 conflict with the sheet Index pp. 151 uses 86/87.
+-1,X,90,Machines M2 Operational (U),0,0,,U,99,Past decisions,native layout,as printed,C,,Number of M2 machines operational,94,§3.4.2.2 and §3.5.1 conflict with the sheet Index pp. 151 uses 86/87.
+0,X,90,Machines M2 Operational (U),0,0,,U,99,Past decisions,native layout,as printed,C,,Number of M2 machines operational,94,§3.4.2.2 and §3.5.1 conflict with the sheet Index pp. 151 uses 86/87.
+-3,X,91,Sales of Machines M1 (U),0,0,,U,99,Past decisions,native layout,as printed,,,Number of original M1 machines on sale,94,Index pp. 147 uses 88.
+-2,X,91,Sales of Machines M1 (U),0,0,,U,99,Past decisions,native layout,as printed,,,Number of original M1 machines on sale,94,Index pp. 147 uses 88.
+-1,X,91,Sales of Machines M1 (U),2,2,,U,99,Past decisions,native layout,as printed,,,Number of original M1 machines on sale,94,Index pp. 147 uses 88.
+0,X,91,Sales of Machines M1 (U),0,0,,U,99,Past decisions,native layout,as printed,,,Number of original M1 machines on sale,94,Index pp. 147 uses 88.
+-3,X,92,Purchases of Machines M1 (U),0,0,,U,99,Past decisions,native layout,as printed,,,Number of machines M1 bought,95,§3.4.2.2 and §3.5.1 conflict with the sheet Index pp. 146 uses 89/90.
+-2,X,92,Purchases of Machines M1 (U),0,0,,U,99,Past decisions,native layout,as printed,,,Number of machines M1 bought,95,§3.4.2.2 and §3.5.1 conflict with the sheet Index pp. 146 uses 89/90.
+-1,X,92,Purchases of Machines M1 (U),0,0,,U,99,Past decisions,native layout,as printed,,,Number of machines M1 bought,95,§3.4.2.2 and §3.5.1 conflict with the sheet Index pp. 146 uses 89/90.
+0,X,92,Purchases of Machines M1 (U),0,0,,U,99,Past decisions,native layout,as printed,,,Number of machines M1 bought,95,§3.4.2.2 and §3.5.1 conflict with the sheet Index pp. 146 uses 89/90.
+-3,X,93,Purchases of Machines M2 (U),0,0,,U,99,Past decisions,native layout,as printed,C,,Number of machines M2 bought,95,§3.4.2.2 and §3.5.1 conflict with the sheet §5.2.2.1.2 lists 93/94 vs 97/98 Index pp. 146 uses 89/90.
+-2,X,93,Purchases of Machines M2 (U),0,0,,U,99,Past decisions,native layout,as printed,C,,Number of machines M2 bought,95,§3.4.2.2 and §3.5.1 conflict with the sheet §5.2.2.1.2 lists 93/94 vs 97/98 Index pp. 146 uses 89/90.
+-1,X,93,Purchases of Machines M2 (U),0,0,,U,99,Past decisions,native layout,as printed,C,,Number of machines M2 bought,95,§3.4.2.2 and §3.5.1 conflict with the sheet §5.2.2.1.2 lists 93/94 vs 97/98 Index pp. 146 uses 89/90.
+0,X,93,Purchases of Machines M2 (U),0,0,,U,99,Past decisions,native layout,as printed,C,,Number of machines M2 bought,95,§3.4.2.2 and §3.5.1 conflict with the sheet §5.2.2.1.2 lists 93/94 vs 97/98 Index pp. 146 uses 89/90.
+-3,X,94,Hir/L-off. Blue collars (U),0,0,,U,99,Past decisions,native layout,as printed,,,Number of blue collars hired or laid off,95,"§5.2.2.1.2 lists 93/94 vs 97/98 Index pp. 144, 146, 162 uses 91 or 41."
+-2,X,94,Hir/L-off. Blue collars (U),0,0,,U,99,Past decisions,native layout,as printed,,,Number of blue collars hired or laid off,95,"§5.2.2.1.2 lists 93/94 vs 97/98 Index pp. 144, 146, 162 uses 91 or 41."
+-1,X,94,Hir/L-off. Blue collars (U),0,0,,U,99,Past decisions,native layout,as printed,,,Number of blue collars hired or laid off,95,"§5.2.2.1.2 lists 93/94 vs 97/98 Index pp. 144, 146, 162 uses 91 or 41."
+0,X,94,Hir/L-off. Blue collars (U),0,0,,U,99,Past decisions,native layout,as printed,,,Number of blue collars hired or laid off,95,"§5.2.2.1.2 lists 93/94 vs 97/98 Index pp. 144, 146, 162 uses 91 or 41."
+-3,X,95,Variat. Buying Power (%),0.00,0.0,,%,99,Past decisions,native layout,as printed,,,Variation of the buying power,95,"Appendix 1 assigns social advantages to 95. Stray survey text p.95 Index pp. 148, 153, 161 uses 92."
+-2,X,95,Variat. Buying Power (%),0.00,0.0,,%,99,Past decisions,native layout,as printed,,,Variation of the buying power,95,"Appendix 1 assigns social advantages to 95. Stray survey text p.95 Index pp. 148, 153, 161 uses 92."
+-1,X,95,Variat. Buying Power (%),1.00,1.0,,%,99,Past decisions,native layout,as printed,,,Variation of the buying power,95,"Appendix 1 assigns social advantages to 95. Stray survey text p.95 Index pp. 148, 153, 161 uses 92."
+0,X,95,Variat. Buying Power (%),2.00,2.0,,%,99,Past decisions,native layout,as printed,,,Variation of the buying power,95,"Appendix 1 assigns social advantages to 95. Stray survey text p.95 Index pp. 148, 153, 161 uses 92."
+-3,X,96,Research & Development (K€),0,0,,K€,99,Past decisions,native layout,as printed,,,Research and Development,95,launch criteria withheld
+-2,X,96,Research & Development (K€),0,0,,K€,99,Past decisions,native layout,as printed,,,Research and Development,95,launch criteria withheld
+-1,X,96,Research & Development (K€),0,0,,K€,99,Past decisions,native layout,as printed,,,Research and Development,95,launch criteria withheld
+0,X,96,Research & Development (K€),0,0,,K€,99,Past decisions,native layout,as printed,,,Research and Development,95,launch criteria withheld
+-3,X,97,Long term Loan (K€),2 000,2000,,K€,99,Past decisions,native layout,as printed,,,Amount of the long term loan taken out,95,§5.2.2.1.2 lists 93/94 vs 97/98 Index pp. 146 uses 93/94.
+-2,X,97,Long term Loan (K€),0,0,,K€,99,Past decisions,native layout,as printed,,,Amount of the long term loan taken out,95,§5.2.2.1.2 lists 93/94 vs 97/98 Index pp. 146 uses 93/94.
+-1,X,97,Long term Loan (K€),0,0,,K€,99,Past decisions,native layout,as printed,,,Amount of the long term loan taken out,95,§5.2.2.1.2 lists 93/94 vs 97/98 Index pp. 146 uses 93/94.
+0,X,97,Long term Loan (K€),0,0,,K€,99,Past decisions,native layout,as printed,,,Amount of the long term loan taken out,95,§5.2.2.1.2 lists 93/94 vs 97/98 Index pp. 146 uses 93/94.
+-3,X,98,Nb of Quarters (1 to 8),8,8,,periods (0 to 8),99,Past decisions,native layout,as printed,,,Duration of the long term loan taken out,95,§5.2.2.1.2 lists 93/94 vs 97/98 Index pp. 146 uses 93/94.
+-2,X,98,Nb of Quarters (1 to 8),0,0,,periods (0 to 8),99,Past decisions,native layout,as printed,,,Duration of the long term loan taken out,95,§5.2.2.1.2 lists 93/94 vs 97/98 Index pp. 146 uses 93/94.
+-1,X,98,Nb of Quarters (1 to 8),0,0,,periods (0 to 8),99,Past decisions,native layout,as printed,,,Duration of the long term loan taken out,95,§5.2.2.1.2 lists 93/94 vs 97/98 Index pp. 146 uses 93/94.
+0,X,98,Nb of Quarters (1 to 8),0,0,,periods (0 to 8),99,Past decisions,native layout,as printed,,,Duration of the long term loan taken out,95,§5.2.2.1.2 lists 93/94 vs 97/98 Index pp. 146 uses 93/94.
+-3,X,101,Social effort (%),0,0,,%,99,Past decisions,native layout,as printed,,,Social effort,95,§5.2.3 labels issue 101/102. Appendix 1 lists 95 for social advantages Index pp. 158 uses 95.
+-2,X,101,Social effort (%),0,0,,%,99,Past decisions,native layout,as printed,,,Social effort,95,§5.2.3 labels issue 101/102. Appendix 1 lists 95 for social advantages Index pp. 158 uses 95.
+-1,X,101,Social effort (%),0,0,,%,99,Past decisions,native layout,as printed,,,Social effort,95,§5.2.3 labels issue 101/102. Appendix 1 lists 95 for social advantages Index pp. 158 uses 95.
+0,X,101,Social effort (%),0,0,,%,99,Past decisions,native layout,as printed,,,Social effort,95,§5.2.3 labels issue 101/102. Appendix 1 lists 95 for social advantages Index pp. 158 uses 95.
+-3,X,102,Short term Loan (K€),0,0,,K€,99,Past decisions,native layout,as printed,,,Amount of the short term loan taken out,95,§5.2.3 labels issue 101/102 Index pp. 157 uses 96.
+-2,X,102,Short term Loan (K€),0,0,,K€,99,Past decisions,native layout,as printed,,,Amount of the short term loan taken out,95,§5.2.3 labels issue 101/102 Index pp. 157 uses 96.
+-1,X,102,Short term Loan (K€),0,0,,K€,99,Past decisions,native layout,as printed,,,Amount of the short term loan taken out,95,§5.2.3 labels issue 101/102 Index pp. 157 uses 96.
+0,X,102,Short term Loan (K€),0,0,,K€,99,Past decisions,native layout,as printed,,,Amount of the short term loan taken out,95,§5.2.3 labels issue 101/102 Index pp. 157 uses 96.
+-3,X,103,Bills discounted (drafts) (K€),0,0,,K€,99,Past decisions,native layout,as printed,,,Bill of exchange (draft) discounted by the bank,95,Appendix 1 and index also use 97 Index pp. 140 uses 97.
+-2,X,103,Bills discounted (drafts) (K€),0,0,,K€,99,Past decisions,native layout,as printed,,,Bill of exchange (draft) discounted by the bank,95,Appendix 1 and index also use 97 Index pp. 140 uses 97.
+-1,X,103,Bills discounted (drafts) (K€),0,0,,K€,99,Past decisions,native layout,as printed,,,Bill of exchange (draft) discounted by the bank,95,Appendix 1 and index also use 97 Index pp. 140 uses 97.
+0,X,103,Bills discounted (drafts) (K€),0,0,,K€,99,Past decisions,native layout,as printed,,,Bill of exchange (draft) discounted by the bank,95,Appendix 1 and index also use 97 Index pp. 140 uses 97.
+-3,X,104,Discount Rate immediate payment (%),3.00,3.0,,%,99,Past decisions,native layout,as printed,,,Rate of commercial discount granted to customers paying immediately,95,"check index against sheet Index pp. 141, 145 uses 98."
+-2,X,104,Discount Rate immediate payment (%),0.00,0.0,,%,99,Past decisions,native layout,as printed,,,Rate of commercial discount granted to customers paying immediately,95,"check index against sheet Index pp. 141, 145 uses 98."
+-1,X,104,Discount Rate immediate payment (%),4.50,4.5,,%,99,Past decisions,native layout,as printed,,,Rate of commercial discount granted to customers paying immediately,95,"check index against sheet Index pp. 141, 145 uses 98."
+0,X,104,Discount Rate immediate payment (%),7.50,7.5,,%,99,Past decisions,native layout,as printed,,,Rate of commercial discount granted to customers paying immediately,95,"check index against sheet Index pp. 141, 145 uses 98."
+-3,X,105,Dividends (K€),300,300,,K€,99,Past decisions,native layout,as printed,,,Global amount of dividends distributed,95,Index pp. 142 uses 49.
+-2,X,105,Dividends (K€),400,400,,K€,99,Past decisions,native layout,as printed,,,Global amount of dividends distributed,95,Index pp. 142 uses 49.
+-1,X,105,Dividends (K€),400,400,,K€,99,Past decisions,native layout,as printed,,,Global amount of dividends distributed,95,Index pp. 142 uses 49.
+0,X,105,Dividends (K€),200,200,,K€,99,Past decisions,native layout,as printed,,,Global amount of dividends distributed,95,Index pp. 142 uses 49.
+-3,X,106,Refund last loan (Yes or No),NO,,NO,(yes or no),99,Past decisions,native layout,as printed,,,Early repayment of the last L.T. loan taken out,95,Index pp. 143 uses 100.
+-2,X,106,Refund last loan (Yes or No),NO,,NO,(yes or no),99,Past decisions,native layout,as printed,,,Early repayment of the last L.T. loan taken out,95,Index pp. 143 uses 100.
+-1,X,106,Refund last loan (Yes or No),NO,,NO,(yes or no),99,Past decisions,native layout,as printed,,,Early repayment of the last L.T. loan taken out,95,Index pp. 143 uses 100.
+0,X,106,Refund last loan (Yes or No),NO,,NO,(yes or no),99,Past decisions,native layout,as printed,,,Early repayment of the last L.T. loan taken out,95,Index pp. 143 uses 100.
+-3,X,107,Nb new shares (KU),0,0,,KU,99,Past decisions,native layout,as printed,,,Number of new shares on offer,95,§5.2.3 lists 101/102 vs 107/108 Index pp. 140 uses 101/102.
+-2,X,107,Nb new shares (KU),0,0,,KU,99,Past decisions,native layout,as printed,,,Number of new shares on offer,95,§5.2.3 lists 101/102 vs 107/108 Index pp. 140 uses 101/102.
+-1,X,107,Nb new shares (KU),0,0,,KU,99,Past decisions,native layout,as printed,,,Number of new shares on offer,95,§5.2.3 lists 101/102 vs 107/108 Index pp. 140 uses 101/102.
+0,X,107,Nb new shares (KU),0,0,,KU,99,Past decisions,native layout,as printed,,,Number of new shares on offer,95,§5.2.3 lists 101/102 vs 107/108 Index pp. 140 uses 101/102.
+-3,X,108,Issue price (€),0.00,0.0,,€./share,99,Past decisions,native layout,as printed,,,Issue price proposed for one share,95,§5.2.3 lists 101/102 vs 107/108 Index pp. 140 uses 101/102.
+-2,X,108,Issue price (€),0.00,0.0,,€./share,99,Past decisions,native layout,as printed,,,Issue price proposed for one share,95,§5.2.3 lists 101/102 vs 107/108 Index pp. 140 uses 101/102.
+-1,X,108,Issue price (€),0.00,0.0,,€./share,99,Past decisions,native layout,as printed,,,Issue price proposed for one share,95,§5.2.3 lists 101/102 vs 107/108 Index pp. 140 uses 101/102.
+0,X,108,Issue price (€),0.00,0.0,,€./share,99,Past decisions,native layout,as printed,,,Issue price proposed for one share,95,§5.2.3 lists 101/102 vs 107/108 Index pp. 140 uses 101/102.
+-3,X,121,Pre-tax sales planned in Q+1 (K€),,,,K€,99,Past decisions,native layout,blank in source,,,Pre-tax sales planned for the following period,96,
+-2,X,121,Pre-tax sales planned in Q+1 (K€),,,,K€,99,Past decisions,native layout,blank in source,,,Pre-tax sales planned for the following period,96,
+-1,X,121,Pre-tax sales planned in Q+1 (K€),,,,K€,99,Past decisions,native layout,blank in source,,,Pre-tax sales planned for the following period,96,
+0,X,121,Pre-tax sales planned in Q+1 (K€),,,,K€,99,Past decisions,native layout,blank in source,,,Pre-tax sales planned for the following period,96,
+-3,X,122,Result planned in Q+1 (K€),,,,K€,99,Past decisions,native layout,blank in source,,,Result planned for the following period,96,forecast references pp.50–51 vs 96
+-2,X,122,Result planned in Q+1 (K€),,,,K€,99,Past decisions,native layout,blank in source,,,Result planned for the following period,96,forecast references pp.50–51 vs 96
+-1,X,122,Result planned in Q+1 (K€),,,,K€,99,Past decisions,native layout,blank in source,,,Result planned for the following period,96,forecast references pp.50–51 vs 96
+0,X,122,Result planned in Q+1 (K€),,,,K€,99,Past decisions,native layout,blank in source,,,Result planned for the following period,96,forecast references pp.50–51 vs 96
+-3,X,123,Collections planned in Q+1 (K€),,,,K€,99,Past decisions,native layout,blank in source,,,Total Collections planned for the following period,96,forecast references pp.50–51 vs 96
+-2,X,123,Collections planned in Q+1 (K€),,,,K€,99,Past decisions,native layout,blank in source,,,Total Collections planned for the following period,96,forecast references pp.50–51 vs 96
+-1,X,123,Collections planned in Q+1 (K€),,,,K€,99,Past decisions,native layout,blank in source,,,Total Collections planned for the following period,96,forecast references pp.50–51 vs 96
+0,X,123,Collections planned in Q+1 (K€),,,,K€,99,Past decisions,native layout,blank in source,,,Total Collections planned for the following period,96,forecast references pp.50–51 vs 96
+-3,X,124,Disbursements planned in Q+1 (K€),,,,K€,99,Past decisions,native layout,blank in source,,,Total disbursements planned for the following period,96,forecast references pp.50–51 vs 96
+-2,X,124,Disbursements planned in Q+1 (K€),,,,K€,99,Past decisions,native layout,blank in source,,,Total disbursements planned for the following period,96,forecast references pp.50–51 vs 96
+-1,X,124,Disbursements planned in Q+1 (K€),,,,K€,99,Past decisions,native layout,blank in source,,,Total disbursements planned for the following period,96,forecast references pp.50–51 vs 96
+0,X,124,Disbursements planned in Q+1 (K€),,,,K€,99,Past decisions,native layout,blank in source,,,Total disbursements planned for the following period,96,forecast references pp.50–51 vs 96
+-3,X,131,Purchase / Sale shares F1 (Nb),0,0,,U,99,Past decisions,native layout,as printed,,,Number of shares of firm 1 bought or sold,96,§5.3.2 lists 108–112 and p.96 warns of prohibition Index pp. 158 uses 106 and following.
+-2,X,131,Purchase / Sale shares F1 (Nb),0,0,,U,99,Past decisions,native layout,as printed,,,Number of shares of firm 1 bought or sold,96,§5.3.2 lists 108–112 and p.96 warns of prohibition Index pp. 158 uses 106 and following.
+-1,X,131,Purchase / Sale shares F1 (Nb),0,0,,U,99,Past decisions,native layout,as printed,,,Number of shares of firm 1 bought or sold,96,§5.3.2 lists 108–112 and p.96 warns of prohibition Index pp. 158 uses 106 and following.
+0,X,131,Purchase / Sale shares F1 (Nb),0,0,,U,99,Past decisions,native layout,as printed,,,Number of shares of firm 1 bought or sold,96,§5.3.2 lists 108–112 and p.96 warns of prohibition Index pp. 158 uses 106 and following.
+-3,X,132,Purchase / Sale shares F2 (Nb),0,0,,U,99,Past decisions,native layout,as printed,,,Number of shares of firm 2 bought or sold,96,§5.3.2 lists 108–112 and p.96 warns of prohibition Index pp. 158 uses 106 and following.
+-2,X,132,Purchase / Sale shares F2 (Nb),0,0,,U,99,Past decisions,native layout,as printed,,,Number of shares of firm 2 bought or sold,96,§5.3.2 lists 108–112 and p.96 warns of prohibition Index pp. 158 uses 106 and following.
+-1,X,132,Purchase / Sale shares F2 (Nb),0,0,,U,99,Past decisions,native layout,as printed,,,Number of shares of firm 2 bought or sold,96,§5.3.2 lists 108–112 and p.96 warns of prohibition Index pp. 158 uses 106 and following.
+0,X,132,Purchase / Sale shares F2 (Nb),0,0,,U,99,Past decisions,native layout,as printed,,,Number of shares of firm 2 bought or sold,96,§5.3.2 lists 108–112 and p.96 warns of prohibition Index pp. 158 uses 106 and following.
+-3,X,133,Purchase / Sale shares F3 (Nb),0,0,,U,99,Past decisions,native layout,as printed,,,Number of shares of firm 3 bought or sold,96,§5.3.2 lists 108–112 and p.96 warns of prohibition Index pp. 158 uses 106 and following.
+-2,X,133,Purchase / Sale shares F3 (Nb),0,0,,U,99,Past decisions,native layout,as printed,,,Number of shares of firm 3 bought or sold,96,§5.3.2 lists 108–112 and p.96 warns of prohibition Index pp. 158 uses 106 and following.
+-1,X,133,Purchase / Sale shares F3 (Nb),0,0,,U,99,Past decisions,native layout,as printed,,,Number of shares of firm 3 bought or sold,96,§5.3.2 lists 108–112 and p.96 warns of prohibition Index pp. 158 uses 106 and following.
+0,X,133,Purchase / Sale shares F3 (Nb),0,0,,U,99,Past decisions,native layout,as printed,,,Number of shares of firm 3 bought or sold,96,§5.3.2 lists 108–112 and p.96 warns of prohibition Index pp. 158 uses 106 and following.
+-3,X,134,Purchase / Sale shares F4 (Nb),0,0,,U,99,Past decisions,native layout,as printed,,,Number of shares of firm 4 bought or sold,96,§5.3.2 lists 108–112 and p.96 warns of prohibition Index pp. 158 uses 106 and following.
+-2,X,134,Purchase / Sale shares F4 (Nb),0,0,,U,99,Past decisions,native layout,as printed,,,Number of shares of firm 4 bought or sold,96,§5.3.2 lists 108–112 and p.96 warns of prohibition Index pp. 158 uses 106 and following.
+-1,X,134,Purchase / Sale shares F4 (Nb),0,0,,U,99,Past decisions,native layout,as printed,,,Number of shares of firm 4 bought or sold,96,§5.3.2 lists 108–112 and p.96 warns of prohibition Index pp. 158 uses 106 and following.
+0,X,134,Purchase / Sale shares F4 (Nb),0,0,,U,99,Past decisions,native layout,as printed,,,Number of shares of firm 4 bought or sold,96,§5.3.2 lists 108–112 and p.96 warns of prohibition Index pp. 158 uses 106 and following.
+-3,X,135,Purchase / Sale shares F5 (Nb),0,0,,U,99,Past decisions,native layout,as printed,,,Number of shares of firm 5 bought or sold,96,§5.3.2 lists 108–112 and p.96 warns of prohibition Index pp. 158 uses 106 and following.
+-2,X,135,Purchase / Sale shares F5 (Nb),0,0,,U,99,Past decisions,native layout,as printed,,,Number of shares of firm 5 bought or sold,96,§5.3.2 lists 108–112 and p.96 warns of prohibition Index pp. 158 uses 106 and following.
+-1,X,135,Purchase / Sale shares F5 (Nb),0,0,,U,99,Past decisions,native layout,as printed,,,Number of shares of firm 5 bought or sold,96,§5.3.2 lists 108–112 and p.96 warns of prohibition Index pp. 158 uses 106 and following.
+0,X,135,Purchase / Sale shares F5 (Nb),0,0,,U,99,Past decisions,native layout,as printed,,,Number of shares of firm 5 bought or sold,96,§5.3.2 lists 108–112 and p.96 warns of prohibition Index pp. 158 uses 106 and following.

@@ -1,0 +1,197 @@
+﻿period,company,metric,product,channel,material,value,unit,code,raw_value,column_label,scope,contract_periods,quantity_band_KU,applies_period,source_page,source_section,cell_id,pixel_x,pixel_y,extraction_method,verification_status,metric_id
+0,2,TO Price,A,TO,,20.6,€/U,,20.60,2,,,,,134,Competition,6.10.2,363,557,glyph OCR 134/105 + layout,dual glyph check,competition_to_price_eur_u
+0,3,TO Price,A,TO,,20.6,€/U,,20.60,3,,,,,134,Competition,6.10.3,452,557,glyph OCR 134/105 + layout,dual glyph check,competition_to_price_eur_u
+0,4,TO Price,A,TO,,20.6,€/U,,20.60,4,,,,,134,Competition,6.10.4,541,557,glyph OCR 134/105 + layout,dual glyph check,competition_to_price_eur_u
+0,5,TO Price,A,TO,,20.6,€/U,,20.60,5,,,,,134,Competition,6.10.5,630,557,glyph OCR 134/105 + layout,dual glyph check,competition_to_price_eur_u
+0,IMPOR,TO Price,A,TO,,17.81,€/U,,17.81,IMPOR,,,,,134,Competition,6.10.6,720,557,glyph OCR 134/105 + layout,dual glyph check,competition_to_price_eur_u
+0,2,TO Promotion,A,TO,,0.3,€/U,,0.30,2,,,,,134,Competition,6.11.2,370,578,glyph OCR 134/105 + layout,dual glyph check,competition_to_promotion_eur_u
+0,3,TO Promotion,A,TO,,0.3,€/U,,0.30,3,,,,,134,Competition,6.11.3,459,578,glyph OCR 134/105 + layout,dual glyph check,competition_to_promotion_eur_u
+0,4,TO Promotion,A,TO,,0.3,€/U,,0.30,4,,,,,134,Competition,6.11.4,548,578,glyph OCR 134/105 + layout,dual glyph check,competition_to_promotion_eur_u
+0,5,TO Promotion,A,TO,,0.3,€/U,,0.30,5,,,,,134,Competition,6.11.5,637,578,glyph OCR 134/105 + layout,dual glyph check,competition_to_promotion_eur_u
+0,2,TO Sales,A,TO,,467154,U,,"467,154",2,,,,,134,Competition,6.12.2,350,600,glyph OCR 134/105 + layout,dual glyph check,competition_to_sales_u
+0,3,TO Sales,A,TO,,467154,U,,"467,154",3,,,,,134,Competition,6.12.3,439,600,glyph OCR 134/105 + layout,dual glyph check,competition_to_sales_u
+0,4,TO Sales,A,TO,,467154,U,,"467,154",4,,,,,134,Competition,6.12.4,528,600,glyph OCR 134/105 + layout,dual glyph check,competition_to_sales_u
+0,5,TO Sales,A,TO,,467154,U,,"467,154",5,,,,,134,Competition,6.12.5,617,600,glyph OCR 134/105 + layout,dual glyph check,competition_to_sales_u
+0,IMPOR,TO Sales,A,TO,,244608,U,,"244,608",IMPOR,,,,,134,Competition,6.12.6,706,600,glyph OCR 134/105 + layout,dual glyph check,competition_to_sales_u
+0,2,MR Net price,A,MR,,0.0,€/U,,0.00,2,,,,,134,Competition,6.13.2,370,622,glyph OCR 134/105 + layout,dual glyph check,competition_mr_net_price_eur_u
+0,3,MR Net price,A,MR,,0.0,€/U,,0.00,3,,,,,134,Competition,6.13.3,459,622,glyph OCR 134/105 + layout,dual glyph check,competition_mr_net_price_eur_u
+0,4,MR Net price,A,MR,,0.0,€/U,,0.00,4,,,,,134,Competition,6.13.4,548,622,glyph OCR 134/105 + layout,dual glyph check,competition_mr_net_price_eur_u
+0,5,MR Net price,A,MR,,0.0,€/U,,0.00,5,,,,,134,Competition,6.13.5,637,622,glyph OCR 134/105 + layout,dual glyph check,competition_mr_net_price_eur_u
+0,IMPOR,MR Net price,A,MR,,16.19,€/U,,16.19,IMPOR,,,,,134,Competition,6.13.6,720,622,glyph OCR 134/105 + layout,dual glyph check,competition_mr_net_price_eur_u
+0,2,MR Promotion,A,MR,,0.0,€/U,,0.00,2,,,,,134,Competition,6.14.2,370,644,glyph OCR 134/105 + layout,dual glyph check,competition_mr_promotion_eur_u
+0,3,MR Promotion,A,MR,,0.0,€/U,,0.00,3,,,,,134,Competition,6.14.3,459,644,glyph OCR 134/105 + layout,dual glyph check,competition_mr_promotion_eur_u
+0,4,MR Promotion,A,MR,,0.0,€/U,,0.00,4,,,,,134,Competition,6.14.4,548,644,glyph OCR 134/105 + layout,dual glyph check,competition_mr_promotion_eur_u
+0,5,MR Promotion,A,MR,,0.0,€/U,,0.00,5,,,,,134,Competition,6.14.5,637,644,glyph OCR 134/105 + layout,dual glyph check,competition_mr_promotion_eur_u
+0,2,MR Sales,A,MR,,0,U,,0,2,,,,,134,Competition,6.15.2,386,665,glyph OCR 134/105 + layout,dual glyph check,competition_mr_sales_u
+0,3,MR Sales,A,MR,,0,U,,0,3,,,,,134,Competition,6.15.3,475,665,glyph OCR 134/105 + layout,dual glyph check,competition_mr_sales_u
+0,4,MR Sales,A,MR,,0,U,,0,4,,,,,134,Competition,6.15.4,564,665,glyph OCR 134/105 + layout,dual glyph check,competition_mr_sales_u
+0,5,MR Sales,A,MR,,0,U,,0,5,,,,,134,Competition,6.15.5,654,665,glyph OCR 134/105 + layout,dual glyph check,competition_mr_sales_u
+0,IMPOR,MR Sales,A,MR,,61152,U,,"61,152",IMPOR,,,,,134,Competition,6.15.6,713,665,glyph OCR 134/105 + layout,dual glyph check,competition_mr_sales_u
+0,2,TO Price,B,TO,,0.0,€/U,,0.00,2,,,,,134,Competition,6.16.2,370,709,glyph OCR 134/105 + layout,dual glyph check,competition_to_price_eur_u
+0,3,TO Price,B,TO,,0.0,€/U,,0.00,3,,,,,134,Competition,6.16.3,459,709,glyph OCR 134/105 + layout,dual glyph check,competition_to_price_eur_u
+0,4,TO Price,B,TO,,0.0,€/U,,0.00,4,,,,,134,Competition,6.16.4,548,709,glyph OCR 134/105 + layout,dual glyph check,competition_to_price_eur_u
+0,5,TO Price,B,TO,,0.0,€/U,,0.00,5,,,,,134,Competition,6.16.5,637,709,glyph OCR 134/105 + layout,dual glyph check,competition_to_price_eur_u
+0,IMPOR,TO Price,B,TO,,19.89,€/U,,19.89,IMPOR,,,,,134,Competition,6.16.6,720,709,glyph OCR 134/105 + layout,dual glyph check,competition_to_price_eur_u
+0,2,TO Promotion,B,TO,,0.0,€/U,,0.00,2,,,,,134,Competition,6.17.2,370,731,glyph OCR 134/105 + layout,dual glyph check,competition_to_promotion_eur_u
+0,3,TO Promotion,B,TO,,0.0,€/U,,0.00,3,,,,,134,Competition,6.17.3,459,731,glyph OCR 134/105 + layout,dual glyph check,competition_to_promotion_eur_u
+0,4,TO Promotion,B,TO,,0.0,€/U,,0.00,4,,,,,134,Competition,6.17.4,548,731,glyph OCR 134/105 + layout,dual glyph check,competition_to_promotion_eur_u
+0,5,TO Promotion,B,TO,,0.0,€/U,,0.00,5,,,,,134,Competition,6.17.5,637,731,glyph OCR 134/105 + layout,dual glyph check,competition_to_promotion_eur_u
+0,2,TO Sales,B,TO,,0,U,,0,2,,,,,134,Competition,6.18.2,386,752,glyph OCR 134/105 + layout,dual glyph check,competition_to_sales_u
+0,3,TO Sales,B,TO,,0,U,,0,3,,,,,134,Competition,6.18.3,475,752,glyph OCR 134/105 + layout,dual glyph check,competition_to_sales_u
+0,4,TO Sales,B,TO,,0,U,,0,4,,,,,134,Competition,6.18.4,564,752,glyph OCR 134/105 + layout,dual glyph check,competition_to_sales_u
+0,5,TO Sales,B,TO,,0,U,,0,5,,,,,134,Competition,6.18.5,654,752,glyph OCR 134/105 + layout,dual glyph check,competition_to_sales_u
+0,IMPOR,TO Sales,B,TO,,73500,U,,"73,500",IMPOR,,,,,134,Competition,6.18.6,713,752,glyph OCR 134/105 + layout,dual glyph check,competition_to_sales_u
+0,2,MR Net price,B,MR,,20.83,€/U,,20.83,2,,,,,134,Competition,6.19.2,363,774,glyph OCR 134/105 + layout,dual glyph check,competition_mr_net_price_eur_u
+0,3,MR Net price,B,MR,,20.83,€/U,,20.83,3,,,,,134,Competition,6.19.3,452,774,glyph OCR 134/105 + layout,dual glyph check,competition_mr_net_price_eur_u
+0,4,MR Net price,B,MR,,20.83,€/U,,20.83,4,,,,,134,Competition,6.19.4,541,774,glyph OCR 134/105 + layout,dual glyph check,competition_mr_net_price_eur_u
+0,5,MR Net price,B,MR,,20.83,€/U,,20.83,5,,,,,134,Competition,6.19.5,630,774,glyph OCR 134/105 + layout,dual glyph check,competition_mr_net_price_eur_u
+0,IMPOR,MR Net price,B,MR,,17.35,€/U,,17.35,IMPOR,,,,,134,Competition,6.19.6,720,774,glyph OCR 134/105 + layout,dual glyph check,competition_mr_net_price_eur_u
+0,2,MR Promotion,B,MR,,0.8,€/U,,0.80,2,,,,,134,Competition,6.20.2,370,796,glyph OCR 134/105 + layout,dual glyph check,competition_mr_promotion_eur_u
+0,3,MR Promotion,B,MR,,0.8,€/U,,0.80,3,,,,,134,Competition,6.20.3,459,796,glyph OCR 134/105 + layout,dual glyph check,competition_mr_promotion_eur_u
+0,4,MR Promotion,B,MR,,0.8,€/U,,0.80,4,,,,,134,Competition,6.20.4,548,796,glyph OCR 134/105 + layout,dual glyph check,competition_mr_promotion_eur_u
+0,5,MR Promotion,B,MR,,0.8,€/U,,0.80,5,,,,,134,Competition,6.20.5,637,796,glyph OCR 134/105 + layout,dual glyph check,competition_mr_promotion_eur_u
+0,2,MR Sales,B,MR,,93722,U,,"93,722",2,,,,,134,Competition,6.21.2,357,818,glyph OCR 134/105 + layout,dual glyph check,competition_mr_sales_u
+0,3,MR Sales,B,MR,,93722,U,,"93,722",3,,,,,134,Competition,6.21.3,446,818,glyph OCR 134/105 + layout,dual glyph check,competition_mr_sales_u
+0,4,MR Sales,B,MR,,93722,U,,"93,722",4,,,,,134,Competition,6.21.4,535,818,glyph OCR 134/105 + layout,dual glyph check,competition_mr_sales_u
+0,5,MR Sales,B,MR,,93722,U,,"93,722",5,,,,,134,Competition,6.21.5,624,818,glyph OCR 134/105 + layout,dual glyph check,competition_mr_sales_u
+0,IMPOR,MR Sales,B,MR,,136500,U,,"136,500",IMPOR,,,,,134,Competition,6.21.6,707,818,glyph OCR 134/105 + layout,dual glyph check,competition_mr_sales_u
+0,2,TO Price,C,TO,,0.0,€/U,,0.00,2,,,,,134,Competition,6.22.2,370,861,glyph OCR 134/105 + layout,dual glyph check,competition_to_price_eur_u
+0,3,TO Price,C,TO,,0.0,€/U,,0.00,3,,,,,134,Competition,6.22.3,459,861,glyph OCR 134/105 + layout,dual glyph check,competition_to_price_eur_u
+0,4,TO Price,C,TO,,0.0,€/U,,0.00,4,,,,,134,Competition,6.22.4,548,861,glyph OCR 134/105 + layout,dual glyph check,competition_to_price_eur_u
+0,5,TO Price,C,TO,,0.0,€/U,,0.00,5,,,,,134,Competition,6.22.5,637,861,glyph OCR 134/105 + layout,dual glyph check,competition_to_price_eur_u
+0,IMPOR,TO Price,C,TO,,31.22,€/U,,31.22,IMPOR,,,,,134,Competition,6.22.6,720,861,glyph OCR 134/105 + layout,dual glyph check,competition_to_price_eur_u
+0,2,TO Promotion,C,TO,,0.0,€/U,,0.00,2,,,,,134,Competition,6.23.2,370,883,glyph OCR 134/105 + layout,dual glyph check,competition_to_promotion_eur_u
+0,3,TO Promotion,C,TO,,0.0,€/U,,0.00,3,,,,,134,Competition,6.23.3,459,883,glyph OCR 134/105 + layout,dual glyph check,competition_to_promotion_eur_u
+0,4,TO Promotion,C,TO,,0.0,€/U,,0.00,4,,,,,134,Competition,6.23.4,548,883,glyph OCR 134/105 + layout,dual glyph check,competition_to_promotion_eur_u
+0,5,TO Promotion,C,TO,,0.0,€/U,,0.00,5,,,,,134,Competition,6.23.5,637,883,glyph OCR 134/105 + layout,dual glyph check,competition_to_promotion_eur_u
+0,2,TO Sales,C,TO,,0,U,,0,2,,,,,134,Competition,6.24.2,386,905,glyph OCR 134/105 + layout,dual glyph check,competition_to_sales_u
+0,3,TO Sales,C,TO,,0,U,,0,3,,,,,134,Competition,6.24.3,475,905,glyph OCR 134/105 + layout,dual glyph check,competition_to_sales_u
+0,4,TO Sales,C,TO,,0,U,,0,4,,,,,134,Competition,6.24.4,564,905,glyph OCR 134/105 + layout,dual glyph check,competition_to_sales_u
+0,5,TO Sales,C,TO,,0,U,,0,5,,,,,134,Competition,6.24.5,654,905,glyph OCR 134/105 + layout,dual glyph check,competition_to_sales_u
+0,IMPOR,TO Sales,C,TO,,13860,U,,"13,860",IMPOR,,,,,134,Competition,6.24.6,714,905,glyph OCR 134/105 + layout,dual glyph check,competition_to_sales_u
+0,2,MR Net price,C,MR,,0.0,€/U,,0.00,2,,,,,134,Competition,6.25.2,370,926,glyph OCR 134/105 + layout,dual glyph check,competition_mr_net_price_eur_u
+0,3,MR Net price,C,MR,,0.0,€/U,,0.00,3,,,,,134,Competition,6.25.3,459,926,glyph OCR 134/105 + layout,dual glyph check,competition_mr_net_price_eur_u
+0,4,MR Net price,C,MR,,0.0,€/U,,0.00,4,,,,,134,Competition,6.25.4,548,926,glyph OCR 134/105 + layout,dual glyph check,competition_mr_net_price_eur_u
+0,5,MR Net price,C,MR,,0.0,€/U,,0.00,5,,,,,134,Competition,6.25.5,637,926,glyph OCR 134/105 + layout,dual glyph check,competition_mr_net_price_eur_u
+0,IMPOR,MR Net price,C,MR,,28.91,€/U,,28.91,IMPOR,,,,,134,Competition,6.25.6,719,926,glyph OCR 134/105 + layout,dual glyph check,competition_mr_net_price_eur_u
+0,2,MR Promotion,C,MR,,0.0,€/U,,0.00,2,,,,,134,Competition,6.26.2,370,948,glyph OCR 134/105 + layout,dual glyph check,competition_mr_promotion_eur_u
+0,3,MR Promotion,C,MR,,0.0,€/U,,0.00,3,,,,,134,Competition,6.26.3,459,948,glyph OCR 134/105 + layout,dual glyph check,competition_mr_promotion_eur_u
+0,4,MR Promotion,C,MR,,0.0,€/U,,0.00,4,,,,,134,Competition,6.26.4,548,948,glyph OCR 134/105 + layout,dual glyph check,competition_mr_promotion_eur_u
+0,5,MR Promotion,C,MR,,0.0,€/U,,0.00,5,,,,,134,Competition,6.26.5,637,948,glyph OCR 134/105 + layout,dual glyph check,competition_mr_promotion_eur_u
+0,2,MR Sales,C,MR,,0,U,,0,2,,,,,134,Competition,6.27.2,386,970,glyph OCR 134/105 + layout,dual glyph check,competition_mr_sales_u
+0,3,MR Sales,C,MR,,0,U,,0,3,,,,,134,Competition,6.27.3,475,970,glyph OCR 134/105 + layout,dual glyph check,competition_mr_sales_u
+0,4,MR Sales,C,MR,,0,U,,0,4,,,,,134,Competition,6.27.4,564,970,glyph OCR 134/105 + layout,dual glyph check,competition_mr_sales_u
+0,5,MR Sales,C,MR,,0,U,,0,5,,,,,134,Competition,6.27.5,654,970,glyph OCR 134/105 + layout,dual glyph check,competition_mr_sales_u
+0,IMPOR,MR Sales,C,MR,,9240,U,,"9,240",IMPOR,,,,,134,Competition,6.27.6,720,970,glyph OCR 134/105 + layout,dual glyph check,competition_mr_sales_u
+0,2,Stock T-1,,,,27.33,€/share,,27.33,F2,,,,,135,Stock Market,7.02.1,123,262,glyph OCR 134/105 + layout,dual glyph check,stock_market_stock_t_1_eur_share
+0,2,Price T,,,,26.76,€/share,,26.76,F2,,,,,135,Stock Market,7.02.2,212,262,glyph OCR 134/105 + layout,dual glyph check,stock_market_price_t_eur_share
+0,2,Perf. Index,,,,0.0,index,,0.00,F2,,,,,135,Stock Market,7.02.3,308,262,glyph OCR 134/105 + layout,dual glyph check,stock_market_perf_index_index
+0,2,Dividend Distributed,,,,0.27,€/share,,0.27,F2,,,,,135,Stock Market,7.02.4,436,262,glyph OCR 134/105 + layout,dual glyph check,stock_market_dividend_distributed_eur_share
+0,2,Share Capital,,,,15000,K€,,"15,000",F2,,,,,135,Stock Market,7.02.5,550,262,glyph OCR 134/105 + layout,dual glyph check,stock_market_share_capital_keur
+0,2,Nbshares Issued,,,,0,shares,,0,F2,,,,,135,Stock Market,7.02.6,668,262,glyph OCR 134/105 + layout,dual glyph check,stock_market_nbshares_issued_shares
+0,2,Price proposed.,,,,0.0,€/share,,0.00,F2,,,,,135,Stock Market,7.02.7,741,262,glyph OCR 134/105 + layout,dual glyph check,stock_market_price_proposed_eur_share
+0,3,Stock T-1,,,,27.33,€/share,,27.33,F3,,,,,135,Stock Market,7.03.1,123,284,glyph OCR 134/105 + layout,dual glyph check,stock_market_stock_t_1_eur_share
+0,3,Price T,,,,26.76,€/share,,26.76,F3,,,,,135,Stock Market,7.03.2,212,284,glyph OCR 134/105 + layout,dual glyph check,stock_market_price_t_eur_share
+0,3,Perf. Index,,,,0.0,index,,0.00,F3,,,,,135,Stock Market,7.03.3,308,284,glyph OCR 134/105 + layout,dual glyph check,stock_market_perf_index_index
+0,3,Dividend Distributed,,,,0.27,€/share,,0.27,F3,,,,,135,Stock Market,7.03.4,436,284,glyph OCR 134/105 + layout,dual glyph check,stock_market_dividend_distributed_eur_share
+0,3,Share Capital,,,,15000,K€,,"15,000",F3,,,,,135,Stock Market,7.03.5,550,284,glyph OCR 134/105 + layout,dual glyph check,stock_market_share_capital_keur
+0,3,Nbshares Issued,,,,0,shares,,0,F3,,,,,135,Stock Market,7.03.6,668,284,glyph OCR 134/105 + layout,dual glyph check,stock_market_nbshares_issued_shares
+0,3,Price proposed.,,,,0.0,€/share,,0.00,F3,,,,,135,Stock Market,7.03.7,741,284,glyph OCR 134/105 + layout,dual glyph check,stock_market_price_proposed_eur_share
+0,4,Stock T-1,,,,27.33,€/share,,27.33,F4,,,,,135,Stock Market,7.04.1,123,306,glyph OCR 134/105 + layout,dual glyph check,stock_market_stock_t_1_eur_share
+0,4,Price T,,,,26.76,€/share,,26.76,F4,,,,,135,Stock Market,7.04.2,212,306,glyph OCR 134/105 + layout,dual glyph check,stock_market_price_t_eur_share
+0,4,Perf. Index,,,,0.0,index,,0.00,F4,,,,,135,Stock Market,7.04.3,308,306,glyph OCR 134/105 + layout,dual glyph check,stock_market_perf_index_index
+0,4,Dividend Distributed,,,,0.27,€/share,,0.27,F4,,,,,135,Stock Market,7.04.4,436,306,glyph OCR 134/105 + layout,dual glyph check,stock_market_dividend_distributed_eur_share
+0,4,Share Capital,,,,15000,K€,,"15,000",F4,,,,,135,Stock Market,7.04.5,550,306,glyph OCR 134/105 + layout,dual glyph check,stock_market_share_capital_keur
+0,4,Nbshares Issued,,,,0,shares,,0,F4,,,,,135,Stock Market,7.04.6,668,306,glyph OCR 134/105 + layout,dual glyph check,stock_market_nbshares_issued_shares
+0,4,Price proposed.,,,,0.0,€/share,,0.00,F4,,,,,135,Stock Market,7.04.7,741,306,glyph OCR 134/105 + layout,dual glyph check,stock_market_price_proposed_eur_share
+0,5,Stock T-1,,,,27.33,€/share,,27.33,F5,,,,,135,Stock Market,7.05.1,123,328,glyph OCR 134/105 + layout,dual glyph check,stock_market_stock_t_1_eur_share
+0,5,Price T,,,,26.76,€/share,,26.76,F5,,,,,135,Stock Market,7.05.2,212,328,glyph OCR 134/105 + layout,dual glyph check,stock_market_price_t_eur_share
+0,5,Perf. Index,,,,0.0,index,,0.00,F5,,,,,135,Stock Market,7.05.3,308,328,glyph OCR 134/105 + layout,dual glyph check,stock_market_perf_index_index
+0,5,Dividend Distributed,,,,0.27,€/share,,0.27,F5,,,,,135,Stock Market,7.05.4,436,328,glyph OCR 134/105 + layout,dual glyph check,stock_market_dividend_distributed_eur_share
+0,5,Share Capital,,,,15000,K€,,"15,000",F5,,,,,135,Stock Market,7.05.5,550,328,glyph OCR 134/105 + layout,dual glyph check,stock_market_share_capital_keur
+0,5,Nbshares Issued,,,,0,shares,,0,F5,,,,,135,Stock Market,7.05.6,668,328,glyph OCR 134/105 + layout,dual glyph check,stock_market_nbshares_issued_shares
+0,5,Price proposed.,,,,0.0,€/share,,0.00,F5,,,,,135,Stock Market,7.05.7,741,328,glyph OCR 134/105 + layout,dual glyph check,stock_market_price_proposed_eur_share
+0,2,Number of workers,,,,560,workers,,560,2,,,,,136,FREE STUDIES,8.02.2,464,240,glyph OCR 134/105 + layout,dual glyph check,free_studies_number_of_workers_workers
+0,3,Number of workers,,,,560,workers,,560,3,,,,,136,FREE STUDIES,8.02.3,553,240,glyph OCR 134/105 + layout,dual glyph check,free_studies_number_of_workers_workers
+0,4,Number of workers,,,,560,workers,,560,4,,,,,136,FREE STUDIES,8.02.4,642,240,glyph OCR 134/105 + layout,dual glyph check,free_studies_number_of_workers_workers
+0,5,Number of workers,,,,560,workers,,560,5,,,,,136,FREE STUDIES,8.02.5,731,240,glyph OCR 134/105 + layout,dual glyph check,free_studies_number_of_workers_workers
+0,2,Av. Wage of workers (excluding overtime),,,,1063,€/month,,"1,063",2,,,,,136,FREE STUDIES,8.03.2,455,261,glyph OCR 134/105 + layout,dual glyph check,free_studies_av_wage_of_workers_excluding_overtime_eur_month
+0,3,Av. Wage of workers (excluding overtime),,,,1063,€/month,,"1,063",3,,,,,136,FREE STUDIES,8.03.3,544,261,glyph OCR 134/105 + layout,dual glyph check,free_studies_av_wage_of_workers_excluding_overtime_eur_month
+0,4,Av. Wage of workers (excluding overtime),,,,1063,€/month,,"1,063",4,,,,,136,FREE STUDIES,8.03.4,633,261,glyph OCR 134/105 + layout,dual glyph check,free_studies_av_wage_of_workers_excluding_overtime_eur_month
+0,5,Av. Wage of workers (excluding overtime),,,,1063,€/month,,"1,063",5,,,,,136,FREE STUDIES,8.03.5,722,261,glyph OCR 134/105 + layout,dual glyph check,free_studies_av_wage_of_workers_excluding_overtime_eur_month
+0,2,Expenses + Soc. Avtges,,,,45,%,,45,2,,,,,136,FREE STUDIES,8.04.2,470,283,glyph OCR 134/105 + layout,dual glyph check,free_studies_expenses_soc_avtges_pct
+0,3,Expenses + Soc. Avtges,,,,45,%,,45,3,,,,,136,FREE STUDIES,8.04.3,560,283,glyph OCR 134/105 + layout,dual glyph check,free_studies_expenses_soc_avtges_pct
+0,4,Expenses + Soc. Avtges,,,,45,%,,45,4,,,,,136,FREE STUDIES,8.04.4,649,283,glyph OCR 134/105 + layout,dual glyph check,free_studies_expenses_soc_avtges_pct
+0,5,Expenses + Soc. Avtges,,,,45,%,,45,5,,,,,136,FREE STUDIES,8.04.5,738,283,glyph OCR 134/105 + layout,dual glyph check,free_studies_expenses_soc_avtges_pct
+0,2,TO Salesforce Nb,,TO,,35,people,,35,2,,,,,136,FEE PAYING STUDIES A/B/C,8.05.2,471,348,glyph OCR 134/105 + layout,dual glyph check,fee_paying_studies_a_b_c_to_salesforce_nb_people
+0,3,TO Salesforce Nb,,TO,,35,people,,35,3,,,,,136,FEE PAYING STUDIES A/B/C,8.05.3,560,348,glyph OCR 134/105 + layout,dual glyph check,fee_paying_studies_a_b_c_to_salesforce_nb_people
+0,4,TO Salesforce Nb,,TO,,35,people,,35,4,,,,,136,FEE PAYING STUDIES A/B/C,8.05.4,649,348,glyph OCR 134/105 + layout,dual glyph check,fee_paying_studies_a_b_c_to_salesforce_nb_people
+0,5,TO Salesforce Nb,,TO,,35,people,,35,5,,,,,136,FEE PAYING STUDIES A/B/C,8.05.5,738,348,glyph OCR 134/105 + layout,dual glyph check,fee_paying_studies_a_b_c_to_salesforce_nb_people
+0,2,MR Salesforce Nb,,MR,,12,people,,12,2,,,,,136,FEE PAYING STUDIES A/B/C,8.06.2,471,370,glyph OCR 134/105 + layout,dual glyph check,fee_paying_studies_a_b_c_mr_salesforce_nb_people
+0,3,MR Salesforce Nb,,MR,,12,people,,12,3,,,,,136,FEE PAYING STUDIES A/B/C,8.06.3,561,370,glyph OCR 134/105 + layout,dual glyph check,fee_paying_studies_a_b_c_mr_salesforce_nb_people
+0,4,MR Salesforce Nb,,MR,,12,people,,12,4,,,,,136,FEE PAYING STUDIES A/B/C,8.06.4,650,370,glyph OCR 134/105 + layout,dual glyph check,fee_paying_studies_a_b_c_mr_salesforce_nb_people
+0,5,MR Salesforce Nb,,MR,,12,people,,12,5,,,,,136,FEE PAYING STUDIES A/B/C,8.06.5,739,370,glyph OCR 134/105 + layout,dual glyph check,fee_paying_studies_a_b_c_mr_salesforce_nb_people
+0,2,TO Salesforce Wage,,TO,,1971,€/month,,"1,971",2,,,,,136,FEE PAYING STUDIES A/B/C,8.07.2,455,392,glyph OCR 134/105 + layout,dual glyph check,fee_paying_studies_a_b_c_to_salesforce_wage_eur_month
+0,3,TO Salesforce Wage,,TO,,1971,€/month,,"1,971",3,,,,,136,FEE PAYING STUDIES A/B/C,8.07.3,544,392,glyph OCR 134/105 + layout,dual glyph check,fee_paying_studies_a_b_c_to_salesforce_wage_eur_month
+0,4,TO Salesforce Wage,,TO,,1971,€/month,,"1,971",4,,,,,136,FEE PAYING STUDIES A/B/C,8.07.4,633,392,glyph OCR 134/105 + layout,dual glyph check,fee_paying_studies_a_b_c_to_salesforce_wage_eur_month
+0,5,TO Salesforce Wage,,TO,,1971,€/month,,"1,971",5,,,,,136,FEE PAYING STUDIES A/B/C,8.07.5,722,392,glyph OCR 134/105 + layout,dual glyph check,fee_paying_studies_a_b_c_to_salesforce_wage_eur_month
+0,2,MR Salesforce Wage,,MR,,2621,€/month,,"2,621",2,,,,,136,FEE PAYING STUDIES A/B/C,8.08.2,454,414,glyph OCR 134/105 + layout,dual glyph check,fee_paying_studies_a_b_c_mr_salesforce_wage_eur_month
+0,3,MR Salesforce Wage,,MR,,2621,€/month,,"2,621",3,,,,,136,FEE PAYING STUDIES A/B/C,8.08.3,543,414,glyph OCR 134/105 + layout,dual glyph check,fee_paying_studies_a_b_c_mr_salesforce_wage_eur_month
+0,4,MR Salesforce Wage,,MR,,2621,€/month,,"2,621",4,,,,,136,FEE PAYING STUDIES A/B/C,8.08.4,632,414,glyph OCR 134/105 + layout,dual glyph check,fee_paying_studies_a_b_c_mr_salesforce_wage_eur_month
+0,5,MR Salesforce Wage,,MR,,2621,€/month,,"2,621",5,,,,,136,FEE PAYING STUDIES A/B/C,8.08.5,721,414,glyph OCR 134/105 + layout,dual glyph check,fee_paying_studies_a_b_c_mr_salesforce_wage_eur_month
+0,2,Quality/Style A-TO,A,TO,,100,%,,100,2,Quality,,,,136,FEE PAYING STUDIES A/B/C,8.09.3,439,435,glyph OCR 134/105 + layout,dual glyph check,fee_paying_studies_a_b_c_quality_quality_style_a_to_pct
+0,2,Quality/Style A-TO,A,TO,,,code,-N,-N,2,Style,,,,136,FEE PAYING STUDIES A/B/C,8.09.4,471,435,glyph OCR 134/105 + layout,dual glyph check,fee_paying_studies_a_b_c_style_quality_style_a_to_code
+0,3,Quality/Style A-TO,A,TO,,100,%,,100,3,Quality,,,,136,FEE PAYING STUDIES A/B/C,8.09.5,529,435,glyph OCR 134/105 + layout,dual glyph check,fee_paying_studies_a_b_c_quality_quality_style_a_to_pct
+0,3,Quality/Style A-TO,A,TO,,,code,-N,-N,3,Style,,,,136,FEE PAYING STUDIES A/B/C,8.09.6,560,435,glyph OCR 134/105 + layout,dual glyph check,fee_paying_studies_a_b_c_style_quality_style_a_to_code
+0,4,Quality/Style A-TO,A,TO,,100,%,,100,4,Quality,,,,136,FEE PAYING STUDIES A/B/C,8.09.7,618,435,glyph OCR 134/105 + layout,dual glyph check,fee_paying_studies_a_b_c_quality_quality_style_a_to_pct
+0,4,Quality/Style A-TO,A,TO,,,code,-N,-N,4,Style,,,,136,FEE PAYING STUDIES A/B/C,8.09.8,649,435,glyph OCR 134/105 + layout,dual glyph check,fee_paying_studies_a_b_c_style_quality_style_a_to_code
+0,5,Quality/Style A-TO,A,TO,,100,%,,100,5,Quality,,,,136,FEE PAYING STUDIES A/B/C,8.09.9,707,435,glyph OCR 134/105 + layout,dual glyph check,fee_paying_studies_a_b_c_quality_quality_style_a_to_pct
+0,5,Quality/Style A-TO,A,TO,,,code,-N,-N,5,Style,,,,136,FEE PAYING STUDIES A/B/C,8.09.10,738,435,glyph OCR 134/105 + layout,dual glyph check,fee_paying_studies_a_b_c_style_quality_style_a_to_code
+0,2,Quality/Style A-MR,A,MR,,0,%,,0,2,Quality,,,,136,FEE PAYING STUDIES A/B/C,8.10.3,452,457,glyph OCR 134/105 + layout,dual glyph check,fee_paying_studies_a_b_c_quality_quality_style_a_mr_pct
+0,2,Quality/Style A-MR,A,MR,,,code,-N,-N,2,Style,,,,136,FEE PAYING STUDIES A/B/C,8.10.4,471,457,glyph OCR 134/105 + layout,dual glyph check,fee_paying_studies_a_b_c_style_quality_style_a_mr_code
+0,3,Quality/Style A-MR,A,MR,,0,%,,0,3,Quality,,,,136,FEE PAYING STUDIES A/B/C,8.10.5,541,457,glyph OCR 134/105 + layout,dual glyph check,fee_paying_studies_a_b_c_quality_quality_style_a_mr_pct
+0,3,Quality/Style A-MR,A,MR,,,code,-N,-N,3,Style,,,,136,FEE PAYING STUDIES A/B/C,8.10.6,560,457,glyph OCR 134/105 + layout,dual glyph check,fee_paying_studies_a_b_c_style_quality_style_a_mr_code
+0,4,Quality/Style A-MR,A,MR,,0,%,,0,4,Quality,,,,136,FEE PAYING STUDIES A/B/C,8.10.7,630,457,glyph OCR 134/105 + layout,dual glyph check,fee_paying_studies_a_b_c_quality_quality_style_a_mr_pct
+0,4,Quality/Style A-MR,A,MR,,,code,-N,-N,4,Style,,,,136,FEE PAYING STUDIES A/B/C,8.10.8,649,457,glyph OCR 134/105 + layout,dual glyph check,fee_paying_studies_a_b_c_style_quality_style_a_mr_code
+0,5,Quality/Style A-MR,A,MR,,0,%,,0,5,Quality,,,,136,FEE PAYING STUDIES A/B/C,8.10.9,719,457,glyph OCR 134/105 + layout,dual glyph check,fee_paying_studies_a_b_c_quality_quality_style_a_mr_pct
+0,5,Quality/Style A-MR,A,MR,,,code,-N,-N,5,Style,,,,136,FEE PAYING STUDIES A/B/C,8.10.10,738,457,glyph OCR 134/105 + layout,dual glyph check,fee_paying_studies_a_b_c_style_quality_style_a_mr_code
+0,2,Quality/Style B-TO,B,TO,,0,%,,0,2,Quality,,,,136,FEE PAYING STUDIES A/B/C,8.11.3,452,479,glyph OCR 134/105 + layout,dual glyph check,fee_paying_studies_a_b_c_quality_quality_style_b_to_pct
+0,2,Quality/Style B-TO,B,TO,,,code,-N,-N,2,Style,,,,136,FEE PAYING STUDIES A/B/C,8.11.4,471,479,glyph OCR 134/105 + layout,dual glyph check,fee_paying_studies_a_b_c_style_quality_style_b_to_code
+0,3,Quality/Style B-TO,B,TO,,0,%,,0,3,Quality,,,,136,FEE PAYING STUDIES A/B/C,8.11.5,541,479,glyph OCR 134/105 + layout,dual glyph check,fee_paying_studies_a_b_c_quality_quality_style_b_to_pct
+0,3,Quality/Style B-TO,B,TO,,,code,-N,-N,3,Style,,,,136,FEE PAYING STUDIES A/B/C,8.11.6,560,479,glyph OCR 134/105 + layout,dual glyph check,fee_paying_studies_a_b_c_style_quality_style_b_to_code
+0,4,Quality/Style B-TO,B,TO,,0,%,,0,4,Quality,,,,136,FEE PAYING STUDIES A/B/C,8.11.7,630,479,glyph OCR 134/105 + layout,dual glyph check,fee_paying_studies_a_b_c_quality_quality_style_b_to_pct
+0,4,Quality/Style B-TO,B,TO,,,code,-N,-N,4,Style,,,,136,FEE PAYING STUDIES A/B/C,8.11.8,649,479,glyph OCR 134/105 + layout,dual glyph check,fee_paying_studies_a_b_c_style_quality_style_b_to_code
+0,5,Quality/Style B-TO,B,TO,,0,%,,0,5,Quality,,,,136,FEE PAYING STUDIES A/B/C,8.11.9,719,479,glyph OCR 134/105 + layout,dual glyph check,fee_paying_studies_a_b_c_quality_quality_style_b_to_pct
+0,5,Quality/Style B-TO,B,TO,,,code,-N,-N,5,Style,,,,136,FEE PAYING STUDIES A/B/C,8.11.10,738,479,glyph OCR 134/105 + layout,dual glyph check,fee_paying_studies_a_b_c_style_quality_style_b_to_code
+0,2,Quality/Style B-MR,B,MR,,50,%,,50,2,Quality,,,,136,FEE PAYING STUDIES A/B/C,8.12.3,445,501,glyph OCR 134/105 + layout,dual glyph check,fee_paying_studies_a_b_c_quality_quality_style_b_mr_pct
+0,2,Quality/Style B-MR,B,MR,,,code,-N,-N,2,Style,,,,136,FEE PAYING STUDIES A/B/C,8.12.4,471,501,glyph OCR 134/105 + layout,dual glyph check,fee_paying_studies_a_b_c_style_quality_style_b_mr_code
+0,3,Quality/Style B-MR,B,MR,,50,%,,50,3,Quality,,,,136,FEE PAYING STUDIES A/B/C,8.12.5,534,501,glyph OCR 134/105 + layout,dual glyph check,fee_paying_studies_a_b_c_quality_quality_style_b_mr_pct
+0,3,Quality/Style B-MR,B,MR,,,code,-N,-N,3,Style,,,,136,FEE PAYING STUDIES A/B/C,8.12.6,560,501,glyph OCR 134/105 + layout,dual glyph check,fee_paying_studies_a_b_c_style_quality_style_b_mr_code
+0,4,Quality/Style B-MR,B,MR,,50,%,,50,4,Quality,,,,136,FEE PAYING STUDIES A/B/C,8.12.7,624,501,glyph OCR 134/105 + layout,dual glyph check,fee_paying_studies_a_b_c_quality_quality_style_b_mr_pct
+0,4,Quality/Style B-MR,B,MR,,,code,-N,-N,4,Style,,,,136,FEE PAYING STUDIES A/B/C,8.12.8,649,501,glyph OCR 134/105 + layout,dual glyph check,fee_paying_studies_a_b_c_style_quality_style_b_mr_code
+0,5,Quality/Style B-MR,B,MR,,50,%,,50,5,Quality,,,,136,FEE PAYING STUDIES A/B/C,8.12.9,713,501,glyph OCR 134/105 + layout,dual glyph check,fee_paying_studies_a_b_c_quality_quality_style_b_mr_pct
+0,5,Quality/Style B-MR,B,MR,,,code,-N,-N,5,Style,,,,136,FEE PAYING STUDIES A/B/C,8.12.10,738,501,glyph OCR 134/105 + layout,dual glyph check,fee_paying_studies_a_b_c_style_quality_style_b_mr_code
+0,2,Quality/Style C-TO,C,TO,,0,%,,0,2,Quality,,,,136,FEE PAYING STUDIES A/B/C,8.13.3,452,523,glyph OCR 134/105 + layout,dual glyph check,fee_paying_studies_a_b_c_quality_quality_style_c_to_pct
+0,2,Quality/Style C-TO,C,TO,,,code,-N,-N,2,Style,,,,136,FEE PAYING STUDIES A/B/C,8.13.4,471,523,glyph OCR 134/105 + layout,dual glyph check,fee_paying_studies_a_b_c_style_quality_style_c_to_code
+0,3,Quality/Style C-TO,C,TO,,0,%,,0,3,Quality,,,,136,FEE PAYING STUDIES A/B/C,8.13.5,541,523,glyph OCR 134/105 + layout,dual glyph check,fee_paying_studies_a_b_c_quality_quality_style_c_to_pct
+0,3,Quality/Style C-TO,C,TO,,,code,-N,-N,3,Style,,,,136,FEE PAYING STUDIES A/B/C,8.13.6,560,523,glyph OCR 134/105 + layout,dual glyph check,fee_paying_studies_a_b_c_style_quality_style_c_to_code
+0,4,Quality/Style C-TO,C,TO,,0,%,,0,4,Quality,,,,136,FEE PAYING STUDIES A/B/C,8.13.7,630,523,glyph OCR 134/105 + layout,dual glyph check,fee_paying_studies_a_b_c_quality_quality_style_c_to_pct
+0,4,Quality/Style C-TO,C,TO,,,code,-N,-N,4,Style,,,,136,FEE PAYING STUDIES A/B/C,8.13.8,649,523,glyph OCR 134/105 + layout,dual glyph check,fee_paying_studies_a_b_c_style_quality_style_c_to_code
+0,5,Quality/Style C-TO,C,TO,,0,%,,0,5,Quality,,,,136,FEE PAYING STUDIES A/B/C,8.13.9,719,523,glyph OCR 134/105 + layout,dual glyph check,fee_paying_studies_a_b_c_quality_quality_style_c_to_pct
+0,5,Quality/Style C-TO,C,TO,,,code,-N,-N,5,Style,,,,136,FEE PAYING STUDIES A/B/C,8.13.10,738,523,glyph OCR 134/105 + layout,dual glyph check,fee_paying_studies_a_b_c_style_quality_style_c_to_code
+0,2,Quality/Style C-MR,C,MR,,0,%,,0,2,Quality,,,,136,FEE PAYING STUDIES A/B/C,8.14.3,452,544,glyph OCR 134/105 + layout,dual glyph check,fee_paying_studies_a_b_c_quality_quality_style_c_mr_pct
+0,2,Quality/Style C-MR,C,MR,,,code,-N,-N,2,Style,,,,136,FEE PAYING STUDIES A/B/C,8.14.4,471,544,glyph OCR 134/105 + layout,dual glyph check,fee_paying_studies_a_b_c_style_quality_style_c_mr_code
+0,3,Quality/Style C-MR,C,MR,,0,%,,0,3,Quality,,,,136,FEE PAYING STUDIES A/B/C,8.14.5,541,544,glyph OCR 134/105 + layout,dual glyph check,fee_paying_studies_a_b_c_quality_quality_style_c_mr_pct
+0,3,Quality/Style C-MR,C,MR,,,code,-N,-N,3,Style,,,,136,FEE PAYING STUDIES A/B/C,8.14.6,560,544,glyph OCR 134/105 + layout,dual glyph check,fee_paying_studies_a_b_c_style_quality_style_c_mr_code
+0,4,Quality/Style C-MR,C,MR,,0,%,,0,4,Quality,,,,136,FEE PAYING STUDIES A/B/C,8.14.7,630,544,glyph OCR 134/105 + layout,dual glyph check,fee_paying_studies_a_b_c_quality_quality_style_c_mr_pct
+0,4,Quality/Style C-MR,C,MR,,,code,-N,-N,4,Style,,,,136,FEE PAYING STUDIES A/B/C,8.14.8,649,544,glyph OCR 134/105 + layout,dual glyph check,fee_paying_studies_a_b_c_style_quality_style_c_mr_code
+0,5,Quality/Style C-MR,C,MR,,0,%,,0,5,Quality,,,,136,FEE PAYING STUDIES A/B/C,8.14.9,719,544,glyph OCR 134/105 + layout,dual glyph check,fee_paying_studies_a_b_c_quality_quality_style_c_mr_pct
+0,5,Quality/Style C-MR,C,MR,,,code,-N,-N,5,Style,,,,136,FEE PAYING STUDIES A/B/C,8.14.10,738,544,glyph OCR 134/105 + layout,dual glyph check,fee_paying_studies_a_b_c_style_quality_style_c_mr_code
+0,2,Advertising TO,,TO,,400,K€,,400,2,,,,,136,FEE PAYING STUDIES A/B/C,8.15.2,464,566,glyph OCR 134/105 + layout,dual glyph check,fee_paying_studies_a_b_c_advertising_to_keur
+0,3,Advertising TO,,TO,,400,K€,,400,3,,,,,136,FEE PAYING STUDIES A/B/C,8.15.3,553,566,glyph OCR 134/105 + layout,dual glyph check,fee_paying_studies_a_b_c_advertising_to_keur
+0,4,Advertising TO,,TO,,400,K€,,400,4,,,,,136,FEE PAYING STUDIES A/B/C,8.15.4,642,566,glyph OCR 134/105 + layout,dual glyph check,fee_paying_studies_a_b_c_advertising_to_keur
+0,5,Advertising TO,,TO,,400,K€,,400,5,,,,,136,FEE PAYING STUDIES A/B/C,8.15.5,731,566,glyph OCR 134/105 + layout,dual glyph check,fee_paying_studies_a_b_c_advertising_to_keur
+0,2,Advertising MR,,MR,,0,K€,,0,2,,,,,136,FEE PAYING STUDIES A/B/C,8.16.2,477,588,glyph OCR 134/105 + layout,dual glyph check,fee_paying_studies_a_b_c_advertising_mr_keur
+0,3,Advertising MR,,MR,,0,K€,,0,3,,,,,136,FEE PAYING STUDIES A/B/C,8.16.3,566,588,glyph OCR 134/105 + layout,dual glyph check,fee_paying_studies_a_b_c_advertising_mr_keur
+0,4,Advertising MR,,MR,,0,K€,,0,4,,,,,136,FEE PAYING STUDIES A/B/C,8.16.4,656,588,glyph OCR 134/105 + layout,dual glyph check,fee_paying_studies_a_b_c_advertising_mr_keur
+0,5,Advertising MR,,MR,,0,K€,,0,5,,,,,136,FEE PAYING STUDIES A/B/C,8.16.5,745,588,glyph OCR 134/105 + layout,dual glyph check,fee_paying_studies_a_b_c_advertising_mr_keur

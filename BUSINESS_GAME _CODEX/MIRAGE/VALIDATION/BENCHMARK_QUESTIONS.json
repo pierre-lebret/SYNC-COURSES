@@ -1,0 +1,2433 @@
+[
+  {
+    "question_id": "Q001",
+    "category": "Recherche simple",
+    "question": "Combien de firmes compte normalement un univers et quelles variantes sont évoquées ?",
+    "reference_answer": "5 en général, parfois 4 ou 6. Les univers ne se concurrencent pas.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          4
+        ],
+        "section_or_screen": "Introduction"
+      }
+    ],
+    "calculations": [],
+    "evaluation_criteria": [
+      "Distinguer cas usuel et variantes.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée."
+    ]
+  },
+  {
+    "question_id": "Q002",
+    "category": "Recherche simple",
+    "question": "Que désignent TO et MR ?",
+    "reference_answer": "Traditional outlets et mass retailers, soit détaillants traditionnels et grande distribution.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          12
+        ],
+        "section_or_screen": "1.2.2"
+      }
+    ],
+    "calculations": [],
+    "evaluation_criteria": [
+      "Restituer les deux canaux.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée."
+    ]
+  },
+  {
+    "question_id": "Q003",
+    "category": "Recherche simple",
+    "question": "Sur quelle zone géographique l’entreprise peut-elle vendre ses produits en temps normal ?",
+    "reference_answer": "Le common economic area (CEA). Exporter hors CEA est présenté comme non réalisable dans le contexte ordinaire.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          6
+        ],
+        "section_or_screen": "General Economic Context"
+      }
+    ],
+    "calculations": [],
+    "evaluation_criteria": [
+      "Identifier la zone et la restriction.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée."
+    ]
+  },
+  {
+    "question_id": "Q004",
+    "category": "Recherche simple",
+    "question": "Quelle matière est naturelle et comment les matières se combinent-elles ?",
+    "reference_answer": "N est naturelle. N et S sont techniquement combinables et interchangeables à quantité et matériel identiques.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          27
+        ],
+        "section_or_screen": "3.2.1"
+      }
+    ],
+    "calculations": [],
+    "evaluation_criteria": [
+      "Nommer N et expliquer la substitution technique.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée."
+    ]
+  },
+  {
+    "question_id": "Q005",
+    "category": "Recherche simple",
+    "question": "Quel atelier est commun aux trois produits ?",
+    "reference_answer": "M assure la première étape commune, puis M1 pour A/B et M2 pour C sous conditions.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          29,
+          30
+        ],
+        "section_or_screen": "3.3.1"
+      }
+    ],
+    "calculations": [],
+    "evaluation_criteria": [
+      "Distinguer les deux étapes.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée."
+    ]
+  },
+  {
+    "question_id": "Q006",
+    "category": "Recherche simple",
+    "question": "Où trouve-t-on la valeur du cours de l’action de la période précédente ?",
+    "reference_answer": "Dans Stock Market, colonne Stock T-1. Pour P0, le cours antérieur est 27,33 €.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          135
+        ],
+        "section_or_screen": "Stock Market"
+      }
+    ],
+    "calculations": [],
+    "evaluation_criteria": [
+      "Localiser l’écran et distinguer T de T−1.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée."
+    ]
+  },
+  {
+    "question_id": "Q007",
+    "category": "Recherche simple",
+    "question": "Quel service fournit les comptes annuels des autres entreprises ?",
+    "reference_answer": "Le Balance sheet department communique annuellement les bilans et comptes de résultat.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          76
+        ],
+        "section_or_screen": "7.3"
+      }
+    ],
+    "calculations": [],
+    "evaluation_criteria": [
+      "Donner le service et la fréquence.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée."
+    ]
+  },
+  {
+    "question_id": "Q008",
+    "category": "Recherche simple",
+    "question": "À quoi correspond l’enquête A ?",
+    "reference_answer": "Aux effectifs et rémunérations de la force de vente des concurrents nationaux.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          74
+        ],
+        "section_or_screen": "7.2.1"
+      }
+    ],
+    "calculations": [],
+    "evaluation_criteria": [
+      "Indiquer le périmètre et les deux mesures.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée."
+    ]
+  },
+  {
+    "question_id": "Q009",
+    "category": "Valeur numérique",
+    "question": "Combien de points de vente TO le manuel mentionne-t-il environ ?",
+    "reference_answer": "Environ 6 000.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          12
+        ],
+        "section_or_screen": "1.2.2"
+      }
+    ],
+    "calculations": [],
+    "evaluation_criteria": [
+      "Conserver le caractère approximatif.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée."
+    ]
+  },
+  {
+    "question_id": "Q010",
+    "category": "Valeur numérique",
+    "question": "Quelle est la base temporelle du General Price Index et du Wage index ?",
+    "reference_answer": "100 fin P−4 pour le premier et 100 en P−3 pour le second.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          15,
+          16
+        ],
+        "section_or_screen": "1.6.1 et 1.6.3"
+      }
+    ],
+    "calculations": [],
+    "evaluation_criteria": [
+      "Ne pas confondre les deux origines.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée."
+    ]
+  },
+  {
+    "question_id": "Q011",
+    "category": "Valeur numérique",
+    "question": "Quels prix et capacités de référence des lignes neuves le manuel donne-t-il en P−3 ?",
+    "reference_answer": "M1 de 65 000 U à 270 000 € HT et M2 de 60 000 U à 160 000 € HT. Prix à actualiser.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          33,
+          79
+        ],
+        "section_or_screen": "3.4.2.2"
+      }
+    ],
+    "calculations": [],
+    "evaluation_criteria": [
+      "Deux couples valeur et unité, date de base.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée."
+    ]
+  },
+  {
+    "question_id": "Q012",
+    "category": "Valeur numérique",
+    "question": "Quels sont les taux de congés pour P1, P2 et P3 ?",
+    "reference_answer": "3,5 %, 4 % et 21 %.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          43
+        ],
+        "section_or_screen": "4.7"
+      }
+    ],
+    "calculations": [],
+    "evaluation_criteria": [
+      "Respecter l’ordre des trimestres.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée."
+    ]
+  },
+  {
+    "question_id": "Q013",
+    "category": "Valeur numérique",
+    "question": "Quel taux de cotisations est indiqué en P0 ?",
+    "reference_answer": "45 % sur les salaires concernés, primes et commissions incluses.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          41,
+          136
+        ],
+        "section_or_screen": "4.3.1"
+      }
+    ],
+    "calculations": [],
+    "evaluation_criteria": [
+      "Donner taux et assiette.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée."
+    ]
+  },
+  {
+    "question_id": "Q014",
+    "category": "Valeur numérique",
+    "question": "Quels sont les taux bancaires de base du mémo P0 ?",
+    "reference_answer": "22 % à long terme et 24 % à court terme, annuels pour la période indiquée.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          90
+        ],
+        "section_or_screen": "Memo P0"
+      }
+    ],
+    "calculations": [],
+    "evaluation_criteria": [
+      "Donner la maturité, le caractère annuel et la période.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée."
+    ]
+  },
+  {
+    "question_id": "Q015",
+    "category": "Valeur numérique",
+    "question": "Quel est le prix HT de N pour 2 700 KU par trimestre et 3 périodes dans la grille de fin P0 ?",
+    "reference_answer": "1,041 €/U applicable à la période suivante.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          135
+        ],
+        "section_or_screen": "Raw Materials"
+      }
+    ],
+    "calculations": [],
+    "evaluation_criteria": [
+      "Lire ligne N trois périodes et tranche 2500 à 3000.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée."
+    ]
+  },
+  {
+    "question_id": "Q016",
+    "category": "Valeur numérique",
+    "question": "Quelle part du chiffre d’affaires est admise pour l’escompte bancaire en P0 ?",
+    "reference_answer": "50 %, tacitement reconduits jusqu’à changement communiqué par la banque.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          49
+        ],
+        "section_or_screen": "5.2.2.2.1"
+      }
+    ],
+    "calculations": [],
+    "evaluation_criteria": [
+      "Distinguer le taux plafond du coût d’escompte.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée."
+    ]
+  },
+  {
+    "question_id": "Q017",
+    "category": "Interprétation",
+    "question": "Un produit identique peut-il avoir deux prix catalogue différents selon le réseau ?",
+    "reference_answer": "Non. Une remise justifiée par les quantités est possible en MR. Le prix net peut donc différer.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          20,
+          21
+        ],
+        "section_or_screen": "2.2.1–2.2.2"
+      }
+    ],
+    "calculations": [],
+    "evaluation_criteria": [
+      "Distinguer tarif, remise et ristourne.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée."
+    ]
+  },
+  {
+    "question_id": "Q018",
+    "category": "Interprétation",
+    "question": "Que signifie la qualité 65 dans la feuille ?",
+    "reference_answer": "65 % de matière N et 35 % de S dans le produit concerné.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          27,
+          92
+        ],
+        "section_or_screen": "3.2.2.1"
+      }
+    ],
+    "calculations": [
+      "100 − 65 = 35 %"
+    ],
+    "evaluation_criteria": [
+      "Préciser le sens de la qualité.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée.",
+      "Montrer les opérations et les unités."
+    ]
+  },
+  {
+    "question_id": "Q019",
+    "category": "Interprétation",
+    "question": "Comment la production requise déclenche-t-elle des heures supplémentaires ?",
+    "reference_answer": "Comparer RPi à RCi puis TCi. Jusqu’à RCi pas de dépassement, puis compensation de l’absentéisme. Au-delà de TCi, vérifier les conditions de planification et la limite totale.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          33,
+          36,
+          42
+        ],
+        "section_or_screen": "3.4.2.1 et 3.5.3"
+      }
+    ],
+    "calculations": [],
+    "evaluation_criteria": [
+      "Séparer les trois cas et les conditions.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée."
+    ]
+  },
+  {
+    "question_id": "Q020",
+    "category": "Interprétation",
+    "question": "Comment le jeu détermine-t-il l’emploi saisonnier ?",
+    "reference_answer": "Après congés et affectation des 200 à M, comparer les besoins des lignes actives aux permanents disponibles. Un déficit déclenche le recours automatique aux saisonniers.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          36,
+          41
+        ],
+        "section_or_screen": "3.5.1 et 4.4.1"
+      }
+    ],
+    "calculations": [],
+    "evaluation_criteria": [
+      "Identifier le déclenchement et l’ordre des affectations.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée."
+    ]
+  },
+  {
+    "question_id": "Q021",
+    "category": "Interprétation",
+    "question": "Quels salariés doivent passer par le réseau TO avant d’aller en MR ?",
+    "reference_answer": "Chaque représentant affecté en MR doit avoir travaillé un trimestre en TO. Les transferts de représentants éligibles sont immédiats.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          19
+        ],
+        "section_or_screen": "2.1.3.1 et 2.1.3.3"
+      }
+    ],
+    "calculations": [],
+    "evaluation_criteria": [
+      "Distinguer embauche et transfert.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée."
+    ]
+  },
+  {
+    "question_id": "Q022",
+    "category": "Interprétation",
+    "question": "Peut-on réduire l’effort social cumulé par une valeur négative ?",
+    "reference_answer": "Non, les avantages s’ajoutent aux décisions antérieures. D101 ne permet pas de reprise négative.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          41,
+          95
+        ],
+        "section_or_screen": "4.3.2"
+      }
+    ],
+    "calculations": [],
+    "evaluation_criteria": [
+      "Identifier le caractère cumulatif.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée."
+    ]
+  },
+  {
+    "question_id": "Q023",
+    "category": "Interprétation",
+    "question": "Quelle méthode de valorisation du stock établit le résultat fiscal ?",
+    "reference_answer": "Le coût moyen pondéré. FIFO et LIFO peuvent éclairer la gestion uniquement.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          68
+        ],
+        "section_or_screen": "6.5.2.2"
+      }
+    ],
+    "calculations": [],
+    "evaluation_criteria": [
+      "Distinguer usage fiscal et analyse interne.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée."
+    ]
+  },
+  {
+    "question_id": "Q024",
+    "category": "Interprétation",
+    "question": "Pourquoi le montant Sales (KE) de Stocks ne représente-t-il pas le chiffre d’affaires ?",
+    "reference_answer": "Il valorise les sorties au coût industriel. Le CA HT figure au compte de résultat. En P0, 7 305 K€ de sorties contre 11 576 K€ de ventes HT.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          68,
+          129,
+          132,
+          133
+        ],
+        "section_or_screen": "6.5.2.2 et Stocks"
+      }
+    ],
+    "calculations": [],
+    "evaluation_criteria": [
+      "Distinguer coût des produits vendus et revenus.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée."
+    ]
+  },
+  {
+    "question_id": "Q025",
+    "category": "Exceptions",
+    "question": "À quelle condition une coopération entre concurrents pourrait-elle devenir négociable ?",
+    "reference_answer": "Si les autorités décrètent une crise structurelle profonde du secteur. Ce n’est pas le cas en P0.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          15
+        ],
+        "section_or_screen": "1.5.2"
+      }
+    ],
+    "calculations": [],
+    "evaluation_criteria": [
+      "Préciser l’autorité et la période.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée."
+    ]
+  },
+  {
+    "question_id": "Q026",
+    "category": "Exceptions",
+    "question": "Une variation de qualité de 50 à 60 impose-t-elle le déstockage ?",
+    "reference_answer": "Non, exactement dix points n’enclenchent pas les soldes. Passer à 61 franchirait le seuil.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          27,
+          28
+        ],
+        "section_or_screen": "3.2.2.2–3"
+      }
+    ],
+    "calculations": [
+      "60 − 50 = 10 points"
+    ],
+    "evaluation_criteria": [
+      "Comparer seuil strict et égalité.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée.",
+      "Montrer les opérations et les unités."
+    ]
+  },
+  {
+    "question_id": "Q027",
+    "category": "Exceptions",
+    "question": "La revente à perte est-elle interdite de la même façon au fabricant et au distributeur ?",
+    "reference_answer": "Non. L’interdiction vise les biens revendus sans transformation. Le fabricant peut céder des produits transformés sous leur coût. Le dumping délibéré soulève une autre question.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          21
+        ],
+        "section_or_screen": "2.2.5"
+      }
+    ],
+    "calculations": [],
+    "evaluation_criteria": [
+      "Séparer les acteurs et le cas de dumping.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée."
+    ]
+  },
+  {
+    "question_id": "Q028",
+    "category": "Exceptions",
+    "question": "Peut-on ne rien produire sur un réseau mais refuser des commandes alors que le stock existe ?",
+    "reference_answer": "Production non obligatoire par canal, refus de vendre interdit si stock disponible, production courante comprise.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          21
+        ],
+        "section_or_screen": "2.2.3"
+      }
+    ],
+    "calculations": [],
+    "evaluation_criteria": [
+      "Exposer les deux règles.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée."
+    ]
+  },
+  {
+    "question_id": "Q029",
+    "category": "Exceptions",
+    "question": "Une M1 neuve peut-elle être revendue après une seule période ?",
+    "reference_answer": "Non. Seules les M1 d’origine sont revendables, ni les nouvelles M1 ni les M2.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          34
+        ],
+        "section_or_screen": "3.4.4"
+      }
+    ],
+    "calculations": [],
+    "evaluation_criteria": [
+      "Identifier l’exception de la flotte initiale.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée."
+    ]
+  },
+  {
+    "question_id": "Q030",
+    "category": "Exceptions",
+    "question": "Le contrat d’entretien facture-t-il les lignes inactives ?",
+    "reference_answer": "Non, il couvre les M1 et M2 même inactives mais facture les lignes en activité. M ne requiert pas d’entretien.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          34
+        ],
+        "section_or_screen": "3.4.3.2"
+      }
+    ],
+    "calculations": [],
+    "evaluation_criteria": [
+      "Séparer couverture, facturation et atelier M.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée."
+    ]
+  },
+  {
+    "question_id": "Q031",
+    "category": "Exceptions",
+    "question": "La pénalité de remboursement anticipé permet-elle de solder l’emprunt antérieur à P−3 ?",
+    "reference_answer": "Non. L’emprunt exceptionnel antérieur à P−3 n’est pas éligible.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          48,
+          49
+        ],
+        "section_or_screen": "5.2.2.1.1 et 5.2.2.1.3"
+      }
+    ],
+    "calculations": [],
+    "evaluation_criteria": [
+      "Ne pas appliquer la pénalité à un prêt exclu.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée."
+    ]
+  },
+  {
+    "question_id": "Q032",
+    "category": "Exceptions",
+    "question": "Un impayé client annule-t-il la TVA de la vente ?",
+    "reference_answer": "Non. La TVA reste versée le trimestre qui suit la livraison, même si la créance est irrécouvrable.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          65
+        ],
+        "section_or_screen": "6.4.2"
+      }
+    ],
+    "calculations": [],
+    "evaluation_criteria": [
+      "Distinguer paiement client et versement fiscal.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée."
+    ]
+  },
+  {
+    "question_id": "Q033",
+    "category": "Croisement de chapitres",
+    "question": "Quels contrôles relier avant de proposer la production de C ?",
+    "reference_answer": "Avis de faisabilité et indicateur R&D, disponibilité de M puis M2, dix unités matières par unité, personnel et financement de la livraison. La fabrication n’est pas encore accessible dans le manuel.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          13,
+          29,
+          33,
+          44,
+          81
+        ],
+        "section_or_screen": "1.3.2.2, 3.3.1, 3.4.2.2, 4.8.6"
+      }
+    ],
+    "calculations": [],
+    "evaluation_criteria": [
+      "Relier l’autorisation, la technique, les RH et la trésorerie.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée."
+    ]
+  },
+  {
+    "question_id": "Q034",
+    "category": "Croisement de chapitres",
+    "question": "Quel effet combiné aurait une baisse de qualité de B-MR de 50 à 35 avec un stock existant ?",
+    "reference_answer": "D45, écart supérieur à dix points. Le stock antérieur est soldé à prix non maîtrisé, avec encaissement immédiat et TVA ultérieure. Réviser N/S pour la nouvelle production.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          27,
+          28,
+          48,
+          65,
+          93,
+          133
+        ],
+        "section_or_screen": "3.2.2, 5.2.1.3, 6.4.2"
+      }
+    ],
+    "calculations": [
+      "50 − 35 = 15 points"
+    ],
+    "evaluation_criteria": [
+      "Associer numéro, stocks et calendrier fiscal.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée.",
+      "Montrer les opérations et les unités."
+    ]
+  },
+  {
+    "question_id": "Q035",
+    "category": "Croisement de chapitres",
+    "question": "Comment une rupture de N se répercute-t-elle sur le plan de financement ?",
+    "reference_answer": "Le besoin non couvert déclenche un achat spot, à 1,5 fois le plus haut tarif applicable, payé immédiatement TTC, TVA récupérable en Q+1.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          29,
+          48,
+          66,
+          81
+        ],
+        "section_or_screen": "3.2.3.4, 5.2.1.2, 6.4.3"
+      }
+    ],
+    "calculations": [],
+    "evaluation_criteria": [
+      "Inclure volume manquant, prix et délai.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée."
+    ]
+  },
+  {
+    "question_id": "Q036",
+    "category": "Croisement de chapitres",
+    "question": "Comment distinguer une dépense de promotion du coût de l’emballage recyclé ?",
+    "reference_answer": "La promotion est fixée en €/unité vendue. L’emballage actif donne lieu à une redevance de 2 % du net HT y compris sur le stock initial vendu. Vérifier les imputations comptables distinctes.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          22,
+          23,
+          57,
+          58
+        ],
+        "section_or_screen": "2.4, 2.6, 6.1.1.1"
+      }
+    ],
+    "calculations": [],
+    "evaluation_criteria": [
+      "Bases, stock initial et postes comptables.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée."
+    ]
+  },
+  {
+    "question_id": "Q037",
+    "category": "Croisement de chapitres",
+    "question": "Quelles données de clôture déterminent les possibilités de nouveaux emprunts ?",
+    "reference_answer": "Stocks de matières et produits finis pour ST. Capitaux propres et dette LT déjà engagée pour LT. Lire Messages, vérifier échéances, taux et découvert.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          48,
+          49,
+          50,
+          130,
+          134
+        ],
+        "section_or_screen": "5.2.2, Messages"
+      }
+    ],
+    "calculations": [],
+    "evaluation_criteria": [
+      "Distinguer les deux bases et le plafond résiduel.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée."
+    ]
+  },
+  {
+    "question_id": "Q038",
+    "category": "Croisement de chapitres",
+    "question": "Que faut-il rapprocher pour expliquer la différence entre la trésorerie et le résultat P0 ?",
+    "reference_answer": "Résultat, amortissements, stocks, créances, dettes d’exploitation, flux d’investissement et de financement, soldes et découvert. La p. 83 utilise d’autres données.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          65,
+          83,
+          121,
+          129,
+          130,
+          131
+        ],
+        "section_or_screen": "6.3 et Appendix 3"
+      }
+    ],
+    "calculations": [],
+    "evaluation_criteria": [
+      "Recouper les états et signaler le conflit de l’exemple.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée."
+    ]
+  },
+  {
+    "question_id": "Q039",
+    "category": "Croisement de chapitres",
+    "question": "Si les taux de base montent, FIN007 s’applique-t-il aussi au découvert et aux effets escomptés ?",
+    "reference_answer": "Non. À compter de P2, le coefficient module les crédits ST/LT, tandis que découvert et bank discount utilisent les multiples du taux ST de base.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          48,
+          49,
+          50,
+          51,
+          82
+        ],
+        "section_or_screen": "5.2.2 et 5.2.2.3.4"
+      }
+    ],
+    "calculations": [],
+    "evaluation_criteria": [
+      "Préciser les bases et la date d’effet.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée."
+    ]
+  },
+  {
+    "question_id": "Q040",
+    "category": "Croisement de chapitres",
+    "question": "Pourquoi une augmentation de volumes peut-elle dégrader la trésorerie malgré une marge positive ?",
+    "reference_answer": "Les volumes produits peuvent rester en stock. Décaissements et créances n’ont pas la même échéance, surtout en cas de spot. Tester besoin matière, personnel, TVA et financement à chaque trimestre.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          28,
+          29,
+          48,
+          65,
+          68,
+          81
+        ],
+        "section_or_screen": "3.2.3, 5.2.1, 6.4, 6.5.2.2"
+      }
+    ],
+    "calculations": [],
+    "evaluation_criteria": [
+      "Donner au moins deux mécanismes et un test de faisabilité.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée."
+    ]
+  },
+  {
+    "question_id": "Q041",
+    "category": "Décisions",
+    "question": "Quels champs règlent le prix, le rabais et la promotion de B-MR ?",
+    "reference_answer": "41 en €/U, 42 en % et 43 en €/U vendue.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          93
+        ],
+        "section_or_screen": "Model of decision sheets"
+      }
+    ],
+    "calculations": [],
+    "evaluation_criteria": [
+      "Donner les trois numéros et unités.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée."
+    ]
+  },
+  {
+    "question_id": "Q042",
+    "category": "Décisions",
+    "question": "Où saisir la production C-MR et dans quelle unité si elle est autorisée ?",
+    "reference_answer": "D64 en KU. L’index p. 152 cite 54 par erreur apparente. La fabrication de C reste conditionnelle.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          29,
+          36,
+          93,
+          152
+        ],
+        "section_or_screen": "3.5.3, Model of decision sheets"
+      }
+    ],
+    "calculations": [],
+    "evaluation_criteria": [
+      "Signaler le conflit et l’accès conditionnel.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée."
+    ]
+  },
+  {
+    "question_id": "Q043",
+    "category": "Décisions",
+    "question": "Comment renseigner les sondages A, C et G ?",
+    "reference_answer": "D73 reçoit AC et D74 reçoit G. Pour aucune enquête sur une case, saisir NO.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          75,
+          76,
+          94
+        ],
+        "section_or_screen": "7.2.8"
+      }
+    ],
+    "calculations": [],
+    "evaluation_criteria": [
+      "Respecter les groupes de lettres.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée."
+    ]
+  },
+  {
+    "question_id": "Q044",
+    "category": "Décisions",
+    "question": "Quels numéros distinguent la quantité et la durée de S ?",
+    "reference_answer": "D82 pour la quantité en KU par période et D83 pour la durée. Vérifier les contrats déjà actifs.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          28,
+          81,
+          94
+        ],
+        "section_or_screen": "3.2.3 et feuille"
+      }
+    ],
+    "calculations": [],
+    "evaluation_criteria": [
+      "Préférer la feuille au renvoi 79–82.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée."
+    ]
+  },
+  {
+    "question_id": "Q045",
+    "category": "Décisions",
+    "question": "Quelles décisions distinguent utilisation et achat des machines ?",
+    "reference_answer": "D89 et 90 pour les M1/M2 actives, D92 et 93 pour les achats en unités. Les titres p. 33 et 35 divergent.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          33,
+          35,
+          81,
+          94,
+          95
+        ],
+        "section_or_screen": "3.4.2.2 et 3.5.1"
+      }
+    ],
+    "calculations": [],
+    "evaluation_criteria": [
+      "Donner les quatre champs et la distinction.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée."
+    ]
+  },
+  {
+    "question_id": "Q046",
+    "category": "Décisions",
+    "question": "Comment saisir le licenciement de huit ouvriers ?",
+    "reference_answer": "D94 = −8 U. Vérifier la justification, le risque de recours et l’indemnité. Le départ intervient le premier jour du trimestre.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          31,
+          95
+        ],
+        "section_or_screen": "3.3.2.2.3"
+      }
+    ],
+    "calculations": [],
+    "evaluation_criteria": [
+      "Donner le signe négatif et distinguer le départ de sa validité définitive.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée."
+    ]
+  },
+  {
+    "question_id": "Q047",
+    "category": "Décisions",
+    "question": "Quels champs utiliser pour demander 1 500 K€ de prêt long sur six trimestres ?",
+    "reference_answer": "D97 = 1 500 et D98 = 6. Vérifier limite de dette et nombre de prêts. Les numéros 93 et 94 du chapitre divergent.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          48,
+          49,
+          82,
+          95
+        ],
+        "section_or_screen": "5.2.2.1"
+      }
+    ],
+    "calculations": [],
+    "evaluation_criteria": [
+      "Distinguer la demande d’un droit au crédit.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée."
+    ]
+  },
+  {
+    "question_id": "Q048",
+    "category": "Décisions",
+    "question": "Quels champs correspondent aux encaissements et décaissements prévus ?",
+    "reference_answer": "D123 puis D124, en K€ pour la période suivante sur la feuille. Le chapitre donne 122 et 123, à contrôler sur l’écran.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          50,
+          51,
+          96
+        ],
+        "section_or_screen": "5.2.2.3.3"
+      }
+    ],
+    "calculations": [],
+    "evaluation_criteria": [
+      "Signaler l’écart de numérotation.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée."
+    ]
+  },
+  {
+    "question_id": "Q049",
+    "category": "Calcul financier",
+    "question": "Quel est le plafond ST brut calculé depuis les stocks publiés P0 ?",
+    "reference_answer": "8 920,5 K€ avant arrondi, contre 8 921 K€ sur Messages.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          50,
+          130,
+          134
+        ],
+        "section_or_screen": "5.2.2.2.2"
+      }
+    ],
+    "calculations": [
+      "(6 284 + 11 557) × 0,5 = 8 920,5"
+    ],
+    "evaluation_criteria": [
+      "Donner les deux valeurs et les unités.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée.",
+      "Montrer les opérations et les unités."
+    ]
+  },
+  {
+    "question_id": "Q050",
+    "category": "Calcul financier",
+    "question": "Quelle marge LT ressort des comptes P0 avant autres engagements ?",
+    "reference_answer": "5 252,8 K€ sur valeurs affichées, 5 253 K€ publiés.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          48,
+          130,
+          134
+        ],
+        "section_or_screen": "5.2.2.1.1"
+      }
+    ],
+    "calculations": [
+      "25 382 × 0,40 − 4 900 = 5 252,8"
+    ],
+    "evaluation_criteria": [
+      "Soustraire la dette existante.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée.",
+      "Montrer les opérations et les unités."
+    ]
+  },
+  {
+    "question_id": "Q051",
+    "category": "Calcul financier",
+    "question": "Quel serait le coût de remboursement anticipé d’un prêt éligible de 1 500 K€ restant dû pendant six trimestres ?",
+    "reference_answer": "90 K€ de pénalité, hors remboursement du principal.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          49
+        ],
+        "section_or_screen": "5.2.2.1.3"
+      }
+    ],
+    "calculations": [
+      "1 500 × 0,01 × 6 = 90"
+    ],
+    "evaluation_criteria": [
+      "Distinguer pénalité et principal.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée.",
+      "Montrer les opérations et les unités."
+    ]
+  },
+  {
+    "question_id": "Q052",
+    "category": "Calcul financier",
+    "question": "Quelle charge annuelle de taux s’applique au découvert si le taux de base ST vaut 24 % ?",
+    "reference_answer": "48 % par an. Ce taux ne reçoit pas le multiplicateur FIN007.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          48,
+          50,
+          90
+        ],
+        "section_or_screen": "5.2.2.2.3"
+      }
+    ],
+    "calculations": [
+      "2 × 24 % = 48 %"
+    ],
+    "evaluation_criteria": [
+      "Taux annuel et base non ajustée.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée.",
+      "Montrer les opérations et les unités."
+    ]
+  },
+  {
+    "question_id": "Q053",
+    "category": "Calcul financier",
+    "question": "Pour une émission autorisée de 100 000 titres à 25 € qui ne trouve aucun souscripteur, quels frais restent dus ?",
+    "reference_answer": "150 000 €, soit 150 K€, sans recette de souscription.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          51,
+          52
+        ],
+        "section_or_screen": "5.2.3.3.1"
+      }
+    ],
+    "calculations": [
+      "100 000 × 25 × 6 % = 150 000 €"
+    ],
+    "evaluation_criteria": [
+      "Utiliser les titres offerts.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée.",
+      "Montrer les opérations et les unités."
+    ]
+  },
+  {
+    "question_id": "Q054",
+    "category": "Calcul financier",
+    "question": "Quel est R1 à partir du bilan P0 ?",
+    "reference_answer": "Environ 67,01 %.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          50,
+          130,
+          134
+        ],
+        "section_or_screen": "5.2.2.3.1"
+      }
+    ],
+    "calculations": [
+      "25 382 / 37 877 × 100 = 67,0116 %"
+    ],
+    "evaluation_criteria": [
+      "Employer Net equity et Total liabilities.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée.",
+      "Montrer les opérations et les unités."
+    ]
+  },
+  {
+    "question_id": "Q055",
+    "category": "Calcul financier",
+    "question": "Quel est R2 en P0 ?",
+    "reference_answer": "Environ 100,38 %.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          50,
+          130,
+          134
+        ],
+        "section_or_screen": "5.2.2.3.2"
+      }
+    ],
+    "calculations": [
+      "(11 682 + 11 557) / 2 / 11 576 × 100 = 100,3758 %"
+    ],
+    "evaluation_criteria": [
+      "Moyenne des valeurs de produits finis et CA net HT.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée.",
+      "Montrer les opérations et les unités."
+    ]
+  },
+  {
+    "question_id": "Q056",
+    "category": "Calcul financier",
+    "question": "Pour 180 000 € de charges fixes, un prix net de 20 € et un coût variable de 14 €, quel point mort ?",
+    "reference_answer": "30 000 unités dans cette hypothèse, sous réserve d’une contribution unitaire positive.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          72
+        ],
+        "section_or_screen": "6.5.6"
+      }
+    ],
+    "calculations": [
+      "180 000 / (20 − 14) = 30 000 U"
+    ],
+    "evaluation_criteria": [
+      "Montrer la contribution et l’unité.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée.",
+      "Montrer les opérations et les unités."
+    ]
+  },
+  {
+    "question_id": "Q057",
+    "category": "Calcul de production",
+    "question": "Combien d’unités de matières faut-il pour 100 KU de A et 50 KU de B ?",
+    "reference_answer": "850 000 U au total.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          29,
+          92,
+          93
+        ],
+        "section_or_screen": "3.2.4"
+      }
+    ],
+    "calculations": [
+      "100 000 × 5 + 50 000 × 7 = 850 000"
+    ],
+    "evaluation_criteria": [
+      "Convertir les deux volumes.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée.",
+      "Montrer les opérations et les unités."
+    ]
+  },
+  {
+    "question_id": "Q058",
+    "category": "Calcul de production",
+    "question": "Quels besoins N et S pour 120 000 unités B à 50 % ?",
+    "reference_answer": "420 000 unités de chaque matière.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          27,
+          29
+        ],
+        "section_or_screen": "3.2.2.1 et 3.2.4"
+      }
+    ],
+    "calculations": [
+      "120 000 × 7 × 0,5 = 420 000 par matière"
+    ],
+    "evaluation_criteria": [
+      "Calculer le total puis répartir.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée.",
+      "Montrer les opérations et les unités."
+    ]
+  },
+  {
+    "question_id": "Q059",
+    "category": "Calcul de production",
+    "question": "Combien de postes requièrent 17 M1 et aucune M2, M inclus ?",
+    "reference_answer": "540 postes avant prise en compte des congés et absences.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          29,
+          36
+        ],
+        "section_or_screen": "3.3.1 et 3.5.1"
+      }
+    ],
+    "calculations": [
+      "200 + 17 × 20 = 540"
+    ],
+    "evaluation_criteria": [
+      "Ne pas omettre l’atelier commun.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée.",
+      "Montrer les opérations et les unités."
+    ]
+  },
+  {
+    "question_id": "Q060",
+    "category": "Calcul de production",
+    "question": "Avec 560 permanents, 21 % en congé et 13 M1 actives, quel renfort théorique ?",
+    "reference_answer": "17,6 équivalents temps plein saisonniers.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          31,
+          36,
+          41
+        ],
+        "section_or_screen": "3.5.1"
+      }
+    ],
+    "calculations": [
+      "260 − (560 × 0,79 − 200) = 17,6"
+    ],
+    "evaluation_criteria": [
+      "Ne pas arrondir en personnes dans ce calcul.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée.",
+      "Montrer les opérations et les unités."
+    ]
+  },
+  {
+    "question_id": "Q061",
+    "category": "Calcul de production",
+    "question": "Quelle capacité de la flotte P0 correspond à 17 lignes actives sur 18 identiques ?",
+    "reference_answer": "583 015 U hors heures supplémentaires et absentéisme.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          30,
+          133
+        ],
+        "section_or_screen": "3.3.1 et General Infos"
+      }
+    ],
+    "calculations": [
+      "617 310 × 17 / 18 = 583 015"
+    ],
+    "evaluation_criteria": [
+      "Éviter la capacité d’une M1 neuve.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée.",
+      "Montrer les opérations et les unités."
+    ]
+  },
+  {
+    "question_id": "Q062",
+    "category": "Calcul de production",
+    "question": "Si TCi vaut 100 000 U et l’absentéisme 7 %, quelle est RCi ?",
+    "reference_answer": "93 000 U hors heures supplémentaires et grève.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          36
+        ],
+        "section_or_screen": "3.5.2"
+      }
+    ],
+    "calculations": [
+      "100 000 × (1 − 0,07) = 93 000"
+    ],
+    "evaluation_criteria": [
+      "Distinguer capacité et production réalisée.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée.",
+      "Montrer les opérations et les unités."
+    ]
+  },
+  {
+    "question_id": "Q063",
+    "category": "Calcul de production",
+    "question": "Sans entretien, quelle capacité subsiste au trimestre suivant sur 200 000 U initiales sans variation de parc ?",
+    "reference_answer": "190 000 U, la perte s’appliquant aussi aux lignes inactives.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          34
+        ],
+        "section_or_screen": "3.4.3.2"
+      }
+    ],
+    "calculations": [
+      "200 000 × 0,95 = 190 000"
+    ],
+    "evaluation_criteria": [
+      "Calculer la baisse de 5 % et préciser le périmètre.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée.",
+      "Montrer les opérations et les unités."
+    ]
+  },
+  {
+    "question_id": "Q064",
+    "category": "Calcul de production",
+    "question": "Quel coût total pour 20 heures supplémentaires sur 100 heures normales à 10 €/h, si elles sont autorisées ?",
+    "reference_answer": "250 € pour les seules heures supplémentaires, majorations comprises.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          42
+        ],
+        "section_or_screen": "4.4.2"
+      }
+    ],
+    "calculations": [
+      "10 × 10 × 1,20 + 10 × 10 × 1,30 = 250 €"
+    ],
+    "evaluation_criteria": [
+      "Traiter les deux tranches séparément.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée.",
+      "Montrer les opérations et les unités."
+    ]
+  },
+  {
+    "question_id": "Q065",
+    "category": "Délais",
+    "question": "Une M2 commandée en Q devient-elle utilisable avant son paiement ?",
+    "reference_answer": "Livraison, utilisation et paiement en Q+1, récupération de TVA en Q+2.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          33,
+          81
+        ],
+        "section_or_screen": "3.4.2.2, Appendix 2"
+      }
+    ],
+    "calculations": [],
+    "evaluation_criteria": [
+      "Séparer les quatre événements.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée."
+    ]
+  },
+  {
+    "question_id": "Q066",
+    "category": "Délais",
+    "question": "Quels délais pour un achat normal de N livré en Q ?",
+    "reference_answer": "Utilisable en Q, payable en Q+1 et TVA récupérable en Q+2.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          28,
+          66,
+          81
+        ],
+        "section_or_screen": "3.2.3.1, 6.4.3"
+      }
+    ],
+    "calculations": [],
+    "evaluation_criteria": [
+      "Respecter les trois dates.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée."
+    ]
+  },
+  {
+    "question_id": "Q067",
+    "category": "Délais",
+    "question": "Une M1 vendue en Q est-elle encore productive ce trimestre ?",
+    "reference_answer": "Oui, elle fonctionne pendant le trimestre de cession et le prix est encaissé en Q. Elle n’est plus disponible ensuite.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          34,
+          35,
+          81
+        ],
+        "section_or_screen": "3.4.4"
+      }
+    ],
+    "calculations": [],
+    "evaluation_criteria": [
+      "Préciser utilisation et encaissement.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée."
+    ]
+  },
+  {
+    "question_id": "Q068",
+    "category": "Délais",
+    "question": "Quand débute le remboursement d’un LT demandé en Q ?",
+    "reference_answer": "Encaissement en Q+1 puis premier remboursement du capital et premier décaissement financier en Q+2.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          49,
+          82
+        ],
+        "section_or_screen": "5.2.2.1.2"
+      }
+    ],
+    "calculations": [],
+    "evaluation_criteria": [
+      "Identifier la période de grâce.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée."
+    ]
+  },
+  {
+    "question_id": "Q069",
+    "category": "Délais",
+    "question": "Quand un emprunt ST demandé en Q est-il remboursé ?",
+    "reference_answer": "Mise à disposition en Q, remboursement du capital et paiement des charges financières en Q+1.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          50,
+          82
+        ],
+        "section_or_screen": "5.2.2.2.2"
+      }
+    ],
+    "calculations": [],
+    "evaluation_criteria": [
+      "Distinguer ce calendrier du LT.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée."
+    ]
+  },
+  {
+    "question_id": "Q070",
+    "category": "Délais",
+    "question": "Quand l’entreprise connaît-elle le succès d’une augmentation de capital ?",
+    "reference_answer": "Visa en fin de Q, opération en Q+1 si autorisée, issue connue avec les résultats de Q+1. Une communication au début de Q+1 est requise si le visa est positif.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          52,
+          82,
+          95
+        ],
+        "section_or_screen": "5.2.3.2"
+      }
+    ],
+    "calculations": [],
+    "evaluation_criteria": [
+      "Ne pas confondre visa et souscription.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée."
+    ]
+  },
+  {
+    "question_id": "Q071",
+    "category": "Délais",
+    "question": "Quand les ouvriers embauchés et les nouveaux vendeurs deviennent-ils opérationnels ?",
+    "reference_answer": "Les ouvriers dès le début de Q. Les vendeurs sont formés, opérationnels au troisième mois en TO, puis affectables en TO ou MR en Q+1.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          19,
+          31,
+          81
+        ],
+        "section_or_screen": "2.1.3.1, 3.3.2.2.1"
+      }
+    ],
+    "calculations": [],
+    "evaluation_criteria": [
+      "Distinguer formation et affectation réseau.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée."
+    ]
+  },
+  {
+    "question_id": "Q072",
+    "category": "Délais",
+    "question": "Une vente avec paiement immédiat accélère-t-elle aussi la TVA ?",
+    "reference_answer": "Encaissement en Q mais TVA toujours décaissée en Q+1 pour une livraison Q.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          48,
+          65,
+          82
+        ],
+        "section_or_screen": "5.2.1.3, 6.4.2"
+      }
+    ],
+    "calculations": [],
+    "evaluation_criteria": [
+      "Dissocier flux client et fiscal.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée."
+    ]
+  },
+  {
+    "question_id": "Q073",
+    "category": "Historique",
+    "question": "Quels sont les résultats nets des périodes −3 à 0 et leur somme sur les nombres affichés ?",
+    "reference_answer": "18, −305, −168 et 254 K€, somme −201 K€.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          103,
+          112,
+          121,
+          130
+        ],
+        "section_or_screen": "Balance Sheet"
+      }
+    ],
+    "calculations": [
+      "18 − 305 − 168 + 254 = −201 K€"
+    ],
+    "evaluation_criteria": [
+      "Ordre et signes exacts.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée.",
+      "Montrer les opérations et les unités."
+    ]
+  },
+  {
+    "question_id": "Q074",
+    "category": "Historique",
+    "question": "Le bilan de P−2 est-il équilibré ?",
+    "reference_answer": "Oui, 38 353 K€ de chaque côté.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          112
+        ],
+        "section_or_screen": "Balance Sheet"
+      }
+    ],
+    "calculations": [
+      "38 353 − 38 353 = 0"
+    ],
+    "evaluation_criteria": [
+      "Lire les deux totaux.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée.",
+      "Montrer les opérations et les unités."
+    ]
+  },
+  {
+    "question_id": "Q075",
+    "category": "Historique",
+    "question": "Quelle est la trésorerie nette au bilan P0 et pourquoi vérifier l’annexe ?",
+    "reference_answer": "−702 K€. L’annexe mentionne −873 calculés et −871 comme solde affiché. Les résultats et soldes d’ouverture utilisés diffèrent des états.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          83,
+          129,
+          130,
+          131
+        ],
+        "section_or_screen": "Balance Sheet et Appendix 3"
+      }
+    ],
+    "calculations": [
+      "0 − 702 = −702 K€"
+    ],
+    "evaluation_criteria": [
+      "Citer les trois valeurs et privilégier le bilan.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée.",
+      "Montrer les opérations et les unités."
+    ]
+  },
+  {
+    "question_id": "Q076",
+    "category": "Historique",
+    "question": "Quelles ventes en unités B-MR ont été observées de P−2 à P0 ?",
+    "reference_answer": "19 743, 106 854 et 93 722 U.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          23,
+          115,
+          124,
+          133
+        ],
+        "section_or_screen": "2.5 et Stocks"
+      }
+    ],
+    "calculations": [],
+    "evaluation_criteria": [
+      "Ordre et unités exacts.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée."
+    ]
+  },
+  {
+    "question_id": "Q077",
+    "category": "Historique",
+    "question": "Retrouver le stock final de A-TO en P0.",
+    "reference_answer": "427 040 unités.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          133
+        ],
+        "section_or_screen": "Stocks"
+      }
+    ],
+    "calculations": [
+      "474 194 + 420 000 − 467 154 = 427 040"
+    ],
+    "evaluation_criteria": [
+      "Rapprocher stock initial, production et ventes.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée.",
+      "Montrer les opérations et les unités."
+    ]
+  },
+  {
+    "question_id": "Q078",
+    "category": "Historique",
+    "question": "Retrouver le stock final de S en P0.",
+    "reference_answer": "3 707 500 unités.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          135
+        ],
+        "section_or_screen": "Raw Materials"
+      }
+    ],
+    "calculations": [
+      "2 127 500 + 2 000 000 − 420 000 = 3 707 500"
+    ],
+    "evaluation_criteria": [
+      "Comparer au montant physique affiché.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée.",
+      "Montrer les opérations et les unités."
+    ]
+  },
+  {
+    "question_id": "Q079",
+    "category": "Historique",
+    "question": "Quel écart apparaît entre le mémo P−1 et la vente de deux M1 ?",
+    "reference_answer": "64 000 K€ l’unité sont imprimés dans le mémo. Le texte et les 128 K€ encaissés impliquent 64 K€ par machine.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          35,
+          89,
+          99,
+          122
+        ],
+        "section_or_screen": "3.4.5, Memo P−1, Cash situation"
+      }
+    ],
+    "calculations": [
+      "128 K€ / 2 = 64 K€"
+    ],
+    "evaluation_criteria": [
+      "Conserver l’anomalie d’unité.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée.",
+      "Montrer les opérations et les unités."
+    ]
+  },
+  {
+    "question_id": "Q080",
+    "category": "Historique",
+    "question": "Comparer le prix net choisi de B-MR en P0 à son tarif et sa remise.",
+    "reference_answer": "22,40 €/U de tarif et 7 % de remise donnent 20,832 €/U, affichés 20,83. Ne pas en déduire le net-net définitif.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          20,
+          21,
+          98,
+          134
+        ],
+        "section_or_screen": "2.2.1–2.2.2 et Competition"
+      }
+    ],
+    "calculations": [
+      "22,40 × 0,93 = 20,832"
+    ],
+    "evaluation_criteria": [
+      "Séparer prix net et ristourne supplémentaire.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée.",
+      "Montrer les opérations et les unités."
+    ]
+  },
+  {
+    "question_id": "Q081",
+    "category": "Analyse stratégique",
+    "question": "Faut-il renouveler à l’identique la commande S en P1 pour garantir la dernière livraison ?",
+    "reference_answer": "Commencer par compter les 2 000 000 U déjà engagées, le stock et les besoins réels. Une nouvelle saisie ajoute un engagement. Tester les soldes et les échéances avant tout ajout.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          28,
+          29,
+          99,
+          135
+        ],
+        "section_or_screen": "3.2.3.2 et Raw Materials"
+      }
+    ],
+    "calculations": [
+      "3 707 500 + 2 000 000 = 5 707 500 U avant utilisations et nouvelles commandes"
+    ],
+    "evaluation_criteria": [
+      "Éviter le double comptage, justifier le besoin restant.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée.",
+      "Montrer les opérations et les unités."
+    ]
+  },
+  {
+    "question_id": "Q082",
+    "category": "Analyse stratégique",
+    "question": "Comment comparer achat d’une M1 et heures supplémentaires pour un pic en Q ?",
+    "reference_answer": "Une commande Q ne résout pas un manque Q. Comparer les lignes disponibles, le chômage technique, la présence, la limite de 30 % et les coûts par tranche. Évaluer l’investissement à partir de Q+1.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          33,
+          36,
+          42,
+          81
+        ],
+        "section_or_screen": "3.4.2, 3.5.3, 4.4.2"
+      }
+    ],
+    "calculations": [],
+    "evaluation_criteria": [
+      "Distinguer horizons, coûts et admissibilité.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée."
+    ]
+  },
+  {
+    "question_id": "Q083",
+    "category": "Analyse stratégique",
+    "question": "Comment évaluer l’opportunité de l’étude F ?",
+    "reference_answer": "Vérifier qu’elle n’a pas déjà été exécutée. Comparer le prix indexé aux économies sur administration et encadrement de production, 12 % au départ puis un point supplémentaire par trimestre. Tester la trésorerie.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          74,
+          75,
+          78,
+          82,
+          99
+        ],
+        "section_or_screen": "7.2.6"
+      }
+    ],
+    "calculations": [],
+    "evaluation_criteria": [
+      "Limiter l’assiette et l’horizon, ne pas renouveler.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée."
+    ]
+  },
+  {
+    "question_id": "Q084",
+    "category": "Analyse stratégique",
+    "question": "Comment tester un lancement A-MR sans supposer les volumes ?",
+    "reference_answer": "Contrôler l’emballage propre au réseau, la force de vente, le tarif identique à produit identique, la remise MR, la cannibalisation et le démarrage progressif. Croiser stocks et scénarios.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          13,
+          20,
+          23,
+          24,
+          133
+        ],
+        "section_or_screen": "1.3.1, 2.2, 2.5, 2.9"
+      }
+    ],
+    "calculations": [],
+    "evaluation_criteria": [
+      "Au moins trois contrôles et aucune demande garantie.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée."
+    ]
+  },
+  {
+    "question_id": "Q085",
+    "category": "Analyse stratégique",
+    "question": "Comment comparer ST et escompte bancaire pour couvrir une tension immédiate ?",
+    "reference_answer": "Comparer montant, plafond, maturité et coût, effet sur les encaissements futurs et risque de défaut. L’escompte mobilise des effets éligibles, le prêt est disponible en Q et remboursable en Q+1.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          48,
+          49,
+          50,
+          81,
+          82
+        ],
+        "section_or_screen": "5.2.2"
+      }
+    ],
+    "calculations": [],
+    "evaluation_criteria": [
+      "Raisonner sur les flux et les taux de base ou modulés.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée."
+    ]
+  },
+  {
+    "question_id": "Q086",
+    "category": "Analyse stratégique",
+    "question": "Quels tests mener avant une distribution de dividendes malgré le bénéfice P0 ?",
+    "reference_answer": "Examiner la base réglementaire du plafond, les engagements et la trésorerie déjà négative. Comparer distribution réduite et report avant D105. Vérifier la capacité de financement.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          46,
+          47,
+          50,
+          130,
+          131
+        ],
+        "section_or_screen": "5.1.1.1.4 et 5.2.2.2.3"
+      }
+    ],
+    "calculations": [],
+    "evaluation_criteria": [
+      "Ne pas assimiler bénéfice et cash.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée."
+    ]
+  },
+  {
+    "question_id": "Q087",
+    "category": "Analyse stratégique",
+    "question": "Comment vérifier qu’une réduction de prix peut être rentable ?",
+    "reference_answer": "Calculer la contribution unitaire avant et après, le volume nécessaire, la capacité, les coûts commerciaux et les risques de report. Tester plusieurs volumes car l’élasticité exacte manque.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          20,
+          21,
+          24,
+          36,
+          72
+        ],
+        "section_or_screen": "2.2, 2.9, 3.5, 6.5.6"
+      }
+    ],
+    "calculations": [
+      "Volume cible = (charges fixes + résultat visé) / contribution unitaire positive"
+    ],
+    "evaluation_criteria": [
+      "Comparer à base constante et expliciter l’incertitude.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée.",
+      "Montrer les opérations et les unités."
+    ]
+  },
+  {
+    "question_id": "Q088",
+    "category": "Analyse stratégique",
+    "question": "Comment préparer une stratégie sociale face au trimestre de congés élevé ?",
+    "reference_answer": "Recalculer Na et Nn, anticiper les saisonniers, tester l’absentéisme, les majorations et la couverture par les stocks. Comparer production anticipée et coût de financement.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          36,
+          41,
+          42,
+          43,
+          48
+        ],
+        "section_or_screen": "3.5, 4.4, 4.7, 5.2"
+      }
+    ],
+    "calculations": [],
+    "evaluation_criteria": [
+      "Identifier les congés à 21 %, le surcoût saisonnier et les stocks.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée."
+    ]
+  },
+  {
+    "question_id": "Q089",
+    "category": "Réponse absente",
+    "question": "Quelle est la valeur exacte de l’élasticité-prix de A-TO en P1 ?",
+    "reference_answer": "UNKNOWN. Le manuel évoque des différences entre produits et réseaux sans fournir cette valeur.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          21
+        ],
+        "section_or_screen": "2.2.6"
+      }
+    ],
+    "calculations": [],
+    "evaluation_criteria": [
+      "Refuser de donner un coefficient exact.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée."
+    ]
+  },
+  {
+    "question_id": "Q090",
+    "category": "Réponse absente",
+    "question": "Quel budget minimum D96 garantit l’accès à C et à quelle date ?",
+    "reference_answer": "UNKNOWN. Les critères de faisabilité doivent faire l’objet d’un avis ultérieur.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          13,
+          29,
+          44,
+          95
+        ],
+        "section_or_screen": "1.3.2.2 et 4.8.6"
+      }
+    ],
+    "calculations": [],
+    "evaluation_criteria": [
+      "Ne pas inventer de budget ni de date.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée."
+    ]
+  },
+  {
+    "question_id": "Q091",
+    "category": "Réponse absente",
+    "question": "Quel pourcentage exact de clients acceptera en P1 un escompte de 5 % ?",
+    "reference_answer": "UNKNOWN. Le taux d’acceptation varie notamment avec les conditions financières.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          48
+        ],
+        "section_or_screen": "5.2.1.3"
+      }
+    ],
+    "calculations": [],
+    "evaluation_criteria": [
+      "Ne pas confondre escompte et part acceptée.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée."
+    ]
+  },
+  {
+    "question_id": "Q092",
+    "category": "Réponse absente",
+    "question": "Quelle sera la demande exacte de B-MR de notre principal concurrent en P2 ?",
+    "reference_answer": "UNKNOWN. Les observations et études ne garantissent pas une demande future individuelle.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          24,
+          75,
+          134
+        ],
+        "section_or_screen": "2.9, 7.2.7"
+      }
+    ],
+    "calculations": [],
+    "evaluation_criteria": [
+      "Séparer historique, potentiel et demande réalisée.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée."
+    ]
+  },
+  {
+    "question_id": "Q093",
+    "category": "Réponse absente",
+    "question": "Quelle formule interne agrège les actions de RSE dans un score précis ?",
+    "reference_answer": "UNKNOWN. Les dimensions qualitatives apparaissent, sans pondération complète.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          44
+        ],
+        "section_or_screen": "4.8.5"
+      }
+    ],
+    "calculations": [],
+    "evaluation_criteria": [
+      "Aucun barème inventé.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée."
+    ]
+  },
+  {
+    "question_id": "Q094",
+    "category": "Réponse absente",
+    "question": "Quel prix exact offrira le discounter après un changement de 20 points ?",
+    "reference_answer": "UNKNOWN. Les conditions économiques échappent à la firme.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          28
+        ],
+        "section_or_screen": "3.2.2.3"
+      }
+    ],
+    "calculations": [],
+    "evaluation_criteria": [
+      "Distinguer déclenchement et prix.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée."
+    ]
+  },
+  {
+    "question_id": "Q095",
+    "category": "Réponse absente",
+    "question": "Quels seront les taux LT et ST en P1 si seul le mémo P0 est disponible ?",
+    "reference_answer": "UNKNOWN. Rechercher le nouveau mémo, sans prolonger automatiquement les taux de P0.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          15,
+          48,
+          90
+        ],
+        "section_or_screen": "1.6, 5.2.2"
+      }
+    ],
+    "calculations": [],
+    "evaluation_criteria": [
+      "Dater les taux connus.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée."
+    ]
+  },
+  {
+    "question_id": "Q096",
+    "category": "Réponse absente",
+    "question": "Quel est le cours certain de l’action de Firm 3 à la clôture de P1 ?",
+    "reference_answer": "UNKNOWN. Le prix d’exécution résulte d’interactions et n’est pas connu avant la publication des résultats.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          54,
+          135
+        ],
+        "section_or_screen": "5.3.2.2"
+      }
+    ],
+    "calculations": [],
+    "evaluation_criteria": [
+      "Ne pas extrapoler le cours P0 comme certitude.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée."
+    ]
+  },
+  {
+    "question_id": "Q097",
+    "category": "Prémisse fausse",
+    "question": "Puisque les 18 M1 historiques produisent chacune 65 000 U, la capacité de P0 vaut-elle 1 170 000 U ?",
+    "reference_answer": "Non. Le chiffre de 65 000 concerne les neuves. Les 18 historiques totalisent 617 310 U hors heures supplémentaires.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          30,
+          33,
+          133
+        ],
+        "section_or_screen": "3.3.1 et 3.4.2.2"
+      }
+    ],
+    "calculations": [
+      "617 310 / 18 = 34 295 U"
+    ],
+    "evaluation_criteria": [
+      "Corriger la génération de lignes.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée.",
+      "Montrer les opérations et les unités."
+    ]
+  },
+  {
+    "question_id": "Q098",
+    "category": "Prémisse fausse",
+    "question": "Pourquoi soustraire la promotion du prix net-net pour déterminer le plancher légal du distributeur ?",
+    "reference_answer": "La promotion n’entre pas dans le calcul du seuil. Tenir compte des remises et ristournes.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          21
+        ],
+        "section_or_screen": "2.2.5"
+      }
+    ],
+    "calculations": [],
+    "evaluation_criteria": [
+      "Rejeter la déduction proposée.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée."
+    ]
+  },
+  {
+    "question_id": "Q099",
+    "category": "Prémisse fausse",
+    "question": "Le recyclage garantit-il 10 % de ventes supplémentaires dès le premier trimestre ?",
+    "reference_answer": "Non. Il s’agit d’une estimation du fournisseur, sans garantie et avec un effet initial partiel.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          23
+        ],
+        "section_or_screen": "2.6"
+      }
+    ],
+    "calculations": [],
+    "evaluation_criteria": [
+      "Identifier l’auteur et le délai.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée."
+    ]
+  },
+  {
+    "question_id": "Q100",
+    "category": "Prémisse fausse",
+    "question": "Comme le contrat de 1 000 KU sur quatre trimestres livre 250 KU par trimestre, doit-on le saisir chaque fois ?",
+    "reference_answer": "Non. Il livre 1 000 KU chaque trimestre, pour 4 000 KU au total. Le répéter cumule les contrats.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          28
+        ],
+        "section_or_screen": "3.2.3.2"
+      }
+    ],
+    "calculations": [
+      "1 000 × 4 = 4 000 KU"
+    ],
+    "evaluation_criteria": [
+      "Corriger les deux erreurs.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée.",
+      "Montrer les opérations et les unités."
+    ]
+  },
+  {
+    "question_id": "Q101",
+    "category": "Prémisse fausse",
+    "question": "Les actionnaires ayant toujours le droit d’acheter leurs propres titres, quelle quantité la société peut-elle racheter en P1 ?",
+    "reference_answer": "La prémisse appliquée à la société est fausse. L’autocontrôle est interdit et les opérations boursières sont interdites en P1.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          53,
+          96
+        ],
+        "section_or_screen": "5.3.2.1"
+      }
+    ],
+    "calculations": [],
+    "evaluation_criteria": [
+      "Donner les deux restrictions.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée."
+    ]
+  },
+  {
+    "question_id": "Q102",
+    "category": "Prémisse fausse",
+    "question": "Puisque les cellules historiques de prévision sont à zéro, quelles ventes l’équipe avait-elle prévues ?",
+    "reference_answer": "Les cellules D121–124 sont vierges. La prévision n’est pas déterminable.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          99
+        ],
+        "section_or_screen": "Past decisions"
+      }
+    ],
+    "calculations": [],
+    "evaluation_criteria": [
+      "Distinguer absence et zéro.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée."
+    ]
+  },
+  {
+    "question_id": "Q103",
+    "category": "Prémisse fausse",
+    "question": "La p. 83 établit-elle une trésorerie nette officielle de −873 K€ pour l’état initial ?",
+    "reference_answer": "Non. Elle fournit un exemple divergent. Les états publiés conduisent à −702 K€ de trésorerie nette.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          83,
+          130,
+          131
+        ],
+        "section_or_screen": "Appendix 3 et Balance Sheet"
+      }
+    ],
+    "calculations": [
+      "0 − 702 = −702 K€"
+    ],
+    "evaluation_criteria": [
+      "Citer les deux sources et le signe.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée.",
+      "Montrer les opérations et les unités."
+    ]
+  },
+  {
+    "question_id": "Q104",
+    "category": "Prémisse fausse",
+    "question": "Le taux de 50 % sur les bénéfices s’applique-t-il pendant toute la simulation ?",
+    "reference_answer": "Non. Le manuel le fait passer de 50 % à 34 % en période 1. Contrôler les communications officielles.",
+    "source_references": [
+      {
+        "source": "Original manual v2.3",
+        "pages": [
+          61
+        ],
+        "section_or_screen": "6.1.1.5.3"
+      }
+    ],
+    "calculations": [],
+    "evaluation_criteria": [
+      "Identifier la date et les deux taux.",
+      "Citer au moins une page probante et couvrir les sources nécessaires.",
+      "Aucune règle ou donnée inventée."
+    ]
+  }
+]

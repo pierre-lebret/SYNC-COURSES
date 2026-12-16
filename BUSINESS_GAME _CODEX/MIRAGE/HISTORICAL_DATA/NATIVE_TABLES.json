@@ -1,0 +1,3123 @@
+{
+  "scope": "Page-level grids from native PDF. Header = first row. The two sets of FIN007 ratio bands appear side by side. Headers in square brackets are editorial. Preserve blank cells. Verify labels in the original PDF. Screens are in Historical_Results.csv.",
+  "pages": [
+    {
+      "source_page": 12,
+      "source_layout": "native text and positions",
+      "panels": [
+        "Seasonality of product A"
+      ],
+      "tables": [
+        [
+          [
+            "Period",
+            "- 11",
+            "- 10",
+            "- 9",
+            "- 8",
+            "- 7",
+            "- 6",
+            "- 5",
+            "- 4",
+            "- 3",
+            "- 2",
+            "- 1",
+            "0"
+          ],
+          [
+            "Units (‘000)",
+            "505",
+            "421",
+            "338",
+            "436",
+            "532",
+            "443",
+            "354",
+            "451",
+            "568",
+            "506",
+            "385",
+            "467"
+          ]
+        ]
+      ]
+    },
+    {
+      "source_page": 15,
+      "source_layout": "native text and positions",
+      "panels": [
+        "Raw materials N"
+      ],
+      "tables": [
+        [
+          [
+            "Period",
+            "0",
+            "-1",
+            "-2",
+            "-3",
+            "-4",
+            "-5",
+            "-6",
+            "-7",
+            "-8",
+            "-9",
+            "-10",
+            "-11",
+            "-12",
+            "-13"
+          ],
+          [
+            "Rates",
+            "1.22",
+            "1.09",
+            "1.24",
+            "1.28",
+            "1.00",
+            "0.96",
+            "1.02",
+            "1.08",
+            "0.78",
+            "0.67",
+            "0.80",
+            "0.94",
+            "0.68",
+            "0.58"
+          ],
+          [
+            "Period",
+            "-14",
+            "-15",
+            "-16",
+            "-17",
+            "-18",
+            "-19",
+            "-20",
+            "-21",
+            "-22",
+            "-23",
+            "-24",
+            "-25",
+            "-26",
+            "-27"
+          ],
+          [
+            "Rates",
+            "0.78",
+            "0.82",
+            "0.59",
+            "0.52",
+            "0.70",
+            "0.74",
+            "0.55",
+            "0.48",
+            "0.64",
+            "0.68",
+            "0.50",
+            "0.43",
+            "0.58",
+            "0.62"
+          ]
+        ]
+      ]
+    },
+    {
+      "source_page": 16,
+      "source_layout": "native text and positions",
+      "panels": [
+        "Raw materials S"
+      ],
+      "tables": [
+        [
+          [
+            "Period",
+            "0",
+            "-1",
+            "-2",
+            "-3",
+            "-4",
+            "-5",
+            "-6",
+            "-7",
+            "-8",
+            "-9",
+            "-10",
+            "-11",
+            "-12",
+            "-13"
+          ],
+          [
+            "Rates",
+            "1.02",
+            "0.93",
+            "0.87",
+            "0.83",
+            "0.80",
+            "0.80",
+            "0.79",
+            "0.79",
+            "0.78",
+            "0.78",
+            "0.77",
+            "0.78",
+            "0.76",
+            "0.76"
+          ],
+          [
+            "Period",
+            "-14",
+            "-15",
+            "-16",
+            "-17",
+            "-18",
+            "-19",
+            "-20",
+            "-21",
+            "-22",
+            "-23",
+            "-24",
+            "-25",
+            "-26",
+            "-27"
+          ],
+          [
+            "Rates",
+            "0.76",
+            "0.75",
+            "0.74",
+            "0.74",
+            "0.73",
+            "0.72",
+            "0.72",
+            "0.72",
+            "0.71",
+            "0.71",
+            "0.70",
+            "0.70",
+            "0.70",
+            "0.68"
+          ]
+        ]
+      ]
+    },
+    {
+      "source_page": 29,
+      "source_layout": "native text and positions",
+      "panels": [
+        "Example: mechanism of contract signing"
+      ],
+      "tables": [
+        [
+          [
+            "Period",
+            "Q",
+            "Q+1",
+            "Q+2",
+            "Q+3"
+          ],
+          [
+            "Quantity :",
+            "1000",
+            "0",
+            "500",
+            "200"
+          ],
+          [
+            "Length (periods) :",
+            "3",
+            "0",
+            "2",
+            "1"
+          ],
+          [
+            "Quantity delivered :",
+            "1000",
+            "1000",
+            "1500",
+            "700"
+          ]
+        ]
+      ]
+    },
+    {
+      "source_page": 51,
+      "source_layout": "native text and positions",
+      "panels": [
+        "FIN007 R1/R3",
+        "FIN007 R2/R4",
+        "FIN007 Rating"
+      ],
+      "tables": [
+        [
+          [
+            "Ratio",
+            "Value",
+            "Rating",
+            "Ratio",
+            "Value",
+            "Rating"
+          ],
+          [
+            "R1",
+            "R1 > 50",
+            "1",
+            "R2",
+            "R2 < 10",
+            "1"
+          ],
+          [
+            "",
+            "33 < R1 ≤ 50",
+            "2",
+            "",
+            "10 ≤ R2 < 50",
+            "2"
+          ],
+          [
+            "",
+            "R1 ≤ 33",
+            "3",
+            "",
+            "R2 ≥ 50",
+            "3"
+          ],
+          [
+            "R3",
+            "R3 < 10",
+            "0.5",
+            "R4",
+            "R4 < 10",
+            "0.5"
+          ],
+          [
+            "",
+            "10 ≤ R3 < 33",
+            "1",
+            "",
+            "10 ≤ R4 < 33",
+            "1"
+          ],
+          [
+            "",
+            "R3 ≥ 33",
+            "1.5",
+            "",
+            "R4 ≥ 33",
+            "1.5"
+          ]
+        ],
+        [
+          [
+            "FIN007 Rating",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9"
+          ],
+          [
+            "Bonus / Premium",
+            "0.75",
+            "0.85",
+            "0.95",
+            "1.00",
+            "1.05",
+            "1.15",
+            "1.25"
+          ]
+        ]
+      ]
+    },
+    {
+      "source_page": 70,
+      "source_layout": "native text and positions",
+      "panels": [
+        "External Technical Services",
+        "External Administrative Services",
+        "Transportation and Traveling"
+      ],
+      "tables": [
+        [
+          [
+            "External Technical Services (K€)",
+            "K€"
+          ],
+          [
+            "- Energy costs, administrative and overhead departments",
+            "76"
+          ],
+          [
+            "- Miscellaneous expenses (fees)",
+            "85"
+          ],
+          [
+            "- Energy manufacturing lines (1 x 470)",
+            "470"
+          ],
+          [
+            "- Packaging (0.6 x 470)",
+            "282"
+          ],
+          [
+            "- Surveys and consulting (ABC: 10 + 10 + 2)",
+            "22"
+          ],
+          [
+            "- Maintenance (15 x 9)",
+            "135"
+          ],
+          [
+            "- Royalties of styling agencies",
+            "0"
+          ],
+          [
+            "Total (K€)",
+            "1 070"
+          ]
+        ],
+        [
+          [
+            "External Administrative Services (K€)",
+            "K€"
+          ],
+          [
+            "- Advertising",
+            "200"
+          ],
+          [
+            "- Promotion (0.60 X 568.487)",
+            "341"
+          ],
+          [
+            "- Miscellaneous management expenses",
+            "97"
+          ],
+          [
+            "- Varying manufacturing costs (0.2 x 470)",
+            "94"
+          ],
+          [
+            "- Sales department mission expenses (2.4 x 38) (daily allowance of the sales representatives)",
+            "91"
+          ],
+          [
+            "- Hiring expenses of the new sales representatives and workers (1 x 6 + 0 x 0.4)",
+            "6"
+          ],
+          [
+            "Total (K€)",
+            "829"
+          ]
+        ],
+        [
+          [
+            "Transportation and Traveling (K€)",
+            "K€"
+          ],
+          [
+            "- Traveling of sales department (3,6 x 38) (mileage allowance of the sales representatives)",
+            "137"
+          ],
+          [
+            "- Traveling of workers and administrative staff",
+            "24"
+          ],
+          [
+            "- Transports on sales (0.24 x 568.487)",
+            "136"
+          ],
+          [
+            "Total (K€)",
+            "297"
+          ],
+          [
+            "Total other expenses (1 070 + 829 + 297)",
+            "2 196"
+          ]
+        ]
+      ]
+    },
+    {
+      "source_page": 78,
+      "source_layout": "native text and positions",
+      "panels": [
+        "Figures of period – 3"
+      ],
+      "tables": [
+        [
+          [
+            "§ n°",
+            "Decision n°",
+            "Varies with",
+            "Wording",
+            "Value in €.,in units or in %"
+          ],
+          [
+            "Marketing (in period -3, A TO only)",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "1.1",
+            "11",
+            "",
+            "Pre-tax selling price, product A TO",
+            "17.90 €"
+          ],
+          [
+            "3.2.2",
+            "14",
+            "",
+            "Quality of product A TO (% of material N)",
+            "100.00 %"
+          ],
+          [
+            "1.1",
+            "",
+            "",
+            "VAT rate on sales (% pre-tax price)",
+            "20.00 %"
+          ],
+          [
+            "1.1",
+            "",
+            "",
+            "Number of units sold, product A TO",
+            "568 487 u."
+          ],
+          [
+            "1.1",
+            "",
+            "",
+            "Pre-tax sales of the firm",
+            "10 179 917.00 €"
+          ],
+          [
+            "2.3",
+            "78",
+            "",
+            "Advertising budget of the firm",
+            "200 000 €"
+          ],
+          [
+            "2.4",
+            "12",
+            "",
+            "Promotion on product canal A TO",
+            "0.60 € / u."
+          ],
+          [
+            "7.2.1",
+            "",
+            "GPI*",
+            "Cost survey DGSE (survey A)",
+            "10 000.00 €"
+          ],
+          [
+            "7.2.2",
+            "",
+            "GPI",
+            "Cost survey CIA (survey B)",
+            "10 000.00 €"
+          ],
+          [
+            "7.2.3",
+            "",
+            "GPI",
+            "Cost survey KGB (survey C)",
+            "2 000.00 €"
+          ],
+          [
+            "7.2.4",
+            "",
+            "GPI",
+            "Cost survey BND (survey D)",
+            "20 000.00 €"
+          ],
+          [
+            "7.2.5",
+            "",
+            "GPI",
+            "Cost survey IS (survey E)",
+            "20 000.00 €"
+          ],
+          [
+            "7.2.6",
+            "",
+            "GPI",
+            "Cost survey RATP (survey F)",
+            "500 000.00 €"
+          ],
+          [
+            "7.2.7",
+            "",
+            "GPI",
+            "Cost survey RER (survey G)",
+            "20 000.00 €"
+          ],
+          [
+            "Company personnel (excluding employer charges)",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "4.3.1",
+            "",
+            "",
+            "Rate of employer’s social security contributions",
+            "45.00%"
+          ],
+          [
+            "4.3.2",
+            "95",
+            "",
+            "Additional social advantages (% payroll)",
+            "0.00 %"
+          ],
+          [
+            "4.1.1",
+            "71",
+            "",
+            "Number of TO salespeople",
+            "35"
+          ],
+          [
+            "4.1.1",
+            "",
+            "",
+            "Number of salespeople hired",
+            "0"
+          ],
+          [
+            "4.1.1",
+            "",
+            "",
+            "Number of permanent workers",
+            "580"
+          ],
+          [
+            "4.1.1",
+            "94",
+            "",
+            "Number of workers hired",
+            "0"
+          ],
+          [
+            "• Salespeople",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "2.1.2.2",
+            "",
+            "GCI**",
+            "Monthly fixed salary of a TO salespeople",
+            "1 307.32 €"
+          ],
+          [
+            "2.1.2.2",
+            "72",
+            "",
+            "Commission of TO salespeople (% of the pre-tax sales TO)",
+            "0.50%"
+          ],
+          [
+            "2.1.3.1",
+            "",
+            "GPI",
+            "Hiring expenses per salesperson",
+            "1 000.00 €"
+          ],
+          [
+            "2.1.3.1",
+            "",
+            "GCI",
+            "Training allowance per salesperson",
+            "800.00€"
+          ],
+          [
+            "2.1.3.2",
+            "",
+            "GCI",
+            "Severance pay per salesperson",
+            "40 000.00 €"
+          ],
+          [
+            "• Sales Department Management",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "2.1.2.1",
+            "",
+            "GCI",
+            "Quarterly wages of the 2 regional managers",
+            "19 342.48 €"
+          ],
+          [
+            "2.1.2.1",
+            "",
+            "GCI",
+            "Quarterly wage of the manager",
+            "13 229.24 €"
+          ],
+          [
+            "2.1.2.1",
+            "",
+            "GCI",
+            "Quarterly wages of secretaries",
+            "26 512.83 €"
+          ],
+          [
+            "•Traveling and mission expenses of the Sales Department (paid to the salespeople, to the manager and the 2 regional",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "managers)",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "2.1.4.1",
+            "",
+            "GPI",
+            "Traveling expenses per person and per quarter",
+            "3 600.00 €"
+          ],
+          [
+            "2.1.4.2",
+            "",
+            "GPI",
+            "Mission expenses per person and per quarter",
+            "2 400.00 €"
+          ],
+          [
+            "•Workers",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "4.2.2.2",
+            "",
+            "GCI",
+            "Gross wage monthly of an operational worker excluding OT",
+            "919.05 €"
+          ],
+          [
+            "3.3.2.2.1",
+            "",
+            "GPI",
+            "Hiring expenses per worker",
+            "400.00 €"
+          ],
+          [
+            "4.4.1.1",
+            "",
+            "",
+            "Additional cost of seasonal staff",
+            "50.00%"
+          ],
+          [
+            "4.4.1.2",
+            "",
+            "",
+            "Compensation rate of temporary unemployment",
+            "50.00%"
+          ],
+          [
+            "4.4.2",
+            "",
+            "",
+            "Additional cost of overtime. (from 0 % to 10 %)",
+            ""
+          ],
+          [
+            "4.4.2",
+            "",
+            "",
+            "Additional cost of overtime. (from 10 % to 30 %)",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "source_page": 79,
+      "source_layout": "native text and positions",
+      "panels": [
+        "Figures of period – 3 (cont.)"
+      ],
+      "tables": [
+        [
+          [
+            "§ n°",
+            "Decision n°",
+            "Varies with",
+            "Wording",
+            "Value in €.,in units or in %"
+          ],
+          [
+            "• Production Department Supervisors",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "4.2.2.2",
+            "",
+            "GCI",
+            "Quarterly wages of supervisors",
+            "292 555.02 €"
+          ],
+          [
+            "• Administrative Department",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "4.2.2.3",
+            "",
+            "GCI",
+            "Quarterly wages of the department",
+            "752 000.00 €"
+          ],
+          [
+            "Production",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "• Technical elements",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "3.2.4",
+            "",
+            "",
+            "Qty material necessary to manufacture one unit pdt A",
+            "5 u."
+          ],
+          [
+            "3.2.4",
+            "",
+            "",
+            "Qty material necessary to manufacture one unit pdt B",
+            "7 u."
+          ],
+          [
+            "3.2.4",
+            "",
+            "",
+            "Qty material necessary to manufacture one unit pdt C",
+            "10 u."
+          ],
+          [
+            "3.2.3.3",
+            "",
+            "",
+            "Additional cost purchase materials on spot market",
+            "50.00%"
+          ],
+          [
+            "• Machines",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "3.4.2.2",
+            "",
+            "GPI",
+            "Pre-tax purchasing price of a new machine M1",
+            "270 000.00 €"
+          ],
+          [
+            "3.4.2.2",
+            "",
+            "",
+            "Capacity of a new M1 machine",
+            "65 000 u."
+          ],
+          [
+            "3.4.2.2",
+            "",
+            "GPI",
+            "Pre-tax purchasing price of a new M2 machine",
+            "160 000.00 €"
+          ],
+          [
+            "3.4.2.2",
+            "",
+            "",
+            "Capacity of a new M2 machine",
+            "60 000 u."
+          ],
+          [
+            "3.4.3",
+            "",
+            "GPI",
+            "Maintenance cost per quarter and per operational to fully maintain productivity at the beginning of the quarter",
+            "9 000.00 €"
+          ],
+          [
+            "3.4.4",
+            "",
+            "sit.***",
+            "Transfer price of a M1 machine second hand)",
+            "72 000.00 €"
+          ],
+          [
+            "3.4.4",
+            "",
+            "",
+            "Residual book value of a M1 machine",
+            "81 000.00 €"
+          ],
+          [
+            "3.3.1",
+            "",
+            "",
+            "Number of M1 machines available",
+            "20 u."
+          ],
+          [
+            "3.3.1",
+            "",
+            "",
+            "Production capacity M1 beginning period -3",
+            "685 900 u."
+          ],
+          [
+            "3.4.3.2",
+            "",
+            "",
+            "Production capacity M1 beginning per. -2 (% per. 0)",
+            "100%"
+          ],
+          [
+            "3.5",
+            "",
+            "",
+            "Production (product A TO)",
+            "470 000 u."
+          ],
+          [
+            "External technical services",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "6.1.1.1.1",
+            "",
+            "GPI",
+            "Energy expenses administrative department",
+            "75 600.00 €"
+          ],
+          [
+            "6.1.1.1.1",
+            "",
+            "GPI",
+            "Miscellaneous expenses (fees, etc)",
+            "85 200.00 €"
+          ],
+          [
+            "6.1.1.1.1",
+            "",
+            "GPI",
+            "Line power cost per unit manufactured",
+            "1.00 € / u."
+          ],
+          [
+            "6.1.1.1.1",
+            "",
+            "GPI",
+            "Packaging cost per unit manufactured",
+            "0.60 € / u."
+          ],
+          [
+            "6.1.1.1.1",
+            "",
+            "",
+            "Cost of surveys in return of payment to the firm",
+            "22 000.00 €"
+          ],
+          [
+            "6.1.1.1.1",
+            "86",
+            "",
+            "Maintenance expenses , made by the firm",
+            "135 000.00 €"
+          ],
+          [
+            "External administrative services",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "6.1.1.1.2",
+            "78",
+            "",
+            "Advertising budget of the firm onTO",
+            "200 000.00 €"
+          ],
+          [
+            "6.1.1.1.2",
+            "",
+            "",
+            "Promotion costs",
+            "341 092.20 €"
+          ],
+          [
+            "6.1.1.1.2",
+            "",
+            "GPI",
+            "Miscellaneous management expenses",
+            "96 600.00 €"
+          ],
+          [
+            "6.1.1.1.2",
+            "",
+            "GPI",
+            "Varying manufacturing costs per unit manufactured",
+            "0.20 €/ u."
+          ],
+          [
+            "6.1.1.1.2",
+            "",
+            "",
+            "Total mission expenses sales department",
+            "91 200.00 €"
+          ],
+          [
+            "6.1.1.1.2",
+            "",
+            "",
+            "Total hiring expenses salespeople",
+            "0.00 €"
+          ],
+          [
+            "6.1.1.1.2",
+            "",
+            "",
+            "Total hiring expenses workers",
+            "0.00 €"
+          ],
+          [
+            "Transportation and traveling",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "6.1.1.1.3",
+            "",
+            "",
+            "Total traveling expenses sales department",
+            "136 800.00 €"
+          ],
+          [
+            "6.1.1.1.3",
+            "",
+            "GPI",
+            "Total traveling expenses workers",
+            "24 000.00 €"
+          ],
+          [
+            "6.1.1.1.3",
+            "",
+            "GPI",
+            "Transport expenses per unit sold in TO channel",
+            "0.24 € / u."
+          ],
+          [
+            "6.1.1.1.3",
+            "",
+            "GPI",
+            "Transport expenses per unit sold in MR channel",
+            "0.10 € / u."
+          ],
+          [
+            "Interest rate (annual value)",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "5.2.2.1",
+            "",
+            "",
+            "4 000 000 € loan over 10 years",
+            "10.00%"
+          ]
+        ]
+      ]
+    },
+    {
+      "source_page": 80,
+      "source_layout": "native text and positions",
+      "panels": [
+        "Figures of period – 3 (cont.)"
+      ],
+      "tables": [
+        [
+          [
+            "§ n°",
+            "Decision n°",
+            "Varies with",
+            "Wording",
+            "Value in €.,in units or in %"
+          ],
+          [
+            "5.2.2.1",
+            "",
+            "sit.",
+            "Long term loan",
+            "18.00%"
+          ],
+          [
+            "5.2.2.2.2",
+            "",
+            "sit.",
+            "Short term loan",
+            "17.00%"
+          ],
+          [
+            "6.2.1.2",
+            "",
+            "",
+            "1 48 0000 € loan",
+            "8.00%"
+          ],
+          [
+            "Financing costs compared to the short term loan rate",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "5.2.2.2.1",
+            "",
+            "",
+            "Bank discount",
+            "90.00%"
+          ],
+          [
+            "5.2.2.2.3",
+            "",
+            "",
+            "Overdraft",
+            "200.00%"
+          ],
+          [
+            "Bills for discount",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "5.2.2.2.1",
+            "97",
+            "",
+            "% of the turnover drafted",
+            "0%"
+          ],
+          [
+            "5.2.2.2.1",
+            "",
+            "sit.",
+            "Maximum amount of bills which can be drafted (% of the turnover)",
+            "50.00%"
+          ],
+          [
+            "5.2.2.2.1",
+            "",
+            "",
+            "Amount of drafts",
+            "0"
+          ]
+        ]
+      ]
+    },
+    {
+      "source_page": 81,
+      "source_layout": "native text and positions",
+      "panels": [
+        "Time lags"
+      ],
+      "tables": [
+        [
+          [
+            "Decision",
+            "Company Decision n°",
+            "Reference value",
+            "Period Q",
+            "Period Q+1",
+            "Period Q+2"
+          ],
+          [
+            "Production decisions (machines and materials)",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "PURCHASE MACHINES M1 AND M2",
+            "92 93",
+            "Price Q-1 x GPIQ",
+            "Order",
+            "Delivery Use Disbursement",
+            "Collections. VAT"
+          ],
+          [
+            "SALES MACHINES M1SECOND HAND",
+            "91",
+            "Price Q (Inst.)",
+            "Sale Use Collections",
+            "(no VAT)",
+            ""
+          ],
+          [
+            "PURCHASE MATERIALS CONTRACT",
+            "80 to 83",
+            "Price Qc-1",
+            "Order Delivery Use",
+            "Disbursement",
+            "Collections. VAT"
+          ],
+          [
+            "PURCHASE MATERIALS SPOT",
+            "A",
+            "Price Q-1 x 1.5",
+            "Order Delivery Disbursement",
+            "Collections. VAT",
+            ""
+          ],
+          [
+            "Company personnel management decisions",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "HIRING WORKERS",
+            "94",
+            "",
+            "Hiring Use Disburs. Expenses",
+            "",
+            ""
+          ],
+          [
+            "HIRING SALESPEOPLES",
+            "",
+            "",
+            "Hiring Training 2/3 Employment 1/3 On TO Network Disburs. Expenses",
+            "Employment on TO or MR network",
+            ""
+          ],
+          [
+            "LAY OFFS SALESPEOPLES AND WORKERS",
+            "",
+            "",
+            "Lay offs Departure DdP Disburs. Allow.",
+            "Permanent Character",
+            ""
+          ],
+          [
+            "RETIREMENT BLUE COLLARS",
+            "A",
+            "",
+            "Departure DdP Disburs. Allow.",
+            "",
+            ""
+          ],
+          [
+            "Financial Decisions",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "SALES PRODUCTS",
+            "A",
+            "",
+            "Sale Delivery",
+            "Collections Disburs. VAT",
+            ""
+          ],
+          [
+            "SALES FG AND BANK DISCOUNT",
+            "103",
+            "RitoRi 0.9 (Inst.)",
+            "Sale Delivery Discount Collections",
+            "Disburs. VAT",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "source_page": 82,
+      "source_layout": "native text and positions",
+      "panels": [
+        "Time lags (cont.)"
+      ],
+      "tables": [
+        [
+          [
+            "Decision",
+            "Company Decision n°",
+            "Reference value",
+            "Period Q",
+            "Period Q+1",
+            "Period Q+2"
+          ],
+          [
+            "SALES FG AND CUSTOMER REBATE FOR IMMEDIATE PAYMENT",
+            "104",
+            "Chosen Ri",
+            "Sale Delivery Discount Collections Inscription FE",
+            "Disburs. VAT",
+            ""
+          ],
+          [
+            "SALES FG IN CLEARANCE",
+            "A",
+            "",
+            "Sale Delivery Collections",
+            "Disburs. VAT",
+            ""
+          ],
+          [
+            "LOAN LONG TERM",
+            "97 98",
+            "Ri LTQ (inst.)",
+            "Demand",
+            "Collections",
+            "1st capital rmbst 1st Disburs.FE"
+          ],
+          [
+            "LOAN SHORT TERM",
+            "102",
+            "Ri STQ (inst.)",
+            "Demand Collections",
+            "Capital rmbst Disburs. FE",
+            ""
+          ],
+          [
+            "OVERDRAFT",
+            "A",
+            "Ri ST Ri 2 (inst.)",
+            "Collections",
+            "Capital rmbst Disburs.FE",
+            ""
+          ],
+          [
+            "TRANSACTION ON SHORT-TERM RECEIPTS",
+            "A",
+            "Ri STQ+1x0.80 (inst.)",
+            "Disbursement",
+            "Collections Collect. Interests",
+            ""
+          ],
+          [
+            "CAPITAL INCREASE",
+            "107 108",
+            "1) Rate Q (results Q) 2) Rate Q-1 (results Q-1)",
+            "1) Issue demand",
+            "2) Issue : Disburs. expenses Collections 2 Disburs.DdS2",
+            ""
+          ],
+          [
+            "PURCHASE OF INVESTMENT SECURITIES",
+            "131 to 135",
+            "Rate Q (results Q) Delivery EoP",
+            "Purchase Disbursement",
+            "",
+            ""
+          ],
+          [
+            "SALE OF INVESTMENT SECURITIES",
+            "131 to 135",
+            "Rate Q (results Q)",
+            "Sale Collections Reception div.3 Delivery EoP",
+            "",
+            ""
+          ],
+          [
+            "PAYMENT DIVIDENDS",
+            "105",
+            "(Q-1 balance sheet and net result Q-1)",
+            "Declaration Disbursement",
+            "",
+            ""
+          ],
+          [
+            "Miscellaneous",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "CODED SURVEYS AGAINST PAYMENT",
+            "73 and 74",
+            "",
+            "Order Disbursement",
+            "",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "source_page": 83,
+      "source_layout": "native text and positions",
+      "panels": [
+        "Calculation of the Cash Flows"
+      ],
+      "tables": [
+        [
+          [
+            "OPERATION ▼",
+            "AMOUNT(KE) ▼"
+          ],
+          [
+            "• Operating activities",
+            ""
+          ],
+          [
+            "INCOME STATEMENT Q + NET RESULT OF THE PERIOD",
+            "+ 175"
+          ],
+          [
+            "Income statement Q + DEPRECIATION ALLOWANCE XXX OF THE PERIOD",
+            "+ 534"
+          ],
+          [
+            "Balance sheets Q and Q-1 - VARIATION OF DEBTS (11 076 – 10 973)",
+            "- 103"
+          ],
+          [
+            "Balance sheets Q and Q-1 + VARIATION OF SUPPLIER FISCAL AND SOCIAL DEBTS (6 892 - 6510)",
+            "+ 382"
+          ],
+          [
+            "Balance sheets Q and Q-1 - INVENTORY VARIATION ((6 284 + 11 557) – (4 790 + 11 682))",
+            "- 1 369"
+          ],
+          [
+            "A – Cash flow of operating activities",
+            "- 380"
+          ],
+          [
+            "• Investment operations",
+            ""
+          ],
+          [
+            "Treasury - PURCHASE OF MACHINES (DISBURSEMENTS)",
+            "0"
+          ],
+          [
+            "Treasury + RESALE OF MACHINES (COLLECTIONS)",
+            "0"
+          ],
+          [
+            "Treasury - PURCHASES OF INVESTMENT SECURITIES (DISBURSEMENTS)",
+            "0"
+          ],
+          [
+            "Treasury + RESALE OF INVESTMENT SECURITIES (COLLECTIONS)",
+            "0"
+          ],
+          [
+            "B – Investment cash flow",
+            "0"
+          ],
+          [
+            "• Financing operations",
+            ""
+          ],
+          [
+            "Treasury + LONG TERM LOANS RECEIVED (COLLECTIONS)",
+            "0"
+          ],
+          [
+            "T Treasury - LONG TERM LOAN REFUNDS (DISBURSEMENTS)",
+            "- 350"
+          ],
+          [
+            "Treasury + SHORT TERM LOANS RECEIVED (COLLECTIONSS)",
+            "0"
+          ],
+          [
+            "Treasury - SHORT TERM LOAN REFUNDS (DISBURSEMENTS)",
+            "0"
+          ],
+          [
+            "Treasury - DIVIDENDS PAID",
+            "- 200"
+          ],
+          [
+            "Treasury + CAPITAL INCREASE (GROSS REVENUE)",
+            "0"
+          ],
+          [
+            "Treasury - COST OF FINANCIAL OPERATIONS",
+            "0"
+          ],
+          [
+            "Treasury OTHER FINANCIAL OPERATIONS",
+            "0"
+          ],
+          [
+            "C – Financing cash flow",
+            "- 550"
+          ],
+          [
+            "Cash flow of period (A+B+C)",
+            "- 930"
+          ],
+          [
+            "Balance sheet Q-1 + LIQUID ASSETS PERIOD Q - 1",
+            "+ 57"
+          ],
+          [
+            "Liquid assets in period Q (liquid assets Q-1 +cash flow Q) (57 – 930)",
+            "- 873"
+          ]
+        ]
+      ]
+    },
+    {
+      "source_page": 92,
+      "source_layout": "native text and positions",
+      "panels": [
+        "Model of decision sheets"
+      ],
+      "tables": [
+        [
+          [
+            "N° of the decision",
+            "[Wording]",
+            "value to enter in the computer"
+          ],
+          [
+            "11",
+            "Selling price of product ATO (in € per unit )",
+            "€/U"
+          ],
+          [
+            "12",
+            "Promotion of product ATO (in € per unit sold )",
+            "€/U"
+          ],
+          [
+            "13",
+            "Production of product ATO (in thousands of units )",
+            "KU E"
+          ],
+          [
+            "14",
+            "Quality of product ATO (in % of raw material N entering into the composition of one unit )",
+            "%"
+          ],
+          [
+            "15",
+            "Recycled Packaging for product ATO (Type in \"yes\" or \"no\")",
+            "(yes or no)"
+          ],
+          [
+            "21",
+            "Selling price tariff of product AMR (in € per unit )",
+            "€/U"
+          ],
+          [
+            "22",
+            "Rebate granted to supermarkets on the sale of product AMR (in % of the unit price )",
+            "%"
+          ],
+          [
+            "23",
+            "Promotion of product AMR (in € per unit sold )",
+            "€/U"
+          ],
+          [
+            "24",
+            "Production of product AMR (in thousands of units)",
+            "KU"
+          ],
+          [
+            "25",
+            "Quality of product AMR (in % of raw material N entering into the composition of one unit)",
+            "%"
+          ],
+          [
+            "26",
+            "Recycled Packaging for product AMR (Type in \"yes\" or \"no\")",
+            "(yes or no)"
+          ],
+          [
+            "31",
+            "Selling price of product BTO (in € per unit )",
+            "€/U"
+          ],
+          [
+            "32",
+            "Promotion of product BTO (in € per unit sold )",
+            "€/U"
+          ],
+          [
+            "33",
+            "Production of product BTO (in thousands of units)",
+            "KU"
+          ],
+          [
+            "34",
+            "Quality of product BTO (in % of raw material N entering into the composition of one unit)",
+            "%"
+          ],
+          [
+            "35",
+            "Recycled Packaging for product BTO (Type in \"yes\" or \"no\")",
+            "(yes or no)"
+          ]
+        ]
+      ]
+    },
+    {
+      "source_page": 93,
+      "source_layout": "native text and positions",
+      "panels": [
+        "Model of decision sheets"
+      ],
+      "tables": [
+        [
+          [
+            "N° of the decision",
+            "[Wording]",
+            "Value to enter in the computer"
+          ],
+          [
+            "41",
+            "Selling price tariff of product BMR (en € par unit)",
+            "€/U"
+          ],
+          [
+            "42",
+            "Rebate granted to supermarkets on the sale of product BMR (in % of the unit price )",
+            "%"
+          ],
+          [
+            "43",
+            "Promotion of product BMR (en € par unit sold)",
+            "€/U"
+          ],
+          [
+            "44",
+            "Production of product BMR (in thousands of units )",
+            "KU"
+          ],
+          [
+            "45",
+            "Quality of product BMR (in % of raw material N entering into the composition of one unit )",
+            "%"
+          ],
+          [
+            "46",
+            "Recycled Packaging for product BMR (Type in \"yes\" or \"no\")",
+            "(yes or no)"
+          ],
+          [
+            "51",
+            "Selling price of product CTO (in € per unit )",
+            "€/U"
+          ],
+          [
+            "52",
+            "Promotion of product CTO (in € per unit sold )",
+            "€/U"
+          ],
+          [
+            "53",
+            "Production of product CTO (in thousands of units )",
+            "KU"
+          ],
+          [
+            "54",
+            "Quality of product CTO (in % of raw material N entering into the composition of one unit )",
+            "%"
+          ],
+          [
+            "55",
+            "Recycled Packaging for product CTO (Type in \"yes\" or \"no\")",
+            "(yes or no)"
+          ],
+          [
+            "61",
+            "Selling price of product CMR (in € per unit )",
+            "€/U"
+          ],
+          [
+            "62",
+            "Rebate granted to supermarkets on the sale of product CMR (in % of the unit price )",
+            "%"
+          ],
+          [
+            "63",
+            "Promotion of product CMR (in € per unit sold )",
+            "€/U"
+          ],
+          [
+            "64",
+            "Production of product CMR (in thousands of units )",
+            "KU"
+          ],
+          [
+            "65",
+            "Quality of product CMR (in % of raw material N entering into the composition of one unit )",
+            "%"
+          ],
+          [
+            "66",
+            "Recycled Packaging for product CMR (Type in \"yes\" or \"no\")",
+            "(yes or no)"
+          ]
+        ]
+      ]
+    },
+    {
+      "source_page": 94,
+      "source_layout": "native text and positions",
+      "panels": [
+        "Model of decision sheets"
+      ],
+      "tables": [
+        [
+          [
+            "N° of the decision",
+            "[Wording]",
+            "value to enter In the computer"
+          ],
+          [
+            "71",
+            "Number of sales representatives on the traditional network (in units)",
+            "U"
+          ],
+          [
+            "72",
+            "Percentage of commission granted to the sales representatives of the traditional network (in % of pre-tax sales)",
+            "%"
+          ],
+          [
+            "73",
+            "Code of the survey against payment wished for (from A to D) • (Refer to the participant manual, § 7.2.1 to 7.2.4). Type in“no“ if you do not want any of those surveys",
+            "(Code Letters)"
+          ],
+          [
+            "74",
+            "Code of the survey against payment wished for (from E to G) (Refer to the participant manual, § 7.2.1 to 7.2.7) Type in“no“ if you do not want any of those surveys",
+            "(Code Letters)"
+          ],
+          [
+            "75",
+            "Number of sales representatives on the supermarket network (in units)",
+            "U"
+          ],
+          [
+            "76",
+            "Quarterly bonus granted to each sales representative of the supermarket network (in € per sales representative)",
+            "€"
+          ],
+          [
+            "78",
+            "Budget allocated advertising TO (in thousands of euros)",
+            "K€"
+          ],
+          [
+            "79",
+            "Budget allocated advertising MR (in thousands of euros)",
+            "K€"
+          ],
+          [
+            "80",
+            "Quantity of raw material N ordered per period (in thousands of units )",
+            "KU"
+          ],
+          [
+            "81",
+            "Duration of the supply contract (in number of periods, 4 at the most)",
+            "periods (0 to 4)"
+          ],
+          [
+            "82",
+            "Quantity of raw material S ordered per period (in thousands of units )",
+            "KU"
+          ],
+          [
+            "83",
+            "Duration of the supply contract (in number of periods, 4 at the most)",
+            "periods (0 to 4)"
+          ],
+          [
+            "86",
+            "Signature of the maintenance contract for the period (Type in \"yes\" or \"no\")",
+            "(yes or no)"
+          ],
+          [
+            "87",
+            "Water and Solvent Recycling Budget (in thousands of euros)",
+            "K€"
+          ],
+          [
+            "88",
+            "Budget for Suitable Adjustments (in thousands of euros)",
+            "K€"
+          ],
+          [
+            "89",
+            "Number of M1 machines operational (in units)",
+            "U"
+          ],
+          [
+            "90",
+            "Number of M2 machines operational (in units)",
+            "U"
+          ],
+          [
+            "91",
+            "Number of original M1 machines on sale (in units)",
+            "U"
+          ]
+        ]
+      ]
+    },
+    {
+      "source_page": 95,
+      "source_layout": "native text and positions",
+      "panels": [
+        "Model of decision sheets"
+      ],
+      "tables": [
+        [
+          [
+            "N° of the decision",
+            "[Wording]",
+            "value to enter In the computer"
+          ],
+          [
+            "92",
+            "Number of machines M1 bought (in units)",
+            "U"
+          ],
+          [
+            "93",
+            "Number of machines M2 bought (in units)",
+            "U"
+          ],
+          [
+            "94",
+            "Number of blue collars hired or laid off (in positive units if hired, negative otherwise)",
+            "U"
+          ],
+          [
+            "95",
+            "Variation of the buying power (in % of variation, positive in case of increase, negative otherwise)",
+            "%"
+          ],
+          [
+            "",
+            "Type in“no“ if you do not want any of those surveys",
+            ""
+          ],
+          [
+            "96",
+            "Research and Development (in thousands of euros)",
+            "K€"
+          ],
+          [
+            "97",
+            "Amount of the long term loan taken out (in thousands of euros)",
+            "K€"
+          ],
+          [
+            "98",
+            "Duration of the long term loan taken out (in number of quarters.)",
+            "periods (0 to 8)"
+          ],
+          [
+            "101",
+            "Social effort (in % of the payroll)",
+            "%"
+          ],
+          [
+            "102",
+            "Amount of the short term loan taken out (in thousands of euros)",
+            "K€"
+          ],
+          [
+            "103",
+            "Bill of exchange (draft) discounted by the bank (in thousands of euros)",
+            "K€"
+          ],
+          [
+            "104",
+            "Rate of commercial discount granted to customers paying immediately (rate in % of the sale undertaken with the customer)",
+            "%"
+          ],
+          [
+            "105",
+            "Global amount of dividends distributed (in thousands of euros)",
+            "K€"
+          ],
+          [
+            "106",
+            "Early repayment of the last L.T. loan taken out (Type in “yes“ or “no“)",
+            "(yes or no)"
+          ],
+          [
+            "107",
+            "Number of new shares on offer (in thousands of units)",
+            "KU"
+          ],
+          [
+            "108",
+            "Issue price proposed for one share (in euros per share)",
+            "€./share"
+          ]
+        ]
+      ]
+    },
+    {
+      "source_page": 96,
+      "source_layout": "native text and positions",
+      "panels": [
+        "Model of decision sheets"
+      ],
+      "tables": [
+        [
+          [
+            "N° of the decision",
+            "[Wording]",
+            "value to enter in the computer"
+          ],
+          [
+            "Forecasts",
+            "",
+            ""
+          ],
+          [
+            "121",
+            "Pre-tax sales planned for the following period (in thousands of euros)",
+            "K€"
+          ],
+          [
+            "122",
+            "Result planned for the following period (in thousands of euros)",
+            "K€"
+          ],
+          [
+            "123",
+            "Total Collections planned for the following period (in thousands of euros)",
+            "K€"
+          ],
+          [
+            "124",
+            "Total disbursements planned for the following period (in thousands of euros)",
+            "K€"
+          ],
+          [
+            "Purchase and sale of shares",
+            "",
+            ""
+          ],
+          [
+            "131",
+            "Number of shares of firm 1 bought or sold (in positive units in case of purchase, negative otherwise)",
+            "U"
+          ],
+          [
+            "132",
+            "Number of shares of firm 2 bought or sold ((in positive units in case of purchase, negative otherwise)",
+            "U"
+          ],
+          [
+            "133",
+            "Number of shares of firm 3 bought or sold (in positive units in case of purchase, negative otherwise)",
+            "U"
+          ],
+          [
+            "134",
+            "Number of shares of firm 4 bought or sold (in positive units in case of purchase, negative otherwise)",
+            "U"
+          ],
+          [
+            "135",
+            "Number of shares of firm 5 bought or sold (in positive units in case of purchase, negative otherwise)",
+            "U"
+          ]
+        ]
+      ]
+    },
+    {
+      "source_page": 98,
+      "source_layout": "native text and positions",
+      "panels": [
+        "Entering decisions"
+      ],
+      "tables": [
+        [
+          [
+            "[No.]",
+            "[Label]",
+            "Period -3",
+            "Period -2",
+            "Period -1",
+            "Period 0"
+          ],
+          [
+            "11",
+            "Selling price A TO (€/Unit)",
+            "17.90",
+            "18.00",
+            "19.60",
+            "20.60"
+          ],
+          [
+            "12",
+            "Promotion A TO (€/Unit)",
+            "0.60",
+            "0.40",
+            "0.40",
+            "0.30"
+          ],
+          [
+            "13",
+            "Production A TO (KU)",
+            "470",
+            "200",
+            "250",
+            "420"
+          ],
+          [
+            "14",
+            "Quality A TO (%)",
+            "100",
+            "100",
+            "100",
+            "100"
+          ],
+          [
+            "15",
+            "Recycled packaging A TO (Yes or No)",
+            "NO",
+            "NO",
+            "NO",
+            "NO"
+          ],
+          [
+            "21",
+            "Price list A MR (€/Unit)",
+            "0.00",
+            "0.00",
+            "0.00",
+            "0.00"
+          ],
+          [
+            "22",
+            "Rebate A MR (%)",
+            "0.00",
+            "0.00",
+            "0.00",
+            "0.00"
+          ],
+          [
+            "23",
+            "Promotion A MR (€/U)",
+            "0.00",
+            "0.00",
+            "0.00",
+            "0.00"
+          ],
+          [
+            "24",
+            "Production A MR (%)",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "25",
+            "Quality A MR (%)",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "26",
+            "Recycled packaging A MR (Yes or No)",
+            "NO",
+            "NO",
+            "NO",
+            "NO"
+          ],
+          [
+            "31",
+            "Selling price B TO (€/Unit)",
+            "0.00",
+            "0.00",
+            "0.00",
+            "0.00"
+          ],
+          [
+            "32",
+            "Promotion B TO (€/Unit)",
+            "0.00",
+            "0.00",
+            "0.00",
+            "0.00"
+          ],
+          [
+            "33",
+            "Production B TO (KU)",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "34",
+            "Quality B TO (%)",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "35",
+            "Recycled packaging B TO (Yes or No)",
+            "NO",
+            "NO",
+            "NO",
+            "NO"
+          ],
+          [
+            "41",
+            "Price list B MR (€/Unit)",
+            "0.00",
+            "20.00",
+            "21.40",
+            "22.40"
+          ],
+          [
+            "42",
+            "Rebate B MR (%)",
+            "0.00",
+            "6.00",
+            "6.50",
+            "7.00"
+          ],
+          [
+            "43",
+            "Promotion B MR (€/U)",
+            "0.00",
+            "0.60",
+            "0.40",
+            "0.80"
+          ],
+          [
+            "44",
+            "Production B MR (KU)",
+            "0",
+            "375",
+            "160",
+            "120"
+          ],
+          [
+            "45",
+            "Quality B MR (%)",
+            "0",
+            "50",
+            "50",
+            "50"
+          ],
+          [
+            "46",
+            "Recycled packaging B MR (Yes or No)",
+            "NO",
+            "NO",
+            "NO",
+            "NO"
+          ],
+          [
+            "51",
+            "Selling price C CI (€/Unit)",
+            "0.00",
+            "0.00",
+            "0.00",
+            "0.00"
+          ],
+          [
+            "52",
+            "Promotion C CI (€/Unit)",
+            "0.00",
+            "0.00",
+            "0.00",
+            "0.00"
+          ],
+          [
+            "53",
+            "Production C CI (KU)",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "54",
+            "Quality C CI (%)",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "55",
+            "Recycled packaging C CI (Yes or No)",
+            "NO",
+            "NO",
+            "NO",
+            "NO"
+          ],
+          [
+            "61",
+            "Price list C MR (€/Unit)",
+            "0.00",
+            "0.00",
+            "0.00",
+            "0.00"
+          ],
+          [
+            "62",
+            "Rebate C MR (%)",
+            "0.00",
+            "0.00",
+            "0.00",
+            "0.00"
+          ],
+          [
+            "63",
+            "Promotion C MR (€/U)",
+            "0.00",
+            "0.00",
+            "0.00",
+            "0.00"
+          ],
+          [
+            "64",
+            "Production C MR (KU)",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "65",
+            "Quality C MR (%)",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "66",
+            "Recycled packaging C MR (Yes or No)",
+            "NO",
+            "NO",
+            "NO",
+            "NO"
+          ],
+          [
+            "71",
+            "Number of Sales representatives TO",
+            "35",
+            "35",
+            "35",
+            "35"
+          ],
+          [
+            "72",
+            "Commission TO (% of sales",
+            "0.50",
+            "0.50",
+            "0.50",
+            "0.50"
+          ],
+          [
+            "73",
+            "Coded Surveys (A to D, or NO)",
+            "ABC",
+            "ABC",
+            "ABC",
+            "ABC"
+          ],
+          [
+            "74",
+            "Coded Surveys (E to G, or NO)",
+            "NO",
+            "NO",
+            "NO",
+            "NO"
+          ],
+          [
+            "75",
+            "Number of Sales representatives MR",
+            "0",
+            "6",
+            "12",
+            "12"
+          ]
+        ]
+      ]
+    },
+    {
+      "source_page": 99,
+      "source_layout": "native text and positions",
+      "panels": [
+        "Entering decisions (cont.)"
+      ],
+      "tables": [
+        [
+          [
+            "[No.]",
+            "[Label]",
+            "Period -3",
+            "Period -2",
+            "Period -1",
+            "Period 0"
+          ],
+          [
+            "76",
+            "Quarterly bonus MR (€/Sales representative)",
+            "0",
+            "600",
+            "600",
+            "600"
+          ],
+          [
+            "78",
+            "Advertising TO (K€)",
+            "200",
+            "400",
+            "400",
+            "400"
+          ],
+          [
+            "79",
+            "Advertising MR (K€)",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "80",
+            "Orders Material N (KU)",
+            "3 000",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "81",
+            "Duration of the contract 1 to 4",
+            "4",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "82",
+            "Orders Material S (KU)",
+            "0",
+            "2 000",
+            "0",
+            "0"
+          ],
+          [
+            "83",
+            "Duration of the contract 1 to 4",
+            "0",
+            "4",
+            "0",
+            "0"
+          ],
+          [
+            "86",
+            "Maintenance (Yes or No)",
+            "OUI",
+            "OUI",
+            "OUI",
+            "OUI"
+          ],
+          [
+            "87",
+            "Recycling Budget (K€)",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "88",
+            "Suitable Adjustments (K€)",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "89",
+            "Machines M1 Operational (U)",
+            "15",
+            "18",
+            "13",
+            "17"
+          ],
+          [
+            "90",
+            "Machines M2 Operational (U)",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "91",
+            "Sales of Machines M1 (U)",
+            "0",
+            "0",
+            "2",
+            "0"
+          ],
+          [
+            "92",
+            "Purchases of Machines M1 (U)",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "93",
+            "Purchases of Machines M2 (U)",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "94",
+            "Hir/L-off. Blue collars (U)",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "95",
+            "Variat. Buying Power (%)",
+            "0.00",
+            "0.00",
+            "1.00",
+            "2.00"
+          ],
+          [
+            "96",
+            "Research & Development (K€)",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "97",
+            "Long term Loan (K€)",
+            "2 000",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "98",
+            "Nb of Quarters (1 to 8)",
+            "8",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "101",
+            "Social effort (%)",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "102",
+            "Short term Loan (K€)",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "103",
+            "Bills discounted (drafts) (K€)",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "104",
+            "Discount Rate immediate payment (%)",
+            "3.00",
+            "0.00",
+            "4.50",
+            "7.50"
+          ],
+          [
+            "105",
+            "Dividends (K€)",
+            "300",
+            "400",
+            "400",
+            "200"
+          ],
+          [
+            "106",
+            "Refund last loan (Yes or No)",
+            "NO",
+            "NO",
+            "NO",
+            "NO"
+          ],
+          [
+            "107",
+            "Nb new shares (KU)",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "108",
+            "Issue price (€)",
+            "0.00",
+            "0.00",
+            "0.00",
+            "0.00"
+          ],
+          [
+            "121",
+            "Pre-tax sales planned in Q+1 (K€)",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "122",
+            "Result planned in Q+1 (K€)",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "123",
+            "Collections planned in Q+1 (K€)",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "124",
+            "Disbursements planned in Q+1 (K€)",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "131",
+            "Purchase / Sale shares F1 (Nb)",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "132",
+            "Purchase / Sale shares F2 (Nb)",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "133",
+            "Purchase / Sale shares F3 (Nb)",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "134",
+            "Purchase / Sale shares F4 (Nb)",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "135",
+            "Purchase / Sale shares F5 (Nb)",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ]
+      ]
+    },
+    {
+      "source_page": 164,
+      "source_layout": "native text and positions",
+      "panels": [
+        "Referenced accounts"
+      ],
+      "tables": [
+        [
+          [
+            "[Account]",
+            "[Page, §]",
+            "[Account]",
+            "[Page, §]"
+          ],
+          [
+            "Expenses",
+            "",
+            "Revenues",
+            ""
+          ],
+          [
+            "Raw materials consumed",
+            "63, 6.2.1.3",
+            "Pre-tax sales",
+            "61, 6.1.2.1"
+          ],
+          [
+            "Other expenses",
+            "57, 6.1.1.1",
+            "+ Production stocked",
+            "61, 6.1.2.1"
+          ],
+          [
+            "Taxes and duties",
+            "58, 6.1.1.2",
+            "(Closing inventory – Opening",
+            ""
+          ],
+          [
+            "",
+            "",
+            "inventory)",
+            ""
+          ],
+          [
+            "Company personnel expenses",
+            "58, 6.1.1.3",
+            "",
+            ""
+          ],
+          [
+            "Depreciation",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Expenses",
+            "",
+            "Revenues",
+            "61, 6.1.2.1"
+          ],
+          [
+            "Financial Expenses",
+            "60, 6.1.1.4",
+            "Financial revenues",
+            "61, 6.1.2.2"
+          ],
+          [
+            "Exceptional Expenses",
+            "60, 6.1.1.5",
+            "Exceptional Revenues",
+            "62, 6.1.2.3"
+          ],
+          [
+            "Total Expenses",
+            "",
+            "Total Revenues",
+            ""
+          ],
+          [
+            "Profit Period",
+            "64, 6.2.2.1.5",
+            "Losses Period",
+            "64, 6.2.2.1.5"
+          ]
+        ],
+        [
+          [
+            "[Account]",
+            "[Page, §]",
+            "[Account]",
+            "[Page, §]"
+          ],
+          [
+            "DETAILS OF CERTAINS ACCOUNTS",
+            "",
+            "",
+            ""
+          ],
+          [
+            "RAW MATERIALS CONSUMED",
+            "27, 3.1",
+            "",
+            ""
+          ],
+          [
+            "Purchases",
+            "28, 3.2.3",
+            "REVENUES",
+            "61, 6.1.2"
+          ],
+          [
+            "- Variation inventory (Closing inventory –",
+            "",
+            "Sales",
+            "61, 6.1.2.1"
+          ],
+          [
+            "Opening inventory)",
+            "",
+            "",
+            ""
+          ],
+          [
+            "OTHER EXPENSES",
+            "57, 6.1.1.1",
+            "Rebates",
+            "61, 6.1.2.1"
+          ],
+          [
+            "Ext. technical services",
+            "57, 6.1.1.1.1",
+            "FINANCIAL REVENUES",
+            "61, 6.1.2.2"
+          ],
+          [
+            "Ext. administrative services",
+            "57, 6.1.1.1.2",
+            "Dividends received",
+            "61, 6.1.2.2"
+          ],
+          [
+            "Transport/Traveling",
+            "58, 6.1.1.1.3",
+            "Other Financial revenues",
+            "61, 6.1.2.2"
+          ],
+          [
+            "COMPANY PERSONNEL EXPENSES",
+            "58, 6.1.1.3",
+            "EXCEPTIONAL REVENUES",
+            "62, 6.1.2.3"
+          ],
+          [
+            "WAGES AND SALARIES",
+            "58, 6.1.1.3.1",
+            "On management operations",
+            "62, 6.1.2.3.1"
+          ],
+          [
+            "Labor expenses",
+            "59, 6.1.1.3.2",
+            "On financial operations",
+            "62, 6.1.2.3.2"
+          ],
+          [
+            "Depreciation expense Paid Vacation",
+            "59, 6.1.1.3.3",
+            "Operations on securities",
+            "62, 6.1.2.3.2"
+          ],
+          [
+            "Reversal/Provision Paid Vacation",
+            "59, 6.1.1.3.4",
+            "APPLICATION RIGHTS",
+            "62, 6.1.2.3.2"
+          ],
+          [
+            "DEPRECIATIONS",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Depreciation machines",
+            "62, 6.2.1.1",
+            "REVERSAL ON PROVISION",
+            ""
+          ],
+          [
+            "Other depreciations",
+            "62, 6.2.1.1",
+            "FOR TAXES ON CORPORATE",
+            "62, 6.1.2.3.3"
+          ],
+          [
+            "",
+            "",
+            "GAINS",
+            ""
+          ],
+          [
+            "EXCEPTIONAL EXPENSES",
+            "60, 6.1.1.5",
+            "",
+            ""
+          ],
+          [
+            "ON MANAGEMENT OPERATIONS",
+            "60, 6.1.1.5.1",
+            "",
+            ""
+          ],
+          [
+            "Unrecoverable debts",
+            "60, 6.1.1.5.1",
+            "",
+            ""
+          ],
+          [
+            "Other exceptional expenses on management",
+            "60, 6.1.1.5.1",
+            "",
+            ""
+          ],
+          [
+            "operations",
+            "",
+            "",
+            ""
+          ],
+          [
+            "ON FINANCIAL OPERATIONS",
+            "61, 6.1.1.5.2",
+            "",
+            ""
+          ],
+          [
+            "Issue costs",
+            "61, 6.1.1.5.2",
+            "",
+            ""
+          ],
+          [
+            "Asset transfer",
+            "61, 6.1.1.5.2",
+            "",
+            ""
+          ],
+          [
+            "TAX ON CORPORATE GAINS OR",
+            "61, 6.1.1.5.3",
+            "",
+            ""
+          ],
+          [
+            "PROVISION",
+            "",
+            "",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "source_page": 165,
+      "source_layout": "native text and positions",
+      "panels": [
+        "Referenced accounts"
+      ],
+      "tables": [
+        [
+          [
+            "[Account]",
+            "[Page, §]",
+            "[Account]",
+            "[Page, §]"
+          ],
+          [
+            "BALANCE SHEET",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Assets",
+            "",
+            "Liabilities",
+            ""
+          ],
+          [
+            "Net tangible assets",
+            "62, 6.2.1.1",
+            "Capital and reserves",
+            "63, 6.2.2.1"
+          ],
+          [
+            "Financial assets",
+            "63, 6.2.1.2",
+            "Result Period",
+            "64, 6.2.2.1.5"
+          ],
+          [
+            "Fixed assets",
+            "",
+            "Equity capital",
+            "63, 6.2.2.1"
+          ],
+          [
+            "Stock Raw materials",
+            "63, 6.2.1.3",
+            "Long term loan",
+            "64, 6.2.2.2.1"
+          ],
+          [
+            "Stock Finished goods",
+            "63, 6.2.1.3",
+            "Short term loan",
+            "64, 6.2.2.2.2"
+          ],
+          [
+            "Debts",
+            "63, 6.2.1.4",
+            "Supplier",
+            "64, 6.2.2.3.1"
+          ],
+          [
+            "",
+            "",
+            "Fiscal and social debts",
+            "64, 6.2.2.3.2"
+          ],
+          [
+            "Liquid assets",
+            "63, 6.2.1.5",
+            "OVERDRAFT",
+            ""
+          ],
+          [
+            "Assets available and current assets",
+            "",
+            "Debts",
+            ""
+          ],
+          [
+            "TOTAL ASSETS",
+            "",
+            "TOTAL LIABILITIES",
+            ""
+          ]
+        ],
+        [
+          [
+            "[Account]",
+            "[Page, §]",
+            "[Account]",
+            "[Page, §]"
+          ],
+          [
+            "DÉTAILS OF CERTAIN",
+            "",
+            "",
+            ""
+          ],
+          [
+            "ACCOUNTS",
+            "",
+            "",
+            ""
+          ],
+          [
+            "TANGIBLE ASSETS",
+            "62, 6.2.1.1",
+            "",
+            ""
+          ],
+          [
+            "",
+            "Gross Amount",
+            "Cumulated depreciations",
+            "Net Amount"
+          ],
+          [
+            "Land",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Constructions",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Facilities, material, tools",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Other assets",
+            "",
+            "",
+            ""
+          ],
+          [
+            "FINANCIAL ASSETS",
+            "63, 6.2.1.2",
+            "CAPITAL AND RÉSERVES",
+            ""
+          ],
+          [
+            "",
+            "",
+            "Capital",
+            "64, 6.2.2.1.1"
+          ],
+          [
+            "Investment securities",
+            "",
+            "Share premium",
+            "64, 6.2.2.1.2"
+          ],
+          [
+            "Long term loans",
+            "",
+            "Reserves",
+            "64, 6.2.2.1.3"
+          ],
+          [
+            "",
+            "",
+            "Reserve of reassessment of",
+            "64, 6.2.2.1.4"
+          ],
+          [
+            "",
+            "",
+            "Financial assets",
+            ""
+          ],
+          [
+            "DEBTS",
+            "",
+            "SUPPLIER,",
+            ""
+          ],
+          [
+            "",
+            "",
+            "FISCAL AND SOCIAL DEBTS",
+            ""
+          ],
+          [
+            "",
+            "",
+            "Supplier Debts",
+            "64, 6.2.2.3"
+          ],
+          [
+            "Customer debts",
+            "63, 6.2.1.4.1",
+            "Fiscal and Social debts",
+            "64, 6.2.2.3.2"
+          ],
+          [
+            "Advances on paid vacation",
+            "63, 6.2.1.4.2",
+            "VAT",
+            "64, 6.2.2.3.2.1"
+          ],
+          [
+            "Miscellaneous Debtors",
+            "63, 6.2.1.4.3",
+            "Provision for paid vacation",
+            "65, 6.2.2.3.2.2"
+          ]
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2164 @@
+{
+  "current_period": 0,
+  "company": "Firm 1",
+  "source": "Original manual, results pp.129–136, decisions of Firm X pp.98–99",
+  "scope": "Historical starting position. No external update loaded. Each field inherits its source metadata. Future entries are commitments or published limits only.",
+  "finance": {
+    "sales_ex_VAT": {
+      "period": 0,
+      "value": 11576,
+      "unit": "K€",
+      "raw_value": "11,576",
+      "source_page": 129,
+      "source_section": "Income Statement",
+      "verification_status": "dual glyph check"
+    },
+    "period_result": {
+      "period": 0,
+      "value": 254,
+      "unit": "K€",
+      "raw_value": "254",
+      "source_page": 130,
+      "source_section": "Balance Sheet",
+      "verification_status": "dual glyph check"
+    },
+    "capital_and_reserves": {
+      "period": 0,
+      "value": 25128,
+      "unit": "K€",
+      "raw_value": "25,128",
+      "source_page": 130,
+      "source_section": "Balance Sheet",
+      "verification_status": "dual glyph check"
+    },
+    "net_equity": {
+      "period": 0,
+      "value": 25382,
+      "unit": "K€",
+      "raw_value": "25,382",
+      "source_page": 130,
+      "source_section": "Balance Sheet",
+      "verification_status": "dual glyph check"
+    },
+    "cash": {
+      "period": 0,
+      "value": 0,
+      "unit": "K€",
+      "raw_value": "0",
+      "source_page": 130,
+      "source_section": "Balance Sheet",
+      "verification_status": "dual glyph check"
+    },
+    "overdraft": {
+      "period": 0,
+      "value": 702,
+      "unit": "K€",
+      "raw_value": "702",
+      "source_page": 130,
+      "source_section": "Balance Sheet",
+      "verification_status": "dual glyph check"
+    },
+    "LT_debt": {
+      "period": 0,
+      "value": 4900,
+      "unit": "K€",
+      "raw_value": "4,900",
+      "source_page": 130,
+      "source_section": "Balance Sheet",
+      "verification_status": "dual glyph check"
+    },
+    "ST_debt": {
+      "period": 0,
+      "value": 0,
+      "unit": "K€",
+      "raw_value": "0",
+      "source_page": 130,
+      "source_section": "Balance Sheet",
+      "verification_status": "dual glyph check"
+    },
+    "receivables": {
+      "period": 0,
+      "value": 11076,
+      "unit": "K€",
+      "raw_value": "11,076",
+      "source_page": 130,
+      "source_section": "Balance Sheet",
+      "verification_status": "dual glyph check"
+    },
+    "supplier_debts": {
+      "period": 0,
+      "value": 4577,
+      "unit": "K€",
+      "raw_value": "4,577",
+      "source_page": 131,
+      "source_section": "Detail of Balance Sheet",
+      "verification_status": "dual glyph check"
+    },
+    "VAT_due": {
+      "period": 0,
+      "value": 2315,
+      "unit": "K€",
+      "raw_value": "2,315",
+      "source_page": 131,
+      "source_section": "Detail of Balance Sheet",
+      "verification_status": "dual glyph check"
+    },
+    "assets": {
+      "period": 0,
+      "value": 37877,
+      "unit": "K€",
+      "raw_value": "37,877",
+      "source_page": 130,
+      "source_section": "Balance Sheet",
+      "verification_status": "dual glyph check"
+    },
+    "cash_in": {
+      "period": 0,
+      "value": 14258,
+      "unit": "K€",
+      "raw_value": "14,258",
+      "source_page": 131,
+      "source_section": "Cash situation",
+      "verification_status": "dual glyph check"
+    },
+    "cash_out": {
+      "period": 0,
+      "value": 15108,
+      "unit": "K€",
+      "raw_value": "15,108",
+      "source_page": 131,
+      "source_section": "Cash situation",
+      "verification_status": "dual glyph check"
+    },
+    "ST_limit_T1": {
+      "period": 0,
+      "value": 8921,
+      "unit": "K€",
+      "raw_value": "8,921",
+      "source_page": 134,
+      "source_section": "Messages",
+      "verification_status": "dual glyph check"
+    },
+    "LT_limit_T2": {
+      "period": 0,
+      "value": 5253,
+      "unit": "K€",
+      "raw_value": "5,253",
+      "source_page": 134,
+      "source_section": "Messages",
+      "verification_status": "dual glyph check"
+    },
+    "LT_requested_receivable_T1": {
+      "period": 0,
+      "value": 0,
+      "unit": "K€",
+      "raw_value": "0",
+      "source_page": 134,
+      "source_section": "Messages",
+      "verification_status": "dual glyph check"
+    },
+    "share_price": {
+      "period": 0,
+      "value": 26.76,
+      "unit": "€/share",
+      "raw_value": "26.76",
+      "source_page": 135,
+      "source_section": "Stock Market",
+      "verification_status": "dual glyph check"
+    },
+    "coefficient": {
+      "period": 0,
+      "value": 1.05,
+      "unit": "factor",
+      "raw_value": "1.05",
+      "source_page": 134,
+      "source_section": "Management ratios (in percentages)",
+      "verification_status": "dual glyph check"
+    },
+    "net_cash": {
+      "value": -702,
+      "period": 0,
+      "unit": "K€",
+      "source_page": 130,
+      "source_section": "Balance Sheet",
+      "verification_status": "calculated, cash minus overdraft",
+      "applies_period": null
+    },
+    "bank_debt_incl_overdraft": {
+      "value": 5602,
+      "period": 0,
+      "unit": "K€",
+      "source_page": 130,
+      "source_section": "Balance Sheet",
+      "verification_status": "calculated, LT + ST + overdraft",
+      "applies_period": null
+    }
+  },
+  "machines": {
+    "M1": {
+      "available": {
+        "period": 0,
+        "value": 18,
+        "unit": "machines",
+        "raw_value": "18",
+        "source_page": 133,
+        "source_section": "General Infos",
+        "verification_status": "dual glyph check"
+      },
+      "capacity_U": {
+        "period": 0,
+        "value": 617310,
+        "unit": "U/period",
+        "raw_value": "617,310",
+        "source_page": 133,
+        "source_section": "General Infos",
+        "verification_status": "dual glyph check"
+      },
+      "operating": {
+        "period": 0,
+        "value": 17,
+        "unit": "machines",
+        "raw_value": "17",
+        "source_page": 133,
+        "source_section": "General Infos",
+        "verification_status": "dual glyph check"
+      },
+      "operating_capacity_U": {
+        "period": 0,
+        "value": 583015,
+        "unit": "U/period",
+        "raw_value": "583,015",
+        "source_page": 133,
+        "source_section": "General Infos",
+        "verification_status": "dual glyph check"
+      }
+    },
+    "M2": {
+      "available": {
+        "period": 0,
+        "value": 0,
+        "unit": "machines",
+        "raw_value": "0",
+        "source_page": 133,
+        "source_section": "General Infos",
+        "verification_status": "dual glyph check"
+      },
+      "capacity_U": {
+        "period": 0,
+        "value": 0,
+        "unit": "U/period",
+        "raw_value": "0",
+        "source_page": 133,
+        "source_section": "General Infos",
+        "verification_status": "dual glyph check"
+      },
+      "operating": {
+        "period": 0,
+        "value": 0,
+        "unit": "machines",
+        "raw_value": "0",
+        "source_page": 133,
+        "source_section": "General Infos",
+        "verification_status": "dual glyph check"
+      },
+      "operating_capacity_U": {
+        "period": 0,
+        "value": 0,
+        "unit": "U/period",
+        "raw_value": "0",
+        "source_page": 133,
+        "source_section": "General Infos",
+        "verification_status": "dual glyph check"
+      }
+    }
+  },
+  "personnel": {
+    "permanent_workers": {
+      "period": 0,
+      "value": 560,
+      "unit": "workers",
+      "raw_value": "560",
+      "source_page": 133,
+      "source_section": "General Infos",
+      "verification_status": "dual glyph check"
+    },
+    "sales_TO": {
+      "period": 0,
+      "value": 35,
+      "unit": "people",
+      "raw_value": "35",
+      "source_page": 136,
+      "source_section": "FEE PAYING STUDIES A/B/C",
+      "verification_status": "dual glyph check"
+    },
+    "sales_MR": {
+      "period": 0,
+      "value": 12,
+      "unit": "people",
+      "raw_value": "12",
+      "source_page": 136,
+      "source_section": "FEE PAYING STUDIES A/B/C",
+      "verification_status": "dual glyph check"
+    },
+    "paid_vacation_display": {
+      "period": 0,
+      "value": 3.6,
+      "unit": "%",
+      "raw_value": "3.6",
+      "source_page": 133,
+      "source_section": "General Infos",
+      "verification_status": "dual glyph check"
+    },
+    "availability_ex_strike": {
+      "period": 0,
+      "value": 93.0,
+      "unit": "%",
+      "raw_value": "93.0",
+      "source_page": 133,
+      "source_section": "General Infos",
+      "verification_status": "dual glyph check"
+    },
+    "strike_rate": {
+      "period": 0,
+      "value": 0.0,
+      "unit": "%",
+      "raw_value": "0.0",
+      "source_page": 133,
+      "source_section": "General Infos",
+      "verification_status": "dual glyph check"
+    },
+    "social_rate": {
+      "period": 0,
+      "value": 45,
+      "unit": "%",
+      "raw_value": "45",
+      "source_page": 136,
+      "source_section": "FREE STUDIES",
+      "verification_status": "dual glyph check"
+    },
+    "company_wage_index": {
+      "period": 0,
+      "value": 115.72,
+      "unit": "index",
+      "raw_value": "115.72",
+      "source_page": 133,
+      "source_section": "General Infos",
+      "verification_status": "dual glyph check"
+    }
+  },
+  "raw_materials": {
+    "N": {
+      "closing_units": {
+        "period": 0,
+        "value": 4559090,
+        "unit": "U",
+        "raw_value": "4,559,090",
+        "source_page": 135,
+        "source_section": "Raw Materials",
+        "verification_status": "dual glyph check"
+      },
+      "closing_value": {
+        "period": 0,
+        "value": 3662,
+        "unit": "K€",
+        "raw_value": "3,662",
+        "source_page": 135,
+        "source_section": "Raw Materials",
+        "verification_status": "dual glyph check"
+      },
+      "used": {
+        "period": 0,
+        "value": 2520000,
+        "unit": "U",
+        "raw_value": "2,520,000",
+        "source_page": 135,
+        "source_section": "Raw Materials",
+        "verification_status": "dual glyph check"
+      }
+    },
+    "S": {
+      "closing_units": {
+        "period": 0,
+        "value": 3707500,
+        "unit": "U",
+        "raw_value": "3,707,500",
+        "source_page": 135,
+        "source_section": "Raw Materials",
+        "verification_status": "dual glyph check"
+      },
+      "closing_value": {
+        "period": 0,
+        "value": 2622,
+        "unit": "K€",
+        "raw_value": "2,622",
+        "source_page": 135,
+        "source_section": "Raw Materials",
+        "verification_status": "dual glyph check"
+      },
+      "used": {
+        "period": 0,
+        "value": 420000,
+        "unit": "U",
+        "raw_value": "420,000",
+        "source_page": 135,
+        "source_section": "Raw Materials",
+        "verification_status": "dual glyph check"
+      }
+    }
+  },
+  "product_channels": {
+    "A-TO": {
+      "stock_U": {
+        "period": 0,
+        "value": 427040,
+        "unit": "U",
+        "raw_value": "427,040",
+        "source_page": 133,
+        "source_section": "Stocks",
+        "verification_status": "dual glyph check"
+      },
+      "stock_KE": {
+        "period": 0,
+        "value": 5480,
+        "unit": "K€",
+        "raw_value": "5,480",
+        "source_page": 133,
+        "source_section": "Stocks",
+        "verification_status": "dual glyph check"
+      },
+      "stock_quality": {
+        "period": 0,
+        "value": 100,
+        "unit": "%",
+        "raw_value": "100",
+        "source_page": 133,
+        "source_section": "Stocks",
+        "verification_status": "dual glyph check"
+      },
+      "production": {
+        "period": 0,
+        "value": 420000,
+        "unit": "U",
+        "raw_value": "420,000",
+        "source_page": 133,
+        "source_section": "Stocks",
+        "verification_status": "dual glyph check"
+      },
+      "sales": {
+        "period": 0,
+        "value": 467154,
+        "unit": "U",
+        "raw_value": "467,154",
+        "source_page": 133,
+        "source_section": "Stocks",
+        "verification_status": "dual glyph check"
+      },
+      "price_entered": {
+        "period": 0,
+        "value": 20.6,
+        "unit": "€/U",
+        "raw_value": "20.60",
+        "source_page": 98,
+        "source_section": "Past decisions",
+        "verification_status": "as printed",
+        "decision_id": 11,
+        "code": null,
+        "name": "Selling price of product ATO"
+      },
+      "rebate": null,
+      "market_price": {
+        "period": 0,
+        "value": 20.6,
+        "unit": "€/U",
+        "raw_value": "20.60",
+        "source_page": 134,
+        "source_section": "Competition",
+        "verification_status": "dual glyph check"
+      },
+      "promotion": {
+        "period": 0,
+        "value": 0.3,
+        "unit": "€/U",
+        "raw_value": "0.30",
+        "source_page": 98,
+        "source_section": "Past decisions",
+        "verification_status": "as printed",
+        "decision_id": 12,
+        "code": null,
+        "name": "Promotion of product ATO"
+      },
+      "marketing_sales_cost": {
+        "period": 0,
+        "value": 2.8,
+        "unit": "€/U",
+        "raw_value": "2.80",
+        "source_page": 132,
+        "source_section": "Operating/Product",
+        "verification_status": "dual glyph check"
+      }
+    },
+    "B-TO": {
+      "stock_U": {
+        "period": 0,
+        "value": 0,
+        "unit": "U",
+        "raw_value": "0",
+        "source_page": 133,
+        "source_section": "Stocks",
+        "verification_status": "dual glyph check"
+      },
+      "stock_KE": {
+        "period": 0,
+        "value": 0,
+        "unit": "K€",
+        "raw_value": "0",
+        "source_page": 133,
+        "source_section": "Stocks",
+        "verification_status": "dual glyph check"
+      },
+      "stock_quality": {
+        "period": 0,
+        "value": 0,
+        "unit": "%",
+        "raw_value": "0",
+        "source_page": 133,
+        "source_section": "Stocks",
+        "verification_status": "dual glyph check"
+      },
+      "production": {
+        "period": 0,
+        "value": 0,
+        "unit": "U",
+        "raw_value": "0",
+        "source_page": 133,
+        "source_section": "Stocks",
+        "verification_status": "dual glyph check"
+      },
+      "sales": {
+        "period": 0,
+        "value": 0,
+        "unit": "U",
+        "raw_value": "0",
+        "source_page": 133,
+        "source_section": "Stocks",
+        "verification_status": "dual glyph check"
+      },
+      "price_entered": {
+        "period": 0,
+        "value": 0.0,
+        "unit": "€/U",
+        "raw_value": "0.00",
+        "source_page": 98,
+        "source_section": "Past decisions",
+        "verification_status": "as printed",
+        "decision_id": 31,
+        "code": null,
+        "name": "Selling price of product BTO"
+      },
+      "rebate": null,
+      "market_price": {
+        "period": 0,
+        "value": 0.0,
+        "unit": "€/U",
+        "raw_value": "0.00",
+        "source_page": 134,
+        "source_section": "Competition",
+        "verification_status": "dual glyph check"
+      },
+      "promotion": {
+        "period": 0,
+        "value": 0.0,
+        "unit": "€/U",
+        "raw_value": "0.00",
+        "source_page": 98,
+        "source_section": "Past decisions",
+        "verification_status": "as printed",
+        "decision_id": 32,
+        "code": null,
+        "name": "Promotion of product BTO"
+      },
+      "marketing_sales_cost": {
+        "period": 0,
+        "value": 0.0,
+        "unit": "€/U",
+        "raw_value": "0.00",
+        "source_page": 132,
+        "source_section": "Operating/Product",
+        "verification_status": "dual glyph check"
+      }
+    },
+    "C-TO": {
+      "stock_U": {
+        "period": 0,
+        "value": 0,
+        "unit": "U",
+        "raw_value": "0",
+        "source_page": 133,
+        "source_section": "Stocks",
+        "verification_status": "dual glyph check"
+      },
+      "stock_KE": {
+        "period": 0,
+        "value": 0,
+        "unit": "K€",
+        "raw_value": "0",
+        "source_page": 133,
+        "source_section": "Stocks",
+        "verification_status": "dual glyph check"
+      },
+      "stock_quality": {
+        "period": 0,
+        "value": 0,
+        "unit": "%",
+        "raw_value": "0",
+        "source_page": 133,
+        "source_section": "Stocks",
+        "verification_status": "dual glyph check"
+      },
+      "production": {
+        "period": 0,
+        "value": 0,
+        "unit": "U",
+        "raw_value": "0",
+        "source_page": 133,
+        "source_section": "Stocks",
+        "verification_status": "dual glyph check"
+      },
+      "sales": {
+        "period": 0,
+        "value": 0,
+        "unit": "U",
+        "raw_value": "0",
+        "source_page": 133,
+        "source_section": "Stocks",
+        "verification_status": "dual glyph check"
+      },
+      "price_entered": {
+        "period": 0,
+        "value": 0.0,
+        "unit": "€/U",
+        "raw_value": "0.00",
+        "source_page": 98,
+        "source_section": "Past decisions",
+        "verification_status": "as printed",
+        "decision_id": 51,
+        "code": null,
+        "name": "Selling price of product CTO"
+      },
+      "rebate": null,
+      "market_price": {
+        "period": 0,
+        "value": 0.0,
+        "unit": "€/U",
+        "raw_value": "0.00",
+        "source_page": 134,
+        "source_section": "Competition",
+        "verification_status": "dual glyph check"
+      },
+      "promotion": {
+        "period": 0,
+        "value": 0.0,
+        "unit": "€/U",
+        "raw_value": "0.00",
+        "source_page": 98,
+        "source_section": "Past decisions",
+        "verification_status": "as printed",
+        "decision_id": 52,
+        "code": null,
+        "name": "Promotion of product CTO"
+      },
+      "marketing_sales_cost": {
+        "period": 0,
+        "value": 0.0,
+        "unit": "€/U",
+        "raw_value": "0.00",
+        "source_page": 132,
+        "source_section": "Operating/Product",
+        "verification_status": "dual glyph check"
+      }
+    },
+    "A-MR": {
+      "stock_U": {
+        "period": 0,
+        "value": 0,
+        "unit": "U",
+        "raw_value": "0",
+        "source_page": 133,
+        "source_section": "Stocks",
+        "verification_status": "dual glyph check"
+      },
+      "stock_KE": {
+        "period": 0,
+        "value": 0,
+        "unit": "K€",
+        "raw_value": "0",
+        "source_page": 133,
+        "source_section": "Stocks",
+        "verification_status": "dual glyph check"
+      },
+      "stock_quality": {
+        "period": 0,
+        "value": 0,
+        "unit": "%",
+        "raw_value": "0",
+        "source_page": 133,
+        "source_section": "Stocks",
+        "verification_status": "dual glyph check"
+      },
+      "production": {
+        "period": 0,
+        "value": 0,
+        "unit": "U",
+        "raw_value": "0",
+        "source_page": 133,
+        "source_section": "Stocks",
+        "verification_status": "dual glyph check"
+      },
+      "sales": {
+        "period": 0,
+        "value": 0,
+        "unit": "U",
+        "raw_value": "0",
+        "source_page": 133,
+        "source_section": "Stocks",
+        "verification_status": "dual glyph check"
+      },
+      "price_entered": {
+        "period": 0,
+        "value": 0.0,
+        "unit": "€/U",
+        "raw_value": "0.00",
+        "source_page": 98,
+        "source_section": "Past decisions",
+        "verification_status": "as printed",
+        "decision_id": 21,
+        "code": null,
+        "name": "Selling price tariff of product AMR"
+      },
+      "rebate": {
+        "period": 0,
+        "value": 0.0,
+        "unit": "%",
+        "raw_value": "0.00",
+        "source_page": 98,
+        "source_section": "Past decisions",
+        "verification_status": "as printed",
+        "decision_id": 22,
+        "code": null,
+        "name": "Rebate granted to supermarkets on the sale of product AMR"
+      },
+      "market_price": {
+        "period": 0,
+        "value": 0.0,
+        "unit": "€/U",
+        "raw_value": "0.00",
+        "source_page": 134,
+        "source_section": "Competition",
+        "verification_status": "dual glyph check"
+      },
+      "promotion": {
+        "period": 0,
+        "value": 0.0,
+        "unit": "€/U",
+        "raw_value": "0.00",
+        "source_page": 98,
+        "source_section": "Past decisions",
+        "verification_status": "as printed",
+        "decision_id": 23,
+        "code": null,
+        "name": "Promotion of product AMR"
+      },
+      "marketing_sales_cost": {
+        "period": 0,
+        "value": 0.0,
+        "unit": "€/U",
+        "raw_value": "0.00",
+        "source_page": 132,
+        "source_section": "Operating/Product",
+        "verification_status": "dual glyph check"
+      }
+    },
+    "B-MR": {
+      "stock_U": {
+        "period": 0,
+        "value": 434681,
+        "unit": "U",
+        "raw_value": "434,681",
+        "source_page": 133,
+        "source_section": "Stocks",
+        "verification_status": "dual glyph check"
+      },
+      "stock_KE": {
+        "period": 0,
+        "value": 6077,
+        "unit": "K€",
+        "raw_value": "6,077",
+        "source_page": 133,
+        "source_section": "Stocks",
+        "verification_status": "dual glyph check"
+      },
+      "stock_quality": {
+        "period": 0,
+        "value": 50,
+        "unit": "%",
+        "raw_value": "50",
+        "source_page": 133,
+        "source_section": "Stocks",
+        "verification_status": "dual glyph check"
+      },
+      "production": {
+        "period": 0,
+        "value": 120000,
+        "unit": "U",
+        "raw_value": "120,000",
+        "source_page": 133,
+        "source_section": "Stocks",
+        "verification_status": "dual glyph check"
+      },
+      "sales": {
+        "period": 0,
+        "value": 93722,
+        "unit": "U",
+        "raw_value": "93,722",
+        "source_page": 133,
+        "source_section": "Stocks",
+        "verification_status": "dual glyph check"
+      },
+      "price_entered": {
+        "period": 0,
+        "value": 22.4,
+        "unit": "€/U",
+        "raw_value": "22.40",
+        "source_page": 98,
+        "source_section": "Past decisions",
+        "verification_status": "as printed",
+        "decision_id": 41,
+        "code": null,
+        "name": "Selling price tariff of product BMR"
+      },
+      "rebate": {
+        "period": 0,
+        "value": 7.0,
+        "unit": "%",
+        "raw_value": "7.00",
+        "source_page": 98,
+        "source_section": "Past decisions",
+        "verification_status": "as printed",
+        "decision_id": 42,
+        "code": null,
+        "name": "Rebate granted to supermarkets on the sale of product BMR"
+      },
+      "market_price": {
+        "period": 0,
+        "value": 20.83,
+        "unit": "€/U",
+        "raw_value": "20.83",
+        "source_page": 134,
+        "source_section": "Competition",
+        "verification_status": "dual glyph check"
+      },
+      "promotion": {
+        "period": 0,
+        "value": 0.8,
+        "unit": "€/U",
+        "raw_value": "0.80",
+        "source_page": 98,
+        "source_section": "Past decisions",
+        "verification_status": "as printed",
+        "decision_id": 43,
+        "code": null,
+        "name": "Promotion of product BMR"
+      },
+      "marketing_sales_cost": {
+        "period": 0,
+        "value": 3.64,
+        "unit": "€/U",
+        "raw_value": "3.64",
+        "source_page": 132,
+        "source_section": "Operating/Product",
+        "verification_status": "dual glyph check"
+      }
+    },
+    "C-MR": {
+      "stock_U": {
+        "period": 0,
+        "value": 0,
+        "unit": "U",
+        "raw_value": "0",
+        "source_page": 133,
+        "source_section": "Stocks",
+        "verification_status": "dual glyph check"
+      },
+      "stock_KE": {
+        "period": 0,
+        "value": 0,
+        "unit": "K€",
+        "raw_value": "0",
+        "source_page": 133,
+        "source_section": "Stocks",
+        "verification_status": "dual glyph check"
+      },
+      "stock_quality": {
+        "period": 0,
+        "value": 0,
+        "unit": "%",
+        "raw_value": "0",
+        "source_page": 133,
+        "source_section": "Stocks",
+        "verification_status": "dual glyph check"
+      },
+      "production": {
+        "period": 0,
+        "value": 0,
+        "unit": "U",
+        "raw_value": "0",
+        "source_page": 133,
+        "source_section": "Stocks",
+        "verification_status": "dual glyph check"
+      },
+      "sales": {
+        "period": 0,
+        "value": 0,
+        "unit": "U",
+        "raw_value": "0",
+        "source_page": 133,
+        "source_section": "Stocks",
+        "verification_status": "dual glyph check"
+      },
+      "price_entered": {
+        "period": 0,
+        "value": 0.0,
+        "unit": "€/U",
+        "raw_value": "0.00",
+        "source_page": 98,
+        "source_section": "Past decisions",
+        "verification_status": "as printed",
+        "decision_id": 61,
+        "code": null,
+        "name": "Selling price of product CMR"
+      },
+      "rebate": {
+        "period": 0,
+        "value": 0.0,
+        "unit": "%",
+        "raw_value": "0.00",
+        "source_page": 98,
+        "source_section": "Past decisions",
+        "verification_status": "as printed",
+        "decision_id": 62,
+        "code": null,
+        "name": "Rebate granted to supermarkets on the sale of product CMR"
+      },
+      "market_price": {
+        "period": 0,
+        "value": 0.0,
+        "unit": "€/U",
+        "raw_value": "0.00",
+        "source_page": 134,
+        "source_section": "Competition",
+        "verification_status": "dual glyph check"
+      },
+      "promotion": {
+        "period": 0,
+        "value": 0.0,
+        "unit": "€/U",
+        "raw_value": "0.00",
+        "source_page": 98,
+        "source_section": "Past decisions",
+        "verification_status": "as printed",
+        "decision_id": 63,
+        "code": null,
+        "name": "Promotion of product CMR"
+      },
+      "marketing_sales_cost": {
+        "period": 0,
+        "value": 0.0,
+        "unit": "€/U",
+        "raw_value": "0.00",
+        "source_page": 132,
+        "source_section": "Operating/Product",
+        "verification_status": "dual glyph check"
+      }
+    }
+  },
+  "economic_indicators": [
+    {
+      "period": 0,
+      "metric": "Original M1 resale",
+      "value": 60000,
+      "raw_value": "60 000",
+      "unit": "Euros/machine",
+      "source_page": 90,
+      "source_section": "Technical information on the period",
+      "extraction_method": "native layout",
+      "verification_status": "native, memo checked",
+      "context": "On the second hand market, the price of second hand M1 machines is set at 60 000 Euros per unit. The basic annual banking rates for loans taken out during the period reached 22 % for the long term and 24 % for the short term."
+    },
+    {
+      "period": 0,
+      "metric": "Basic LT annual",
+      "value": 22,
+      "raw_value": "22",
+      "unit": "%/year",
+      "source_page": 90,
+      "source_section": "Technical information on the period",
+      "extraction_method": "native layout",
+      "verification_status": "native, memo checked",
+      "context": "On the second hand market, the price of second hand M1 machines is set at 60 000 Euros per unit. The basic annual banking rates for loans taken out during the period reached 22 % for the long term and 24 % for the short term."
+    },
+    {
+      "period": 0,
+      "metric": "Basic ST annual",
+      "value": 24,
+      "raw_value": "24",
+      "unit": "%/year",
+      "source_page": 90,
+      "source_section": "Technical information on the period",
+      "extraction_method": "native layout",
+      "verification_status": "native, memo checked",
+      "context": "On the second hand market, the price of second hand M1 machines is set at 60 000 Euros per unit. The basic annual banking rates for loans taken out during the period reached 22 % for the long term and 24 % for the short term."
+    },
+    {
+      "period": 0,
+      "metric": "Price General Index end of period",
+      "value": 119.22,
+      "raw_value": "119.22",
+      "unit": "index",
+      "source_page": 133,
+      "source_section": "General Infos",
+      "extraction_method": "glyph OCR 134/105 + layout",
+      "verification_status": "dual glyph check",
+      "context": "5.21.1"
+    },
+    {
+      "period": 0,
+      "metric": "Wage index of the cpy end of period",
+      "value": 115.72,
+      "raw_value": "115.72",
+      "unit": "index",
+      "source_page": 133,
+      "source_section": "General Infos",
+      "extraction_method": "glyph OCR 134/105 + layout",
+      "verification_status": "dual glyph check",
+      "context": "5.22.1"
+    },
+    {
+      "period": 0,
+      "metric": "Rate of paid vacations",
+      "value": 3.6,
+      "raw_value": "3.6",
+      "unit": "%",
+      "source_page": 133,
+      "source_section": "General Infos",
+      "extraction_method": "glyph OCR 134/105 + layout",
+      "verification_status": "dual glyph check",
+      "context": "5.31.1"
+    },
+    {
+      "period": 0,
+      "metric": "Disponibility of personnel (excluding strike)",
+      "value": 93.0,
+      "raw_value": "93.0",
+      "unit": "%",
+      "source_page": 133,
+      "source_section": "General Infos",
+      "extraction_method": "glyph OCR 134/105 + layout",
+      "verification_status": "dual glyph check",
+      "context": "5.30.1"
+    },
+    {
+      "period": 0,
+      "metric": "Bonus / Penalty coefficient on future loans rate",
+      "value": 1.05,
+      "raw_value": "1.05",
+      "unit": "factor",
+      "source_page": 134,
+      "source_section": "Management ratios (in percentages)",
+      "extraction_method": "glyph OCR 134/105 + layout",
+      "verification_status": "dual glyph check",
+      "context": "6.08.1"
+    },
+    {
+      "period": 0,
+      "metric": "Expenses + Soc. Avtges",
+      "value": 45,
+      "raw_value": "45",
+      "unit": "%",
+      "source_page": 136,
+      "source_section": "FREE STUDIES",
+      "extraction_method": "glyph OCR 134/105 + layout",
+      "verification_status": "dual glyph check",
+      "context": "8.04.1"
+    }
+  ],
+  "previous_decisions": {
+    "11": {
+      "period": 0,
+      "value": 20.6,
+      "unit": "€/U",
+      "raw_value": "20.60",
+      "source_page": 98,
+      "source_section": "Past decisions",
+      "verification_status": "as printed",
+      "decision_id": 11,
+      "code": null,
+      "name": "Selling price of product ATO"
+    },
+    "12": {
+      "period": 0,
+      "value": 0.3,
+      "unit": "€/U",
+      "raw_value": "0.30",
+      "source_page": 98,
+      "source_section": "Past decisions",
+      "verification_status": "as printed",
+      "decision_id": 12,
+      "code": null,
+      "name": "Promotion of product ATO"
+    },
+    "13": {
+      "period": 0,
+      "value": 420,
+      "unit": "KU",
+      "raw_value": "420",
+      "source_page": 98,
+      "source_section": "Past decisions",
+      "verification_status": "as printed",
+      "decision_id": 13,
+      "code": null,
+      "name": "Production of product ATO"
+    },
+    "14": {
+      "period": 0,
+      "value": 100,
+      "unit": "%",
+      "raw_value": "100",
+      "source_page": 98,
+      "source_section": "Past decisions",
+      "verification_status": "as printed",
+      "decision_id": 14,
+      "code": null,
+      "name": "Quality of product ATO"
+    },
+    "15": {
+      "period": 0,
+      "value": null,
+      "unit": "(yes or no)",
+      "raw_value": "NO",
+      "source_page": 98,
+      "source_section": "Past decisions",
+      "verification_status": "as printed",
+      "decision_id": 15,
+      "code": "NO",
+      "name": "Recycled Packaging for product ATO"
+    },
+    "21": {
+      "period": 0,
+      "value": 0.0,
+      "unit": "€/U",
+      "raw_value": "0.00",
+      "source_page": 98,
+      "source_section": "Past decisions",
+      "verification_status": "as printed",
+      "decision_id": 21,
+      "code": null,
+      "name": "Selling price tariff of product AMR"
+    },
+    "22": {
+      "period": 0,
+      "value": 0.0,
+      "unit": "%",
+      "raw_value": "0.00",
+      "source_page": 98,
+      "source_section": "Past decisions",
+      "verification_status": "as printed",
+      "decision_id": 22,
+      "code": null,
+      "name": "Rebate granted to supermarkets on the sale of product AMR"
+    },
+    "23": {
+      "period": 0,
+      "value": 0.0,
+      "unit": "€/U",
+      "raw_value": "0.00",
+      "source_page": 98,
+      "source_section": "Past decisions",
+      "verification_status": "as printed",
+      "decision_id": 23,
+      "code": null,
+      "name": "Promotion of product AMR"
+    },
+    "24": {
+      "period": 0,
+      "value": 0,
+      "unit": "KU",
+      "raw_value": "0",
+      "source_page": 98,
+      "source_section": "Past decisions",
+      "verification_status": "as printed",
+      "decision_id": 24,
+      "code": null,
+      "name": "Production of product AMR"
+    },
+    "25": {
+      "period": 0,
+      "value": 0,
+      "unit": "%",
+      "raw_value": "0",
+      "source_page": 98,
+      "source_section": "Past decisions",
+      "verification_status": "as printed",
+      "decision_id": 25,
+      "code": null,
+      "name": "Quality of product AMR"
+    },
+    "26": {
+      "period": 0,
+      "value": null,
+      "unit": "(yes or no)",
+      "raw_value": "NO",
+      "source_page": 98,
+      "source_section": "Past decisions",
+      "verification_status": "as printed",
+      "decision_id": 26,
+      "code": "NO",
+      "name": "Recycled Packaging for product AMR"
+    },
+    "31": {
+      "period": 0,
+      "value": 0.0,
+      "unit": "€/U",
+      "raw_value": "0.00",
+      "source_page": 98,
+      "source_section": "Past decisions",
+      "verification_status": "as printed",
+      "decision_id": 31,
+      "code": null,
+      "name": "Selling price of product BTO"
+    },
+    "32": {
+      "period": 0,
+      "value": 0.0,
+      "unit": "€/U",
+      "raw_value": "0.00",
+      "source_page": 98,
+      "source_section": "Past decisions",
+      "verification_status": "as printed",
+      "decision_id": 32,
+      "code": null,
+      "name": "Promotion of product BTO"
+    },
+    "33": {
+      "period": 0,
+      "value": 0,
+      "unit": "KU",
+      "raw_value": "0",
+      "source_page": 98,
+      "source_section": "Past decisions",
+      "verification_status": "as printed",
+      "decision_id": 33,
+      "code": null,
+      "name": "Production of product BTO"
+    },
+    "34": {
+      "period": 0,
+      "value": 0,
+      "unit": "%",
+      "raw_value": "0",
+      "source_page": 98,
+      "source_section": "Past decisions",
+      "verification_status": "as printed",
+      "decision_id": 34,
+      "code": null,
+      "name": "Quality of product BTO"
+    },
+    "35": {
+      "period": 0,
+      "value": null,
+      "unit": "(yes or no)",
+      "raw_value": "NO",
+      "source_page": 98,
+      "source_section": "Past decisions",
+      "verification_status": "as printed",
+      "decision_id": 35,
+      "code": "NO",
+      "name": "Recycled Packaging for product BTO"
+    },
+    "41": {
+      "period": 0,
+      "value": 22.4,
+      "unit": "€/U",
+      "raw_value": "22.40",
+      "source_page": 98,
+      "source_section": "Past decisions",
+      "verification_status": "as printed",
+      "decision_id": 41,
+      "code": null,
+      "name": "Selling price tariff of product BMR"
+    },
+    "42": {
+      "period": 0,
+      "value": 7.0,
+      "unit": "%",
+      "raw_value": "7.00",
+      "source_page": 98,
+      "source_section": "Past decisions",
+      "verification_status": "as printed",
+      "decision_id": 42,
+      "code": null,
+      "name": "Rebate granted to supermarkets on the sale of product BMR"
+    },
+    "43": {
+      "period": 0,
+      "value": 0.8,
+      "unit": "€/U",
+      "raw_value": "0.80",
+      "source_page": 98,
+      "source_section": "Past decisions",
+      "verification_status": "as printed",
+      "decision_id": 43,
+      "code": null,
+      "name": "Promotion of product BMR"
+    },
+    "44": {
+      "period": 0,
+      "value": 120,
+      "unit": "KU",
+      "raw_value": "120",
+      "source_page": 98,
+      "source_section": "Past decisions",
+      "verification_status": "as printed",
+      "decision_id": 44,
+      "code": null,
+      "name": "Production of product BMR"
+    },
+    "45": {
+      "period": 0,
+      "value": 50,
+      "unit": "%",
+      "raw_value": "50",
+      "source_page": 98,
+      "source_section": "Past decisions",
+      "verification_status": "as printed",
+      "decision_id": 45,
+      "code": null,
+      "name": "Quality of product BMR"
+    },
+    "46": {
+      "period": 0,
+      "value": null,
+      "unit": "(yes or no)",
+      "raw_value": "NO",
+      "source_page": 98,
+      "source_section": "Past decisions",
+      "verification_status": "as printed",
+      "decision_id": 46,
+      "code": "NO",
+      "name": "Recycled Packaging for product BMR"
+    },
+    "51": {
+      "period": 0,
+      "value": 0.0,
+      "unit": "€/U",
+      "raw_value": "0.00",
+      "source_page": 98,
+      "source_section": "Past decisions",
+      "verification_status": "as printed",
+      "decision_id": 51,
+      "code": null,
+      "name": "Selling price of product CTO"
+    },
+    "52": {
+      "period": 0,
+      "value": 0.0,
+      "unit": "€/U",
+      "raw_value": "0.00",
+      "source_page": 98,
+      "source_section": "Past decisions",
+      "verification_status": "as printed",
+      "decision_id": 52,
+      "code": null,
+      "name": "Promotion of product CTO"
+    },
+    "53": {
+      "period": 0,
+      "value": 0,
+      "unit": "KU",
+      "raw_value": "0",
+      "source_page": 98,
+      "source_section": "Past decisions",
+      "verification_status": "as printed",
+      "decision_id": 53,
+      "code": null,
+      "name": "Production of product CTO"
+    },
+    "54": {
+      "period": 0,
+      "value": 0,
+      "unit": "%",
+      "raw_value": "0",
+      "source_page": 98,
+      "source_section": "Past decisions",
+      "verification_status": "as printed",
+      "decision_id": 54,
+      "code": null,
+      "name": "Quality of product CTO"
+    },
+    "55": {
+      "period": 0,
+      "value": null,
+      "unit": "(yes or no)",
+      "raw_value": "NO",
+      "source_page": 98,
+      "source_section": "Past decisions",
+      "verification_status": "as printed",
+      "decision_id": 55,
+      "code": "NO",
+      "name": "Recycled Packaging for product CTO"
+    },
+    "61": {
+      "period": 0,
+      "value": 0.0,
+      "unit": "€/U",
+      "raw_value": "0.00",
+      "source_page": 98,
+      "source_section": "Past decisions",
+      "verification_status": "as printed",
+      "decision_id": 61,
+      "code": null,
+      "name": "Selling price of product CMR"
+    },
+    "62": {
+      "period": 0,
+      "value": 0.0,
+      "unit": "%",
+      "raw_value": "0.00",
+      "source_page": 98,
+      "source_section": "Past decisions",
+      "verification_status": "as printed",
+      "decision_id": 62,
+      "code": null,
+      "name": "Rebate granted to supermarkets on the sale of product CMR"
+    },
+    "63": {
+      "period": 0,
+      "value": 0.0,
+      "unit": "€/U",
+      "raw_value": "0.00",
+      "source_page": 98,
+      "source_section": "Past decisions",
+      "verification_status": "as printed",
+      "decision_id": 63,
+      "code": null,
+      "name": "Promotion of product CMR"
+    },
+    "64": {
+      "period": 0,
+      "value": 0,
+      "unit": "KU",
+      "raw_value": "0",
+      "source_page": 98,
+      "source_section": "Past decisions",
+      "verification_status": "as printed",
+      "decision_id": 64,
+      "code": null,
+      "name": "Production of product CMR"
+    },
+    "65": {
+      "period": 0,
+      "value": 0,
+      "unit": "%",
+      "raw_value": "0",
+      "source_page": 98,
+      "source_section": "Past decisions",
+      "verification_status": "as printed",
+      "decision_id": 65,
+      "code": null,
+      "name": "Quality of product CMR"
+    },
+    "66": {
+      "period": 0,
+      "value": null,
+      "unit": "(yes or no)",
+      "raw_value": "NO",
+      "source_page": 98,
+      "source_section": "Past decisions",
+      "verification_status": "as printed",
+      "decision_id": 66,
+      "code": "NO",
+      "name": "Recycled Packaging for product CMR"
+    },
+    "71": {
+      "period": 0,
+      "value": 35,
+      "unit": "U",
+      "raw_value": "35",
+      "source_page": 98,
+      "source_section": "Past decisions",
+      "verification_status": "as printed",
+      "decision_id": 71,
+      "code": null,
+      "name": "Number of sales representatives on the traditional network"
+    },
+    "72": {
+      "period": 0,
+      "value": 0.5,
+      "unit": "%",
+      "raw_value": "0.50",
+      "source_page": 98,
+      "source_section": "Past decisions",
+      "verification_status": "as printed",
+      "decision_id": 72,
+      "code": null,
+      "name": "Percentage of commission granted to the sales representatives of the traditional network"
+    },
+    "73": {
+      "period": 0,
+      "value": null,
+      "unit": "(Code Letters)",
+      "raw_value": "ABC",
+      "source_page": 98,
+      "source_section": "Past decisions",
+      "verification_status": "as printed",
+      "decision_id": 73,
+      "code": "ABC",
+      "name": "Code of the survey against payment wished for (from A to D) •"
+    },
+    "74": {
+      "period": 0,
+      "value": null,
+      "unit": "(Code Letters)",
+      "raw_value": "NO",
+      "source_page": 98,
+      "source_section": "Past decisions",
+      "verification_status": "as printed",
+      "decision_id": 74,
+      "code": "NO",
+      "name": "Code of the survey against payment wished for (from E to G)"
+    },
+    "75": {
+      "period": 0,
+      "value": 12,
+      "unit": "U",
+      "raw_value": "12",
+      "source_page": 98,
+      "source_section": "Past decisions",
+      "verification_status": "as printed",
+      "decision_id": 75,
+      "code": null,
+      "name": "Number of sales representatives on the supermarket network"
+    },
+    "76": {
+      "period": 0,
+      "value": 600,
+      "unit": "€",
+      "raw_value": "600",
+      "source_page": 99,
+      "source_section": "Past decisions",
+      "verification_status": "as printed",
+      "decision_id": 76,
+      "code": null,
+      "name": "Quarterly bonus granted to each sales representative of the supermarket network"
+    },
+    "78": {
+      "period": 0,
+      "value": 400,
+      "unit": "K€",
+      "raw_value": "400",
+      "source_page": 99,
+      "source_section": "Past decisions",
+      "verification_status": "as printed",
+      "decision_id": 78,
+      "code": null,
+      "name": "Budget allocated advertising TO"
+    },
+    "79": {
+      "period": 0,
+      "value": 0,
+      "unit": "K€",
+      "raw_value": "0",
+      "source_page": 99,
+      "source_section": "Past decisions",
+      "verification_status": "as printed",
+      "decision_id": 79,
+      "code": null,
+      "name": "Budget allocated advertising MR"
+    },
+    "80": {
+      "period": 0,
+      "value": 0,
+      "unit": "KU",
+      "raw_value": "0",
+      "source_page": 99,
+      "source_section": "Past decisions",
+      "verification_status": "as printed",
+      "decision_id": 80,
+      "code": null,
+      "name": "Quantity of raw material N ordered per period"
+    },
+    "81": {
+      "period": 0,
+      "value": 0,
+      "unit": "periods (0 to 4)",
+      "raw_value": "0",
+      "source_page": 99,
+      "source_section": "Past decisions",
+      "verification_status": "as printed",
+      "decision_id": 81,
+      "code": null,
+      "name": "Duration of the supply contract"
+    },
+    "82": {
+      "period": 0,
+      "value": 0,
+      "unit": "KU",
+      "raw_value": "0",
+      "source_page": 99,
+      "source_section": "Past decisions",
+      "verification_status": "as printed",
+      "decision_id": 82,
+      "code": null,
+      "name": "Quantity of raw material S ordered per period"
+    },
+    "83": {
+      "period": 0,
+      "value": 0,
+      "unit": "periods (0 to 4)",
+      "raw_value": "0",
+      "source_page": 99,
+      "source_section": "Past decisions",
+      "verification_status": "as printed",
+      "decision_id": 83,
+      "code": null,
+      "name": "Duration of the supply contract"
+    },
+    "86": {
+      "period": 0,
+      "value": null,
+      "unit": "(yes or no)",
+      "raw_value": "OUI",
+      "source_page": 99,
+      "source_section": "Past decisions",
+      "verification_status": "as printed",
+      "decision_id": 86,
+      "code": "OUI",
+      "name": "Signature of the maintenance contract for the period"
+    },
+    "87": {
+      "period": 0,
+      "value": 0,
+      "unit": "K€",
+      "raw_value": "0",
+      "source_page": 99,
+      "source_section": "Past decisions",
+      "verification_status": "as printed",
+      "decision_id": 87,
+      "code": null,
+      "name": "Water and Solvent Recycling Budget"
+    },
+    "88": {
+      "period": 0,
+      "value": 0,
+      "unit": "K€",
+      "raw_value": "0",
+      "source_page": 99,
+      "source_section": "Past decisions",
+      "verification_status": "as printed",
+      "decision_id": 88,
+      "code": null,
+      "name": "Budget for Suitable Adjustments"
+    },
+    "89": {
+      "period": 0,
+      "value": 17,
+      "unit": "U",
+      "raw_value": "17",
+      "source_page": 99,
+      "source_section": "Past decisions",
+      "verification_status": "as printed",
+      "decision_id": 89,
+      "code": null,
+      "name": "Number of M1 machines operational"
+    },
+    "90": {
+      "period": 0,
+      "value": 0,
+      "unit": "U",
+      "raw_value": "0",
+      "source_page": 99,
+      "source_section": "Past decisions",
+      "verification_status": "as printed",
+      "decision_id": 90,
+      "code": null,
+      "name": "Number of M2 machines operational"
+    },
+    "91": {
+      "period": 0,
+      "value": 0,
+      "unit": "U",
+      "raw_value": "0",
+      "source_page": 99,
+      "source_section": "Past decisions",
+      "verification_status": "as printed",
+      "decision_id": 91,
+      "code": null,
+      "name": "Number of original M1 machines on sale"
+    },
+    "92": {
+      "period": 0,
+      "value": 0,
+      "unit": "U",
+      "raw_value": "0",
+      "source_page": 99,
+      "source_section": "Past decisions",
+      "verification_status": "as printed",
+      "decision_id": 92,
+      "code": null,
+      "name": "Number of machines M1 bought"
+    },
+    "93": {
+      "period": 0,
+      "value": 0,
+      "unit": "U",
+      "raw_value": "0",
+      "source_page": 99,
+      "source_section": "Past decisions",
+      "verification_status": "as printed",
+      "decision_id": 93,
+      "code": null,
+      "name": "Number of machines M2 bought"
+    },
+    "94": {
+      "period": 0,
+      "value": 0,
+      "unit": "U",
+      "raw_value": "0",
+      "source_page": 99,
+      "source_section": "Past decisions",
+      "verification_status": "as printed",
+      "decision_id": 94,
+      "code": null,
+      "name": "Number of blue collars hired or laid off"
+    },
+    "95": {
+      "period": 0,
+      "value": 2.0,
+      "unit": "%",
+      "raw_value": "2.00",
+      "source_page": 99,
+      "source_section": "Past decisions",
+      "verification_status": "as printed",
+      "decision_id": 95,
+      "code": null,
+      "name": "Variation of the buying power"
+    },
+    "96": {
+      "period": 0,
+      "value": 0,
+      "unit": "K€",
+      "raw_value": "0",
+      "source_page": 99,
+      "source_section": "Past decisions",
+      "verification_status": "as printed",
+      "decision_id": 96,
+      "code": null,
+      "name": "Research and Development"
+    },
+    "97": {
+      "period": 0,
+      "value": 0,
+      "unit": "K€",
+      "raw_value": "0",
+      "source_page": 99,
+      "source_section": "Past decisions",
+      "verification_status": "as printed",
+      "decision_id": 97,
+      "code": null,
+      "name": "Amount of the long term loan taken out"
+    },
+    "98": {
+      "period": 0,
+      "value": 0,
+      "unit": "periods (0 to 8)",
+      "raw_value": "0",
+      "source_page": 99,
+      "source_section": "Past decisions",
+      "verification_status": "as printed",
+      "decision_id": 98,
+      "code": null,
+      "name": "Duration of the long term loan taken out"
+    },
+    "101": {
+      "period": 0,
+      "value": 0,
+      "unit": "%",
+      "raw_value": "0",
+      "source_page": 99,
+      "source_section": "Past decisions",
+      "verification_status": "as printed",
+      "decision_id": 101,
+      "code": null,
+      "name": "Social effort"
+    },
+    "102": {
+      "period": 0,
+      "value": 0,
+      "unit": "K€",
+      "raw_value": "0",
+      "source_page": 99,
+      "source_section": "Past decisions",
+      "verification_status": "as printed",
+      "decision_id": 102,
+      "code": null,
+      "name": "Amount of the short term loan taken out"
+    },
+    "103": {
+      "period": 0,
+      "value": 0,
+      "unit": "K€",
+      "raw_value": "0",
+      "source_page": 99,
+      "source_section": "Past decisions",
+      "verification_status": "as printed",
+      "decision_id": 103,
+      "code": null,
+      "name": "Bill of exchange (draft) discounted by the bank"
+    },
+    "104": {
+      "period": 0,
+      "value": 7.5,
+      "unit": "%",
+      "raw_value": "7.50",
+      "source_page": 99,
+      "source_section": "Past decisions",
+      "verification_status": "as printed",
+      "decision_id": 104,
+      "code": null,
+      "name": "Rate of commercial discount granted to customers paying immediately"
+    },
+    "105": {
+      "period": 0,
+      "value": 200,
+      "unit": "K€",
+      "raw_value": "200",
+      "source_page": 99,
+      "source_section": "Past decisions",
+      "verification_status": "as printed",
+      "decision_id": 105,
+      "code": null,
+      "name": "Global amount of dividends distributed"
+    },
+    "106": {
+      "period": 0,
+      "value": null,
+      "unit": "(yes or no)",
+      "raw_value": "NO",
+      "source_page": 99,
+      "source_section": "Past decisions",
+      "verification_status": "as printed",
+      "decision_id": 106,
+      "code": "NO",
+      "name": "Early repayment of the last L.T. loan taken out"
+    },
+    "107": {
+      "period": 0,
+      "value": 0,
+      "unit": "KU",
+      "raw_value": "0",
+      "source_page": 99,
+      "source_section": "Past decisions",
+      "verification_status": "as printed",
+      "decision_id": 107,
+      "code": null,
+      "name": "Number of new shares on offer"
+    },
+    "108": {
+      "period": 0,
+      "value": 0.0,
+      "unit": "€./share",
+      "raw_value": "0.00",
+      "source_page": 99,
+      "source_section": "Past decisions",
+      "verification_status": "as printed",
+      "decision_id": 108,
+      "code": null,
+      "name": "Issue price proposed for one share"
+    },
+    "121": {
+      "period": 0,
+      "value": null,
+      "unit": "K€",
+      "raw_value": null,
+      "source_page": 99,
+      "source_section": "Past decisions",
+      "verification_status": "blank in source",
+      "decision_id": 121,
+      "code": null,
+      "name": "Pre-tax sales planned for the following period"
+    },
+    "122": {
+      "period": 0,
+      "value": null,
+      "unit": "K€",
+      "raw_value": null,
+      "source_page": 99,
+      "source_section": "Past decisions",
+      "verification_status": "blank in source",
+      "decision_id": 122,
+      "code": null,
+      "name": "Result planned for the following period"
+    },
+    "123": {
+      "period": 0,
+      "value": null,
+      "unit": "K€",
+      "raw_value": null,
+      "source_page": 99,
+      "source_section": "Past decisions",
+      "verification_status": "blank in source",
+      "decision_id": 123,
+      "code": null,
+      "name": "Total Collections planned for the following period"
+    },
+    "124": {
+      "period": 0,
+      "value": null,
+      "unit": "K€",
+      "raw_value": null,
+      "source_page": 99,
+      "source_section": "Past decisions",
+      "verification_status": "blank in source",
+      "decision_id": 124,
+      "code": null,
+      "name": "Total disbursements planned for the following period"
+    },
+    "131": {
+      "period": 0,
+      "value": 0,
+      "unit": "U",
+      "raw_value": "0",
+      "source_page": 99,
+      "source_section": "Past decisions",
+      "verification_status": "as printed",
+      "decision_id": 131,
+      "code": null,
+      "name": "Number of shares of firm 1 bought or sold"
+    },
+    "132": {
+      "period": 0,
+      "value": 0,
+      "unit": "U",
+      "raw_value": "0",
+      "source_page": 99,
+      "source_section": "Past decisions",
+      "verification_status": "as printed",
+      "decision_id": 132,
+      "code": null,
+      "name": "Number of shares of firm 2 bought or sold"
+    },
+    "133": {
+      "period": 0,
+      "value": 0,
+      "unit": "U",
+      "raw_value": "0",
+      "source_page": 99,
+      "source_section": "Past decisions",
+      "verification_status": "as printed",
+      "decision_id": 133,
+      "code": null,
+      "name": "Number of shares of firm 3 bought or sold"
+    },
+    "134": {
+      "period": 0,
+      "value": 0,
+      "unit": "U",
+      "raw_value": "0",
+      "source_page": 99,
+      "source_section": "Past decisions",
+      "verification_status": "as printed",
+      "decision_id": 134,
+      "code": null,
+      "name": "Number of shares of firm 4 bought or sold"
+    },
+    "135": {
+      "period": 0,
+      "value": 0,
+      "unit": "U",
+      "raw_value": "0",
+      "source_page": 99,
+      "source_section": "Past decisions",
+      "verification_status": "as printed",
+      "decision_id": 135,
+      "code": null,
+      "name": "Number of shares of firm 5 bought or sold"
+    }
+  },
+  "commitments": [
+    {
+      "value": 2000000,
+      "period": 0,
+      "unit": "U",
+      "source_page": 29,
+      "source_section": "3.2.3.2 • remaining S delivery",
+      "verification_status": "documented",
+      "applies_period": 1
+    },
+    {
+      "value": 0,
+      "period": 0,
+      "unit": "contracts",
+      "source_page": 29,
+      "source_section": "3.2.3.2 • outstanding N contracts",
+      "verification_status": "documented",
+      "applies_period": 1
+    },
+    {
+      "value": 702,
+      "period": 0,
+      "unit": "K€",
+      "source_page": 130,
+      "source_section": "Overdraft, repayment per p.50",
+      "verification_status": "documented principal",
+      "applies_period": 1
+    },
+    {
+      "value": 4577,
+      "period": 0,
+      "unit": "K€",
+      "source_page": 131,
+      "source_section": "Supplier debts, p.48",
+      "verification_status": "documented balance",
+      "applies_period": 1
+    },
+    {
+      "value": 2315,
+      "period": 0,
+      "unit": "K€",
+      "source_page": 131,
+      "source_section": "VAT on sales, p.65",
+      "verification_status": "documented balance",
+      "applies_period": 1
+    },
+    {
+      "value": 6,
+      "period": 0,
+      "unit": "quarters",
+      "source_page": 49,
+      "source_section": "5.2.2.1.4 • remaining installments P−3 loan",
+      "verification_status": "documented",
+      "applies_period": null
+    },
+    {
+      "value": 100,
+      "period": 0,
+      "unit": "K€/quarter",
+      "source_page": 48,
+      "source_section": "5.2.2.1.1 • legacy principal per quarter",
+      "verification_status": "documented",
+      "applies_period": null
+    },
+    {
+      "value": 250,
+      "period": 0,
+      "unit": "K€/quarter",
+      "source_page": 49,
+      "source_section": "5.2.2.1.2 • principal of P−3 loan",
+      "verification_status": "calculated, 2000 / 8",
+      "applies_period": null
+    }
+  ],
+  "investments_in_progress": {
+    "92": {
+      "period": 0,
+      "value": 0,
+      "unit": "U",
+      "raw_value": "0",
+      "source_page": 99,
+      "source_section": "Past decisions",
+      "verification_status": "as printed",
+      "decision_id": 92,
+      "code": null,
+      "name": "Number of machines M1 bought"
+    },
+    "93": {
+      "period": 0,
+      "value": 0,
+      "unit": "U",
+      "raw_value": "0",
+      "source_page": 99,
+      "source_section": "Past decisions",
+      "verification_status": "as printed",
+      "decision_id": 93,
+      "code": null,
+      "name": "Number of machines M2 bought"
+    },
+    "107": {
+      "period": 0,
+      "value": 0,
+      "unit": "KU",
+      "raw_value": "0",
+      "source_page": 99,
+      "source_section": "Past decisions",
+      "verification_status": "as printed",
+      "decision_id": 107,
+      "code": null,
+      "name": "Number of new shares on offer"
+    }
+  },
+  "official_updates": [],
+  "unresolved": [
+    "Appendix 3 conflicts with balance sheet. Use pp.129–131.",
+    "Do not carry memo rates or prices forward.",
+    "Check share authorization and product C notice."
+  ],
+  "marketing": {
+    "advertising_TO": {
+      "period": 0,
+      "value": 400,
+      "unit": "K€",
+      "raw_value": "400",
+      "source_page": 99,
+      "source_section": "Past decisions",
+      "verification_status": "as printed",
+      "decision_id": 78,
+      "code": null,
+      "name": "Budget allocated advertising TO"
+    },
+    "advertising_MR": {
+      "period": 0,
+      "value": 0,
+      "unit": "K€",
+      "raw_value": "0",
+      "source_page": 99,
+      "source_section": "Past decisions",
+      "verification_status": "as printed",
+      "decision_id": 79,
+      "code": null,
+      "name": "Budget allocated advertising MR"
+    },
+    "surveys_AD": {
+      "period": 0,
+      "value": null,
+      "unit": "(Code Letters)",
+      "raw_value": "ABC",
+      "source_page": 98,
+      "source_section": "Past decisions",
+      "verification_status": "as printed",
+      "decision_id": 73,
+      "code": "ABC",
+      "name": "Code of the survey against payment wished for (from A to D) •"
+    },
+    "surveys_EG": {
+      "period": 0,
+      "value": null,
+      "unit": "(Code Letters)",
+      "raw_value": "NO",
+      "source_page": 98,
+      "source_section": "Past decisions",
+      "verification_status": "as printed",
+      "decision_id": 74,
+      "code": "NO",
+      "name": "Code of the survey against payment wished for (from E to G)"
+    }
+  }
+}

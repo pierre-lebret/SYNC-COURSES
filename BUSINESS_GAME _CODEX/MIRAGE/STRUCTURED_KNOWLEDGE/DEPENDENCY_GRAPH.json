@@ -1,0 +1,1368 @@
+{
+  "nodes": [
+    "Absenteeism",
+    "Active lines",
+    "Advertising",
+    "Borrowing limit",
+    "Capital increase",
+    "Cash",
+    "Clearance",
+    "D102",
+    "D103",
+    "D104",
+    "D105",
+    "D107",
+    "D108",
+    "D131",
+    "D132",
+    "D133",
+    "D134",
+    "D135",
+    "D71",
+    "D73",
+    "D74",
+    "D75",
+    "D80",
+    "D81",
+    "D82",
+    "D83",
+    "D91",
+    "D92",
+    "D93",
+    "D94",
+    "D97",
+    "D98",
+    "Demand",
+    "Depreciation",
+    "Dividends",
+    "FIN007",
+    "Financial expenses",
+    "Finished goods",
+    "Forecasts",
+    "Hiring",
+    "Installed capacity",
+    "Installed lines",
+    "Interest",
+    "Investment",
+    "Long term loan",
+    "M2",
+    "Maintenance",
+    "Margin",
+    "N and S",
+    "Orders",
+    "Overdraft",
+    "Overtime",
+    "Paid vacation",
+    "Payroll",
+    "Price",
+    "Product C",
+    "Production",
+    "Production costs",
+    "Promotion",
+    "Quality",
+    "R&D",
+    "Real capacity",
+    "Recycled packaging",
+    "Royalties",
+    "Sales",
+    "Sales force",
+    "Seasonal staff",
+    "Short term loan",
+    "Spot purchases",
+    "Staff available",
+    "Staff required",
+    "Stock depletion",
+    "Strikes",
+    "Survey F",
+    "Suspension of payment",
+    "Temporary unemployment",
+    "VAT",
+    "Wage policy"
+  ],
+  "edges": [
+    {
+      "edge_id": "E001",
+      "source": "Price",
+      "target": "Demand",
+      "direction": "source → target",
+      "conditions": "product and channel elasticity",
+      "time_lag": "Q / persistence",
+      "certainty": "qualitative",
+      "source_section": "2.2.6",
+      "source_page": 21,
+      "decision_ids": [
+        11,
+        21,
+        31,
+        41,
+        51,
+        61
+      ]
+    },
+    {
+      "edge_id": "E002",
+      "source": "Promotion",
+      "target": "Demand",
+      "direction": "source → target",
+      "conditions": "local campaign",
+      "time_lag": "Q, persistence uncertain",
+      "certainty": "qualitative",
+      "source_section": "2.4",
+      "source_page": 22,
+      "decision_ids": [
+        12,
+        23,
+        32,
+        43,
+        52,
+        63
+      ]
+    },
+    {
+      "edge_id": "E003",
+      "source": "Advertising",
+      "target": "Demand",
+      "direction": "source → target",
+      "conditions": "institutional",
+      "time_lag": "persistence",
+      "certainty": "qualitative",
+      "source_section": "2.3",
+      "source_page": 22,
+      "decision_ids": [
+        78,
+        79
+      ]
+    },
+    {
+      "edge_id": "E004",
+      "source": "Sales force",
+      "target": "Demand",
+      "direction": "source → target",
+      "conditions": "retailer visits",
+      "time_lag": "quarter",
+      "certainty": "qualitative",
+      "source_section": "1.2.2.1",
+      "source_page": 12,
+      "decision_ids": [
+        71,
+        75
+      ]
+    },
+    {
+      "edge_id": "E005",
+      "source": "Quality",
+      "target": "Demand",
+      "direction": "source → target",
+      "conditions": "perception and persistence",
+      "time_lag": "multi-period",
+      "certainty": "qualitative",
+      "source_section": "2.6.1",
+      "source_page": 23,
+      "decision_ids": [
+        14,
+        25,
+        34,
+        45,
+        54,
+        65
+      ]
+    },
+    {
+      "edge_id": "E006",
+      "source": "Recycled packaging",
+      "target": "Demand",
+      "direction": "source → target",
+      "conditions": "supplier estimate",
+      "time_lag": "partial at launch",
+      "certainty": "uncertain",
+      "source_section": "2.6",
+      "source_page": 23,
+      "decision_ids": [
+        15,
+        26,
+        35,
+        46,
+        55,
+        66
+      ]
+    },
+    {
+      "edge_id": "E007",
+      "source": "Demand",
+      "target": "Sales",
+      "direction": "source → target",
+      "conditions": "availability, substitutes",
+      "time_lag": "Q",
+      "certainty": "qualitative",
+      "source_section": "2.9.2",
+      "source_page": 24,
+      "decision_ids": []
+    },
+    {
+      "edge_id": "E008",
+      "source": "Stock depletion",
+      "target": "Demand",
+      "direction": "source → target",
+      "conditions": "loss of loyalty",
+      "time_lag": "future uncertain",
+      "certainty": "qualitative",
+      "source_section": "5.2.1.1",
+      "source_page": 48,
+      "decision_ids": []
+    },
+    {
+      "edge_id": "E009",
+      "source": "Quality",
+      "target": "N and S",
+      "direction": "source → target",
+      "conditions": "percentage of N",
+      "time_lag": "Q",
+      "certainty": "documented",
+      "source_section": "3.2.2.1",
+      "source_page": 27,
+      "decision_ids": [
+        14,
+        25,
+        34,
+        45,
+        54,
+        65
+      ]
+    },
+    {
+      "edge_id": "E010",
+      "source": "Quality",
+      "target": "Clearance",
+      "direction": "source → target",
+      "conditions": "change >10 points with inventory",
+      "time_lag": "Q",
+      "certainty": "documented",
+      "source_section": "3.2.2.3",
+      "source_page": 28,
+      "decision_ids": [
+        14,
+        25,
+        34,
+        45,
+        54,
+        65
+      ]
+    },
+    {
+      "edge_id": "E011",
+      "source": "Clearance",
+      "target": "Cash",
+      "direction": "source → target",
+      "conditions": "immediate",
+      "time_lag": "Q",
+      "certainty": "documented",
+      "source_section": "5.2.1.3",
+      "source_page": 48,
+      "decision_ids": []
+    },
+    {
+      "edge_id": "E012",
+      "source": "Orders",
+      "target": "N and S",
+      "direction": "source → target",
+      "conditions": "contracts accumulate",
+      "time_lag": "Q to Q+3",
+      "certainty": "documented",
+      "source_section": "3.2.3.2",
+      "source_page": 28,
+      "decision_ids": [
+        80,
+        81,
+        82,
+        83
+      ]
+    },
+    {
+      "edge_id": "E013",
+      "source": "Production",
+      "target": "N and S",
+      "direction": "source → target",
+      "conditions": "A/B/C per unit",
+      "time_lag": "Q",
+      "certainty": "documented",
+      "source_section": "3.2.4",
+      "source_page": 29,
+      "decision_ids": [
+        13,
+        24,
+        33,
+        44,
+        53,
+        64
+      ]
+    },
+    {
+      "edge_id": "E014",
+      "source": "N and S",
+      "target": "Spot purchases",
+      "direction": "source → target",
+      "conditions": "insufficient supply",
+      "time_lag": "Q",
+      "certainty": "documented",
+      "source_section": "3.2.3.4",
+      "source_page": 29,
+      "decision_ids": []
+    },
+    {
+      "edge_id": "E015",
+      "source": "Spot purchases",
+      "target": "Cash",
+      "direction": "source → target",
+      "conditions": "immediate plus tax",
+      "time_lag": "Q, refund Q+1",
+      "certainty": "documented",
+      "source_section": "3.2.3.4",
+      "source_page": 29,
+      "decision_ids": []
+    },
+    {
+      "edge_id": "E016",
+      "source": "Orders",
+      "target": "Cash",
+      "direction": "source → target",
+      "conditions": "regular deliveries",
+      "time_lag": "D+1, refund D+2",
+      "certainty": "documented",
+      "source_section": "3.2.3.1",
+      "source_page": 28,
+      "decision_ids": []
+    },
+    {
+      "edge_id": "E017",
+      "source": "R&D",
+      "target": "Product C",
+      "direction": "source → target",
+      "conditions": "additional notice required",
+      "time_lag": "unknown",
+      "certainty": "conditional",
+      "source_section": "1.3.2.2",
+      "source_page": 13,
+      "decision_ids": [
+        96
+      ]
+    },
+    {
+      "edge_id": "E018",
+      "source": "M2",
+      "target": "Product C",
+      "direction": "source → target",
+      "conditions": "R&D eligibility also needed",
+      "time_lag": "after delivery",
+      "certainty": "documented",
+      "source_section": "3.3.1",
+      "source_page": 29,
+      "decision_ids": []
+    },
+    {
+      "edge_id": "E019",
+      "source": "Investment",
+      "target": "Installed lines",
+      "direction": "source → target",
+      "conditions": "new M1/M2",
+      "time_lag": "Q+1",
+      "certainty": "documented",
+      "source_section": "3.4.2.2",
+      "source_page": 33,
+      "decision_ids": [
+        92,
+        93
+      ]
+    },
+    {
+      "edge_id": "E020",
+      "source": "Investment",
+      "target": "Cash",
+      "direction": "source → target",
+      "conditions": "including VAT",
+      "time_lag": "Q+1, refund Q+2",
+      "certainty": "documented",
+      "source_section": "3.4.2.2",
+      "source_page": 33,
+      "decision_ids": []
+    },
+    {
+      "edge_id": "E021",
+      "source": "Investment",
+      "target": "Depreciation",
+      "direction": "source → target",
+      "conditions": "depreciable equipment",
+      "time_lag": "per quarter",
+      "certainty": "documented",
+      "source_section": "6.2.1.1",
+      "source_page": 62,
+      "decision_ids": []
+    },
+    {
+      "edge_id": "E022",
+      "source": "Maintenance",
+      "target": "Installed capacity",
+      "direction": "source → target",
+      "conditions": "inactive lines included",
+      "time_lag": "Q+1",
+      "certainty": "documented",
+      "source_section": "3.4.3.2",
+      "source_page": 34,
+      "decision_ids": [
+        86
+      ]
+    },
+    {
+      "edge_id": "E023",
+      "source": "Installed lines",
+      "target": "Active lines",
+      "direction": "source → target",
+      "conditions": "choose available subset",
+      "time_lag": "Q",
+      "certainty": "documented",
+      "source_section": "3.5.1",
+      "source_page": 35,
+      "decision_ids": [
+        89,
+        90
+      ]
+    },
+    {
+      "edge_id": "E024",
+      "source": "Active lines",
+      "target": "Staff required",
+      "direction": "source → target",
+      "conditions": "20 each after M",
+      "time_lag": "Q",
+      "certainty": "documented",
+      "source_section": "3.5.1",
+      "source_page": 36,
+      "decision_ids": []
+    },
+    {
+      "edge_id": "E025",
+      "source": "Active lines",
+      "target": "Installed capacity",
+      "direction": "source → target",
+      "conditions": "active subset, normal hours",
+      "time_lag": "Q",
+      "certainty": "documented",
+      "source_section": "3.5.2",
+      "source_page": 36,
+      "decision_ids": []
+    },
+    {
+      "edge_id": "E026",
+      "source": "Paid vacation",
+      "target": "Staff available",
+      "direction": "source → target",
+      "conditions": "permanent staff",
+      "time_lag": "Q",
+      "certainty": "documented",
+      "source_section": "3.5.1",
+      "source_page": 36,
+      "decision_ids": []
+    },
+    {
+      "edge_id": "E027",
+      "source": "Hiring",
+      "target": "Staff available",
+      "direction": "source → target",
+      "conditions": "workers",
+      "time_lag": "Q",
+      "certainty": "documented",
+      "source_section": "3.3.2.2.1",
+      "source_page": 31,
+      "decision_ids": [
+        94
+      ]
+    },
+    {
+      "edge_id": "E028",
+      "source": "Staff available",
+      "target": "Seasonal staff",
+      "direction": "source → target",
+      "conditions": "deficit vs need, M first",
+      "time_lag": "Q",
+      "certainty": "documented",
+      "source_section": "4.4.1.1",
+      "source_page": 41,
+      "decision_ids": []
+    },
+    {
+      "edge_id": "E029",
+      "source": "Staff available",
+      "target": "Temporary unemployment",
+      "direction": "source → target",
+      "conditions": "surplus",
+      "time_lag": "Q",
+      "certainty": "documented",
+      "source_section": "4.4.1.2",
+      "source_page": 41,
+      "decision_ids": []
+    },
+    {
+      "edge_id": "E030",
+      "source": "Temporary unemployment",
+      "target": "Overtime",
+      "direction": "source → target",
+      "conditions": "scheduling restrictions by shop",
+      "time_lag": "Q",
+      "certainty": "documented",
+      "source_section": "3.4.2.1.1",
+      "source_page": 33,
+      "decision_ids": []
+    },
+    {
+      "edge_id": "E031",
+      "source": "Absenteeism",
+      "target": "Real capacity",
+      "direction": "source → target",
+      "conditions": "normal and scheduled overtime",
+      "time_lag": "Q",
+      "certainty": "documented",
+      "source_section": "3.5.2",
+      "source_page": 36,
+      "decision_ids": []
+    },
+    {
+      "edge_id": "E032",
+      "source": "Installed capacity",
+      "target": "Real capacity",
+      "direction": "source → target",
+      "conditions": "attendance",
+      "time_lag": "Q",
+      "certainty": "documented",
+      "source_section": "3.5.2",
+      "source_page": 36,
+      "decision_ids": []
+    },
+    {
+      "edge_id": "E033",
+      "source": "Real capacity",
+      "target": "Production",
+      "direction": "source → target",
+      "conditions": "RP versus TC and RC",
+      "time_lag": "Q",
+      "certainty": "documented",
+      "source_section": "3.5.3",
+      "source_page": 36,
+      "decision_ids": []
+    },
+    {
+      "edge_id": "E034",
+      "source": "Overtime",
+      "target": "Production",
+      "direction": "source → target",
+      "conditions": "automatic, conditional ceiling",
+      "time_lag": "Q",
+      "certainty": "documented",
+      "source_section": "3.5.3",
+      "source_page": 36,
+      "decision_ids": []
+    },
+    {
+      "edge_id": "E035",
+      "source": "Overtime",
+      "target": "Payroll",
+      "direction": "source → target",
+      "conditions": "two brackets",
+      "time_lag": "Q",
+      "certainty": "documented",
+      "source_section": "4.4.2",
+      "source_page": 42,
+      "decision_ids": []
+    },
+    {
+      "edge_id": "E036",
+      "source": "Seasonal staff",
+      "target": "Payroll",
+      "direction": "source → target",
+      "conditions": "premium",
+      "time_lag": "Q",
+      "certainty": "documented",
+      "source_section": "4.4.1.1",
+      "source_page": 41,
+      "decision_ids": []
+    },
+    {
+      "edge_id": "E037",
+      "source": "Wage policy",
+      "target": "Payroll",
+      "direction": "source → target",
+      "conditions": "company wage index",
+      "time_lag": "Q and following",
+      "certainty": "documented",
+      "source_section": "4.2.1",
+      "source_page": 40,
+      "decision_ids": [
+        95
+      ]
+    },
+    {
+      "edge_id": "E038",
+      "source": "Wage policy",
+      "target": "Strikes",
+      "direction": "source → target",
+      "conditions": "large pay gaps",
+      "time_lag": "unknown",
+      "certainty": "risk",
+      "source_section": "4.6",
+      "source_page": 42,
+      "decision_ids": []
+    },
+    {
+      "edge_id": "E039",
+      "source": "Production",
+      "target": "Finished goods",
+      "direction": "source → target",
+      "conditions": "by product and channel",
+      "time_lag": "Q",
+      "certainty": "documented",
+      "source_section": "6.5.2.2",
+      "source_page": 68,
+      "decision_ids": []
+    },
+    {
+      "edge_id": "E040",
+      "source": "Sales",
+      "target": "Finished goods",
+      "direction": "source → target",
+      "conditions": "outflows",
+      "time_lag": "Q",
+      "certainty": "documented",
+      "source_section": "6.5.2.2",
+      "source_page": 68,
+      "decision_ids": []
+    },
+    {
+      "edge_id": "E041",
+      "source": "Finished goods",
+      "target": "Borrowing limit",
+      "direction": "source → target",
+      "conditions": "with RM inventory",
+      "time_lag": "Q+1",
+      "certainty": "documented",
+      "source_section": "5.2.2.2.2",
+      "source_page": 50,
+      "decision_ids": []
+    },
+    {
+      "edge_id": "E042",
+      "source": "Sales",
+      "target": "Cash",
+      "direction": "source → target",
+      "conditions": "normally 90 days",
+      "time_lag": "Q+1 or Q",
+      "certainty": "documented",
+      "source_section": "5.2.1.3",
+      "source_page": 48,
+      "decision_ids": []
+    },
+    {
+      "edge_id": "E043",
+      "source": "Sales",
+      "target": "VAT",
+      "direction": "source → target",
+      "conditions": "net of rebates even on unpaid sales",
+      "time_lag": "Q+1",
+      "certainty": "documented",
+      "source_section": "6.4.2",
+      "source_page": 65,
+      "decision_ids": []
+    },
+    {
+      "edge_id": "E044",
+      "source": "VAT",
+      "target": "Cash",
+      "direction": "source → target",
+      "conditions": "sale VAT remittance",
+      "time_lag": "Q+1",
+      "certainty": "documented",
+      "source_section": "6.4.2",
+      "source_page": 65,
+      "decision_ids": []
+    },
+    {
+      "edge_id": "E045",
+      "source": "Sales",
+      "target": "Margin",
+      "direction": "source → target",
+      "conditions": "units, price and costs",
+      "time_lag": "Q",
+      "certainty": "documented",
+      "source_section": "Profit/Product",
+      "source_page": 132,
+      "decision_ids": []
+    },
+    {
+      "edge_id": "E046",
+      "source": "Price",
+      "target": "Margin",
+      "direction": "source → target",
+      "conditions": "net selling price",
+      "time_lag": "Q",
+      "certainty": "documented",
+      "source_section": "Profit/Product",
+      "source_page": 132,
+      "decision_ids": []
+    },
+    {
+      "edge_id": "E047",
+      "source": "Recycled packaging",
+      "target": "Royalties",
+      "direction": "source → target",
+      "conditions": "all units sold while active",
+      "time_lag": "Q",
+      "certainty": "documented",
+      "source_section": "2.6",
+      "source_page": 23,
+      "decision_ids": []
+    },
+    {
+      "edge_id": "E048",
+      "source": "Payroll",
+      "target": "Production costs",
+      "direction": "source → target",
+      "conditions": "manufacturing labor",
+      "time_lag": "Q",
+      "certainty": "documented",
+      "source_section": "6.5.1",
+      "source_page": 66,
+      "decision_ids": []
+    },
+    {
+      "edge_id": "E049",
+      "source": "Depreciation",
+      "target": "Production costs",
+      "direction": "source → target",
+      "conditions": "equipment",
+      "time_lag": "Q",
+      "certainty": "documented",
+      "source_section": "Operating/Product",
+      "source_page": 132,
+      "decision_ids": []
+    },
+    {
+      "edge_id": "E050",
+      "source": "Production costs",
+      "target": "Margin",
+      "direction": "source → target",
+      "conditions": "weighted cost and sales",
+      "time_lag": "Q",
+      "certainty": "documented",
+      "source_section": "6.5.2.2",
+      "source_page": 68,
+      "decision_ids": []
+    },
+    {
+      "edge_id": "E051",
+      "source": "Forecasts",
+      "target": "FIN007",
+      "direction": "source → target",
+      "conditions": "cash in and out",
+      "time_lag": "P2 onward",
+      "certainty": "check definition",
+      "source_section": "5.2.2.3.3",
+      "source_page": 50,
+      "decision_ids": [
+        123,
+        124
+      ]
+    },
+    {
+      "edge_id": "E052",
+      "source": "FIN007",
+      "target": "Interest",
+      "direction": "source → target",
+      "conditions": "ST and LT loans only",
+      "time_lag": "P2 onward",
+      "certainty": "documented",
+      "source_section": "5.2.2",
+      "source_page": 48,
+      "decision_ids": []
+    },
+    {
+      "edge_id": "E053",
+      "source": "Interest",
+      "target": "Financial expenses",
+      "direction": "source → target",
+      "conditions": "outstanding debt",
+      "time_lag": "periodic",
+      "certainty": "documented",
+      "source_section": "5.2.2.1.2",
+      "source_page": 49,
+      "decision_ids": []
+    },
+    {
+      "edge_id": "E054",
+      "source": "Short term loan",
+      "target": "Cash",
+      "direction": "source → target",
+      "conditions": "50% stocks limit",
+      "time_lag": "Q, repay Q+1",
+      "certainty": "documented",
+      "source_section": "5.2.2.2.2",
+      "source_page": 50,
+      "decision_ids": [
+        102
+      ]
+    },
+    {
+      "edge_id": "E055",
+      "source": "Long term loan",
+      "target": "Cash",
+      "direction": "source → target",
+      "conditions": "equity, four plus legacy",
+      "time_lag": "Q+1, repay from Q+2",
+      "certainty": "documented",
+      "source_section": "5.2.2.1.2",
+      "source_page": 49,
+      "decision_ids": [
+        97,
+        98
+      ]
+    },
+    {
+      "edge_id": "E056",
+      "source": "Cash",
+      "target": "Overdraft",
+      "direction": "source → target",
+      "conditions": "deficit, check threshold",
+      "time_lag": "Q",
+      "certainty": "documented",
+      "source_section": "5.2.2.2.3",
+      "source_page": 50,
+      "decision_ids": []
+    },
+    {
+      "edge_id": "E057",
+      "source": "Overdraft",
+      "target": "Interest",
+      "direction": "source → target",
+      "conditions": "double basic ST",
+      "time_lag": "Q+1",
+      "certainty": "documented",
+      "source_section": "5.2.2.2.3",
+      "source_page": 50,
+      "decision_ids": []
+    },
+    {
+      "edge_id": "E058",
+      "source": "Overdraft",
+      "target": "Suspension of payment",
+      "direction": "source → target",
+      "conditions": "ST plus overdraft above capital and reserves",
+      "time_lag": "Q",
+      "certainty": "documented",
+      "source_section": "5.4",
+      "source_page": 55,
+      "decision_ids": []
+    },
+    {
+      "edge_id": "E059",
+      "source": "Dividends",
+      "target": "Cash",
+      "direction": "source → target",
+      "conditions": "check previous accounts",
+      "time_lag": "Q",
+      "certainty": "documented",
+      "source_section": "5.1.1.1.4",
+      "source_page": 46,
+      "decision_ids": [
+        105
+      ]
+    },
+    {
+      "edge_id": "E060",
+      "source": "Capital increase",
+      "target": "Cash",
+      "direction": "source → target",
+      "conditions": "approval, subscription and issue expenses",
+      "time_lag": "Q+1",
+      "certainty": "conditional",
+      "source_section": "5.2.3.2",
+      "source_page": 52,
+      "decision_ids": [
+        107,
+        108
+      ]
+    },
+    {
+      "edge_id": "E061",
+      "source": "Survey F",
+      "target": "Payroll",
+      "direction": "source → target",
+      "conditions": "supervisors and administration only",
+      "time_lag": "Q and later",
+      "certainty": "documented",
+      "source_section": "7.2.6",
+      "source_page": 75,
+      "decision_ids": [
+        74
+      ]
+    },
+    {
+      "edge_id": "E062",
+      "source": "D92",
+      "target": "Cash",
+      "direction": "source → target",
+      "conditions": "PURCHASE MACHINES M1 AND M2",
+      "time_lag": "out Q+1",
+      "certainty": "conditional",
+      "source_section": "Appendix 2",
+      "source_page": 81,
+      "decision_ids": [
+        92
+      ]
+    },
+    {
+      "edge_id": "E063",
+      "source": "D93",
+      "target": "Cash",
+      "direction": "source → target",
+      "conditions": "PURCHASE MACHINES M1 AND M2",
+      "time_lag": "out Q+1",
+      "certainty": "conditional",
+      "source_section": "Appendix 2",
+      "source_page": 81,
+      "decision_ids": [
+        93
+      ]
+    },
+    {
+      "edge_id": "E064",
+      "source": "D91",
+      "target": "Cash",
+      "direction": "source → target",
+      "conditions": "SALES MACHINES M1SECOND HAND",
+      "time_lag": "in Q",
+      "certainty": "conditional",
+      "source_section": "Appendix 2",
+      "source_page": 81,
+      "decision_ids": [
+        91
+      ]
+    },
+    {
+      "edge_id": "E065",
+      "source": "D80",
+      "target": "Cash",
+      "direction": "source → target",
+      "conditions": "PURCHASE MATERIALS CONTRACT",
+      "time_lag": "out Q+1",
+      "certainty": "conditional",
+      "source_section": "Appendix 2",
+      "source_page": 81,
+      "decision_ids": [
+        80
+      ]
+    },
+    {
+      "edge_id": "E066",
+      "source": "D81",
+      "target": "Cash",
+      "direction": "source → target",
+      "conditions": "PURCHASE MATERIALS CONTRACT",
+      "time_lag": "out Q+1",
+      "certainty": "conditional",
+      "source_section": "Appendix 2",
+      "source_page": 81,
+      "decision_ids": [
+        81
+      ]
+    },
+    {
+      "edge_id": "E067",
+      "source": "D82",
+      "target": "Cash",
+      "direction": "source → target",
+      "conditions": "PURCHASE MATERIALS CONTRACT",
+      "time_lag": "out Q+1",
+      "certainty": "conditional",
+      "source_section": "Appendix 2",
+      "source_page": 81,
+      "decision_ids": [
+        82
+      ]
+    },
+    {
+      "edge_id": "E068",
+      "source": "D83",
+      "target": "Cash",
+      "direction": "source → target",
+      "conditions": "PURCHASE MATERIALS CONTRACT",
+      "time_lag": "out Q+1",
+      "certainty": "conditional",
+      "source_section": "Appendix 2",
+      "source_page": 81,
+      "decision_ids": [
+        83
+      ]
+    },
+    {
+      "edge_id": "E069",
+      "source": "D94",
+      "target": "Cash",
+      "direction": "source → target",
+      "conditions": "HIRING WORKERS",
+      "time_lag": "out Q",
+      "certainty": "conditional",
+      "source_section": "Appendix 2",
+      "source_page": 81,
+      "decision_ids": [
+        94
+      ]
+    },
+    {
+      "edge_id": "E070",
+      "source": "D71",
+      "target": "Cash",
+      "direction": "source → target",
+      "conditions": "HIRING SALESPEOPLES",
+      "time_lag": "out Q",
+      "certainty": "conditional",
+      "source_section": "Appendix 2",
+      "source_page": 81,
+      "decision_ids": [
+        71
+      ]
+    },
+    {
+      "edge_id": "E071",
+      "source": "D75",
+      "target": "Cash",
+      "direction": "source → target",
+      "conditions": "HIRING SALESPEOPLES",
+      "time_lag": "out Q",
+      "certainty": "conditional",
+      "source_section": "Appendix 2",
+      "source_page": 81,
+      "decision_ids": [
+        75
+      ]
+    },
+    {
+      "edge_id": "E072",
+      "source": "D71",
+      "target": "Cash",
+      "direction": "source → target",
+      "conditions": "LAY OFFS SALESPEOPLES AND WORKERS",
+      "time_lag": "out Q",
+      "certainty": "conditional",
+      "source_section": "Appendix 2",
+      "source_page": 81,
+      "decision_ids": [
+        71
+      ]
+    },
+    {
+      "edge_id": "E073",
+      "source": "D75",
+      "target": "Cash",
+      "direction": "source → target",
+      "conditions": "LAY OFFS SALESPEOPLES AND WORKERS",
+      "time_lag": "out Q",
+      "certainty": "conditional",
+      "source_section": "Appendix 2",
+      "source_page": 81,
+      "decision_ids": [
+        75
+      ]
+    },
+    {
+      "edge_id": "E074",
+      "source": "D94",
+      "target": "Cash",
+      "direction": "source → target",
+      "conditions": "LAY OFFS SALESPEOPLES AND WORKERS",
+      "time_lag": "out Q",
+      "certainty": "conditional",
+      "source_section": "Appendix 2",
+      "source_page": 81,
+      "decision_ids": [
+        94
+      ]
+    },
+    {
+      "edge_id": "E075",
+      "source": "D103",
+      "target": "Cash",
+      "direction": "source → target",
+      "conditions": "SALES FG AND BANK DISCOUNT",
+      "time_lag": "in Q",
+      "certainty": "conditional",
+      "source_section": "Appendix 2",
+      "source_page": 81,
+      "decision_ids": [
+        103
+      ]
+    },
+    {
+      "edge_id": "E076",
+      "source": "D104",
+      "target": "Cash",
+      "direction": "source → target",
+      "conditions": "SALES FG AND CUSTOMER REBATE FOR IMMEDIATE PAYMENT",
+      "time_lag": "in Q",
+      "certainty": "conditional",
+      "source_section": "Appendix 2",
+      "source_page": 82,
+      "decision_ids": [
+        104
+      ]
+    },
+    {
+      "edge_id": "E077",
+      "source": "D97",
+      "target": "Cash",
+      "direction": "source → target",
+      "conditions": "LOAN LONG TERM",
+      "time_lag": "out Q+2 first principal and interest, in Q+1",
+      "certainty": "conditional",
+      "source_section": "Appendix 2",
+      "source_page": 82,
+      "decision_ids": [
+        97
+      ]
+    },
+    {
+      "edge_id": "E078",
+      "source": "D98",
+      "target": "Cash",
+      "direction": "source → target",
+      "conditions": "LOAN LONG TERM",
+      "time_lag": "out Q+2 first principal and interest, in Q+1",
+      "certainty": "conditional",
+      "source_section": "Appendix 2",
+      "source_page": 82,
+      "decision_ids": [
+        98
+      ]
+    },
+    {
+      "edge_id": "E079",
+      "source": "D102",
+      "target": "Cash",
+      "direction": "source → target",
+      "conditions": "LOAN SHORT TERM",
+      "time_lag": "out Q+1, in Q",
+      "certainty": "conditional",
+      "source_section": "Appendix 2",
+      "source_page": 82,
+      "decision_ids": [
+        102
+      ]
+    },
+    {
+      "edge_id": "E080",
+      "source": "D107",
+      "target": "Cash",
+      "direction": "source → target",
+      "conditions": "CAPITAL INCREASE",
+      "time_lag": "out Q+1 expenses, in Q+1 if subscribed",
+      "certainty": "conditional",
+      "source_section": "Appendix 2",
+      "source_page": 82,
+      "decision_ids": [
+        107
+      ]
+    },
+    {
+      "edge_id": "E081",
+      "source": "D108",
+      "target": "Cash",
+      "direction": "source → target",
+      "conditions": "CAPITAL INCREASE",
+      "time_lag": "out Q+1 expenses, in Q+1 if subscribed",
+      "certainty": "conditional",
+      "source_section": "Appendix 2",
+      "source_page": 82,
+      "decision_ids": [
+        108
+      ]
+    },
+    {
+      "edge_id": "E082",
+      "source": "D131",
+      "target": "Cash",
+      "direction": "source → target",
+      "conditions": "PURCHASE OF INVESTMENT SECURITIES",
+      "time_lag": "out Q",
+      "certainty": "conditional",
+      "source_section": "Appendix 2",
+      "source_page": 82,
+      "decision_ids": [
+        131
+      ]
+    },
+    {
+      "edge_id": "E083",
+      "source": "D132",
+      "target": "Cash",
+      "direction": "source → target",
+      "conditions": "PURCHASE OF INVESTMENT SECURITIES",
+      "time_lag": "out Q",
+      "certainty": "conditional",
+      "source_section": "Appendix 2",
+      "source_page": 82,
+      "decision_ids": [
+        132
+      ]
+    },
+    {
+      "edge_id": "E084",
+      "source": "D133",
+      "target": "Cash",
+      "direction": "source → target",
+      "conditions": "PURCHASE OF INVESTMENT SECURITIES",
+      "time_lag": "out Q",
+      "certainty": "conditional",
+      "source_section": "Appendix 2",
+      "source_page": 82,
+      "decision_ids": [
+        133
+      ]
+    },
+    {
+      "edge_id": "E085",
+      "source": "D134",
+      "target": "Cash",
+      "direction": "source → target",
+      "conditions": "PURCHASE OF INVESTMENT SECURITIES",
+      "time_lag": "out Q",
+      "certainty": "conditional",
+      "source_section": "Appendix 2",
+      "source_page": 82,
+      "decision_ids": [
+        134
+      ]
+    },
+    {
+      "edge_id": "E086",
+      "source": "D135",
+      "target": "Cash",
+      "direction": "source → target",
+      "conditions": "PURCHASE OF INVESTMENT SECURITIES",
+      "time_lag": "out Q",
+      "certainty": "conditional",
+      "source_section": "Appendix 2",
+      "source_page": 82,
+      "decision_ids": [
+        135
+      ]
+    },
+    {
+      "edge_id": "E087",
+      "source": "D131",
+      "target": "Cash",
+      "direction": "source → target",
+      "conditions": "SALE OF INVESTMENT SECURITIES",
+      "time_lag": "in Q",
+      "certainty": "conditional",
+      "source_section": "Appendix 2",
+      "source_page": 82,
+      "decision_ids": [
+        131
+      ]
+    },
+    {
+      "edge_id": "E088",
+      "source": "D132",
+      "target": "Cash",
+      "direction": "source → target",
+      "conditions": "SALE OF INVESTMENT SECURITIES",
+      "time_lag": "in Q",
+      "certainty": "conditional",
+      "source_section": "Appendix 2",
+      "source_page": 82,
+      "decision_ids": [
+        132
+      ]
+    },
+    {
+      "edge_id": "E089",
+      "source": "D133",
+      "target": "Cash",
+      "direction": "source → target",
+      "conditions": "SALE OF INVESTMENT SECURITIES",
+      "time_lag": "in Q",
+      "certainty": "conditional",
+      "source_section": "Appendix 2",
+      "source_page": 82,
+      "decision_ids": [
+        133
+      ]
+    },
+    {
+      "edge_id": "E090",
+      "source": "D134",
+      "target": "Cash",
+      "direction": "source → target",
+      "conditions": "SALE OF INVESTMENT SECURITIES",
+      "time_lag": "in Q",
+      "certainty": "conditional",
+      "source_section": "Appendix 2",
+      "source_page": 82,
+      "decision_ids": [
+        134
+      ]
+    },
+    {
+      "edge_id": "E091",
+      "source": "D135",
+      "target": "Cash",
+      "direction": "source → target",
+      "conditions": "SALE OF INVESTMENT SECURITIES",
+      "time_lag": "in Q",
+      "certainty": "conditional",
+      "source_section": "Appendix 2",
+      "source_page": 82,
+      "decision_ids": [
+        135
+      ]
+    },
+    {
+      "edge_id": "E092",
+      "source": "D105",
+      "target": "Cash",
+      "direction": "source → target",
+      "conditions": "PAYMENT DIVIDENDS",
+      "time_lag": "out Q",
+      "certainty": "conditional",
+      "source_section": "Appendix 2",
+      "source_page": 82,
+      "decision_ids": [
+        105
+      ]
+    },
+    {
+      "edge_id": "E093",
+      "source": "D73",
+      "target": "Cash",
+      "direction": "source → target",
+      "conditions": "CODED SURVEYS AGAINST PAYMENT",
+      "time_lag": "out Q",
+      "certainty": "conditional",
+      "source_section": "Appendix 2",
+      "source_page": 82,
+      "decision_ids": [
+        73
+      ]
+    },
+    {
+      "edge_id": "E094",
+      "source": "D74",
+      "target": "Cash",
+      "direction": "source → target",
+      "conditions": "CODED SURVEYS AGAINST PAYMENT",
+      "time_lag": "out Q",
+      "certainty": "conditional",
+      "source_section": "Appendix 2",
+      "source_page": 82,
+      "decision_ids": [
+        74
+      ]
+    }
+  ],
+  "kind": "derived, no causal coefficient"
+}

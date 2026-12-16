@@ -1,0 +1,1113 @@
+[
+  {
+    "term": "Universe",
+    "synonyms_fr": [
+      "univers",
+      "groupe de concurrents"
+    ],
+    "aliases_en": [
+      "competing firms"
+    ],
+    "source_page": 4,
+    "scope": "retrieval metadata, not necessarily literal equivalents"
+  },
+  {
+    "term": "CEA",
+    "synonyms_fr": [
+      "marché géographique",
+      "zone économique"
+    ],
+    "aliases_en": [
+      "common economic area"
+    ],
+    "source_page": 6,
+    "scope": "retrieval metadata, not necessarily literal equivalents"
+  },
+  {
+    "term": "TO",
+    "synonyms_fr": [
+      "détaillants",
+      "réseau traditionnel"
+    ],
+    "aliases_en": [
+      "traditional outlets",
+      "retailers"
+    ],
+    "source_page": 12,
+    "scope": "retrieval metadata, not necessarily literal equivalents"
+  },
+  {
+    "term": "MR",
+    "synonyms_fr": [
+      "grande distribution",
+      "supermarchés"
+    ],
+    "aliases_en": [
+      "mass retailers",
+      "supermarkets"
+    ],
+    "source_page": 12,
+    "scope": "retrieval metadata, not necessarily literal equivalents"
+  },
+  {
+    "term": "Product A",
+    "synonyms_fr": [
+      "produit A",
+      "saisonnalité"
+    ],
+    "aliases_en": [
+      "collections",
+      "seasonal pattern"
+    ],
+    "source_page": 12,
+    "scope": "retrieval metadata, not necessarily literal equivalents"
+  },
+  {
+    "term": "Product B",
+    "synonyms_fr": [
+      "produit B",
+      "lancement"
+    ],
+    "aliases_en": [
+      "new product",
+      "launch"
+    ],
+    "source_page": 13,
+    "scope": "retrieval metadata, not necessarily literal equivalents"
+  },
+  {
+    "term": "Product C",
+    "synonyms_fr": [
+      "produit C",
+      "diversification"
+    ],
+    "aliases_en": [
+      "launch criteria",
+      "feasibility"
+    ],
+    "source_page": 13,
+    "scope": "retrieval metadata, not necessarily literal equivalents"
+  },
+  {
+    "term": "Imports",
+    "synonyms_fr": [
+      "importations",
+      "concurrence étrangère"
+    ],
+    "aliases_en": [
+      "foreign competition",
+      "IMPOR"
+    ],
+    "source_page": 14,
+    "scope": "retrieval metadata, not necessarily literal equivalents"
+  },
+  {
+    "term": "Price General Index",
+    "synonyms_fr": [
+      "inflation",
+      "indice général des prix"
+    ],
+    "aliases_en": [
+      "GPI",
+      "General price index"
+    ],
+    "source_page": 15,
+    "scope": "retrieval metadata, not necessarily literal equivalents"
+  },
+  {
+    "term": "Wage index",
+    "synonyms_fr": [
+      "indice des salaires",
+      "pouvoir d’achat"
+    ],
+    "aliases_en": [
+      "company wage index",
+      "purchasing power"
+    ],
+    "source_page": 16,
+    "scope": "retrieval metadata, not necessarily literal equivalents"
+  },
+  {
+    "term": "GCI",
+    "synonyms_fr": [
+      "indice de l’entreprise"
+    ],
+    "aliases_en": [
+      "General company index"
+    ],
+    "source_page": 80,
+    "scope": "retrieval metadata, not necessarily literal equivalents"
+  },
+  {
+    "term": "Sales force",
+    "synonyms_fr": [
+      "commerciaux",
+      "vendeurs"
+    ],
+    "aliases_en": [
+      "salespeople",
+      "sales representatives"
+    ],
+    "source_page": 18,
+    "scope": "retrieval metadata, not necessarily literal equivalents"
+  },
+  {
+    "term": "Commission",
+    "synonyms_fr": [
+      "commission sur CA"
+    ],
+    "aliases_en": [
+      "TO sales commission"
+    ],
+    "source_page": 18,
+    "scope": "retrieval metadata, not necessarily literal equivalents"
+  },
+  {
+    "term": "Quarterly bonus",
+    "synonyms_fr": [
+      "prime trimestrielle"
+    ],
+    "aliases_en": [
+      "MR bonus"
+    ],
+    "source_page": 19,
+    "scope": "retrieval metadata, not necessarily literal equivalents"
+  },
+  {
+    "term": "Transfers",
+    "synonyms_fr": [
+      "transferts commerciaux"
+    ],
+    "aliases_en": [
+      "sales force management"
+    ],
+    "source_page": 19,
+    "scope": "retrieval metadata, not necessarily literal equivalents"
+  },
+  {
+    "term": "Traveling expenses",
+    "synonyms_fr": [
+      "frais kilométriques"
+    ],
+    "aliases_en": [
+      "mileage allowance"
+    ],
+    "source_page": 20,
+    "scope": "retrieval metadata, not necessarily literal equivalents"
+  },
+  {
+    "term": "Mission expenses",
+    "synonyms_fr": [
+      "indemnités de déplacement"
+    ],
+    "aliases_en": [
+      "daily allowance"
+    ],
+    "source_page": 20,
+    "scope": "retrieval metadata, not necessarily literal equivalents"
+  },
+  {
+    "term": "Catalogue price",
+    "synonyms_fr": [
+      "tarif",
+      "prix catalogue"
+    ],
+    "aliases_en": [
+      "list price",
+      "selling price"
+    ],
+    "source_page": 20,
+    "scope": "retrieval metadata, not necessarily literal equivalents"
+  },
+  {
+    "term": "Discount",
+    "synonyms_fr": [
+      "remise commerciale MR"
+    ],
+    "aliases_en": [
+      "MR channel discount"
+    ],
+    "source_page": 20,
+    "scope": "retrieval metadata, not necessarily literal equivalents"
+  },
+  {
+    "term": "Rebates",
+    "synonyms_fr": [
+      "ristournes additionnelles"
+    ],
+    "aliases_en": [
+      "net-net price",
+      "discounts on sales"
+    ],
+    "source_page": 21,
+    "scope": "retrieval metadata, not necessarily literal equivalents"
+  },
+  {
+    "term": "Sale refusal",
+    "synonyms_fr": [
+      "refus de vente"
+    ],
+    "aliases_en": [
+      "manufacturing obligation"
+    ],
+    "source_page": 21,
+    "scope": "retrieval metadata, not necessarily literal equivalents"
+  },
+  {
+    "term": "Resale below cost",
+    "synonyms_fr": [
+      "revente à perte"
+    ],
+    "aliases_en": [
+      "resale threshold"
+    ],
+    "source_page": 21,
+    "scope": "retrieval metadata, not necessarily literal equivalents"
+  },
+  {
+    "term": "Price elasticity",
+    "synonyms_fr": [
+      "sensibilité au prix"
+    ],
+    "aliases_en": [
+      "persistence",
+      "image"
+    ],
+    "source_page": 21,
+    "scope": "retrieval metadata, not necessarily literal equivalents"
+  },
+  {
+    "term": "Advertising",
+    "synonyms_fr": [
+      "publicité",
+      "budget institutionnel"
+    ],
+    "aliases_en": [
+      "advertising budget"
+    ],
+    "source_page": 22,
+    "scope": "retrieval metadata, not necessarily literal equivalents"
+  },
+  {
+    "term": "Promotion",
+    "synonyms_fr": [
+      "promotion sur les ventes"
+    ],
+    "aliases_en": [
+      "sales promotion"
+    ],
+    "source_page": 22,
+    "scope": "retrieval metadata, not necessarily literal equivalents"
+  },
+  {
+    "term": "Launch",
+    "synonyms_fr": [
+      "lancement",
+      "montée en charge"
+    ],
+    "aliases_en": [
+      "launching period"
+    ],
+    "source_page": 23,
+    "scope": "retrieval metadata, not necessarily literal equivalents"
+  },
+  {
+    "term": "Recycled packaging",
+    "synonyms_fr": [
+      "emballage recyclé",
+      "redevances"
+    ],
+    "aliases_en": [
+      "royalties",
+      "packaging supplier"
+    ],
+    "source_page": 23,
+    "scope": "retrieval metadata, not necessarily literal equivalents"
+  },
+  {
+    "term": "Substitution",
+    "synonyms_fr": [
+      "reports entre canaux ou produits"
+    ],
+    "aliases_en": [
+      "channel to channel reports"
+    ],
+    "source_page": 24,
+    "scope": "retrieval metadata, not necessarily literal equivalents"
+  },
+  {
+    "term": "CSR",
+    "synonyms_fr": [
+      "RSE",
+      "responsabilité sociale"
+    ],
+    "aliases_en": [
+      "Corporate Social Responsibility"
+    ],
+    "source_page": 44,
+    "scope": "retrieval metadata, not necessarily literal equivalents"
+  },
+  {
+    "term": "R&D",
+    "synonyms_fr": [
+      "innovation",
+      "recherche et développement"
+    ],
+    "aliases_en": [
+      "Research and Development Indicator"
+    ],
+    "source_page": 44,
+    "scope": "retrieval metadata, not necessarily literal equivalents"
+  },
+  {
+    "term": "Raw materials",
+    "synonyms_fr": [
+      "matières premières",
+      "N naturel",
+      "S synthétique"
+    ],
+    "aliases_en": [
+      "RM",
+      "material N",
+      "material S"
+    ],
+    "source_page": 27,
+    "scope": "retrieval metadata, not necessarily literal equivalents"
+  },
+  {
+    "term": "Quality",
+    "synonyms_fr": [
+      "qualité",
+      "proportion de N"
+    ],
+    "aliases_en": [
+      "composition",
+      "percentage points"
+    ],
+    "source_page": 27,
+    "scope": "retrieval metadata, not necessarily literal equivalents"
+  },
+  {
+    "term": "Clearance sales",
+    "synonyms_fr": [
+      "soldes",
+      "liquidation"
+    ],
+    "aliases_en": [
+      "clearance",
+      "discounter"
+    ],
+    "source_page": 28,
+    "scope": "retrieval metadata, not necessarily literal equivalents"
+  },
+  {
+    "term": "Supplying contract",
+    "synonyms_fr": [
+      "approvisionnement",
+      "livraison"
+    ],
+    "aliases_en": [
+      "quarterly orders",
+      "multi-quarterly contracts"
+    ],
+    "source_page": 28,
+    "scope": "retrieval metadata, not necessarily literal equivalents"
+  },
+  {
+    "term": "Spot purchases",
+    "synonyms_fr": [
+      "achat d’urgence",
+      "rupture matière"
+    ],
+    "aliases_en": [
+      "stock depletion",
+      "price markup"
+    ],
+    "source_page": 29,
+    "scope": "retrieval metadata, not necessarily literal equivalents"
+  },
+  {
+    "term": "Workshop M",
+    "synonyms_fr": [
+      "atelier commun"
+    ],
+    "aliases_en": [
+      "first stage"
+    ],
+    "source_page": 29,
+    "scope": "retrieval metadata, not necessarily literal equivalents"
+  },
+  {
+    "term": "M1",
+    "synonyms_fr": [
+      "lignes A et B"
+    ],
+    "aliases_en": [
+      "workshops M1",
+      "original lines"
+    ],
+    "source_page": 30,
+    "scope": "retrieval metadata, not necessarily literal equivalents"
+  },
+  {
+    "term": "M2",
+    "synonyms_fr": [
+      "lignes C"
+    ],
+    "aliases_en": [
+      "workshops M2"
+    ],
+    "source_page": 30,
+    "scope": "retrieval metadata, not necessarily literal equivalents"
+  },
+  {
+    "term": "Workers",
+    "synonyms_fr": [
+      "ouvriers",
+      "personnel permanent"
+    ],
+    "aliases_en": [
+      "blue collars",
+      "permanent staff"
+    ],
+    "source_page": 31,
+    "scope": "retrieval metadata, not necessarily literal equivalents"
+  },
+  {
+    "term": "Retirement",
+    "synonyms_fr": [
+      "départ en retraite"
+    ],
+    "aliases_en": [
+      "odd quarter"
+    ],
+    "source_page": 31,
+    "scope": "retrieval metadata, not necessarily literal equivalents"
+  },
+  {
+    "term": "Lay offs",
+    "synonyms_fr": [
+      "licenciements",
+      "indemnité"
+    ],
+    "aliases_en": [
+      "severance pay"
+    ],
+    "source_page": 31,
+    "scope": "retrieval metadata, not necessarily literal equivalents"
+  },
+  {
+    "term": "Overtime",
+    "synonyms_fr": [
+      "heures supplémentaires"
+    ],
+    "aliases_en": [
+      "OT",
+      "scheduled overtime"
+    ],
+    "source_page": 33,
+    "scope": "retrieval metadata, not necessarily literal equivalents"
+  },
+  {
+    "term": "Maintenance",
+    "synonyms_fr": [
+      "entretien",
+      "usure"
+    ],
+    "aliases_en": [
+      "wear and tear",
+      "maintenance contract"
+    ],
+    "source_page": 34,
+    "scope": "retrieval metadata, not necessarily literal equivalents"
+  },
+  {
+    "term": "Second hand",
+    "synonyms_fr": [
+      "occasion",
+      "cession de machine"
+    ],
+    "aliases_en": [
+      "transfer price",
+      "residual value"
+    ],
+    "source_page": 34,
+    "scope": "retrieval metadata, not necessarily literal equivalents"
+  },
+  {
+    "term": "Reconditioning",
+    "synonyms_fr": [
+      "reconditionnement"
+    ],
+    "aliases_en": [
+      "original machines"
+    ],
+    "source_page": 35,
+    "scope": "retrieval metadata, not necessarily literal equivalents"
+  },
+  {
+    "term": "TCi",
+    "synonyms_fr": [
+      "capacité théorique"
+    ],
+    "aliases_en": [
+      "maximum theoretical capacity"
+    ],
+    "source_page": 36,
+    "scope": "retrieval metadata, not necessarily literal equivalents"
+  },
+  {
+    "term": "RCi",
+    "synonyms_fr": [
+      "capacité réelle"
+    ],
+    "aliases_en": [
+      "maximum real capacity"
+    ],
+    "source_page": 36,
+    "scope": "retrieval metadata, not necessarily literal equivalents"
+  },
+  {
+    "term": "RPi",
+    "synonyms_fr": [
+      "production demandée"
+    ],
+    "aliases_en": [
+      "required production"
+    ],
+    "source_page": 36,
+    "scope": "retrieval metadata, not necessarily literal equivalents"
+  },
+  {
+    "term": "Na, Nn",
+    "synonyms_fr": [
+      "ouvriers disponibles et nécessaires"
+    ],
+    "aliases_en": [
+      "workers available",
+      "workers necessary"
+    ],
+    "source_page": 36,
+    "scope": "retrieval metadata, not necessarily literal equivalents"
+  },
+  {
+    "term": "Payroll",
+    "synonyms_fr": [
+      "masse salariale",
+      "traitements"
+    ],
+    "aliases_en": [
+      "wages",
+      "salaries"
+    ],
+    "source_page": 40,
+    "scope": "retrieval metadata, not necessarily literal equivalents"
+  },
+  {
+    "term": "Social effort",
+    "synonyms_fr": [
+      "effort social",
+      "avantages"
+    ],
+    "aliases_en": [
+      "social advantages"
+    ],
+    "source_page": 41,
+    "scope": "retrieval metadata, not necessarily literal equivalents"
+  },
+  {
+    "term": "Seasonal staff",
+    "synonyms_fr": [
+      "saisonniers",
+      "renfort"
+    ],
+    "aliases_en": [
+      "part time workers"
+    ],
+    "source_page": 41,
+    "scope": "retrieval metadata, not necessarily literal equivalents"
+  },
+  {
+    "term": "Temporary unemployment",
+    "synonyms_fr": [
+      "chômage technique"
+    ],
+    "aliases_en": [
+      "technical unemployment"
+    ],
+    "source_page": 41,
+    "scope": "retrieval metadata, not necessarily literal equivalents"
+  },
+  {
+    "term": "Absenteeism",
+    "synonyms_fr": [
+      "absentéisme",
+      "présence"
+    ],
+    "aliases_en": [
+      "attendance",
+      "disponibility"
+    ],
+    "source_page": 42,
+    "scope": "retrieval metadata, not necessarily literal equivalents"
+  },
+  {
+    "term": "Strike",
+    "synonyms_fr": [
+      "grève",
+      "conflit"
+    ],
+    "aliases_en": [
+      "strike rate"
+    ],
+    "source_page": 42,
+    "scope": "retrieval metadata, not necessarily literal equivalents"
+  },
+  {
+    "term": "Paid vacation",
+    "synonyms_fr": [
+      "congés payés"
+    ],
+    "aliases_en": [
+      "paid leave",
+      "pvr"
+    ],
+    "source_page": 43,
+    "scope": "retrieval metadata, not necessarily literal equivalents"
+  },
+  {
+    "term": "Dividends",
+    "synonyms_fr": [
+      "dividendes",
+      "distribution"
+    ],
+    "aliases_en": [
+      "dividend per share"
+    ],
+    "source_page": 46,
+    "scope": "retrieval metadata, not necessarily literal equivalents"
+  },
+  {
+    "term": "M.C.S.E.O.",
+    "synonyms_fr": [
+      "autorité boursière",
+      "visa"
+    ],
+    "aliases_en": [
+      "Monitoring Commission of Stock Exchange Operations"
+    ],
+    "source_page": 47,
+    "scope": "retrieval metadata, not necessarily literal equivalents"
+  },
+  {
+    "term": "Working capital",
+    "synonyms_fr": [
+      "fonds de roulement",
+      "BFR"
+    ],
+    "aliases_en": [
+      "supplier accounts",
+      "customer accounts"
+    ],
+    "source_page": 47,
+    "scope": "retrieval metadata, not necessarily literal equivalents"
+  },
+  {
+    "term": "Commercial discount",
+    "synonyms_fr": [
+      "escompte client"
+    ],
+    "aliases_en": [
+      "immediate payment",
+      "cash sales"
+    ],
+    "source_page": 48,
+    "scope": "retrieval metadata, not necessarily literal equivalents"
+  },
+  {
+    "term": "LT",
+    "synonyms_fr": [
+      "emprunt long terme"
+    ],
+    "aliases_en": [
+      "long term loan"
+    ],
+    "source_page": 48,
+    "scope": "retrieval metadata, not necessarily literal equivalents"
+  },
+  {
+    "term": "Early repayment",
+    "synonyms_fr": [
+      "remboursement anticipé"
+    ],
+    "aliases_en": [
+      "prepayment",
+      "penalty"
+    ],
+    "source_page": 49,
+    "scope": "retrieval metadata, not necessarily literal equivalents"
+  },
+  {
+    "term": "Bank discount",
+    "synonyms_fr": [
+      "escompte bancaire"
+    ],
+    "aliases_en": [
+      "drafts",
+      "bills of exchange"
+    ],
+    "source_page": 49,
+    "scope": "retrieval metadata, not necessarily literal equivalents"
+  },
+  {
+    "term": "ST",
+    "synonyms_fr": [
+      "prêt court terme"
+    ],
+    "aliases_en": [
+      "short term loan"
+    ],
+    "source_page": 50,
+    "scope": "retrieval metadata, not necessarily literal equivalents"
+  },
+  {
+    "term": "Overdraft",
+    "synonyms_fr": [
+      "découvert"
+    ],
+    "aliases_en": [
+      "short term bank debt"
+    ],
+    "source_page": 50,
+    "scope": "retrieval metadata, not necessarily literal equivalents"
+  },
+  {
+    "term": "FIN007",
+    "synonyms_fr": [
+      "notation bancaire",
+      "taux de crédit"
+    ],
+    "aliases_en": [
+      "bonus",
+      "premium",
+      "R1",
+      "R2",
+      "R3",
+      "R4"
+    ],
+    "source_page": 50,
+    "scope": "retrieval metadata, not necessarily literal equivalents"
+  },
+  {
+    "term": "Capital increase",
+    "synonyms_fr": [
+      "augmentation de capital"
+    ],
+    "aliases_en": [
+      "issue",
+      "issuing price",
+      "share premium"
+    ],
+    "source_page": 51,
+    "scope": "retrieval metadata, not necessarily literal equivalents"
+  },
+  {
+    "term": "Subscription rights",
+    "synonyms_fr": [
+      "droits de souscription"
+    ],
+    "aliases_en": [
+      "SR",
+      "preferential right"
+    ],
+    "source_page": 52,
+    "scope": "retrieval metadata, not necessarily literal equivalents"
+  },
+  {
+    "term": "Short-term receipts",
+    "synonyms_fr": [
+      "placement automatique"
+    ],
+    "aliases_en": [
+      "treasury investments"
+    ],
+    "source_page": 53,
+    "scope": "retrieval metadata, not necessarily literal equivalents"
+  },
+  {
+    "term": "Securities",
+    "synonyms_fr": [
+      "titres",
+      "actions",
+      "portefeuille"
+    ],
+    "aliases_en": [
+      "stock market",
+      "holdings"
+    ],
+    "source_page": 53,
+    "scope": "retrieval metadata, not necessarily literal equivalents"
+  },
+  {
+    "term": "Bankruptcy",
+    "synonyms_fr": [
+      "faillite",
+      "cessation de paiement"
+    ],
+    "aliases_en": [
+      "suspension of payment"
+    ],
+    "source_page": 55,
+    "scope": "retrieval metadata, not necessarily literal equivalents"
+  },
+  {
+    "term": "Income statement",
+    "synonyms_fr": [
+      "compte de résultat"
+    ],
+    "aliases_en": [
+      "charges",
+      "revenues"
+    ],
+    "source_page": 57,
+    "scope": "retrieval metadata, not necessarily literal equivalents"
+  },
+  {
+    "term": "Technical services",
+    "synonyms_fr": [
+      "services techniques externes"
+    ],
+    "aliases_en": [
+      "technical services purchases"
+    ],
+    "source_page": 57,
+    "scope": "retrieval metadata, not necessarily literal equivalents"
+  },
+  {
+    "term": "Tax on corporate gains",
+    "synonyms_fr": [
+      "impôt sur les sociétés"
+    ],
+    "aliases_en": [
+      "corporate tax",
+      "tax refund"
+    ],
+    "source_page": 61,
+    "scope": "retrieval metadata, not necessarily literal equivalents"
+  },
+  {
+    "term": "Depreciation",
+    "synonyms_fr": [
+      "amortissement"
+    ],
+    "aliases_en": [
+      "residual book value"
+    ],
+    "source_page": 62,
+    "scope": "retrieval metadata, not necessarily literal equivalents"
+  },
+  {
+    "term": "Balance sheet",
+    "synonyms_fr": [
+      "bilan",
+      "actif",
+      "passif"
+    ],
+    "aliases_en": [
+      "assets",
+      "liabilities"
+    ],
+    "source_page": 62,
+    "scope": "retrieval metadata, not necessarily literal equivalents"
+  },
+  {
+    "term": "Receivables",
+    "synonyms_fr": [
+      "créances clients"
+    ],
+    "aliases_en": [
+      "client receivables",
+      "customer debts"
+    ],
+    "source_page": 63,
+    "scope": "retrieval metadata, not necessarily literal equivalents"
+  },
+  {
+    "term": "Equity",
+    "synonyms_fr": [
+      "capitaux propres",
+      "réserves"
+    ],
+    "aliases_en": [
+      "net equity",
+      "registered capital"
+    ],
+    "source_page": 64,
+    "scope": "retrieval metadata, not necessarily literal equivalents"
+  },
+  {
+    "term": "Cash flow",
+    "synonyms_fr": [
+      "trésorerie",
+      "flux"
+    ],
+    "aliases_en": [
+      "treasury",
+      "cash situation",
+      "collections",
+      "disbursements"
+    ],
+    "source_page": 65,
+    "scope": "retrieval metadata, not necessarily literal equivalents"
+  },
+  {
+    "term": "VAT",
+    "synonyms_fr": [
+      "TVA",
+      "HT",
+      "TTC"
+    ],
+    "aliases_en": [
+      "Value Added Tax",
+      "tax inclusive",
+      "TI"
+    ],
+    "source_page": 65,
+    "scope": "retrieval metadata, not necessarily literal equivalents"
+  },
+  {
+    "term": "Inventory",
+    "synonyms_fr": [
+      "stocks",
+      "coût moyen pondéré"
+    ],
+    "aliases_en": [
+      "weighted average cost",
+      "finished goods",
+      "FG",
+      "FP"
+    ],
+    "source_page": 68,
+    "scope": "retrieval metadata, not necessarily literal equivalents"
+  },
+  {
+    "term": "Cost accounting",
+    "synonyms_fr": [
+      "comptabilité analytique"
+    ],
+    "aliases_en": [
+      "industrial cost",
+      "direct costs"
+    ],
+    "source_page": 69,
+    "scope": "retrieval metadata, not necessarily literal equivalents"
+  },
+  {
+    "term": "Break-even point",
+    "synonyms_fr": [
+      "seuil de rentabilité"
+    ],
+    "aliases_en": [
+      "unit contribution",
+      "direct costing"
+    ],
+    "source_page": 72,
+    "scope": "retrieval metadata, not necessarily literal equivalents"
+  },
+  {
+    "term": "Coded surveys",
+    "synonyms_fr": [
+      "études payantes"
+    ],
+    "aliases_en": [
+      "surveys A–G",
+      "market research"
+    ],
+    "source_page": 74,
+    "scope": "retrieval metadata, not necessarily literal equivalents"
+  },
+  {
+    "term": "Survey F",
+    "synonyms_fr": [
+      "productivité",
+      "restructuration"
+    ],
+    "aliases_en": [
+      "R.A.P.T.",
+      "RATP"
+    ],
+    "source_page": 75,
+    "scope": "retrieval metadata, not necessarily literal equivalents"
+  },
+  {
+    "term": "Survey G",
+    "synonyms_fr": [
+      "parts de marché",
+      "marché potentiel"
+    ],
+    "aliases_en": [
+      "stock depletion",
+      "potential market"
+    ],
+    "source_page": 75,
+    "scope": "retrieval metadata, not necessarily literal equivalents"
+  },
+  {
+    "term": "S.F.C.",
+    "synonyms_fr": [
+      "capacité d’autofinancement"
+    ],
+    "aliases_en": [
+      "self-financing capacity"
+    ],
+    "source_page": 133,
+    "scope": "retrieval metadata, not necessarily literal equivalents"
+  },
+  {
+    "term": "KU",
+    "synonyms_fr": [
+      "milliers d’unités"
+    ],
+    "aliases_en": [
+      "thousand of units"
+    ],
+    "source_page": 92,
+    "scope": "retrieval metadata, not necessarily literal equivalents"
+  },
+  {
+    "term": "K€",
+    "synonyms_fr": [
+      "milliers d’euros"
+    ],
+    "aliases_en": [
+      "KE",
+      "thousand of euros"
+    ],
+    "source_page": 92,
+    "scope": "retrieval metadata, not necessarily literal equivalents"
+  },
+  {
+    "term": "BoP, EoP",
+    "synonyms_fr": [
+      "début",
+      "fin de période"
+    ],
+    "aliases_en": [
+      "beginning",
+      "end of a period"
+    ],
+    "source_page": 82,
+    "scope": "retrieval metadata, not necessarily literal equivalents"
+  },
+  {
+    "term": "FE",
+    "synonyms_fr": [
+      "frais financiers"
+    ],
+    "aliases_en": [
+      "financial expenses"
+    ],
+    "source_page": 82,
+    "scope": "retrieval metadata, not necessarily literal equivalents"
+  }
+]

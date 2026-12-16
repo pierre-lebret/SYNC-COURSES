@@ -1,0 +1,7 @@
+﻿period,metric,value,raw_value,unit,source_page,source_section,extraction_method,verification_status,company,product,channel,series
+0,Sales (U),467154,"467,154",U,133,Stocks,glyph OCR 134/105 + layout,dual glyph check,1,A,TO,screen
+0,Sales (U),0,0,U,133,Stocks,glyph OCR 134/105 + layout,dual glyph check,1,B,TO,screen
+0,Sales (U),0,0,U,133,Stocks,glyph OCR 134/105 + layout,dual glyph check,1,C,TO,screen
+0,Sales (U),0,0,U,133,Stocks,glyph OCR 134/105 + layout,dual glyph check,1,A,MR,screen
+0,Sales (U),93722,"93,722",U,133,Stocks,glyph OCR 134/105 + layout,dual glyph check,1,B,MR,screen
+0,Sales (U),0,0,U,133,Stocks,glyph OCR 134/105 + layout,dual glyph check,1,C,MR,screen

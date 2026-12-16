@@ -1,0 +1,2855 @@
+[
+  {
+    "constraint_id": "C001",
+    "rule_id": "R0008",
+    "category": "obligation",
+    "statement": "Mirage allows you to manage all the functions and main departments of a company (strategy, marketing, human resources, finance, purchases, production, legal, board of directors’ relations, stock market, observation of the economic environment and regulations etc…) and to coordinate the decisions you have to make in all fields. It is an overall simulation of the management of a company whose main pedagogical objective is to enable you to assess your skills as a manager at a given time and to identify the points that would be beneficial for future study. Mirage is accessible to several levels of qualification and complexity. Certain analyses can be useful, but are not compulsory or prohibitive. It is obligatory to make management decisions before the predetermined deadlines. One must therefore organize one’s time, make decisions and assume the consequences of these arbitrations. Mirage lends itself perfectly to both mass and highly customized scenarios. In all cases, the obligation to commit to objectives and to report one’s results is fundamental and crucial.",
+    "original_excerpt": "Mirage allows you to manage all the functions and main departments of a company (strategy, marketing, human resources, finance, purchases, production, legal, board of directors’ relations, stock market, observation of the economic environment and regulations etc…) and to coordinate the decisions you have to make in all fields. It is an overall simulation of the management of a company whose main pedagogical objective is to enable you to assess your skills as a manager at a given time and to identify the points that would be beneficial for future study. Mirage is accessible to several levels of qualification and complexity. Certain analyses can be useful, but are not compulsory or prohibitive. It is obligatory to make management decisions before the predetermined deadlines. One must therefore organize one’s time, make decisions and assume the consequences of these arbitrations. Mirage lends itself perfectly to both mass and highly customized scenarios. In all cases, the obligation to commit to objectives and to report one’s results is fundamental and crucial.",
+    "conditions": [],
+    "exceptions": [],
+    "related_decisions": [],
+    "affected_variables": [
+      "Introduction"
+    ],
+    "source_page": 4,
+    "source_pages": [
+      4
+    ],
+    "source_section": "Introduction",
+    "certainty": "explicit",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C002",
+    "rule_id": "R0012",
+    "category": "obligation",
+    "statement": "The assessment of your management comprises all the management criteria (the situation of the firm at the end of the game, employment plans, marketing, production tools, strategy, finance, etc.) and a comparison of those criteria to the target goals you had set for yourself. You must therefore communicate your intentions (objectives, strategy, and tactics) in writing at different moments throughout the game to justify your results and efforts.",
+    "original_excerpt": "The assessment of your management comprises all the management criteria (the situation of the firm at the end of the game, employment plans, marketing, production tools, strategy, finance, etc.) and a comparison of those criteria to the target goals you had set for yourself. You must therefore communicate your intentions (objectives, strategy, and tactics) in writing at different moments throughout the game to justify your results and efforts.",
+    "conditions": [],
+    "exceptions": [],
+    "related_decisions": [],
+    "affected_variables": [
+      "Introduction"
+    ],
+    "source_page": 5,
+    "source_pages": [
+      5
+    ],
+    "source_section": "Introduction",
+    "certainty": "explicit",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C003",
+    "rule_id": "R0019",
+    "category": "strict constraint",
+    "statement": "Your economic zone of activity encompasses the entire CEA. Due to cost structures and international agreements, exporting your products outside the CEA is unfeasible, although the CEA itself represents significant potential in terms of volume and growth (this is actually a pedagogical choice by the creators of Mirage). However, the CEA is open to imports from favored countries (PAF/PAD agreements for autonomy and development) and certain major third-party countries such as the Middle Power, which is expected to have an increasing influence on the world as it rises. At the start of the game, there are import quota agreements governed by the World Trade Organization (WTO), which relies on the International Court of Justice in Shuburg (ICJS) for final arbitration decisions in case of disputes.",
+    "original_excerpt": "Your economic zone of activity encompasses the entire CEA. Due to cost structures and international agreements, exporting your products outside the CEA is unfeasible, although the CEA itself represents significant potential in terms of volume and growth (this is actually a pedagogical choice by the creators of Mirage). However, the CEA is open to imports from favored countries (PAF/PAD agreements for autonomy and development) and certain major third-party countries such as the Middle Power, which is expected to have an increasing influence on the world as it rises. At the start of the game, there are import quota agreements governed by the World Trade Organization (WTO), which relies on the International Court of Justice in Shuburg (ICJS) for final arbitration decisions in case of disputes.",
+    "conditions": [],
+    "exceptions": [],
+    "related_decisions": [],
+    "affected_variables": [
+      "Introduction"
+    ],
+    "source_page": 6,
+    "source_pages": [
+      6
+    ],
+    "source_section": "Introduction",
+    "certainty": "explicit",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C004",
+    "rule_id": "R0026",
+    "category": "prohibition",
+    "statement": "All competing firms have in the past and until now, through tacit agreement, practiced identical commercial policies (same products, selling prices, advertising, promotion, sales force etc…). This phase is obviously over now and the Council for Fair Competition will henceforth strictly prohibit the existence of such agreements, whether explicit or tacit.",
+    "original_excerpt": "All competing firms have in the past and until now, through tacit agreement, practiced identical commercial policies (same products, selling prices, advertising, promotion, sales force etc…). This phase is obviously over now and the Council for Fair Competition will henceforth strictly prohibit the existence of such agreements, whether explicit or tacit.",
+    "conditions": [],
+    "exceptions": [],
+    "related_decisions": [
+      11,
+      13,
+      21,
+      24,
+      31,
+      33,
+      41,
+      44,
+      51,
+      53,
+      61,
+      64
+    ],
+    "affected_variables": [
+      "1.1. General situation of the company"
+    ],
+    "source_page": 11,
+    "source_pages": [
+      11
+    ],
+    "source_section": "1.1",
+    "certainty": "binding, read conditions",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C005",
+    "rule_id": "R0041",
+    "category": "strict constraint",
+    "statement": "The supermarket (MR) packaging would amount to exactly the same price as the TO channel packaging. The savings on certain items are already being offset by other requirements of MR distribution network. Besides, these requirements render repackaging from one channel to the other impossible. A product manufactured for one channel can therefore only be sold on that channel.",
+    "original_excerpt": "The supermarket (MR) packaging would amount to exactly the same price as the TO channel packaging. The savings on certain items are already being offset by other requirements of MR distribution network. Besides, these requirements render repackaging from one channel to the other impossible. A product manufactured for one channel can therefore only be sold on that channel.",
+    "conditions": [],
+    "exceptions": [],
+    "related_decisions": [
+      11,
+      13,
+      21,
+      24,
+      31,
+      33,
+      41,
+      44,
+      51,
+      53,
+      61,
+      64
+    ],
+    "affected_variables": [
+      "1.3.1. Development prospects of the supermarket network"
+    ],
+    "source_page": 13,
+    "source_pages": [
+      13
+    ],
+    "source_section": "1.3.1",
+    "certainty": "binding, read conditions",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C006",
+    "rule_id": "R0049",
+    "category": "strict constraint",
+    "statement": "To date, the production of product C is not yet accessible. It requires significant investments in research and development to meet the necessary feasibility criteria. The launch criteria will be specified in a future business update, which will detail the steps needed to prepare for this diversification.",
+    "original_excerpt": "To date, the production of product C is not yet accessible. It requires significant investments in research and development to meet the necessary feasibility criteria. The launch criteria will be specified in a future business update, which will detail the steps needed to prepare for this diversification.",
+    "conditions": [],
+    "exceptions": [],
+    "related_decisions": [
+      51,
+      52,
+      53,
+      54,
+      55,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      96
+    ],
+    "affected_variables": [
+      "1.3.2.2. Product C"
+    ],
+    "source_page": 13,
+    "source_pages": [
+      13
+    ],
+    "source_section": "1.3.2.2",
+    "certainty": "binding, read conditions",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C007",
+    "rule_id": "R0058",
+    "category": "strict constraint",
+    "statement": "Clearance sales are cases where in order to change the quality of your manufacturing, you need to get rid of existing stock in the old quality in order not to mislead the consumer with inaccurate information on quality. Clearance sales are therefore triggered by manufacturing decisions (cf. § 3.2.2.3). Sales are held exclusively on foreign markets. They do not disrupt your full-price sales on the domestic market.",
+    "original_excerpt": "Clearance sales are cases where in order to change the quality of your manufacturing, you need to get rid of existing stock in the old quality in order not to mislead the consumer with inaccurate information on quality. Clearance sales are therefore triggered by manufacturing decisions (cf. § 3.2.2.3). Sales are held exclusively on foreign markets. They do not disrupt your full-price sales on the domestic market.",
+    "conditions": [],
+    "exceptions": [],
+    "related_decisions": [
+      14,
+      25,
+      34,
+      45,
+      54,
+      65
+    ],
+    "affected_variables": [
+      "1.5.1. Clearance sales"
+    ],
+    "source_page": 14,
+    "source_pages": [
+      14
+    ],
+    "source_section": "1.5.1",
+    "certainty": "binding, read conditions",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C008",
+    "rule_id": "R0059",
+    "category": "strict constraint",
+    "statement": "You never directly offer clearance sales on the domestic market but you can make temporary and important discounts if you wish to. An example of this scenario would be selling your entire stock on the domestic market in order to produce a product, under the same name, with a different quality at a later time. In such a case, if the old quality stock remains even after this discount operation and if you were to decide to still produce different quality in more than 10 percentage points during the following period, this residual balance would be put on sale in external markets according to the conditions explained in § 3.2.2.3. It may be economically worthwhile to organize one’s own domestic sales rather than operate sales in external markets, at least in the short term. But this can have consequences on the demand to return to a normal price level if the temporary discount operation has been misunderstood (notably in the case where the quality-price ratio of the two series would be too different).",
+    "original_excerpt": "You never directly offer clearance sales on the domestic market but you can make temporary and important discounts if you wish to. An example of this scenario would be selling your entire stock on the domestic market in order to produce a product, under the same name, with a different quality at a later time. In such a case, if the old quality stock remains even after this discount operation and if you were to decide to still produce different quality in more than 10 percentage points during the following period, this residual balance would be put on sale in external markets according to the conditions explained in § 3.2.2.3. It may be economically worthwhile to organize one’s own domestic sales rather than operate sales in external markets, at least in the short term. But this can have consequences on the demand to return to a normal price level if the temporary discount operation has been misunderstood (notably in the case where the quality-price ratio of the two series would be too different).",
+    "conditions": [
+      "Direct domestic clearance sale versus a temporary price reduction"
+    ],
+    "exceptions": [
+      "Temporary domestic discounts remain possible"
+    ],
+    "related_decisions": [
+      14,
+      25,
+      34,
+      45,
+      54,
+      65
+    ],
+    "affected_variables": [
+      "1.5.1. Clearance sales"
+    ],
+    "source_page": 14,
+    "source_pages": [
+      14
+    ],
+    "source_section": "1.5.1",
+    "certainty": "binding, read conditions",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C009",
+    "rule_id": "R0060",
+    "category": "prohibition",
+    "statement": "The regulation which applies to the protection of competition stipulates that firms in direct competition cannot have sub-contracting or cooperation agreements with each other or they are liable to be prosecuted, unless the authorities decree the industry to be in a situation of a structural and deep crisis. In such a case, it would be possible to negotiate sub-contracting agreements but this is not the situation in period 0. Nevertheless, the existing account statements can cope with this eventuality.",
+    "original_excerpt": "The regulation which applies to the protection of competition stipulates that firms in direct competition cannot have sub-contracting or cooperation agreements with each other or they are liable to be prosecuted, unless the authorities decree the industry to be in a situation of a structural and deep crisis. In such a case, it would be possible to negotiate sub-contracting agreements but this is not the situation in period 0. Nevertheless, the existing account statements can cope with this eventuality.",
+    "conditions": [
+      "The regulation which applies to the protection of competition stipulates that firms in direct competition cannot have sub-contracting or cooperation agreements with each other or they are liable to be prosecuted, unless the authorities decree the industry to be in a situation of a structural and deep crisis."
+    ],
+    "exceptions": [
+      "Structural and deep crisis declared by authorities"
+    ],
+    "related_decisions": [],
+    "affected_variables": [
+      "1.5.2. Selling under contract"
+    ],
+    "source_page": 15,
+    "source_pages": [
+      15
+    ],
+    "source_section": "1.5.2",
+    "certainty": "binding, read conditions",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C010",
+    "rule_id": "R0084",
+    "category": "obligation",
+    "statement": "Each sales representative is hired for at least one quarter on the TO channel where he acquires additional training.",
+    "original_excerpt": "Each sales representative is hired for at least one quarter on the TO channel where he acquires additional training.",
+    "conditions": [],
+    "exceptions": [],
+    "related_decisions": [
+      71,
+      75
+    ],
+    "affected_variables": [
+      "2.1.3.1. Hiring"
+    ],
+    "source_page": 19,
+    "source_pages": [
+      19
+    ],
+    "source_section": "2.1.3.1",
+    "certainty": "binding, read conditions",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C011",
+    "rule_id": "R0086",
+    "category": "obligation",
+    "statement": "Moreover, internal professional training lasting a month is compulsory for each new sales representative. During this training program, the company pays the fixed wage as well as a training allowance amounting to 800 € per sales representative during period -3.This allowance varies with the wage index of the company.",
+    "original_excerpt": "Moreover, internal professional training lasting a month is compulsory for each new sales representative. During this training program, the company pays the fixed wage as well as a training allowance amounting to 800 € per sales representative during period -3.This allowance varies with the wage index of the company.",
+    "conditions": [],
+    "exceptions": [],
+    "related_decisions": [
+      71,
+      75
+    ],
+    "affected_variables": [
+      "2.1.3.1. Hiring"
+    ],
+    "source_page": 19,
+    "source_pages": [
+      19
+    ],
+    "source_section": "2.1.3.1",
+    "certainty": "binding, read conditions",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C012",
+    "rule_id": "R0087",
+    "category": "obligation",
+    "statement": "Starting from the second month, the new sales representatives will have to accompany experienced sales representatives on their tours. The fixed wage is paid during this month. By the third month, the new sales representatives are fully operational. 6 sales representatives were hired in period -3 and no sales representative were hired during period 0.",
+    "original_excerpt": "Starting from the second month, the new sales representatives will have to accompany experienced sales representatives on their tours. The fixed wage is paid during this month. By the third month, the new sales representatives are fully operational. 6 sales representatives were hired in period -3 and no sales representative were hired during period 0.",
+    "conditions": [],
+    "exceptions": [],
+    "related_decisions": [
+      71,
+      75
+    ],
+    "affected_variables": [
+      "2.1.3.1. Hiring"
+    ],
+    "source_page": 19,
+    "source_pages": [
+      19
+    ],
+    "source_section": "2.1.3.1",
+    "certainty": "binding, read conditions",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C013",
+    "rule_id": "R0092",
+    "category": "obligation",
+    "statement": "Remember that all sales representatives assigned to the MR channel must have automatically and inevitably worked for one quarter on the TO channel where he or she has acquired professional training. The recruitment of new sales representatives therefore only occurs on the traditional channel.",
+    "original_excerpt": "Remember that all sales representatives assigned to the MR channel must have automatically and inevitably worked for one quarter on the TO channel where he or she has acquired professional training. The recruitment of new sales representatives therefore only occurs on the traditional channel.",
+    "conditions": [],
+    "exceptions": [],
+    "related_decisions": [
+      71,
+      75
+    ],
+    "affected_variables": [
+      "2.1.3.3. Transfer from one distribution network to the other"
+    ],
+    "source_page": 19,
+    "source_pages": [
+      19
+    ],
+    "source_section": "2.1.3.3",
+    "certainty": "binding, read conditions",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C014",
+    "rule_id": "R0104",
+    "category": "prohibition",
+    "statement": "It is prohibited to practice any discrimination other than that justified by order size (justified discounts). Thus, an identical product cannot legally be offered at a different catalog price across the TO and MR networks. Any violation may be subject to sanctions by the competent authorities.",
+    "original_excerpt": "It is prohibited to practice any discrimination other than that justified by order size (justified discounts). Thus, an identical product cannot legally be offered at a different catalog price across the TO and MR networks. Any violation may be subject to sanctions by the competent authorities.",
+    "conditions": [],
+    "exceptions": [
+      "Justified discounts on MR orders"
+    ],
+    "related_decisions": [
+      11,
+      21,
+      22,
+      31,
+      41,
+      42,
+      51,
+      61,
+      62
+    ],
+    "affected_variables": [
+      "2.2.1. Pricing. Discounts"
+    ],
+    "source_page": 20,
+    "source_pages": [
+      20
+    ],
+    "source_section": "2.2.1",
+    "certainty": "binding, read conditions",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C015",
+    "rule_id": "R0109",
+    "category": "obligation",
+    "statement": "If you have products in stock for a given channel you cannot refuse to sell them. This includes products in the initial stock but also production for the period. However, you are not compelled to manufacture for a given channel.",
+    "original_excerpt": "If you have products in stock for a given channel you cannot refuse to sell them. This includes products in the initial stock but also production for the period. However, you are not compelled to manufacture for a given channel.",
+    "conditions": [
+      "Stock available in the specific channel, including current production"
+    ],
+    "exceptions": [
+      "No obligation to manufacture for that channel"
+    ],
+    "related_decisions": [
+      11,
+      21,
+      22,
+      31,
+      41,
+      42,
+      51,
+      61,
+      62
+    ],
+    "affected_variables": [
+      "2.2.3. Sale refusal. Manufacturing Obligation"
+    ],
+    "source_page": 21,
+    "source_pages": [
+      21
+    ],
+    "source_section": "2.2.3",
+    "certainty": "binding, read conditions",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C016",
+    "rule_id": "R0111",
+    "category": "prohibition",
+    "statement": "The law prohibits a sales representative to resell goods at a loss that is unprocessed. Your distributors have no right to resell the products that they have purchased below their net-net purchase price. This price is net-net of all discounts and rebates. The legislation does not include promotional financial assistance in determining the threshold for resale prices. However, the textile brand sold in supermarkets has positive margins. In most of the cases, promotional budget per unit sold is much lower than the margin.",
+    "original_excerpt": "The law prohibits a sales representative to resell goods at a loss that is unprocessed. Your distributors have no right to resell the products that they have purchased below their net-net purchase price. This price is net-net of all discounts and rebates. The legislation does not include promotional financial assistance in determining the threshold for resale prices. However, the textile brand sold in supermarkets has positive margins. In most of the cases, promotional budget per unit sold is much lower than the margin.",
+    "conditions": [],
+    "exceptions": [
+      "Distributor rule. Compare manufacturer p.21"
+    ],
+    "related_decisions": [
+      11,
+      12,
+      21,
+      22,
+      23,
+      31,
+      32,
+      41,
+      42,
+      43,
+      51,
+      52,
+      61,
+      62,
+      63
+    ],
+    "affected_variables": [
+      "2.2.5. Resale below cost. Threshold. Net-net price. Legal aspects"
+    ],
+    "source_page": 21,
+    "source_pages": [
+      21
+    ],
+    "source_section": "2.2.5",
+    "certainty": "binding, read conditions",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C017",
+    "rule_id": "R0129",
+    "category": "strict constraint",
+    "statement": "Payment of royalties to the recycled packaging supplier is made at the time of sale (not based on production). By convention, when a company informs its customers of the use of recycled packaging, all quantities offered for sale in the relevant product-channel are considered to be sold with recycled packaging (including initial stock) for royalty payment purposes. However, the commercial impact of recycled packaging will not be fully realized in the launch period. Likewise, if the contract with the supplier is not renewed, sales in the relevant period will be free of royalties, even for initial stocks that may be in recycled packaging. Again, the commercial effect of such a decision would partially carry over to two periods.",
+    "original_excerpt": "Payment of royalties to the recycled packaging supplier is made at the time of sale (not based on production). By convention, when a company informs its customers of the use of recycled packaging, all quantities offered for sale in the relevant product-channel are considered to be sold with recycled packaging (including initial stock) for royalty payment purposes. However, the commercial impact of recycled packaging will not be fully realized in the launch period. Likewise, if the contract with the supplier is not renewed, sales in the relevant period will be free of royalties, even for initial stocks that may be in recycled packaging. Again, the commercial effect of such a decision would partially carry over to two periods.",
+    "conditions": [
+      "By convention, when a company informs its customers of the use of recycled packaging, all quantities offered for sale in the relevant product-channel are considered to be sold with recycled packaging (including initial stock) for royalty payment purposes.",
+      "Likewise, if the contract with the supplier is not renewed, sales in the relevant period will be free of royalties, even for initial stocks that may be in recycled packaging."
+    ],
+    "exceptions": [
+      "However, the commercial impact of recycled packaging will not be fully realized in the launch period."
+    ],
+    "related_decisions": [
+      14,
+      15,
+      25,
+      26,
+      34,
+      35,
+      45,
+      46,
+      54,
+      55,
+      65,
+      66
+    ],
+    "affected_variables": [
+      "2.6. Product differentiations. Quality. Recycling Packaging."
+    ],
+    "source_page": 23,
+    "source_pages": [
+      23
+    ],
+    "source_section": "2.6",
+    "certainty": "binding, read conditions",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C018",
+    "rule_id": "R0148",
+    "category": "prohibition",
+    "statement": "It is possible to modify the percentage of N (and therefore of S) in a product in the course of the game. Nevertheless, it has been proven that a variation in quality of 10 percentage points per period was the most that the public could accept without considering that the product had been changed (for example, a variation of one percentage point corresponds to the change from 50 % to 51 % of raw material N). In order not to deceive the consumer, it is forbidden to sell under the same brand two products of identical nature whose quality differs by more than 10 percentage points. If such were to be the case, you would then be compelled to clear out the articles in the former quality before launching the new products on the market. As an example, a product in quality 0 percent and a product of similar nature of quality 10 percent are reputed to be identical, but this is not the case for a product of quality 11 percent.",
+    "original_excerpt": "It is possible to modify the percentage of N (and therefore of S) in a product in the course of the game. Nevertheless, it has been proven that a variation in quality of 10 percentage points per period was the most that the public could accept without considering that the product had been changed (for example, a variation of one percentage point corresponds to the change from 50 % to 51 % of raw material N). In order not to deceive the consumer, it is forbidden to sell under the same brand two products of identical nature whose quality differs by more than 10 percentage points. If such were to be the case, you would then be compelled to clear out the articles in the former quality before launching the new products on the market. As an example, a product in quality 0 percent and a product of similar nature of quality 10 percent are reputed to be identical, but this is not the case for a product of quality 11 percent.",
+    "conditions": [
+      "If such were to be the case, you would then be compelled to clear out the articles in the former quality before launching the new products on the market."
+    ],
+    "exceptions": [
+      "Nevertheless, it has been proven that a variation in quality of 10 percentage points per period was the most that the public could accept without considering that the product had been changed (for example, a variation of one percentage point corresponds to the change from 50 % to 51 % of raw material N)."
+    ],
+    "related_decisions": [
+      14,
+      25,
+      34,
+      45,
+      54,
+      65
+    ],
+    "affected_variables": [
+      "3.2.2.2. Quality change (Decisions n 14, 25, 34, 45, 54 and 65)"
+    ],
+    "source_page": 27,
+    "source_pages": [
+      27,
+      28
+    ],
+    "source_section": "3.2.2.2",
+    "certainty": "binding, read conditions",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C019",
+    "rule_id": "R0149",
+    "category": "threshold",
+    "statement": "If, during a period, you were to decide to modify the quality of one of your products by over 10 percentage points, the existing stock of this product will have to be sold off under economic conditions beyond your control as determined by a discounter. It is likely that the actual selling price will be far below your manufacture cost. This way, you will never have two products of different quality (modified composition by over 10 percentage points) on the market under the same brand at the same time. A change of precisely 10 percentage points does not trigger clearance sales.",
+    "original_excerpt": "If, during a period, you were to decide to modify the quality of one of your products by over 10 percentage points, the existing stock of this product will have to be sold off under economic conditions beyond your control as determined by a discounter. It is likely that the actual selling price will be far below your manufacture cost. This way, you will never have two products of different quality (modified composition by over 10 percentage points) on the market under the same brand at the same time. A change of precisely 10 percentage points does not trigger clearance sales.",
+    "conditions": [
+      "Quality difference strictly above 10 percentage points"
+    ],
+    "exceptions": [
+      "Exactly 10 points does not trigger clearance"
+    ],
+    "related_decisions": [
+      14,
+      25,
+      34,
+      45,
+      54,
+      65
+    ],
+    "affected_variables": [
+      "3.2.2.3. Clearance sales kick off: selling price of articles on sale"
+    ],
+    "source_page": 28,
+    "source_pages": [
+      28
+    ],
+    "source_section": "3.2.2.3",
+    "certainty": "binding, read conditions",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C020",
+    "rule_id": "R0155",
+    "category": "threshold",
+    "statement": "The company may also conclude with the suppliers an order for 2, 3 or 4 quarters, at tapering rates. The quantities ordered automatically arrive at the beginning of each of the periods covered in the contract. As an example, an order for 1000 KU over 4 periods signed at period Q, would lead to deliveries of 1000 KU in Q, of 1000 KU in Q+1, of 1000 KU in Q+2, of 1000 KU in Q+3, without there being a new order.",
+    "original_excerpt": "The company may also conclude with the suppliers an order for 2, 3 or 4 quarters, at tapering rates. The quantities ordered automatically arrive at the beginning of each of the periods covered in the contract. As an example, an order for 1000 KU over 4 periods signed at period Q, would lead to deliveries of 1000 KU in Q, of 1000 KU in Q+1, of 1000 KU in Q+2, of 1000 KU in Q+3, without there being a new order.",
+    "conditions": [],
+    "exceptions": [],
+    "related_decisions": [
+      80,
+      81,
+      82,
+      83
+    ],
+    "affected_variables": [
+      "3.2.3.2. Multi-quarterly contracts"
+    ],
+    "source_page": 28,
+    "source_pages": [
+      28
+    ],
+    "source_section": "3.2.3.2",
+    "certainty": "binding, read conditions",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C021",
+    "rule_id": "R0156",
+    "category": "prohibition",
+    "statement": "If by chance you reintroduced the same contract at each period, there would be an accumulation of orders. Thus in the previous example ordering 1000 KU over 4 periods 4 four times in a row (perhaps believing one would receive 4 consecutive 250 KU for each of the contracts) would lead to deliveries of 1000 KU in Q, of 2000 KU in Q+1, of 3000 KU in Q+2, of 4000 KU in Q+3, of 3000 KU in Q+4, of 2000 KU in Q+5 and of 1000 KU in Q+6, i.e. a total of 16 million units. If the repetition of the order was the result of a misunderstanding or due to a processing error on your part, in such a case you would have to finance 12 million unwanted units which represents over a dozen million euros and could place your company in peril. Experience has proven that this type of mistake was one of the most frequent made by players. Try avoiding it! You are not a trader. You cannot resell surplus raw material.",
+    "original_excerpt": "If by chance you reintroduced the same contract at each period, there would be an accumulation of orders. Thus in the previous example ordering 1000 KU over 4 periods 4 four times in a row (perhaps believing one would receive 4 consecutive 250 KU for each of the contracts) would lead to deliveries of 1000 KU in Q, of 2000 KU in Q+1, of 3000 KU in Q+2, of 4000 KU in Q+3, of 3000 KU in Q+4, of 2000 KU in Q+5 and of 1000 KU in Q+6, i.e. a total of 16 million units. If the repetition of the order was the result of a misunderstanding or due to a processing error on your part, in such a case you would have to finance 12 million unwanted units which represents over a dozen million euros and could place your company in peril. Experience has proven that this type of mistake was one of the most frequent made by players. Try avoiding it! You are not a trader. You cannot resell surplus raw material.",
+    "conditions": [
+      "Surplus raw materials cannot be resold. Contract deliveries accumulate"
+    ],
+    "exceptions": [],
+    "related_decisions": [
+      80,
+      81,
+      82,
+      83
+    ],
+    "affected_variables": [
+      "3.2.3.2. Multi-quarterly contracts"
+    ],
+    "source_page": 28,
+    "source_pages": [
+      28
+    ],
+    "source_section": "3.2.3.2",
+    "certainty": "binding, read conditions",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C022",
+    "rule_id": "R0160",
+    "category": "obligation",
+    "statement": "A contract creates an obligation. Neither party can break it unilaterally without compensation, except in a case of force majeure. On the other hand, one can consider negotiating with a supplier the terms on breaking a supplying contract in the long run by settling a termination fee in his favor. This compensation would certainly be substantial, probably around 0.2 € per unit remaining to deliver in the original contract. To negotiate with a supplier, refer to your administrator.",
+    "original_excerpt": "A contract creates an obligation. Neither party can break it unilaterally without compensation, except in a case of force majeure. On the other hand, one can consider negotiating with a supplier the terms on breaking a supplying contract in the long run by settling a termination fee in his favor. This compensation would certainly be substantial, probably around 0.2 € per unit remaining to deliver in the original contract. To negotiate with a supplier, refer to your administrator.",
+    "conditions": [
+      "Existing supply contract"
+    ],
+    "exceptions": [
+      "Force majeure"
+    ],
+    "related_decisions": [
+      80,
+      81,
+      82,
+      83
+    ],
+    "affected_variables": [
+      "3.2.3.3. Breach of supplying contracts"
+    ],
+    "source_page": 29,
+    "source_pages": [
+      29
+    ],
+    "source_section": "3.2.3.3",
+    "certainty": "binding, read conditions",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C023",
+    "rule_id": "R0163",
+    "category": "prohibition",
+    "statement": "The manufacturing process of your products includes two distinct stages: one can assume that it is not possible to stock intermediate products in process.",
+    "original_excerpt": "The manufacturing process of your products includes two distinct stages: one can assume that it is not possible to stock intermediate products in process.",
+    "conditions": [],
+    "exceptions": [],
+    "related_decisions": [
+      13,
+      24,
+      33,
+      44,
+      51,
+      52,
+      53,
+      54,
+      55,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      89,
+      90,
+      92,
+      93,
+      96
+    ],
+    "affected_variables": [
+      "3.3.1. Technical process"
+    ],
+    "source_page": 29,
+    "source_pages": [
+      29
+    ],
+    "source_section": "3.3.1",
+    "certainty": "binding, read conditions",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C024",
+    "rule_id": "R0165",
+    "category": "obligation",
+    "statement": "Running the workshop M requires 200 people. The machines M1 and M2 are integrated production lines, each requiring 20 people to operate.",
+    "original_excerpt": "Running the workshop M requires 200 people. The machines M1 and M2 are integrated production lines, each requiring 20 people to operate.",
+    "conditions": [],
+    "exceptions": [],
+    "related_decisions": [
+      13,
+      24,
+      33,
+      44,
+      51,
+      52,
+      53,
+      54,
+      55,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      89,
+      90,
+      92,
+      93,
+      96
+    ],
+    "affected_variables": [
+      "3.3.1. Technical process"
+    ],
+    "source_page": 29,
+    "source_pages": [
+      29
+    ],
+    "source_section": "3.3.1",
+    "certainty": "binding, read conditions",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C025",
+    "rule_id": "R0166",
+    "category": "prohibition",
+    "statement": "Note: The manufacturing of product C, although described in the production process, is subject to the fulfillment of certain research and development criteria, which will be detailed in a future notice. Currently, this product cannot be manufactured.",
+    "original_excerpt": "Note: The manufacturing of product C, although described in the production process, is subject to the fulfillment of certain research and development criteria, which will be detailed in a future notice. Currently, this product cannot be manufactured.",
+    "conditions": [
+      "Until a subsequent R&D notice"
+    ],
+    "exceptions": [],
+    "related_decisions": [
+      13,
+      24,
+      33,
+      44,
+      51,
+      52,
+      53,
+      54,
+      55,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      89,
+      90,
+      92,
+      93,
+      96
+    ],
+    "affected_variables": [
+      "3.3.1. Technical process"
+    ],
+    "source_page": 29,
+    "source_pages": [
+      29
+    ],
+    "source_section": "3.3.1",
+    "certainty": "binding, read conditions",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C026",
+    "rule_id": "R0167",
+    "category": "strict constraint",
+    "statement": "Workshops M have an unlimited processing capacity in the game. No replacements are ever necessary and it is not possible to increase the processing capacity.",
+    "original_excerpt": "Workshops M have an unlimited processing capacity in the game. No replacements are ever necessary and it is not possible to increase the processing capacity.",
+    "conditions": [],
+    "exceptions": [],
+    "related_decisions": [
+      13,
+      24,
+      33,
+      44,
+      51,
+      52,
+      53,
+      54,
+      55,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      89,
+      90,
+      92,
+      93,
+      96
+    ],
+    "affected_variables": [
+      "3.3.1. Technical process"
+    ],
+    "source_page": 30,
+    "source_pages": [
+      30
+    ],
+    "source_section": "3.3.1",
+    "certainty": "binding, read conditions",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C027",
+    "rule_id": "R0169",
+    "category": "strict constraint",
+    "statement": "Keep in mind that since the production of product C relies on another technology, it requires the acquisition of new M2 machines, which would be installed in workshop M2 and exclusively used for producing product C. Since your company in period 0 only manufactures products A and B, it does not possess a M2 workshop.",
+    "original_excerpt": "Keep in mind that since the production of product C relies on another technology, it requires the acquisition of new M2 machines, which would be installed in workshop M2 and exclusively used for producing product C. Since your company in period 0 only manufactures products A and B, it does not possess a M2 workshop.",
+    "conditions": [],
+    "exceptions": [],
+    "related_decisions": [
+      13,
+      24,
+      33,
+      44,
+      51,
+      52,
+      53,
+      54,
+      55,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      89,
+      90,
+      92,
+      93,
+      96
+    ],
+    "affected_variables": [
+      "3.3.1. Technical process"
+    ],
+    "source_page": 30,
+    "source_pages": [
+      30
+    ],
+    "source_section": "3.3.1",
+    "certainty": "binding, read conditions",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C028",
+    "rule_id": "R0174",
+    "category": "obligation",
+    "statement": "According to the changes in the economic situation, the company can call on seasonal staff or put some of its permanent workers on temporary unemployment. Indeed, running each M1 or M2 machine requires 20 workers. Depending on the number of M1 and M2 machines put in to service, you trigger the use of seasonal staff (if your permanent available staff is insufficient) or temporary unemployment of your permanent workers (if they are numerous) because there must always be 20 workers to operate each machine and only 20 are necessary. The decision sheet does not include a box for temporary unemployment or seasonal staff hiring. In order to make estimated calculations in terms of workers based on your production decisions, do not omit the fact that workers on leave with pay cannot naturally be assigned to one machine over this period.",
+    "original_excerpt": "According to the changes in the economic situation, the company can call on seasonal staff or put some of its permanent workers on temporary unemployment. Indeed, running each M1 or M2 machine requires 20 workers. Depending on the number of M1 and M2 machines put in to service, you trigger the use of seasonal staff (if your permanent available staff is insufficient) or temporary unemployment of your permanent workers (if they are numerous) because there must always be 20 workers to operate each machine and only 20 are necessary. The decision sheet does not include a box for temporary unemployment or seasonal staff hiring. In order to make estimated calculations in terms of workers based on your production decisions, do not omit the fact that workers on leave with pay cannot naturally be assigned to one machine over this period.",
+    "conditions": [
+      "Depending on the number of M1 and M2 machines put in to service, you trigger the use of seasonal staff (if your permanent available staff is insufficient) or temporary unemployment of your permanent workers (if they are numerous) because there must always be 20 workers to operate each machine and only 20 are necessary."
+    ],
+    "exceptions": [],
+    "related_decisions": [
+      89,
+      90,
+      94
+    ],
+    "affected_variables": [
+      "3.3.2.1. Permanent staff – Seasonal staff - Permanent workers in temporary unemployment (cf. § 3.5)"
+    ],
+    "source_page": 30,
+    "source_pages": [
+      30
+    ],
+    "source_section": "3.3.2.1",
+    "certainty": "binding, read conditions",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C029",
+    "rule_id": "R0181",
+    "category": "obligation",
+    "statement": "Each operating M1 machine requires 20 workers (i.e. 260 workers for 13 machines running during period -1), the equivalent of 17.6 seasonal and temporary workers have been used for period 0. This figure of 17.6 equivalent full-time workers for seasonal and temporary workers represents 17.6/560 = 3.14% of the number of permanent workers. This figure is displayed in Gene Info of Q-1.",
+    "original_excerpt": "Each operating M1 machine requires 20 workers (i.e. 260 workers for 13 machines running during period -1), the equivalent of 17.6 seasonal and temporary workers have been used for period 0. This figure of 17.6 equivalent full-time workers for seasonal and temporary workers represents 17.6/560 = 3.14% of the number of permanent workers. This figure is displayed in Gene Info of Q-1.",
+    "conditions": [],
+    "exceptions": [],
+    "related_decisions": [
+      89,
+      90,
+      94
+    ],
+    "affected_variables": [
+      "3.3.2.1. Permanent staff – Seasonal staff - Permanent workers in temporary unemployment (cf. § 3.5)"
+    ],
+    "source_page": 31,
+    "source_pages": [
+      31
+    ],
+    "source_section": "3.3.2.1",
+    "certainty": "binding, read conditions",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C030",
+    "rule_id": "R0185",
+    "category": "prohibition",
+    "statement": "You cannot replace workers who retire, but keep in mind that workshop M must always have 200 workers. Only the number of available workers minus 200 can work in workshops M1 and M2.",
+    "original_excerpt": "You cannot replace workers who retire, but keep in mind that workshop M must always have 200 workers. Only the number of available workers minus 200 can work in workshops M1 and M2.",
+    "conditions": [],
+    "exceptions": [],
+    "related_decisions": [
+      94
+    ],
+    "affected_variables": [
+      "3.3.2.2.2. Retirement"
+    ],
+    "source_page": 31,
+    "source_pages": [
+      31
+    ],
+    "source_section": "3.3.2.2.2",
+    "certainty": "binding, read conditions",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C031",
+    "rule_id": "R0187",
+    "category": "obligation",
+    "statement": "Lay offs are legally final only one period after the departure of the fired employee, since specialized tribunals can impose full or partial re-employment. Always keep a justification file of lay offs even if the Work Inspection Committee does not immediately react. The announcement takes place through your computer via the message system of your micro- computer.",
+    "original_excerpt": "Lay offs are legally final only one period after the departure of the fired employee, since specialized tribunals can impose full or partial re-employment. Always keep a justification file of lay offs even if the Work Inspection Committee does not immediately react. The announcement takes place through your computer via the message system of your micro- computer.",
+    "conditions": [
+      "Always keep a justification file of lay offs even if the Work Inspection Committee does not immediately react."
+    ],
+    "exceptions": [],
+    "related_decisions": [
+      94
+    ],
+    "affected_variables": [
+      "3.3.2.2.3. Lay offs (Decision N 94)"
+    ],
+    "source_page": 31,
+    "source_pages": [
+      31
+    ],
+    "source_section": "3.3.2.2.3",
+    "certainty": "binding, read conditions",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C032",
+    "rule_id": "R0188",
+    "category": "obligation",
+    "statement": "Workers laid off leave the company on the first day of the quarter and therefore do not work during this period. They receive severance pay amounting to one quarter of the wage paid in Q-1. This pay is subject to social security contributions.",
+    "original_excerpt": "Workers laid off leave the company on the first day of the quarter and therefore do not work during this period. They receive severance pay amounting to one quarter of the wage paid in Q-1. This pay is subject to social security contributions.",
+    "conditions": [],
+    "exceptions": [],
+    "related_decisions": [
+      94
+    ],
+    "affected_variables": [
+      "3.3.2.2.3. Lay offs (Decision N 94)"
+    ],
+    "source_page": 31,
+    "source_pages": [
+      31
+    ],
+    "source_section": "3.3.2.2.3",
+    "certainty": "binding, read conditions",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C033",
+    "rule_id": "R0196",
+    "category": "threshold",
+    "statement": "The current structures of the factory do not allow operating the workshops beyond 30% of their normal use.",
+    "original_excerpt": "The current structures of the factory do not allow operating the workshops beyond 30% of their normal use.",
+    "conditions": [],
+    "exceptions": [],
+    "related_decisions": [
+      13,
+      24,
+      33,
+      44,
+      53,
+      64
+    ],
+    "affected_variables": [
+      "3.4.2.1. Overtime – Maximum overtime capacity (cf. § 4.4.2)"
+    ],
+    "source_page": 32,
+    "source_pages": [
+      32
+    ],
+    "source_section": "3.4.2.1",
+    "certainty": "binding, read conditions",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C034",
+    "rule_id": "R0197",
+    "category": "threshold",
+    "statement": "Consequently, the maximum theoretical capacity including overtime of M1 or M2 machines is 30% superior to the maximum theoretical capacity excluding overtime. In order to go from the theoretical capacity to the real capacity, one must again take in to account absenteeism and potential strikes.",
+    "original_excerpt": "Consequently, the maximum theoretical capacity including overtime of M1 or M2 machines is 30% superior to the maximum theoretical capacity excluding overtime. In order to go from the theoretical capacity to the real capacity, one must again take in to account absenteeism and potential strikes.",
+    "conditions": [],
+    "exceptions": [],
+    "related_decisions": [
+      13,
+      24,
+      33,
+      44,
+      53,
+      64
+    ],
+    "affected_variables": [
+      "3.4.2.1. Overtime – Maximum overtime capacity (cf. § 4.4.2)"
+    ],
+    "source_page": 32,
+    "source_pages": [
+      32
+    ],
+    "source_section": "3.4.2.1",
+    "certainty": "binding, read conditions",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C035",
+    "rule_id": "R0198",
+    "category": "strict constraint",
+    "statement": "Resorting to overtime can be undertaken without exceeding the limit of 30 % of normal working hours (assuming the quarterly working time of an employee is the legal ruling working time).",
+    "original_excerpt": "Resorting to overtime can be undertaken without exceeding the limit of 30 % of normal working hours (assuming the quarterly working time of an employee is the legal ruling working time).",
+    "conditions": [],
+    "exceptions": [],
+    "related_decisions": [
+      13,
+      24,
+      33,
+      44,
+      53,
+      64
+    ],
+    "affected_variables": [
+      "3.4.2.1. Overtime – Maximum overtime capacity (cf. § 4.4.2)"
+    ],
+    "source_page": 32,
+    "source_pages": [
+      32
+    ],
+    "source_section": "3.4.2.1",
+    "certainty": "binding, read conditions",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C036",
+    "rule_id": "R0200",
+    "category": "prohibition",
+    "statement": "On the other hand, it is not possible because of union requirements to assign overtime only to one part of the production staff, therefore, for instance, to assign either M1 or M2 machine. Workers in workshops M1 or M2 must equally divide between themselves the total hours of overtime scheduled. The workers are sufficiently adaptable to be assigned to any sort of machine (M, M1 or M2) on request.",
+    "original_excerpt": "On the other hand, it is not possible because of union requirements to assign overtime only to one part of the production staff, therefore, for instance, to assign either M1 or M2 machine. Workers in workshops M1 or M2 must equally divide between themselves the total hours of overtime scheduled. The workers are sufficiently adaptable to be assigned to any sort of machine (M, M1 or M2) on request.",
+    "conditions": [],
+    "exceptions": [
+      "On the other hand, it is not possible because of union requirements to assign overtime only to one part of the production staff, therefore, for instance, to assign either M1 or M2 machine."
+    ],
+    "related_decisions": [
+      13,
+      24,
+      33,
+      44,
+      53,
+      64
+    ],
+    "affected_variables": [
+      "3.4.2.1. Overtime – Maximum overtime capacity (cf. § 4.4.2)"
+    ],
+    "source_page": 32,
+    "source_pages": [
+      32,
+      33
+    ],
+    "source_section": "3.4.2.1",
+    "certainty": "binding, read conditions",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C037",
+    "rule_id": "R0202",
+    "category": "prohibition",
+    "statement": "The scheduling of overtime is done automatically when your production requirements (cf. § 3.5) exceed the theoretical capacity excluding overtime. Therefore, there is no special box on the decision sheet. The collective agreement forbids scheduling overtime if there are permanent workers temporarily unemployed. However, you can schedule overtime on the machines of a given workshop whether M1 or M2, if all machines of this workshop are operational. In this case, they can simultaneously be temporary unemployment in the other workshop.",
+    "original_excerpt": "The scheduling of overtime is done automatically when your production requirements (cf. § 3.5) exceed the theoretical capacity excluding overtime. Therefore, there is no special box on the decision sheet. The collective agreement forbids scheduling overtime if there are permanent workers temporarily unemployed. However, you can schedule overtime on the machines of a given workshop whether M1 or M2, if all machines of this workshop are operational. In this case, they can simultaneously be temporary unemployment in the other workshop.",
+    "conditions": [
+      "Scheduled overtime, shop-specific"
+    ],
+    "exceptions": [
+      "All lines in the relevant shop operating, see also p.36"
+    ],
+    "related_decisions": [
+      13,
+      24,
+      33,
+      44,
+      53,
+      64
+    ],
+    "affected_variables": [
+      "3.4.2.1.1. Overtime planning"
+    ],
+    "source_page": 33,
+    "source_pages": [
+      33
+    ],
+    "source_section": "3.4.2.1.1",
+    "certainty": "binding, read conditions",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C038",
+    "rule_id": "R0209",
+    "category": "obligation",
+    "statement": "Running each new M1 or M2 machine requires 20 workers, same as the old M1 machines.",
+    "original_excerpt": "Running each new M1 or M2 machine requires 20 workers, same as the old M1 machines.",
+    "conditions": [],
+    "exceptions": [],
+    "related_decisions": [
+      92,
+      93
+    ],
+    "affected_variables": [
+      "3.4.2.2. Acquisition of new production lines (Decisions n 89 and 90)"
+    ],
+    "source_page": 33,
+    "source_pages": [
+      33
+    ],
+    "source_section": "3.4.2.2",
+    "certainty": "binding, read conditions",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C039",
+    "rule_id": "R0210",
+    "category": "strict constraint",
+    "statement": "Machines M1 and M2 are ready for delivery and operational one quarter after signing the order and payable on delivery. The applicable VAT rate is 20%, and the VAT can be recovered one quarter after payment. No credit can be obtained from the supplier. The purchase price of a machine is the price at the time of signing of the order plus the inflation of this period. One can indeed consider that the order has been placed at the end of the period.",
+    "original_excerpt": "Machines M1 and M2 are ready for delivery and operational one quarter after signing the order and payable on delivery. The applicable VAT rate is 20%, and the VAT can be recovered one quarter after payment. No credit can be obtained from the supplier. The purchase price of a machine is the price at the time of signing of the order plus the inflation of this period. One can indeed consider that the order has been placed at the end of the period.",
+    "conditions": [],
+    "exceptions": [],
+    "related_decisions": [
+      92,
+      93
+    ],
+    "affected_variables": [
+      "3.4.2.2. Acquisition of new production lines (Decisions n 89 and 90)"
+    ],
+    "source_page": 33,
+    "source_pages": [
+      33
+    ],
+    "source_section": "3.4.2.2",
+    "certainty": "binding, read conditions",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C040",
+    "rule_id": "R0218",
+    "category": "strict constraint",
+    "statement": "You can decide, with the means of a “maintenance” budget, to maintain the productivity level of your M1 or M2 machines by compensating 5% reduction per quarter. Nonetheless, you may not, through this maintenance effort, increase the existing capacity at the beginning of the quarter.",
+    "original_excerpt": "You can decide, with the means of a “maintenance” budget, to maintain the productivity level of your M1 or M2 machines by compensating 5% reduction per quarter. Nonetheless, you may not, through this maintenance effort, increase the existing capacity at the beginning of the quarter.",
+    "conditions": [
+      "Capacity at quarter opening"
+    ],
+    "exceptions": [],
+    "related_decisions": [
+      86
+    ],
+    "affected_variables": [
+      "3.4.3.2. Maintenance (Decision n 86)"
+    ],
+    "source_page": 34,
+    "source_pages": [
+      34
+    ],
+    "source_section": "3.4.3.2",
+    "certainty": "binding, read conditions",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C041",
+    "rule_id": "R0219",
+    "category": "strict constraint",
+    "statement": "Maintenance is the subject of a quarterly contract which is to be signed for each period (decision n° 86 “MAINTENANCE CONTRACT SIGNATURE”). When you decide to sign a maintenance contract, all your M1 and M2 machines whether operating or not, are retained. The capacity of all your machines at the end of the period is equal to 100 % of the capacity at the beginning of the period. But only the cost of maintenance undertaken on operating machines is billed to you; the maintenance of inactive machines does not generate any additional cost. Maintenance cost will be billed to you over the period by multiplying the maintenance cost of one active machine (9 000 € in period -3) by the number of active M1 and M2 machines. This cost varies with the general price index.",
+    "original_excerpt": "Maintenance is the subject of a quarterly contract which is to be signed for each period (decision n° 86 “MAINTENANCE CONTRACT SIGNATURE”). When you decide to sign a maintenance contract, all your M1 and M2 machines whether operating or not, are retained. The capacity of all your machines at the end of the period is equal to 100 % of the capacity at the beginning of the period. But only the cost of maintenance undertaken on operating machines is billed to you; the maintenance of inactive machines does not generate any additional cost. Maintenance cost will be billed to you over the period by multiplying the maintenance cost of one active machine (9 000 € in period -3) by the number of active M1 and M2 machines. This cost varies with the general price index.",
+    "conditions": [
+      "When you decide to sign a maintenance contract, all your M1 and M2 machines whether operating or not, are retained."
+    ],
+    "exceptions": [],
+    "related_decisions": [
+      86
+    ],
+    "affected_variables": [
+      "3.4.3.2. Maintenance (Decision n 86)"
+    ],
+    "source_page": 34,
+    "source_pages": [
+      34
+    ],
+    "source_section": "3.4.3.2",
+    "certainty": "binding, read conditions",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C042",
+    "rule_id": "R0222",
+    "category": "prohibition",
+    "statement": "The company can sell the old M1 machines that it has owned during period 0. During the game, newly bought M1 machines as well as M2 machine cannot be resold. Furthermore, you cannot buy second hand machines.",
+    "original_excerpt": "The company can sell the old M1 machines that it has owned during period 0. During the game, newly bought M1 machines as well as M2 machine cannot be resold. Furthermore, you cannot buy second hand machines.",
+    "conditions": [],
+    "exceptions": [
+      "Original M1 only"
+    ],
+    "related_decisions": [
+      91
+    ],
+    "affected_variables": [
+      "3.4.4. Transfer of original M1 machines (Decision n 91). Payment of the selling price. Suspension of activity of the sold machines. VAT regime on transfer"
+    ],
+    "source_page": 34,
+    "source_pages": [
+      34
+    ],
+    "source_section": "3.4.4",
+    "certainty": "binding, read conditions",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C043",
+    "rule_id": "R0238",
+    "category": "threshold",
+    "statement": "If RPi is superior to TCi then you should schedule overtime. This is only possible if there is no temporary unemployment on Mi lines. You can thus schedule overtime on Mi lines only in two cases: either all these Mi lines are operating or that there are certain Mi lines that are inactive and there is no temporary unemployment. Remember that the maximum theoretical capacity including overtime of active lines cannot exceed 1.3 x TCi, and that the workers cannot do more than 30 % overtime, whether it is due to scheduling or absenteeism compensation. You are also reminded of the fact that absenteeism applies to scheduled overtime.",
+    "original_excerpt": "If RPi is superior to TCi then you should schedule overtime. This is only possible if there is no temporary unemployment on Mi lines. You can thus schedule overtime on Mi lines only in two cases: either all these Mi lines are operating or that there are certain Mi lines that are inactive and there is no temporary unemployment. Remember that the maximum theoretical capacity including overtime of active lines cannot exceed 1.3 x TCi, and that the workers cannot do more than 30 % overtime, whether it is due to scheduling or absenteeism compensation. You are also reminded of the fact that absenteeism applies to scheduled overtime.",
+    "conditions": [
+      "RPi > TCi"
+    ],
+    "exceptions": [],
+    "related_decisions": [
+      13,
+      24,
+      33,
+      44,
+      53,
+      64,
+      89,
+      90
+    ],
+    "affected_variables": [
+      "3.5.3. Production decision (Decisions n 13, 24, 33, 44, 53 and 64) Real production - Capacity overrun"
+    ],
+    "source_page": 36,
+    "source_pages": [
+      36
+    ],
+    "source_section": "3.5.3",
+    "certainty": "binding, read conditions",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C044",
+    "rule_id": "R0245",
+    "category": "strict constraint",
+    "statement": "You can hire or fire sales representatives (cf. § 2.1.3) and personnel (cf. § 3.3.2.2). However, you cannot directly exercise such discretion to the management staff or the administrative staff. Nevertheless, there exists an intervention proposal from the RAPT society in the field of administrative productivity (cf. § 7.2.6). Only the staff workers undergo periodical retirements (cf. § 3.3.2.2.2).",
+    "original_excerpt": "You can hire or fire sales representatives (cf. § 2.1.3) and personnel (cf. § 3.3.2.2). However, you cannot directly exercise such discretion to the management staff or the administrative staff. Nevertheless, there exists an intervention proposal from the RAPT society in the field of administrative productivity (cf. § 7.2.6). Only the staff workers undergo periodical retirements (cf. § 3.3.2.2.2).",
+    "conditions": [],
+    "exceptions": [
+      "However, you cannot directly exercise such discretion to the management staff or the administrative staff.",
+      "Nevertheless, there exists an intervention proposal from the RAPT society in the field of administrative productivity (cf. § 7.2.6)."
+    ],
+    "related_decisions": [
+      89,
+      90,
+      94
+    ],
+    "affected_variables": [
+      "4.1.1. Permanent company staff"
+    ],
+    "source_page": 39,
+    "source_pages": [
+      39
+    ],
+    "source_section": "4.1.1",
+    "certainty": "binding, read conditions",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C045",
+    "rule_id": "R0250",
+    "category": "obligation",
+    "statement": "If, during a period, the numbers of M1 and M2 machines put in to operation require more works than actual permanent staff which is not off on leave for the period, seasonal and part time workers will automatically be called for the period. Remember that there cannot exceed a total number of 20 workers per machine (M1 and M2). Therefore, your decision to put into service the number of M1 and M2 machines directly affects the number of seasonal and part time workers employed. It is also important to keep in mind the number of personnel on paid leave.",
+    "original_excerpt": "If, during a period, the numbers of M1 and M2 machines put in to operation require more works than actual permanent staff which is not off on leave for the period, seasonal and part time workers will automatically be called for the period. Remember that there cannot exceed a total number of 20 workers per machine (M1 and M2). Therefore, your decision to put into service the number of M1 and M2 machines directly affects the number of seasonal and part time workers employed. It is also important to keep in mind the number of personnel on paid leave.",
+    "conditions": [],
+    "exceptions": [],
+    "related_decisions": [
+      89,
+      90,
+      94
+    ],
+    "affected_variables": [
+      "4.1.2. Seasonal staff and part time workers"
+    ],
+    "source_page": 39,
+    "source_pages": [
+      39
+    ],
+    "source_section": "4.1.2",
+    "certainty": "binding, read conditions",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C046",
+    "rule_id": "R0268",
+    "category": "obligation",
+    "statement": "All salaries (wages, bonuses and commissions) paid to the company staff are subject to social security contributions imposed by the authorities or by the collective agreement. In period 0, the rate of social security contribution is 45 %.",
+    "original_excerpt": "All salaries (wages, bonuses and commissions) paid to the company staff are subject to social security contributions imposed by the authorities or by the collective agreement. In period 0, the rate of social security contribution is 45 %.",
+    "conditions": [],
+    "exceptions": [],
+    "related_decisions": [
+      71,
+      72,
+      75,
+      76,
+      94,
+      95,
+      101
+    ],
+    "affected_variables": [
+      "4.3.1. Social security contributions"
+    ],
+    "source_page": 41,
+    "source_pages": [
+      41
+    ],
+    "source_section": "4.3.1",
+    "certainty": "binding, read conditions",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C047",
+    "rule_id": "R0269",
+    "category": "prohibition",
+    "statement": "In addition to salary-related decisions, you can grant your staff a certain number of direct social advantages (improved social security coverage, contribution to complementary pension funds, etc.) or indirect ones (subsidy of the works council, etc.). These expenses are calculated as a percentage of the payroll (decision n° 101 “SOCIAL EFFORT”). The social effort represents an advantage, i.e. all new decisions are devoted to a certain percentage of the payroll such as social advantages combined with past decisions and you cannot reduce this effort by entering a negative percentage.",
+    "original_excerpt": "In addition to salary-related decisions, you can grant your staff a certain number of direct social advantages (improved social security coverage, contribution to complementary pension funds, etc.) or indirect ones (subsidy of the works council, etc.). These expenses are calculated as a percentage of the payroll (decision n° 101 “SOCIAL EFFORT”). The social effort represents an advantage, i.e. all new decisions are devoted to a certain percentage of the payroll such as social advantages combined with past decisions and you cannot reduce this effort by entering a negative percentage.",
+    "conditions": [],
+    "exceptions": [],
+    "related_decisions": [
+      71,
+      72,
+      75,
+      76,
+      94,
+      95,
+      101
+    ],
+    "affected_variables": [
+      "4.3.2. Social effort (Decision n 101)"
+    ],
+    "source_page": 41,
+    "source_pages": [
+      41
+    ],
+    "source_section": "4.3.2",
+    "certainty": "binding, read conditions",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C048",
+    "rule_id": "R0270",
+    "category": "obligation",
+    "statement": "Before resorting to seasonal staff or temporary unemployment, you dispose of, for production, all the permanent employees who have not taken paid leave: they are spread out on all operational machines beginning with machines M1, after the mandatory assignment of the 200 necessary workers required to run workshop M. Each active line of M1 or M2 requires the presence of 20 workers. The available production capacity for a machine depends on the maintenance undertaken and the age of the machine. Remember that the characteristics of the workshop M technically allow it to follow the channel demands of M1 and M2 in all cases.",
+    "original_excerpt": "Before resorting to seasonal staff or temporary unemployment, you dispose of, for production, all the permanent employees who have not taken paid leave: they are spread out on all operational machines beginning with machines M1, after the mandatory assignment of the 200 necessary workers required to run workshop M. Each active line of M1 or M2 requires the presence of 20 workers. The available production capacity for a machine depends on the maintenance undertaken and the age of the machine. Remember that the characteristics of the workshop M technically allow it to follow the channel demands of M1 and M2 in all cases.",
+    "conditions": [],
+    "exceptions": [],
+    "related_decisions": [
+      89,
+      90,
+      94
+    ],
+    "affected_variables": [
+      "4.4.1. Personnel: Permanent staff, seasonal and part time staff, temporary unemployment (cf. § 3.3.2.1)"
+    ],
+    "source_page": 41,
+    "source_pages": [
+      41
+    ],
+    "source_section": "4.4.1",
+    "certainty": "binding, read conditions",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C049",
+    "rule_id": "R0272",
+    "category": "strict constraint",
+    "statement": "If the number of M1 and M2 machines requires more workers than the present permanent staff, the seasonal or part time workers will be automatically called. However the total number of seasonal or part time workers per M1 and M2 operational machines cannot exceed 20. The seasonal or part time staff benefits from a special status. It appears that in the quarter during which he or she is employed, the average wage of a seasonal or part time worker is 150% of the wage of a permanent company worker. Remember that seasonal or part time staff is like the permanent staff affected by absenteeism and strikes.",
+    "original_excerpt": "If the number of M1 and M2 machines requires more workers than the present permanent staff, the seasonal or part time workers will be automatically called. However the total number of seasonal or part time workers per M1 and M2 operational machines cannot exceed 20. The seasonal or part time staff benefits from a special status. It appears that in the quarter during which he or she is employed, the average wage of a seasonal or part time worker is 150% of the wage of a permanent company worker. Remember that seasonal or part time staff is like the permanent staff affected by absenteeism and strikes.",
+    "conditions": [
+      "If the number of M1 and M2 machines requires more workers than the present permanent staff, the seasonal or part time workers will be automatically called."
+    ],
+    "exceptions": [
+      "However the total number of seasonal or part time workers per M1 and M2 operational machines cannot exceed 20."
+    ],
+    "related_decisions": [
+      89,
+      90,
+      94
+    ],
+    "affected_variables": [
+      "4.4.1.1. Cost of seasonal or part time staff (cf. also supra § 4.1.2)"
+    ],
+    "source_page": 41,
+    "source_pages": [
+      41
+    ],
+    "source_section": "4.4.1.1",
+    "certainty": "binding, read conditions",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C050",
+    "rule_id": "R0275",
+    "category": "threshold",
+    "statement": "You schedule overtime when the production required on a type of machine exceeds that of the maximum theoretical capacity. Absenteeism affects scheduled overtime in the same way as normal hours. When, because of absenteeism, the required production exceeds the real production capacity, overtime automatically compensates for this absenteeism within the limit of the available overtime. Remember that total overtime executed by the staff after scheduling or as compensation on lines M1 and M2 can never exceed 30% of the normal working hours.",
+    "original_excerpt": "You schedule overtime when the production required on a type of machine exceeds that of the maximum theoretical capacity. Absenteeism affects scheduled overtime in the same way as normal hours. When, because of absenteeism, the required production exceeds the real production capacity, overtime automatically compensates for this absenteeism within the limit of the available overtime. Remember that total overtime executed by the staff after scheduling or as compensation on lines M1 and M2 can never exceed 30% of the normal working hours.",
+    "conditions": [
+      "You schedule overtime when the production required on a type of machine exceeds that of the maximum theoretical capacity."
+    ],
+    "exceptions": [],
+    "related_decisions": [
+      13,
+      24,
+      33,
+      44,
+      53,
+      64,
+      89,
+      90,
+      94
+    ],
+    "affected_variables": [
+      "4.4.2. Cost of overtime (cf. § 3.4.2.1)"
+    ],
+    "source_page": 42,
+    "source_pages": [
+      42
+    ],
+    "source_section": "4.4.2",
+    "certainty": "binding, read conditions",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C051",
+    "rule_id": "R0277",
+    "category": "prohibition",
+    "statement": "Personnel absenteeism affects all the workers present in the workshops, whether permanent or seasonal. It also affects overtime scheduled. You cannot compensate for absenteeism by calling excess staff to duty.",
+    "original_excerpt": "Personnel absenteeism affects all the workers present in the workshops, whether permanent or seasonal. It also affects overtime scheduled. You cannot compensate for absenteeism by calling excess staff to duty.",
+    "conditions": [],
+    "exceptions": [],
+    "related_decisions": [
+      89,
+      90,
+      94
+    ],
+    "affected_variables": [
+      "4.5.1. Personnel"
+    ],
+    "source_page": 42,
+    "source_pages": [
+      42
+    ],
+    "source_section": "4.5.1",
+    "certainty": "binding, read conditions",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C052",
+    "rule_id": "R0281",
+    "category": "obligation",
+    "statement": "The company staff is entitled to, in compliance with the ruling legislation in the game, paid vacation. The annual allocation of employee vacations is stable. The rate of paid leave is 3.5 % of the legal working hours during the first quarter (periods -3, 1 and 5), 4 % during the second quarter (periods -2, 2 and 6), 21 % during the third quarter (periods 3 and 7) and around 4.5 % during the last quarter (periods 0, 4 and 8). The staff therefore disposes of an average payroll of 8.25% attributed to paid leave. A wise distribution of paid holiday leaves for each quarter enables you to run the company year round.",
+    "original_excerpt": "The company staff is entitled to, in compliance with the ruling legislation in the game, paid vacation. The annual allocation of employee vacations is stable. The rate of paid leave is 3.5 % of the legal working hours during the first quarter (periods -3, 1 and 5), 4 % during the second quarter (periods -2, 2 and 6), 21 % during the third quarter (periods 3 and 7) and around 4.5 % during the last quarter (periods 0, 4 and 8). The staff therefore disposes of an average payroll of 8.25% attributed to paid leave. A wise distribution of paid holiday leaves for each quarter enables you to run the company year round.",
+    "conditions": [],
+    "exceptions": [],
+    "related_decisions": [
+      89,
+      90,
+      94
+    ],
+    "affected_variables": [
+      "4.7. Paid vacation"
+    ],
+    "source_page": 43,
+    "source_pages": [
+      43
+    ],
+    "source_section": "4.7",
+    "certainty": "binding, read conditions",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C053",
+    "rule_id": "R0311",
+    "category": "threshold",
+    "statement": "The company can decide on the distribution of dividends. It decides on a total amount which is divided between all the shareholders in proportion to the number of shares held. The ruling regulation in the game limits the distribution of the dividends during a period Q to a maximum of 10 % of the provisions which appear in the last balance sheet (published at the end of period Q-1), increased or decreased by the result of the corresponding period (Q-1). The dividends are paid during the quarter they are declared.",
+    "original_excerpt": "The company can decide on the distribution of dividends. It decides on a total amount which is divided between all the shareholders in proportion to the number of shares held. The ruling regulation in the game limits the distribution of the dividends during a period Q to a maximum of 10 % of the provisions which appear in the last balance sheet (published at the end of period Q-1), increased or decreased by the result of the corresponding period (Q-1). The dividends are paid during the quarter they are declared.",
+    "conditions": [
+      "Q distribution, use Q−1 accounts"
+    ],
+    "exceptions": [
+      "Verify base called provisions on p.46"
+    ],
+    "related_decisions": [
+      105
+    ],
+    "affected_variables": [
+      "5.1.1.1.4. Dividends (Decision n 105)"
+    ],
+    "source_page": 46,
+    "source_pages": [
+      46
+    ],
+    "source_section": "5.1.1.1.4",
+    "certainty": "binding, read conditions",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C054",
+    "rule_id": "R0315",
+    "category": "prohibition",
+    "statement": "All stock market operations are done on the Stock Exchange through specialized dealers. Direct transactions between companies are forbidden in the game. Also the companies cannot directly subscribe to capital increases. In the latter case, the subscription rights linked to old shares held are automatically sold on the market if necessary.",
+    "original_excerpt": "All stock market operations are done on the Stock Exchange through specialized dealers. Direct transactions between companies are forbidden in the game. Also the companies cannot directly subscribe to capital increases. In the latter case, the subscription rights linked to old shares held are automatically sold on the market if necessary.",
+    "conditions": [
+      "In the latter case, the subscription rights linked to old shares held are automatically sold on the market if necessary."
+    ],
+    "exceptions": [],
+    "related_decisions": [
+      131,
+      132,
+      133,
+      134,
+      135
+    ],
+    "affected_variables": [
+      "5.1.1.2. Stock exchange and financial market"
+    ],
+    "source_page": 47,
+    "source_pages": [
+      47
+    ],
+    "source_section": "5.1.1.2",
+    "certainty": "binding, read conditions",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C055",
+    "rule_id": "R0317",
+    "category": "threshold",
+    "statement": "All acquisitions that are more than 10 % of the registered share capital of a company are the subject of publication in the M.C.S.E.O. newsletter. Furthermore, the legislation relating to the control of the economic concentration in principal forbids all acquisition of holdings of more than 30% of the registered capital of a rival firm.",
+    "original_excerpt": "All acquisitions that are more than 10 % of the registered share capital of a company are the subject of publication in the M.C.S.E.O. newsletter. Furthermore, the legislation relating to the control of the economic concentration in principal forbids all acquisition of holdings of more than 30% of the registered capital of a rival firm.",
+    "conditions": [],
+    "exceptions": [],
+    "related_decisions": [
+      131,
+      132,
+      133,
+      134,
+      135
+    ],
+    "affected_variables": [
+      "5.1.1.2. Stock exchange and financial market"
+    ],
+    "source_page": 47,
+    "source_pages": [
+      47
+    ],
+    "source_section": "5.1.1.2",
+    "certainty": "binding, read conditions",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C056",
+    "rule_id": "R0325",
+    "category": "obligation",
+    "statement": "The terms of payment are imposed on you by your suppliers and you cannot act on them.",
+    "original_excerpt": "The terms of payment are imposed on you by your suppliers and you cannot act on them.",
+    "conditions": [],
+    "exceptions": [],
+    "related_decisions": [
+      80,
+      81,
+      82,
+      83
+    ],
+    "affected_variables": [
+      "5.2.1.2. Management of supplier accounts"
+    ],
+    "source_page": 48,
+    "source_pages": [
+      48
+    ],
+    "source_section": "5.2.1.2",
+    "certainty": "binding, read conditions",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C057",
+    "rule_id": "R0329",
+    "category": "obligation",
+    "statement": "The authorities decided to modernize company finances market which will take effect from period 2 (introduced in period 1). The short and long term interest rates practiced by the banks were until now identical for all companies that borrowed. The government has summoned the best brains in the country by asking internationally recognized finance professors to create a rating agency whose assessments will become mandatory for all firms. Named FIN007, this agency will write a memo which will adjust the basic borrowing rates published elsewhere. Only the short and long term rates will be modulated. The rates established on basic rates (rate of bank discounts, overdraft rate) will not be affected by this modulation.",
+    "original_excerpt": "The authorities decided to modernize company finances market which will take effect from period 2 (introduced in period 1). The short and long term interest rates practiced by the banks were until now identical for all companies that borrowed. The government has summoned the best brains in the country by asking internationally recognized finance professors to create a rating agency whose assessments will become mandatory for all firms. Named FIN007, this agency will write a memo which will adjust the basic borrowing rates published elsewhere. Only the short and long term rates will be modulated. The rates established on basic rates (rate of bank discounts, overdraft rate) will not be affected by this modulation.",
+    "conditions": [
+      "FIN007 announced in P1, modulation starts in P2"
+    ],
+    "exceptions": [
+      "Only short and long term borrowing rates modulated"
+    ],
+    "related_decisions": [
+      103
+    ],
+    "affected_variables": [
+      "5.2.2. Bank loans and assistance"
+    ],
+    "source_page": 48,
+    "source_pages": [
+      48
+    ],
+    "source_section": "5.2.2",
+    "certainty": "binding, read conditions",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C058",
+    "rule_id": "R0331",
+    "category": "threshold",
+    "statement": "Your company can borrow long term loans (lasting more than a quarter).You can choose the duration of the reimbursement of the loan, up to eight periods at most. The total amount of long term loans cannot exceed 40% of the amount of equity capital entered in the last published balance sheet. The maximum amount appears brightly on screen 11 under « MESSAGES».",
+    "original_excerpt": "Your company can borrow long term loans (lasting more than a quarter).You can choose the duration of the reimbursement of the loan, up to eight periods at most. The total amount of long term loans cannot exceed 40% of the amount of equity capital entered in the last published balance sheet. The maximum amount appears brightly on screen 11 under « MESSAGES».",
+    "conditions": [
+      "Outstanding long term loans, last balance sheet"
+    ],
+    "exceptions": [
+      "Initial exceptional loan, see pp.48–49"
+    ],
+    "related_decisions": [
+      97,
+      98,
+      103,
+      106
+    ],
+    "affected_variables": [
+      "5.2.2.1.1. Principle"
+    ],
+    "source_page": 48,
+    "source_pages": [
+      48
+    ],
+    "source_section": "5.2.2.1.1",
+    "certainty": "binding, read conditions",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C059",
+    "rule_id": "R0337",
+    "category": "prohibition",
+    "statement": "A loan borrowed before period -3 cannot be repaid early.",
+    "original_excerpt": "A loan borrowed before period -3 cannot be repaid early.",
+    "conditions": [],
+    "exceptions": [],
+    "related_decisions": [
+      97,
+      98,
+      103,
+      106
+    ],
+    "affected_variables": [
+      "5.2.2.1.3. Early repayment (Decision n 106)"
+    ],
+    "source_page": 49,
+    "source_pages": [
+      49
+    ],
+    "source_section": "5.2.2.1.3",
+    "certainty": "binding, read conditions",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C060",
+    "rule_id": "R0338",
+    "category": "threshold",
+    "statement": "It is technically not possible to have more than four long term loans simultaneously running in addition to the initial exceptional loan. A first one (2 000K€ borrowed during period -3) has already been committed for which there remain six periods of reimbursement in period 0. A long term loan entirely paid creates the possibility of a new loan. Keep in mind that there is a limit to long term indebtedness that the banks can allow (cf. supra § 5.2.2.1.1).",
+    "original_excerpt": "It is technically not possible to have more than four long term loans simultaneously running in addition to the initial exceptional loan. A first one (2 000K€ borrowed during period -3) has already been committed for which there remain six periods of reimbursement in period 0. A long term loan entirely paid creates the possibility of a new loan. Keep in mind that there is a limit to long term indebtedness that the banks can allow (cf. supra § 5.2.2.1.1).",
+    "conditions": [],
+    "exceptions": [
+      "Initial loan outside the count"
+    ],
+    "related_decisions": [
+      97,
+      98,
+      103,
+      106
+    ],
+    "affected_variables": [
+      "5.2.2.1.4. Limitation of the number of simultaneous long term loans"
+    ],
+    "source_page": 49,
+    "source_pages": [
+      49
+    ],
+    "source_section": "5.2.2.1.4",
+    "certainty": "binding, read conditions",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C061",
+    "rule_id": "R0340",
+    "category": "threshold",
+    "statement": "Your company can, if it so wishes, draft part of its bills. Your banker sets for each period the maximum percentage of bills that can be presented. Within this limit, you can decide each quarter to discount some of the drafts in the portfolio, representing a total amount that you will have set in K€. The drafts are presented to the bank according to their maturity in order to limit the number of days of interest payments. Hence, the cost of the bank discount adds up to 0.9 times the basic short-term credit rate; it therefore varies with the financial situation. This rate is not adjusted by the rating obtained by the FIN007 agency (cf. infra § 5.2.2.3)",
+    "original_excerpt": "Your company can, if it so wishes, draft part of its bills. Your banker sets for each period the maximum percentage of bills that can be presented. Within this limit, you can decide each quarter to discount some of the drafts in the portfolio, representing a total amount that you will have set in K€. The drafts are presented to the bank according to their maturity in order to limit the number of days of interest payments. Hence, the cost of the bank discount adds up to 0.9 times the basic short-term credit rate; it therefore varies with the financial situation. This rate is not adjusted by the rating obtained by the FIN007 agency (cf. infra § 5.2.2.3)",
+    "conditions": [
+      "Your company can, if it so wishes, draft part of its bills."
+    ],
+    "exceptions": [],
+    "related_decisions": [
+      97,
+      98,
+      102,
+      103,
+      123,
+      124
+    ],
+    "affected_variables": [
+      "5.2.2.2.1. Mobilization of debts (Bank discount: Decision n 103) - Discount rate"
+    ],
+    "source_page": 49,
+    "source_pages": [
+      49
+    ],
+    "source_section": "5.2.2.2.1",
+    "certainty": "binding, read conditions",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C062",
+    "rule_id": "R0342",
+    "category": "threshold",
+    "statement": "In period 0, your company has obtained the agreement of its banker for a maximum quarterly discount equal to 50% of its turnover. This rate will remain valid by tacit agreement as long as the banker will not have communicated changes via the memo on the economic situation.",
+    "original_excerpt": "In period 0, your company has obtained the agreement of its banker for a maximum quarterly discount equal to 50% of its turnover. This rate will remain valid by tacit agreement as long as the banker will not have communicated changes via the memo on the economic situation.",
+    "conditions": [
+      "Until banker changes ceiling"
+    ],
+    "exceptions": [],
+    "related_decisions": [
+      97,
+      98,
+      102,
+      103,
+      123,
+      124
+    ],
+    "affected_variables": [
+      "5.2.2.2.1. Mobilization of debts (Bank discount: Decision n 103) - Discount rate"
+    ],
+    "source_page": 49,
+    "source_pages": [
+      49
+    ],
+    "source_section": "5.2.2.2.1",
+    "certainty": "binding, read conditions",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C063",
+    "rule_id": "R0343",
+    "category": "threshold",
+    "statement": "The short term loan (loan for one quarter) is available immediately upon request. Its amount is limited to 50% of the total amount of the stocks of finished goods and raw materials listed in the last published balance sheet. The maximum amount appears brightly on screen 11 under « MESSAGES».",
+    "original_excerpt": "The short term loan (loan for one quarter) is available immediately upon request. Its amount is limited to 50% of the total amount of the stocks of finished goods and raw materials listed in the last published balance sheet. The maximum amount appears brightly on screen 11 under « MESSAGES».",
+    "conditions": [
+      "Last published balance sheet"
+    ],
+    "exceptions": [],
+    "related_decisions": [
+      97,
+      98,
+      102,
+      103,
+      123,
+      124
+    ],
+    "affected_variables": [
+      "5.2.2.2.2. Short term loan (Decision n 102)"
+    ],
+    "source_page": 50,
+    "source_pages": [
+      50
+    ],
+    "source_section": "5.2.2.2.2",
+    "certainty": "binding, read conditions",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C064",
+    "rule_id": "R0346",
+    "category": "threshold",
+    "statement": "However, if your total short term bank debt (short term debt and overdraft) becomes superior to the amount of your equity capital (registered capital and reserve accounts) which appears in the last published balance sheet, this automatic overdraft will be immediately terminated by your banker and your company will be declared bankrupt and you may have to file for bankruptcy (cf. infra § 5.4).",
+    "original_excerpt": "However, if your total short term bank debt (short term debt and overdraft) becomes superior to the amount of your equity capital (registered capital and reserve accounts) which appears in the last published balance sheet, this automatic overdraft will be immediately terminated by your banker and your company will be declared bankrupt and you may have to file for bankruptcy (cf. infra § 5.4).",
+    "conditions": [
+      "Short term debt + overdraft compared to capital and reserves"
+    ],
+    "exceptions": [
+      "Court and exceptional relief p.55"
+    ],
+    "related_decisions": [
+      97,
+      98,
+      102,
+      103,
+      123,
+      124
+    ],
+    "affected_variables": [
+      "5.2.2.2.3. Overdraft - Overdraft rate"
+    ],
+    "source_page": 50,
+    "source_pages": [
+      50
+    ],
+    "source_section": "5.2.2.2.3",
+    "certainty": "binding, read conditions",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C065",
+    "rule_id": "R0357",
+    "category": "strict constraint",
+    "statement": "The company decides to issue new 20€ nominal shares on the stock market, offered at issuing price, Pi, which cannot be below the nominal value. This increase is subscribed on the market by the public, excluding competing firms; if the latter wishes to purchase shares from the issuing company, they can buy them on the secondary market. The issuing firm sustains a fixed cost proportional to the number of shares offered on the market. In the game, the result of a capital increase is either a complete failure (no share proposed is subscribed), or a total success (all the shares proposed are subscribed).",
+    "original_excerpt": "The company decides to issue new 20€ nominal shares on the stock market, offered at issuing price, Pi, which cannot be below the nominal value. This increase is subscribed on the market by the public, excluding competing firms; if the latter wishes to purchase shares from the issuing company, they can buy them on the secondary market. The issuing firm sustains a fixed cost proportional to the number of shares offered on the market. In the game, the result of a capital increase is either a complete failure (no share proposed is subscribed), or a total success (all the shares proposed are subscribed).",
+    "conditions": [
+      "This increase is subscribed on the market by the public, excluding competing firms; if the latter wishes to purchase shares from the issuing company, they can buy them on the secondary market."
+    ],
+    "exceptions": [
+      "Check issuer share price and authorization"
+    ],
+    "related_decisions": [
+      107,
+      108
+    ],
+    "affected_variables": [
+      "5.2.3.1. General principle of capital increase"
+    ],
+    "source_page": 51,
+    "source_pages": [
+      51
+    ],
+    "source_section": "5.2.3.1",
+    "certainty": "binding, read conditions",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C066",
+    "rule_id": "R0358",
+    "category": "obligation",
+    "statement": "A capital increase must be accompanied by a visa from M.C.S.E.O. which will automatically be granted or refused (the procedure is directly launched by your decision to issue new shares). The M.C.S.E.O. decision will be published on screen 11 in « Messages ». The companies whose stock price is inferior to the nominal value cannot proceed to a capital increase.",
+    "original_excerpt": "A capital increase must be accompanied by a visa from M.C.S.E.O. which will automatically be granted or refused (the procedure is directly launched by your decision to issue new shares). The M.C.S.E.O. decision will be published on screen 11 in « Messages ». The companies whose stock price is inferior to the nominal value cannot proceed to a capital increase.",
+    "conditions": [],
+    "exceptions": [],
+    "related_decisions": [
+      107,
+      108
+    ],
+    "affected_variables": [
+      "5.2.3.1. General principle of capital increase"
+    ],
+    "source_page": 51,
+    "source_pages": [
+      51
+    ],
+    "source_section": "5.2.3.1",
+    "certainty": "binding, read conditions",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C067",
+    "rule_id": "R0359",
+    "category": "threshold",
+    "statement": "The number of new shares offered at the time of a capital increase cannot exceed 20% of the total number of shares previously issued by the issuing firm at the launch of the operation.",
+    "original_excerpt": "The number of new shares offered at the time of a capital increase cannot exceed 20% of the total number of shares previously issued by the issuing firm at the launch of the operation.",
+    "conditions": [
+      "Share count before operation"
+    ],
+    "exceptions": [],
+    "related_decisions": [
+      107,
+      108
+    ],
+    "affected_variables": [
+      "5.2.3.1. General principle of capital increase"
+    ],
+    "source_page": 51,
+    "source_pages": [
+      51
+    ],
+    "source_section": "5.2.3.1",
+    "certainty": "binding, read conditions",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C068",
+    "rule_id": "R0365",
+    "category": "prohibition",
+    "statement": "In the game, companies cannot directly subscribe to the capital increase, their subscription rights are automatically sold on the Stock Exchange. The amount of this sale is known only retrospectively as it depends on the result of capital increase.",
+    "original_excerpt": "In the game, companies cannot directly subscribe to the capital increase, their subscription rights are automatically sold on the Stock Exchange. The amount of this sale is known only retrospectively as it depends on the result of capital increase.",
+    "conditions": [],
+    "exceptions": [],
+    "related_decisions": [
+      107,
+      108
+    ],
+    "affected_variables": [
+      "5.2.3.3.3. Subscription rights"
+    ],
+    "source_page": 52,
+    "source_pages": [
+      52
+    ],
+    "source_section": "5.2.3.3.3",
+    "certainty": "binding, read conditions",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C069",
+    "rule_id": "R0366",
+    "category": "strict constraint",
+    "statement": "If a company is driven to significant restructuring to avoid bankruptcy, it benefits from a capital inflow by the public authorities, the amount of stock bought by the public appears as a collection under “CAPITAL INCREASE” and in the balance sheet in “STOCK PURCHASED BY PUBLIC AUTHORITIES” of the liabilities. The listing of the company stock is then automatically suspended and transaction on the share is no longer possible. The shares of the firm held by competing companies are valued at the last published stock market price. This procedure is not a right and is only exceptional. It can only be executed by the administrator of the game.",
+    "original_excerpt": "If a company is driven to significant restructuring to avoid bankruptcy, it benefits from a capital inflow by the public authorities, the amount of stock bought by the public appears as a collection under “CAPITAL INCREASE” and in the balance sheet in “STOCK PURCHASED BY PUBLIC AUTHORITIES” of the liabilities. The listing of the company stock is then automatically suspended and transaction on the share is no longer possible. The shares of the firm held by competing companies are valued at the last published stock market price. This procedure is not a right and is only exceptional. It can only be executed by the administrator of the game.",
+    "conditions": [
+      "If a company is driven to significant restructuring to avoid bankruptcy, it benefits from a capital inflow by the public authorities, the amount of stock bought by the public appears as a collection under “CAPITAL INCREASE” and in the balance sheet in “STOCK PURCHASED BY PUBLIC AUTHORITIES” of the liabilities."
+    ],
+    "exceptions": [],
+    "related_decisions": [],
+    "affected_variables": [
+      "5.2.3.4. Stock purchased by public authorities (cf. § 5.4)"
+    ],
+    "source_page": 52,
+    "source_pages": [
+      52
+    ],
+    "source_section": "5.2.3.4",
+    "certainty": "binding, read conditions",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C070",
+    "rule_id": "R0369",
+    "category": "threshold",
+    "statement": "If at the end of the period, your funds exceed this value by over 200 000€, the surplus will automatically be placed by your bank in short-term receipts amounting to 200 000€.",
+    "original_excerpt": "If at the end of the period, your funds exceed this value by over 200 000€, the surplus will automatically be placed by your bank in short-term receipts amounting to 200 000€.",
+    "conditions": [
+      "If at the end of the period, your funds exceed this value by over 200 000€, the surplus will automatically be placed by your bank in short-term receipts amounting to 200 000€."
+    ],
+    "exceptions": [],
+    "related_decisions": [
+      123,
+      124
+    ],
+    "affected_variables": [
+      "5.3.1. The short term investments: the short-term receipts"
+    ],
+    "source_page": 53,
+    "source_pages": [
+      53
+    ],
+    "source_section": "5.3.1",
+    "certainty": "binding, read conditions",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C071",
+    "rule_id": "R0372",
+    "category": "threshold",
+    "statement": "A company can buy stocks from competing companies if the percentage of registered share capital held does not exceed 30 % of total shares of the competing firms. Yet you only have a minority of shares and the stock you purchased gives you no right to control management.",
+    "original_excerpt": "A company can buy stocks from competing companies if the percentage of registered share capital held does not exceed 30 % of total shares of the competing firms. Yet you only have a minority of shares and the stock you purchased gives you no right to control management.",
+    "conditions": [
+      "A company can buy stocks from competing companies if the percentage of registered share capital held does not exceed 30 % of total shares of the competing firms."
+    ],
+    "exceptions": [],
+    "related_decisions": [
+      131,
+      132,
+      133,
+      134,
+      135
+    ],
+    "affected_variables": [
+      "5.3.2. Buying stock by trading on the Stock exchange – Stock market transactions (Decisions n 108 to 112)"
+    ],
+    "source_page": 53,
+    "source_pages": [
+      53
+    ],
+    "source_section": "5.3.2",
+    "certainty": "binding, read conditions",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C072",
+    "rule_id": "R0374",
+    "category": "prohibition",
+    "statement": "However, in period 1, these operations are not authorized by the M.C.S.E.O. They should be starting from period 3 onwards.",
+    "original_excerpt": "However, in period 1, these operations are not authorized by the M.C.S.E.O. They should be starting from period 3 onwards.",
+    "conditions": [
+      "P1 prohibition. P3 is an expectation only"
+    ],
+    "exceptions": [
+      "Check current authorization"
+    ],
+    "related_decisions": [
+      131,
+      132,
+      133,
+      134,
+      135
+    ],
+    "affected_variables": [
+      "5.3.2. Buying stock by trading on the Stock exchange – Stock market transactions (Decisions n 108 to 112)"
+    ],
+    "source_page": 53,
+    "source_pages": [
+      53
+    ],
+    "source_section": "5.3.2",
+    "certainty": "binding, read conditions",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C073",
+    "rule_id": "R0378",
+    "category": "prohibition",
+    "statement": "The ruling regulation at the beginning of game forbids self-control operations, i.e. a company cannot buy back its own shares. In addition, the maximum purchase amount of a share cannot exceed, over a period, 15 % of the registered share capital of the targeted firm.",
+    "original_excerpt": "The ruling regulation at the beginning of game forbids self-control operations, i.e. a company cannot buy back its own shares. In addition, the maximum purchase amount of a share cannot exceed, over a period, 15 % of the registered share capital of the targeted firm.",
+    "conditions": [],
+    "exceptions": [],
+    "related_decisions": [
+      131,
+      132,
+      133,
+      134,
+      135
+    ],
+    "affected_variables": [
+      "5.3.2.1. General principle of stock exchange transactions. Declaration of exceeding threshold. Execution limit of the orders. Prohibition of self-control."
+    ],
+    "source_page": 53,
+    "source_pages": [
+      53
+    ],
+    "source_section": "5.3.2.1",
+    "certainty": "binding, read conditions",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C074",
+    "rule_id": "R0380",
+    "category": "threshold",
+    "statement": "News of purchasing more than 10 % of the stock of a firm is subject to publication in the stock market newsletter (screen 13). The information on the amount of stock purchased is published automatically as long as a firm controls 10% or more of the registered share capital of another. Takeovers (which occur when a company buys more than 30 % of the capital) are forbidden by the rules implemented in the game. Stock market regulation limits stock purchasing in order to avoid takeovers, however, in the rare case that a takeover should become authorized (which they are currently not). In the case of an overrun, the M.C.S.E.O. has the power to freeze litigious purchases of shares and to inflict a penalty equal to the value of excess purchases demanded (and not granted) worth 400 000 € (period -3 value). In period 1 and 2 stock purchasing is forbidden under the penalty explained above.",
+    "original_excerpt": "News of purchasing more than 10 % of the stock of a firm is subject to publication in the stock market newsletter (screen 13). The information on the amount of stock purchased is published automatically as long as a firm controls 10% or more of the registered share capital of another. Takeovers (which occur when a company buys more than 30 % of the capital) are forbidden by the rules implemented in the game. Stock market regulation limits stock purchasing in order to avoid takeovers, however, in the rare case that a takeover should become authorized (which they are currently not). In the case of an overrun, the M.C.S.E.O. has the power to freeze litigious purchases of shares and to inflict a penalty equal to the value of excess purchases demanded (and not granted) worth 400 000 € (period -3 value). In period 1 and 2 stock purchasing is forbidden under the penalty explained above.",
+    "conditions": [
+      "Check p.76 for exact equality"
+    ],
+    "exceptions": [
+      "Conflicting threshold wording p.54 vs p.76"
+    ],
+    "related_decisions": [
+      131,
+      132,
+      133,
+      134,
+      135
+    ],
+    "affected_variables": [
+      "5.3.2.1. General principle of stock exchange transactions. Declaration of exceeding threshold. Execution limit of the orders. Prohibition of self-control."
+    ],
+    "source_page": 53,
+    "source_pages": [
+      53,
+      54
+    ],
+    "source_section": "5.3.2.1",
+    "certainty": "binding, read conditions",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C075",
+    "rule_id": "R0382",
+    "category": "threshold",
+    "statement": "For each share listed on the Stock Exchange, the company indicates the number of shares it wishes to buy or to sell for the best. The effects of an order at best given in period Q only becomes known along with the results of the period, i.e. at the beginning of the Q+1 period. The rates at which the orders were executed are not known beforehand, they will be known from the result of the interaction of the decisions of all the operators on the financial market. Nevertheless, the stock market regulation results from the fact that no one can buy or sell in one period more than 15% of the shares of another firm. If such were to be the case, the transactions would be frozen at 15% without the prejudice of the penalty which the M.C.S.E.O. could inflict. Naturally, this measure has an impact on the volatility of the share over a period.",
+    "original_excerpt": "For each share listed on the Stock Exchange, the company indicates the number of shares it wishes to buy or to sell for the best. The effects of an order at best given in period Q only becomes known along with the results of the period, i.e. at the beginning of the Q+1 period. The rates at which the orders were executed are not known beforehand, they will be known from the result of the interaction of the decisions of all the operators on the financial market. Nevertheless, the stock market regulation results from the fact that no one can buy or sell in one period more than 15% of the shares of another firm. If such were to be the case, the transactions would be frozen at 15% without the prejudice of the penalty which the M.C.S.E.O. could inflict. Naturally, this measure has an impact on the volatility of the share over a period.",
+    "conditions": [
+      "If such were to be the case, the transactions would be frozen at 15% without the prejudice of the penalty which the M.C.S.E.O. could inflict."
+    ],
+    "exceptions": [
+      "Nevertheless, the stock market regulation results from the fact that no one can buy or sell in one period more than 15% of the shares of another firm."
+    ],
+    "related_decisions": [
+      131,
+      132,
+      133,
+      134,
+      135
+    ],
+    "affected_variables": [
+      "5.3.2.2. Placing purchase and sale orders"
+    ],
+    "source_page": 54,
+    "source_pages": [
+      54
+    ],
+    "source_section": "5.3.2.2",
+    "certainty": "binding, read conditions",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C076",
+    "rule_id": "R0387",
+    "category": "threshold",
+    "statement": "Your automatic overdraft facility(cf. § 5.2.2.2.3) can automatically be terminated by your banker and your company can be declared bankrupt if the total of your short term banking debt (short term debt and overdraft) become superior to the amount of your equity capital (registered share capital and reserves) which appear in the last balance sheet published. If another solution is not found, suspension of payments will lead to bankruptcy. The commercial court can pronounce the temporary suspension of the legal actions of unpaid creditors to allow time to implement restructuring decisions if they turn out to be credible.",
+    "original_excerpt": "Your automatic overdraft facility(cf. § 5.2.2.2.3) can automatically be terminated by your banker and your company can be declared bankrupt if the total of your short term banking debt (short term debt and overdraft) become superior to the amount of your equity capital (registered share capital and reserves) which appear in the last balance sheet published. If another solution is not found, suspension of payments will lead to bankruptcy. The commercial court can pronounce the temporary suspension of the legal actions of unpaid creditors to allow time to implement restructuring decisions if they turn out to be credible.",
+    "conditions": [
+      "Your automatic overdraft facility(cf. § 5.2.2.2.3) can automatically be terminated by your banker and your company can be declared bankrupt if the total of your short term banking debt (short term debt and overdraft) become superior to the amount of your equity capital (registered share capital and reserves) which appear in the last balance sheet published.",
+      "If another solution is not found, suspension of payments will lead to bankruptcy.",
+      "The commercial court can pronounce the temporary suspension of the legal actions of unpaid creditors to allow time to implement restructuring decisions if they turn out to be credible."
+    ],
+    "exceptions": [],
+    "related_decisions": [
+      102
+    ],
+    "affected_variables": [
+      "5.4. Suspension of payment - Company bankruptcy"
+    ],
+    "source_page": 55,
+    "source_pages": [
+      55
+    ],
+    "source_section": "5.4",
+    "certainty": "binding, read conditions",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C077",
+    "rule_id": "R0429",
+    "category": "strict constraint",
+    "statement": "This account represents the labor expenses (cf. § 4.3.1), namely, in period -3, 45% of the total company payroll. Both direct and indirect advantages that you can grant the staff (cf. § 4.3.2) are subject to this cost. No social advantages have been granted by your predecessors (cf. decisions and results of the periods -3 to 0). Bear in mind that the new advantages granted would be considered as benefits earned and that it will no longer be possible to cancel or to reduce them. The labor expenses of a period are disbursed at the end of one period.",
+    "original_excerpt": "This account represents the labor expenses (cf. § 4.3.1), namely, in period -3, 45% of the total company payroll. Both direct and indirect advantages that you can grant the staff (cf. § 4.3.2) are subject to this cost. No social advantages have been granted by your predecessors (cf. decisions and results of the periods -3 to 0). Bear in mind that the new advantages granted would be considered as benefits earned and that it will no longer be possible to cancel or to reduce them. The labor expenses of a period are disbursed at the end of one period.",
+    "conditions": [],
+    "exceptions": [],
+    "related_decisions": [
+      71,
+      72,
+      75,
+      76,
+      94,
+      95,
+      101
+    ],
+    "affected_variables": [
+      "6.1.1.3.2. “WELFARE COSTS”"
+    ],
+    "source_page": 59,
+    "source_pages": [
+      59
+    ],
+    "source_section": "6.1.1.3.2",
+    "certainty": "binding, read conditions",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C078",
+    "rule_id": "R0438",
+    "category": "strict constraint",
+    "statement": "This account registers the losses on debts that have become unredeemable. They are evaluated for each period at 1% of the turnover taxes attained during the previous quarter. The VAT on unredeemable debts is paid to the State and is not retrievable.",
+    "original_excerpt": "This account registers the losses on debts that have become unredeemable. They are evaluated for each period at 1% of the turnover taxes attained during the previous quarter. The VAT on unredeemable debts is paid to the State and is not retrievable.",
+    "conditions": [],
+    "exceptions": [],
+    "related_decisions": [
+      11,
+      21,
+      22,
+      31,
+      41,
+      42,
+      51,
+      61,
+      62
+    ],
+    "affected_variables": [
+      "6.1.1.5.1. “EXCEPTIONAL EXPENSES ON ADMINISTRATION OPERATIONS”"
+    ],
+    "source_page": 60,
+    "source_pages": [
+      60
+    ],
+    "source_section": "6.1.1.5.1",
+    "certainty": "binding, read conditions",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C079",
+    "rule_id": "R0460",
+    "category": "strict constraint",
+    "statement": "In period -5, the firm has granted a 1 480 000 € loan to a company from abroad as part of an assistance agreement, at a rate of 2 % per quarter. The repayment is not expected before 4 years and it cannot be requested before this deadline.",
+    "original_excerpt": "In period -5, the firm has granted a 1 480 000 € loan to a company from abroad as part of an assistance agreement, at a rate of 2 % per quarter. The repayment is not expected before 4 years and it cannot be requested before this deadline.",
+    "conditions": [],
+    "exceptions": [],
+    "related_decisions": [],
+    "affected_variables": [
+      "6.2.1.2. “FINANCIAL ASSETS” accounts"
+    ],
+    "source_page": 63,
+    "source_pages": [
+      63
+    ],
+    "source_section": "6.2.1.2",
+    "certainty": "binding, read conditions",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C080",
+    "rule_id": "R0483",
+    "category": "strict constraint",
+    "statement": "In the game, for reasons of pedagogical simplification, only the raw materials, the new machines and the finished goods are subject to VAT. The M1 machines are sold internationally on the second hand market and are therefore not subjected to VAT. Keep in mind that the VAT rate applicable is uniformly 20 % on pre-tax prices. This rate is unique: it applies to all the stages of the economic network.",
+    "original_excerpt": "In the game, for reasons of pedagogical simplification, only the raw materials, the new machines and the finished goods are subject to VAT. The M1 machines are sold internationally on the second hand market and are therefore not subjected to VAT. Keep in mind that the VAT rate applicable is uniformly 20 % on pre-tax prices. This rate is unique: it applies to all the stages of the economic network.",
+    "conditions": [],
+    "exceptions": [
+      "Used M1 sold abroad outside VAT"
+    ],
+    "related_decisions": [
+      91
+    ],
+    "affected_variables": [
+      "6.4.1. VAT in the game"
+    ],
+    "source_page": 65,
+    "source_pages": [
+      65
+    ],
+    "source_section": "6.4.1",
+    "certainty": "binding, read conditions",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C081",
+    "rule_id": "R0484",
+    "category": "obligation",
+    "statement": "In the game, the disbursement of the outstanding VAT on sales is executed one quarter after the delivery of the finished goods and on the sales net of rebates, independent of the actual time of payment and customer’s identity. The total VAT on the sales of the period Q-1 appears in the balance sheet of the period Q-1, in “FISCAL DEBTS” of the liabilities (cf. § 6.2.2.3.2.1). During the following period, this amount is disbursed and appears in “VAT ON Q- 1 SALES” of the disbursements. This simplified rule is designed for ease of setting up your treasury plan. Keep in mind that the VAT on debts that is uncollected (cf. § 6.1.1.5.1) is paid to the State.",
+    "original_excerpt": "In the game, the disbursement of the outstanding VAT on sales is executed one quarter after the delivery of the finished goods and on the sales net of rebates, independent of the actual time of payment and customer’s identity. The total VAT on the sales of the period Q-1 appears in the balance sheet of the period Q-1, in “FISCAL DEBTS” of the liabilities (cf. § 6.2.2.3.2.1). During the following period, this amount is disbursed and appears in “VAT ON Q- 1 SALES” of the disbursements. This simplified rule is designed for ease of setting up your treasury plan. Keep in mind that the VAT on debts that is uncollected (cf. § 6.1.1.5.1) is paid to the State.",
+    "conditions": [
+      "Delivery, including unpaid amounts"
+    ],
+    "exceptions": [],
+    "related_decisions": [
+      11,
+      21,
+      22,
+      31,
+      41,
+      42,
+      51,
+      61,
+      62,
+      103,
+      104
+    ],
+    "affected_variables": [
+      "6.4.2. Disbursement of VAT on sales"
+    ],
+    "source_page": 65,
+    "source_pages": [
+      65
+    ],
+    "source_section": "6.4.2",
+    "certainty": "binding, read conditions",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C082",
+    "rule_id": "R0500",
+    "category": "obligation",
+    "statement": "Other data is directly or indirectly found on the inventory screens. It is reminded that the valuations of inventory is done at weighted average cost since no other method of valuation is legally accepted by the inland revenue in Mirage (which, for those competent in the field, does not prohibit assessing inventory with the FIFO (First In First Out) or LIFO (Last In First Out) methods to throw light on management decisions. However, the fiscal consequences of these methods cannot be brought to the notice of the Inland Revenue which does not authorize them to establish the result legally therefore resulting in the establishment of corporate tax). To calculate the average unit cost, one simply needs to divide the value of the stock by the quantity of units it contains. If you make the calculation for the production of the successive period, you can measure the evolution of the industrial cost price and compare it to inflation or to the evolution of wages. One can also compare the production cost of a period to that of opening inventory (which is a weighed cost) and to the average weighed cost of the units sold during the period, the latter also naturally being the average weighed cost which valorizes the closing inventory of the same product-channel.",
+    "original_excerpt": "Other data is directly or indirectly found on the inventory screens. It is reminded that the valuations of inventory is done at weighted average cost since no other method of valuation is legally accepted by the inland revenue in Mirage (which, for those competent in the field, does not prohibit assessing inventory with the FIFO (First In First Out) or LIFO (Last In First Out) methods to throw light on management decisions. However, the fiscal consequences of these methods cannot be brought to the notice of the Inland Revenue which does not authorize them to establish the result legally therefore resulting in the establishment of corporate tax). To calculate the average unit cost, one simply needs to divide the value of the stock by the quantity of units it contains. If you make the calculation for the production of the successive period, you can measure the evolution of the industrial cost price and compare it to inflation or to the evolution of wages. One can also compare the production cost of a period to that of opening inventory (which is a weighed cost) and to the average weighed cost of the units sold during the period, the latter also naturally being the average weighed cost which valorizes the closing inventory of the same product-channel.",
+    "conditions": [
+      "If you make the calculation for the production of the successive period, you can measure the evolution of the industrial cost price and compare it to inflation or to the evolution of wages."
+    ],
+    "exceptions": [
+      "Management comparisons distinct from tax valuation"
+    ],
+    "related_decisions": [
+      13,
+      14,
+      24,
+      25,
+      33,
+      34,
+      44,
+      45,
+      53,
+      54,
+      64,
+      65
+    ],
+    "affected_variables": [
+      "6.5.2.2. Inventory valuation"
+    ],
+    "source_page": 68,
+    "source_pages": [
+      68
+    ],
+    "source_section": "6.5.2.2",
+    "certainty": "binding, read conditions",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C083",
+    "rule_id": "R0550",
+    "category": "prohibition",
+    "statement": "If you have subscribed to survey F, its consequences are structural, and its implementation can occur only once. One must therefore not renew this survey.",
+    "original_excerpt": "If you have subscribed to survey F, its consequences are structural, and its implementation can occur only once. One must therefore not renew this survey.",
+    "conditions": [
+      "Survey F, first implementation"
+    ],
+    "exceptions": [],
+    "related_decisions": [
+      74
+    ],
+    "affected_variables": [
+      "7.2.6. Survey and intervention on productivity (survey F)"
+    ],
+    "source_page": 75,
+    "source_pages": [
+      75
+    ],
+    "source_section": "7.2.6",
+    "certainty": "binding, read conditions",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C084",
+    "rule_id": "R0555",
+    "category": "obligation",
+    "statement": "If you do not want any surveys, type in “NO” in the boxes “Coded surveys” (decision n° 73 and 74). DO NOT LEAVE THEM BLANK.",
+    "original_excerpt": "If you do not want any surveys, type in “NO” in the boxes “Coded surveys” (decision n° 73 and 74). DO NOT LEAVE THEM BLANK.",
+    "conditions": [
+      "If you do not want any surveys, type in “NO” in the boxes “Coded surveys” (decision n° 73 and 74)."
+    ],
+    "exceptions": [],
+    "related_decisions": [
+      73,
+      74
+    ],
+    "affected_variables": [
+      "7.2.8. Order of coded surveys"
+    ],
+    "source_page": 76,
+    "source_pages": [
+      76
+    ],
+    "source_section": "7.2.8",
+    "certainty": "binding, read conditions",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C085",
+    "rule_id": "R0559",
+    "category": "threshold",
+    "statement": "In case a firm buys up over 10% of the capital of another firm, the amount of stock will also appear on this screen. You are reminded that the strict equality of 10% is not considered as crossing a threshold and does not therefore result in the obligation of a public declaration.",
+    "original_excerpt": "In case a firm buys up over 10% of the capital of another firm, the amount of stock will also appear on this screen. You are reminded that the strict equality of 10% is not considered as crossing a threshold and does not therefore result in the obligation of a public declaration.",
+    "conditions": [
+      "In case a firm buys up over 10% of the capital of another firm, the amount of stock will also appear on this screen."
+    ],
+    "exceptions": [],
+    "related_decisions": [
+      131,
+      132,
+      133,
+      134,
+      135
+    ],
+    "affected_variables": [
+      "7.4. Stock market information"
+    ],
+    "source_page": 76,
+    "source_pages": [
+      76
+    ],
+    "source_section": "7.4",
+    "certainty": "binding, read conditions",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C086",
+    "rule_id": "R0561",
+    "category": "threshold",
+    "statement": "| FIN007 Rating | 3 | 4 | 5 | 6 | 7 | 8 | 9 |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| Bonus / Premium | 0.75 | 0.85 | 0.95 | 1.00 | 1.05 | 1.15 | 1.25 |",
+    "original_excerpt": "| FIN007 Rating | 3 | 4 | 5 | 6 | 7 | 8 | 9 |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| Bonus / Premium | 0.75 | 0.85 | 0.95 | 1.00 | 1.05 | 1.15 | 1.25 |",
+    "conditions": [
+      "Short and long term borrowing rates from P2, see p.48"
+    ],
+    "exceptions": [
+      "R3/R4 normalization not specified. Do not interpolate a missing half-point."
+    ],
+    "related_decisions": [
+      97,
+      98,
+      102,
+      123,
+      124
+    ],
+    "affected_variables": [
+      "FIN007",
+      "borrowing rates"
+    ],
+    "source_page": 51,
+    "source_pages": [
+      51
+    ],
+    "source_section": "5.2.2.3.4",
+    "certainty": "printed schedule for FIN007, check effective period",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C087",
+    "rule_id": "R0562",
+    "category": "threshold",
+    "statement": "| Ratio | Value | Rating | Ratio | Value | Rating |\n| --- | --- | --- | --- | --- | --- |\n| R1 | R1 > 50 | 1 | R2 | R2 < 10 | 1 |\n|  | 33 < R1 ≤ 50 | 2 |  | 10 ≤ R2 < 50 | 2 |\n|  | R1 ≤ 33 | 3 |  | R2 ≥ 50 | 3 |\n| R3 | R3 < 10 | 0.5 | R4 | R4 < 10 | 0.5 |\n|  | 10 ≤ R3 < 33 | 1 |  | 10 ≤ R4 < 33 | 1 |\n|  | R3 ≥ 33 | 1.5 |  | R4 ≥ 33 | 1.5 |",
+    "original_excerpt": "| Ratio | Value | Rating | Ratio | Value | Rating |\n| --- | --- | --- | --- | --- | --- |\n| R1 | R1 > 50 | 1 | R2 | R2 < 10 | 1 |\n|  | 33 < R1 ≤ 50 | 2 |  | 10 ≤ R2 < 50 | 2 |\n|  | R1 ≤ 33 | 3 |  | R2 ≥ 50 | 3 |\n| R3 | R3 < 10 | 0.5 | R4 | R4 < 10 | 0.5 |\n|  | 10 ≤ R3 < 33 | 1 |  | 10 ≤ R4 < 33 | 1 |\n|  | R3 ≥ 33 | 1.5 |  | R4 ≥ 33 | 1.5 |",
+    "conditions": [
+      "Short and long term borrowing rates from P2, see p.48"
+    ],
+    "exceptions": [
+      "R3/R4 normalization not specified. Do not interpolate a missing half-point."
+    ],
+    "related_decisions": [
+      97,
+      98,
+      102,
+      123,
+      124
+    ],
+    "affected_variables": [
+      "FIN007",
+      "borrowing rates"
+    ],
+    "source_page": 51,
+    "source_pages": [
+      51
+    ],
+    "source_section": "5.2.2.3.4",
+    "certainty": "printed schedule for FIN007, check effective period",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C088",
+    "rule_id": "R0563",
+    "category": "obligation",
+    "statement": "WARNING: In case of dissimilarities between the decisions which appear on this statement, and those actually entered in the computer, only the latter will be taken into account.",
+    "original_excerpt": "WARNING: In case of dissimilarities between the decisions which appear on this statement, and those actually entered in the computer, only the latter will be taken into account.",
+    "conditions": [],
+    "exceptions": [],
+    "related_decisions": [],
+    "affected_variables": [
+      "Model of decision sheets"
+    ],
+    "source_page": 91,
+    "source_pages": [
+      91
+    ],
+    "source_section": "Model of decision sheets",
+    "certainty": "binding, check period and authority",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C089",
+    "rule_id": "R0564",
+    "category": "obligation",
+    "statement": "WARNING The decision to increase the capital will only be effective if the commission of supervision of stock market operations has granted its authorization. The decision of the M.C.S.E.O will be communicated to you with the results of this period. If it is positive, you will have to publish an information memo for the public at the outset of the next period via the message box of your micro-computer.",
+    "original_excerpt": "WARNING The decision to increase the capital will only be effective if the commission of supervision of stock market operations has granted its authorization. The decision of the M.C.S.E.O will be communicated to you with the results of this period. If it is positive, you will have to publish an information memo for the public at the outset of the next period via the message box of your micro-computer.",
+    "conditions": [],
+    "exceptions": [],
+    "related_decisions": [
+      107,
+      108
+    ],
+    "affected_variables": [
+      "Model of decision sheets"
+    ],
+    "source_page": 95,
+    "source_pages": [
+      95
+    ],
+    "source_section": "Model of decision sheets",
+    "certainty": "binding, check period and authority",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C090",
+    "rule_id": "R0565",
+    "category": "prohibition",
+    "statement": "WARNING Transactions on company shares are forbidden by the ruling regulation in the game.Thoroughly check that all compulsory procedures have been undertaken before entering your figures. Do not forget to check your figures after having entered your decisions",
+    "original_excerpt": "WARNING Transactions on company shares are forbidden by the ruling regulation in the game.Thoroughly check that all compulsory procedures have been undertaken before entering your figures. Do not forget to check your figures after having entered your decisions",
+    "conditions": [],
+    "exceptions": [],
+    "related_decisions": [
+      131,
+      132,
+      133,
+      134,
+      135
+    ],
+    "affected_variables": [
+      "Model of decision sheets"
+    ],
+    "source_page": 96,
+    "source_pages": [
+      96
+    ],
+    "source_section": "Model of decision sheets",
+    "certainty": "binding, check period and authority",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C091",
+    "rule_id": "R0566",
+    "category": "entry convention",
+    "statement": "Duration of the supply contract (in number of periods, 4 at the most) periods (0 to 4)",
+    "original_excerpt": "Duration of the supply contract (in number of periods, 4 at the most) periods (0 to 4)",
+    "conditions": [],
+    "exceptions": [],
+    "related_decisions": [
+      81
+    ],
+    "affected_variables": [
+      "Duration of the supply contract"
+    ],
+    "source_page": 94,
+    "source_pages": [
+      94
+    ],
+    "source_section": "Model of decision sheets",
+    "certainty": "field format, check active operation",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C092",
+    "rule_id": "R0567",
+    "category": "entry convention",
+    "statement": "Duration of the supply contract (in number of periods, 4 at the most) periods (0 to 4)",
+    "original_excerpt": "Duration of the supply contract (in number of periods, 4 at the most) periods (0 to 4)",
+    "conditions": [],
+    "exceptions": [],
+    "related_decisions": [
+      83
+    ],
+    "affected_variables": [
+      "Duration of the supply contract"
+    ],
+    "source_page": 94,
+    "source_pages": [
+      94
+    ],
+    "source_section": "Model of decision sheets",
+    "certainty": "field format, check active operation",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C093",
+    "rule_id": "R0568",
+    "category": "entry convention",
+    "statement": "Number of blue collars hired or laid off (in positive units if hired, negative otherwise) U",
+    "original_excerpt": "Number of blue collars hired or laid off (in positive units if hired, negative otherwise) U",
+    "conditions": [],
+    "exceptions": [],
+    "related_decisions": [
+      94
+    ],
+    "affected_variables": [
+      "Number of blue collars hired or laid off"
+    ],
+    "source_page": 95,
+    "source_pages": [
+      95
+    ],
+    "source_section": "Model of decision sheets",
+    "certainty": "field format, check active operation",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C094",
+    "rule_id": "R0569",
+    "category": "entry convention",
+    "statement": "Variation of the buying power (in % of variation, positive in case of increase, negative otherwise)",
+    "original_excerpt": "Variation of the buying power (in % of variation, positive in case of increase, negative otherwise)",
+    "conditions": [],
+    "exceptions": [],
+    "related_decisions": [
+      95
+    ],
+    "affected_variables": [
+      "Variation of the buying power"
+    ],
+    "source_page": 95,
+    "source_pages": [
+      95
+    ],
+    "source_section": "Model of decision sheets",
+    "certainty": "field format, check active operation",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C095",
+    "rule_id": "R0570",
+    "category": "entry convention",
+    "statement": "Duration of the long term loan taken out (in number of quarters.) periods (0 to 8)",
+    "original_excerpt": "Duration of the long term loan taken out (in number of quarters.) periods (0 to 8)",
+    "conditions": [],
+    "exceptions": [],
+    "related_decisions": [
+      98
+    ],
+    "affected_variables": [
+      "Duration of the long term loan taken out"
+    ],
+    "source_page": 95,
+    "source_pages": [
+      95
+    ],
+    "source_section": "Model of decision sheets",
+    "certainty": "field format, check active operation",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C096",
+    "rule_id": "R0571",
+    "category": "entry convention",
+    "statement": "Bill of exchange (draft) discounted by the bank (in thousands of euros) K€",
+    "original_excerpt": "Bill of exchange (draft) discounted by the bank (in thousands of euros) K€",
+    "conditions": [],
+    "exceptions": [],
+    "related_decisions": [
+      103
+    ],
+    "affected_variables": [
+      "Bill of exchange (draft) discounted by the bank"
+    ],
+    "source_page": 95,
+    "source_pages": [
+      95
+    ],
+    "source_section": "Model of decision sheets",
+    "certainty": "field format, check active operation",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C097",
+    "rule_id": "R0572",
+    "category": "entry convention",
+    "statement": "Number of new shares on offer (in thousands of units) KU",
+    "original_excerpt": "Number of new shares on offer (in thousands of units) KU",
+    "conditions": [],
+    "exceptions": [],
+    "related_decisions": [
+      107
+    ],
+    "affected_variables": [
+      "Number of new shares on offer"
+    ],
+    "source_page": 95,
+    "source_pages": [
+      95
+    ],
+    "source_section": "Model of decision sheets",
+    "certainty": "field format, check active operation",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C098",
+    "rule_id": "R0573",
+    "category": "entry convention",
+    "statement": "Pre-tax sales planned for the following period (in thousands of euros) K€",
+    "original_excerpt": "Pre-tax sales planned for the following period (in thousands of euros) K€",
+    "conditions": [],
+    "exceptions": [],
+    "related_decisions": [
+      121
+    ],
+    "affected_variables": [
+      "Pre-tax sales planned for the following period"
+    ],
+    "source_page": 96,
+    "source_pages": [
+      96
+    ],
+    "source_section": "Model of decision sheets",
+    "certainty": "field format, check active operation",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C099",
+    "rule_id": "R0574",
+    "category": "entry convention",
+    "statement": "Result planned for the following period (in thousands of euros) K€",
+    "original_excerpt": "Result planned for the following period (in thousands of euros) K€",
+    "conditions": [],
+    "exceptions": [],
+    "related_decisions": [
+      122
+    ],
+    "affected_variables": [
+      "Result planned for the following period"
+    ],
+    "source_page": 96,
+    "source_pages": [
+      96
+    ],
+    "source_section": "Model of decision sheets",
+    "certainty": "field format, check active operation",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C100",
+    "rule_id": "R0575",
+    "category": "entry convention",
+    "statement": "Total Collections planned for the following period (in thousands of euros) K€",
+    "original_excerpt": "Total Collections planned for the following period (in thousands of euros) K€",
+    "conditions": [],
+    "exceptions": [],
+    "related_decisions": [
+      123
+    ],
+    "affected_variables": [
+      "Total Collections planned for the following period"
+    ],
+    "source_page": 96,
+    "source_pages": [
+      96
+    ],
+    "source_section": "Model of decision sheets",
+    "certainty": "field format, check active operation",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C101",
+    "rule_id": "R0576",
+    "category": "entry convention",
+    "statement": "Total disbursements planned for the following period (in thousands of euros) K€",
+    "original_excerpt": "Total disbursements planned for the following period (in thousands of euros) K€",
+    "conditions": [],
+    "exceptions": [],
+    "related_decisions": [
+      124
+    ],
+    "affected_variables": [
+      "Total disbursements planned for the following period"
+    ],
+    "source_page": 96,
+    "source_pages": [
+      96
+    ],
+    "source_section": "Model of decision sheets",
+    "certainty": "field format, check active operation",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C102",
+    "rule_id": "R0577",
+    "category": "entry convention",
+    "statement": "Number of shares of firm 1 bought or sold (in positive units in case of purchase, negative otherwise) U",
+    "original_excerpt": "Number of shares of firm 1 bought or sold (in positive units in case of purchase, negative otherwise) U",
+    "conditions": [],
+    "exceptions": [],
+    "related_decisions": [
+      131
+    ],
+    "affected_variables": [
+      "Number of shares of firm 1 bought or sold"
+    ],
+    "source_page": 96,
+    "source_pages": [
+      96
+    ],
+    "source_section": "Model of decision sheets",
+    "certainty": "field format, check active operation",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C103",
+    "rule_id": "R0578",
+    "category": "entry convention",
+    "statement": "Number of shares of firm 2 bought or sold ((in positive units in case of purchase, negative otherwise) U",
+    "original_excerpt": "Number of shares of firm 2 bought or sold ((in positive units in case of purchase, negative otherwise) U",
+    "conditions": [],
+    "exceptions": [],
+    "related_decisions": [
+      132
+    ],
+    "affected_variables": [
+      "Number of shares of firm 2 bought or sold"
+    ],
+    "source_page": 96,
+    "source_pages": [
+      96
+    ],
+    "source_section": "Model of decision sheets",
+    "certainty": "field format, check active operation",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C104",
+    "rule_id": "R0579",
+    "category": "entry convention",
+    "statement": "Number of shares of firm 3 bought or sold (in positive units in case of purchase, negative otherwise) U",
+    "original_excerpt": "Number of shares of firm 3 bought or sold (in positive units in case of purchase, negative otherwise) U",
+    "conditions": [],
+    "exceptions": [],
+    "related_decisions": [
+      133
+    ],
+    "affected_variables": [
+      "Number of shares of firm 3 bought or sold"
+    ],
+    "source_page": 96,
+    "source_pages": [
+      96
+    ],
+    "source_section": "Model of decision sheets",
+    "certainty": "field format, check active operation",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C105",
+    "rule_id": "R0580",
+    "category": "entry convention",
+    "statement": "Number of shares of firm 4 bought or sold (in positive units in case of purchase, negative otherwise) U",
+    "original_excerpt": "Number of shares of firm 4 bought or sold (in positive units in case of purchase, negative otherwise) U",
+    "conditions": [],
+    "exceptions": [],
+    "related_decisions": [
+      134
+    ],
+    "affected_variables": [
+      "Number of shares of firm 4 bought or sold"
+    ],
+    "source_page": 96,
+    "source_pages": [
+      96
+    ],
+    "source_section": "Model of decision sheets",
+    "certainty": "field format, check active operation",
+    "verification_status": "source span retained, categories and links are metadata"
+  },
+  {
+    "constraint_id": "C106",
+    "rule_id": "R0581",
+    "category": "entry convention",
+    "statement": "Number of shares of firm 5 bought or sold (in positive units in case of purchase, negative otherwise) U",
+    "original_excerpt": "Number of shares of firm 5 bought or sold (in positive units in case of purchase, negative otherwise) U",
+    "conditions": [],
+    "exceptions": [],
+    "related_decisions": [
+      135
+    ],
+    "affected_variables": [
+      "Number of shares of firm 5 bought or sold"
+    ],
+    "source_page": 96,
+    "source_pages": [
+      96
+    ],
+    "source_section": "Model of decision sheets",
+    "certainty": "field format, check active operation",
+    "verification_status": "source span retained, categories and links are metadata"
+  }
+]

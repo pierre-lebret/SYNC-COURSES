@@ -1,0 +1,949 @@
+[
+  {
+    "lag_id": "T01",
+    "event": "PURCHASE MACHINES M1 AND M2",
+    "decision_ids": [
+      92,
+      93
+    ],
+    "decision_period": "Q",
+    "implementation": "Q+1",
+    "delivery": "Q+1",
+    "use": "Q+1",
+    "payment": "Q+1",
+    "collection": null,
+    "VAT": "recover Q+2",
+    "subsequent_effects": null,
+    "exceptions": [
+      "Q−1 price, Q inflation. Check revisions p.33"
+    ],
+    "source_page": 81,
+    "source_section": "Appendix 2",
+    "printed_row": [
+      "PURCHASE MACHINES M1 AND M2",
+      "92 93",
+      "Price Q-1 x GPIQ",
+      "Order",
+      "Delivery Use Disbursement",
+      "Collections. VAT"
+    ],
+    "verification_status": "derived navigation, check conditions"
+  },
+  {
+    "lag_id": "T02",
+    "event": "SALES MACHINES M1SECOND HAND",
+    "decision_ids": [
+      91
+    ],
+    "decision_period": "Q",
+    "implementation": "Q",
+    "delivery": "Q",
+    "use": "Q",
+    "payment": null,
+    "collection": "Q",
+    "VAT": "exempt",
+    "subsequent_effects": "unavailable Q+1",
+    "exceptions": [
+      "original M1 only"
+    ],
+    "source_page": 81,
+    "source_section": "Appendix 2",
+    "printed_row": [
+      "SALES MACHINES M1SECOND HAND",
+      "91",
+      "Price Q (Inst.)",
+      "Sale Use Collections",
+      "(no VAT)",
+      ""
+    ],
+    "verification_status": "derived navigation, check conditions"
+  },
+  {
+    "lag_id": "T03",
+    "event": "PURCHASE MATERIALS CONTRACT",
+    "decision_ids": [
+      80,
+      81,
+      82,
+      83
+    ],
+    "decision_period": "Q",
+    "implementation": "Q",
+    "delivery": "Q",
+    "use": "Q",
+    "payment": "Q+1",
+    "collection": null,
+    "VAT": "recover Q+2",
+    "subsequent_effects": "repeat for each covered delivery",
+    "exceptions": [
+      "price at Qc−1, Qc signing quarter"
+    ],
+    "source_page": 81,
+    "source_section": "Appendix 2",
+    "printed_row": [
+      "PURCHASE MATERIALS CONTRACT",
+      "80 to 83",
+      "Price Qc-1",
+      "Order Delivery Use",
+      "Disbursement",
+      "Collections. VAT"
+    ],
+    "verification_status": "derived navigation, check conditions"
+  },
+  {
+    "lag_id": "T04",
+    "event": "PURCHASE MATERIALS SPOT",
+    "decision_ids": [],
+    "decision_period": "automatic / Q",
+    "implementation": "Q",
+    "delivery": "Q",
+    "use": "Q",
+    "payment": "Q",
+    "collection": null,
+    "VAT": "recover Q+1",
+    "subsequent_effects": null,
+    "exceptions": [
+      "automatic shortage, highest catalogue ×1.5"
+    ],
+    "source_page": 81,
+    "source_section": "Appendix 2",
+    "printed_row": [
+      "PURCHASE MATERIALS SPOT",
+      "A",
+      "Price Q-1 x 1.5",
+      "Order Delivery Disbursement",
+      "Collections. VAT",
+      ""
+    ],
+    "verification_status": "derived navigation, check conditions"
+  },
+  {
+    "lag_id": "T05",
+    "event": "HIRING WORKERS",
+    "decision_ids": [
+      94
+    ],
+    "decision_period": "Q",
+    "implementation": "Q",
+    "delivery": null,
+    "use": "Q",
+    "payment": "Q",
+    "collection": null,
+    "VAT": null,
+    "subsequent_effects": null,
+    "exceptions": [],
+    "source_page": 81,
+    "source_section": "Appendix 2",
+    "printed_row": [
+      "HIRING WORKERS",
+      "94",
+      "",
+      "Hiring Use Disburs. Expenses",
+      "",
+      ""
+    ],
+    "verification_status": "derived navigation, check conditions"
+  },
+  {
+    "lag_id": "T06",
+    "event": "HIRING SALESPEOPLES",
+    "decision_ids": [
+      71,
+      75
+    ],
+    "decision_period": "Q",
+    "implementation": "Q",
+    "delivery": null,
+    "use": "Q final third TO",
+    "payment": "Q",
+    "collection": null,
+    "VAT": null,
+    "subsequent_effects": "Q+1 TO or MR",
+    "exceptions": [
+      "initial TO training"
+    ],
+    "source_page": 81,
+    "source_section": "Appendix 2",
+    "printed_row": [
+      "HIRING SALESPEOPLES",
+      "",
+      "",
+      "Hiring Training 2/3 Employment 1/3 On TO Network Disburs. Expenses",
+      "Employment on TO or MR network",
+      ""
+    ],
+    "verification_status": "derived navigation, check conditions"
+  },
+  {
+    "lag_id": "T07",
+    "event": "LAY OFFS SALESPEOPLES AND WORKERS",
+    "decision_ids": [
+      71,
+      75,
+      94
+    ],
+    "decision_period": "Q",
+    "implementation": "Q",
+    "delivery": null,
+    "use": "departure Q",
+    "payment": "Q",
+    "collection": null,
+    "VAT": null,
+    "subsequent_effects": "Q+1 legal effect",
+    "exceptions": [
+      "appeal p.31"
+    ],
+    "source_page": 81,
+    "source_section": "Appendix 2",
+    "printed_row": [
+      "LAY OFFS SALESPEOPLES AND WORKERS",
+      "",
+      "",
+      "Lay offs Departure DdP Disburs. Allow.",
+      "Permanent Character",
+      ""
+    ],
+    "verification_status": "derived navigation, check conditions"
+  },
+  {
+    "lag_id": "T08",
+    "event": "RETIREMENT BLUE COLLARS",
+    "decision_ids": [],
+    "decision_period": "automatic / Q",
+    "implementation": "Q",
+    "delivery": null,
+    "use": "departure Q",
+    "payment": "Q",
+    "collection": null,
+    "VAT": null,
+    "subsequent_effects": null,
+    "exceptions": [
+      "odd quarters only, allowance based on Q−1 p.31"
+    ],
+    "source_page": 81,
+    "source_section": "Appendix 2",
+    "printed_row": [
+      "RETIREMENT BLUE COLLARS",
+      "A",
+      "",
+      "Departure DdP Disburs. Allow.",
+      "",
+      ""
+    ],
+    "verification_status": "derived navigation, check conditions"
+  },
+  {
+    "lag_id": "T09",
+    "event": "SALES PRODUCTS",
+    "decision_ids": [],
+    "decision_period": "automatic / Q",
+    "implementation": "Q",
+    "delivery": "Q",
+    "use": null,
+    "payment": null,
+    "collection": "Q+1",
+    "VAT": "pay Q+1",
+    "subsequent_effects": null,
+    "exceptions": [
+      "ordinary customer credit"
+    ],
+    "source_page": 81,
+    "source_section": "Appendix 2",
+    "printed_row": [
+      "SALES PRODUCTS",
+      "A",
+      "",
+      "Sale Delivery",
+      "Collections Disburs. VAT",
+      ""
+    ],
+    "verification_status": "derived navigation, check conditions"
+  },
+  {
+    "lag_id": "T10",
+    "event": "SALES FG AND BANK DISCOUNT",
+    "decision_ids": [
+      103
+    ],
+    "decision_period": "Q",
+    "implementation": "Q",
+    "delivery": "Q",
+    "use": null,
+    "payment": null,
+    "collection": "Q",
+    "VAT": "pay Q+1",
+    "subsequent_effects": null,
+    "exceptions": [
+      "bank limit"
+    ],
+    "source_page": 81,
+    "source_section": "Appendix 2",
+    "printed_row": [
+      "SALES FG AND BANK DISCOUNT",
+      "103",
+      "RitoRi 0.9 (Inst.)",
+      "Sale Delivery Discount Collections",
+      "Disburs. VAT",
+      ""
+    ],
+    "verification_status": "derived navigation, check conditions"
+  },
+  {
+    "lag_id": "T11",
+    "event": "SALES FG AND CUSTOMER REBATE FOR IMMEDIATE PAYMENT",
+    "decision_ids": [
+      104
+    ],
+    "decision_period": "Q",
+    "implementation": "Q",
+    "delivery": "Q",
+    "use": null,
+    "payment": null,
+    "collection": "Q",
+    "VAT": "pay Q+1",
+    "subsequent_effects": null,
+    "exceptions": [
+      "acceptance uncertain"
+    ],
+    "source_page": 82,
+    "source_section": "Appendix 2",
+    "printed_row": [
+      "SALES FG AND CUSTOMER REBATE FOR IMMEDIATE PAYMENT",
+      "104",
+      "Chosen Ri",
+      "Sale Delivery Discount Collections Inscription FE",
+      "Disburs. VAT",
+      ""
+    ],
+    "verification_status": "derived navigation, check conditions"
+  },
+  {
+    "lag_id": "T12",
+    "event": "SALES FG IN CLEARANCE",
+    "decision_ids": [],
+    "decision_period": "automatic / Q",
+    "implementation": "Q",
+    "delivery": "Q",
+    "use": null,
+    "payment": null,
+    "collection": "Q",
+    "VAT": "pay Q+1",
+    "subsequent_effects": null,
+    "exceptions": [
+      "clearance"
+    ],
+    "source_page": 82,
+    "source_section": "Appendix 2",
+    "printed_row": [
+      "SALES FG IN CLEARANCE",
+      "A",
+      "",
+      "Sale Delivery Collections",
+      "Disburs. VAT",
+      ""
+    ],
+    "verification_status": "derived navigation, check conditions"
+  },
+  {
+    "lag_id": "T13",
+    "event": "LOAN LONG TERM",
+    "decision_ids": [
+      97,
+      98
+    ],
+    "decision_period": "Q",
+    "implementation": "Q+1",
+    "delivery": null,
+    "use": null,
+    "payment": "Q+2 first principal and interest",
+    "collection": "Q+1",
+    "VAT": null,
+    "subsequent_effects": "then periodic",
+    "exceptions": [
+      "exceptions for initial loan pp.48–49"
+    ],
+    "source_page": 82,
+    "source_section": "Appendix 2",
+    "printed_row": [
+      "LOAN LONG TERM",
+      "97 98",
+      "Ri LTQ (inst.)",
+      "Demand",
+      "Collections",
+      "1st capital rmbst 1st Disburs.FE"
+    ],
+    "verification_status": "derived navigation, check conditions"
+  },
+  {
+    "lag_id": "T14",
+    "event": "LOAN SHORT TERM",
+    "decision_ids": [
+      102
+    ],
+    "decision_period": "Q",
+    "implementation": "Q",
+    "delivery": null,
+    "use": null,
+    "payment": "Q+1",
+    "collection": "Q",
+    "VAT": null,
+    "subsequent_effects": null,
+    "exceptions": [],
+    "source_page": 82,
+    "source_section": "Appendix 2",
+    "printed_row": [
+      "LOAN SHORT TERM",
+      "102",
+      "Ri STQ (inst.)",
+      "Demand Collections",
+      "Capital rmbst Disburs. FE",
+      ""
+    ],
+    "verification_status": "derived navigation, check conditions"
+  },
+  {
+    "lag_id": "T15",
+    "event": "OVERDRAFT",
+    "decision_ids": [],
+    "decision_period": "automatic / Q",
+    "implementation": "Q",
+    "delivery": null,
+    "use": null,
+    "payment": "Q+1",
+    "collection": "Q",
+    "VAT": null,
+    "subsequent_effects": null,
+    "exceptions": [
+      "termination threshold p.50"
+    ],
+    "source_page": 82,
+    "source_section": "Appendix 2",
+    "printed_row": [
+      "OVERDRAFT",
+      "A",
+      "Ri ST Ri 2 (inst.)",
+      "Collections",
+      "Capital rmbst Disburs.FE",
+      ""
+    ],
+    "verification_status": "derived navigation, check conditions"
+  },
+  {
+    "lag_id": "T16",
+    "event": "TRANSACTION ON SHORT-TERM RECEIPTS",
+    "decision_ids": [],
+    "decision_period": "automatic / Q",
+    "implementation": "Q",
+    "delivery": null,
+    "use": null,
+    "payment": "Q",
+    "collection": "Q+1",
+    "VAT": null,
+    "subsequent_effects": "interest at resale",
+    "exceptions": [
+      "automatic surplus, R4 excludes purchase, R3 includes repayment"
+    ],
+    "source_page": 82,
+    "source_section": "Appendix 2",
+    "printed_row": [
+      "TRANSACTION ON SHORT-TERM RECEIPTS",
+      "A",
+      "Ri STQ+1x0.80 (inst.)",
+      "Disbursement",
+      "Collections Collect. Interests",
+      ""
+    ],
+    "verification_status": "derived navigation, check conditions"
+  },
+  {
+    "lag_id": "T17",
+    "event": "CAPITAL INCREASE",
+    "decision_ids": [
+      107,
+      108
+    ],
+    "decision_period": "Q",
+    "implementation": "Q+1",
+    "delivery": null,
+    "use": null,
+    "payment": "Q+1 expenses",
+    "collection": "Q+1 if subscribed",
+    "VAT": null,
+    "subsequent_effects": "rights conditional",
+    "exceptions": [
+      "authorization and publication, note 1 and 2"
+    ],
+    "source_page": 82,
+    "source_section": "Appendix 2",
+    "printed_row": [
+      "CAPITAL INCREASE",
+      "107 108",
+      "1) Rate Q (results Q) 2) Rate Q-1 (results Q-1)",
+      "1) Issue demand",
+      "2) Issue : Disburs. expenses Collections 2 Disburs.DdS2",
+      ""
+    ],
+    "verification_status": "derived navigation, check conditions"
+  },
+  {
+    "lag_id": "T18",
+    "event": "PURCHASE OF INVESTMENT SECURITIES",
+    "decision_ids": [
+      131,
+      132,
+      133,
+      134,
+      135
+    ],
+    "decision_period": "Q",
+    "implementation": "Q",
+    "delivery": "end Q",
+    "use": null,
+    "payment": "Q",
+    "collection": null,
+    "VAT": null,
+    "subsequent_effects": null,
+    "exceptions": [
+      "prohibition, check M.C.S.E.O."
+    ],
+    "source_page": 82,
+    "source_section": "Appendix 2",
+    "printed_row": [
+      "PURCHASE OF INVESTMENT SECURITIES",
+      "131 to 135",
+      "Rate Q (results Q) Delivery EoP",
+      "Purchase Disbursement",
+      "",
+      ""
+    ],
+    "verification_status": "derived navigation, check conditions"
+  },
+  {
+    "lag_id": "T19",
+    "event": "SALE OF INVESTMENT SECURITIES",
+    "decision_ids": [
+      131,
+      132,
+      133,
+      134,
+      135
+    ],
+    "decision_period": "Q",
+    "implementation": "Q",
+    "delivery": "end Q",
+    "use": null,
+    "payment": null,
+    "collection": "Q",
+    "VAT": null,
+    "subsequent_effects": null,
+    "exceptions": [
+      "dividend conditional, note 3"
+    ],
+    "source_page": 82,
+    "source_section": "Appendix 2",
+    "printed_row": [
+      "SALE OF INVESTMENT SECURITIES",
+      "131 to 135",
+      "Rate Q (results Q)",
+      "Sale Collections Reception div.3 Delivery EoP",
+      "",
+      ""
+    ],
+    "verification_status": "derived navigation, check conditions"
+  },
+  {
+    "lag_id": "T20",
+    "event": "PAYMENT DIVIDENDS",
+    "decision_ids": [
+      105
+    ],
+    "decision_period": "Q",
+    "implementation": "Q",
+    "delivery": null,
+    "use": null,
+    "payment": "Q",
+    "collection": null,
+    "VAT": null,
+    "subsequent_effects": null,
+    "exceptions": [
+      "basis Q−1"
+    ],
+    "source_page": 82,
+    "source_section": "Appendix 2",
+    "printed_row": [
+      "PAYMENT DIVIDENDS",
+      "105",
+      "(Q-1 balance sheet and net result Q-1)",
+      "Declaration Disbursement",
+      "",
+      ""
+    ],
+    "verification_status": "derived navigation, check conditions"
+  },
+  {
+    "lag_id": "T21",
+    "event": "CODED SURVEYS AGAINST PAYMENT",
+    "decision_ids": [
+      73,
+      74
+    ],
+    "decision_period": "Q",
+    "implementation": "Q",
+    "delivery": null,
+    "use": null,
+    "payment": "Q",
+    "collection": null,
+    "VAT": null,
+    "subsequent_effects": null,
+    "exceptions": [
+      "F once only"
+    ],
+    "source_page": 82,
+    "source_section": "Appendix 2",
+    "printed_row": [
+      "CODED SURVEYS AGAINST PAYMENT",
+      "73 and 74",
+      "",
+      "Order Disbursement",
+      "",
+      ""
+    ],
+    "verification_status": "derived navigation, check conditions"
+  },
+  {
+    "lag_id": "T22",
+    "event": "Maintenance",
+    "decision_ids": [
+      86
+    ],
+    "decision_period": "Q",
+    "implementation": "Q",
+    "delivery": null,
+    "use": null,
+    "payment": "Q",
+    "collection": null,
+    "VAT": null,
+    "subsequent_effects": "Q+1 capacity",
+    "exceptions": [
+      "renew each Q"
+    ],
+    "source_page": 34,
+    "source_section": "3.4.3.2",
+    "printed_row": null,
+    "verification_status": "derived navigation, check conditions"
+  },
+  {
+    "lag_id": "T23",
+    "event": "Production",
+    "decision_ids": [
+      13,
+      24,
+      33,
+      44,
+      53,
+      64
+    ],
+    "decision_period": "Q",
+    "implementation": "Q",
+    "delivery": null,
+    "use": "Q",
+    "payment": null,
+    "collection": null,
+    "VAT": null,
+    "subsequent_effects": "closing inventory carried",
+    "exceptions": [
+      "overtime limits, material, strike"
+    ],
+    "source_page": 36,
+    "source_section": "3.5.3",
+    "printed_row": null,
+    "verification_status": "derived navigation, check conditions"
+  },
+  {
+    "lag_id": "T24",
+    "event": "Quality change",
+    "decision_ids": [
+      14,
+      25,
+      34,
+      45,
+      54,
+      65
+    ],
+    "decision_period": "Q",
+    "implementation": "Q",
+    "delivery": null,
+    "use": null,
+    "payment": null,
+    "collection": "Q if clearance",
+    "VAT": "clearance VAT Q+1",
+    "subsequent_effects": null,
+    "exceptions": [
+      "strict >10 points"
+    ],
+    "source_page": 28,
+    "source_section": "3.2.2.3",
+    "printed_row": null,
+    "verification_status": "derived navigation, check conditions"
+  },
+  {
+    "lag_id": "T25",
+    "event": "Recycled packaging",
+    "decision_ids": [
+      15,
+      26,
+      35,
+      46,
+      55,
+      66
+    ],
+    "decision_period": "Q",
+    "implementation": "Q",
+    "delivery": null,
+    "use": null,
+    "payment": "at sale",
+    "collection": null,
+    "VAT": null,
+    "subsequent_effects": "partial launch effect",
+    "exceptions": [
+      "all sales while active"
+    ],
+    "source_page": 23,
+    "source_section": "2.6",
+    "printed_row": null,
+    "verification_status": "derived navigation, check conditions"
+  },
+  {
+    "lag_id": "T26",
+    "event": "Operating lines",
+    "decision_ids": [
+      89,
+      90
+    ],
+    "decision_period": "Q",
+    "implementation": "Q",
+    "delivery": null,
+    "use": "Q",
+    "payment": null,
+    "collection": null,
+    "VAT": null,
+    "subsequent_effects": null,
+    "exceptions": [],
+    "source_page": 36,
+    "source_section": "3.5.1",
+    "printed_row": null,
+    "verification_status": "derived navigation, check conditions"
+  },
+  {
+    "lag_id": "T27",
+    "event": "Social effort",
+    "decision_ids": [
+      101
+    ],
+    "decision_period": "Q",
+    "implementation": "Q",
+    "delivery": null,
+    "use": null,
+    "payment": null,
+    "collection": null,
+    "VAT": null,
+    "subsequent_effects": "cumulative",
+    "exceptions": [
+      "cannot reduce"
+    ],
+    "source_page": 41,
+    "source_section": "4.3.2",
+    "printed_row": null,
+    "verification_status": "derived navigation, check conditions"
+  },
+  {
+    "lag_id": "T28",
+    "event": "Forecasts",
+    "decision_ids": [
+      121,
+      122,
+      123,
+      124
+    ],
+    "decision_period": "Q",
+    "implementation": "Q",
+    "delivery": null,
+    "use": null,
+    "payment": null,
+    "collection": null,
+    "VAT": null,
+    "subsequent_effects": "target Q+1",
+    "exceptions": [
+      "discrepant IDs pp.50–51"
+    ],
+    "source_page": 96,
+    "source_section": "Forecasts",
+    "printed_row": null,
+    "verification_status": "derived navigation, check conditions"
+  },
+  {
+    "lag_id": "T29",
+    "event": "FIN007",
+    "decision_ids": [
+      123,
+      124
+    ],
+    "decision_period": "Q",
+    "implementation": "P2",
+    "delivery": null,
+    "use": null,
+    "payment": null,
+    "collection": null,
+    "VAT": null,
+    "subsequent_effects": "ST & LT only",
+    "exceptions": [
+      "introduced P1, effective P2"
+    ],
+    "source_page": 48,
+    "source_section": "5.2.2",
+    "printed_row": null,
+    "verification_status": "derived navigation, check conditions"
+  },
+  {
+    "lag_id": "T30",
+    "event": "Quarterly bonus",
+    "decision_ids": [
+      76
+    ],
+    "decision_period": "Q",
+    "implementation": "Q",
+    "delivery": null,
+    "use": null,
+    "payment": "Q",
+    "collection": null,
+    "VAT": null,
+    "subsequent_effects": "renew each Q",
+    "exceptions": [],
+    "source_page": 19,
+    "source_section": "2.1.2.3",
+    "printed_row": null,
+    "verification_status": "derived navigation, check conditions"
+  },
+  {
+    "lag_id": "T31",
+    "event": "Survey F",
+    "decision_ids": [
+      74
+    ],
+    "decision_period": "Q",
+    "implementation": "Q",
+    "delivery": null,
+    "use": null,
+    "payment": "Q",
+    "collection": null,
+    "VAT": null,
+    "subsequent_effects": "Q+1 and later",
+    "exceptions": [
+      "one intervention"
+    ],
+    "source_page": 75,
+    "source_section": "7.2.6",
+    "printed_row": null,
+    "verification_status": "derived navigation, check conditions"
+  },
+  {
+    "lag_id": "T32",
+    "event": "Tax settlement",
+    "decision_ids": [],
+    "decision_period": "automatic / Q",
+    "implementation": "Q",
+    "delivery": null,
+    "use": null,
+    "payment": "Q",
+    "collection": null,
+    "VAT": null,
+    "subsequent_effects": "annual true-up P0,4,8",
+    "exceptions": [
+      "rate change P1"
+    ],
+    "source_page": 61,
+    "source_section": "6.1.1.5.3",
+    "printed_row": null,
+    "verification_status": "derived navigation, check conditions"
+  },
+  {
+    "lag_id": "T33",
+    "event": "Price, rebates and promotion",
+    "decision_ids": [
+      11,
+      21,
+      31,
+      41,
+      51,
+      61,
+      22,
+      42,
+      62,
+      12,
+      23,
+      32,
+      43,
+      52,
+      63
+    ],
+    "decision_period": "Q",
+    "implementation": "Q",
+    "delivery": "Q",
+    "use": null,
+    "payment": null,
+    "collection": "Q+1 normally",
+    "VAT": "Q+1",
+    "subsequent_effects": null,
+    "exceptions": [
+      "cash and bank discount exceptions pp.48–49"
+    ],
+    "source_page": 21,
+    "source_section": "2.2.2",
+    "printed_row": null,
+    "verification_status": "derived navigation, check conditions"
+  },
+  {
+    "lag_id": "T34",
+    "event": "Loan prepayment",
+    "decision_ids": [
+      106
+    ],
+    "decision_period": "Q",
+    "implementation": "repayment quarter",
+    "delivery": null,
+    "use": null,
+    "payment": "repayment quarter",
+    "collection": null,
+    "VAT": null,
+    "subsequent_effects": null,
+    "exceptions": [
+      "eligible last loan, penalty"
+    ],
+    "source_page": 49,
+    "source_section": "5.2.2.1.3",
+    "printed_row": null,
+    "verification_status": "derived navigation, check conditions"
+  },
+  {
+    "lag_id": "T35",
+    "event": "Purchasing power",
+    "decision_ids": [
+      95
+    ],
+    "decision_period": "Q",
+    "implementation": "Q",
+    "delivery": null,
+    "use": null,
+    "payment": null,
+    "collection": null,
+    "VAT": null,
+    "subsequent_effects": "wage index carries",
+    "exceptions": [
+      "uses previous GPI"
+    ],
+    "source_page": 40,
+    "source_section": "4.2.1",
+    "printed_row": null,
+    "verification_status": "derived navigation, check conditions"
+  }
+]

@@ -52,7 +52,7 @@ def render(html_text: str):
     OUT_HTML.write_text(html_text, encoding="utf-8")
     footer = ('<div style="width:100%;font-family:Segoe UI,sans-serif;font-size:7pt;color:#666;'
               'padding:0 14mm;display:flex;justify-content:space-between;">'
-              "<span>Mirage strategy charter · Universe 33, Team 05 · DRAFT v0.1, 16 Dec. 2026</span>"
+              "<span>Mirage strategy charter · Universe 33, Team 05 · DRAFT v0.2, 16 Dec. 2026</span>"
               '<span><span class="pageNumber"></span> / <span class="totalPages"></span></span></div>')
     with sync_playwright() as p:
         browser = p.chromium.launch()

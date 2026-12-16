@@ -2,7 +2,7 @@
 
 Universe 33, Team 05. Working reference for periods P1 to P8.
 
-**Status: DRAFT, not yet validated by the team.** Version 0.1 of 16 December 2026, written before the test rounds DE1 and DE2. This is not the 4-page "Strategic Audit and Planning" to hand in. It is the longer internal reference behind it.
+**Status: DRAFT, not yet validated by the team.** Version 0.2 of 16 December 2026, written before the test rounds DE1 and DE2. Version 0.2 adds corporate social responsibility (section 4.4) and its effects on the other sections. This is not the 4-page "Strategic Audit and Planning" to hand in. It is the longer internal reference behind it.
 
 ## 1. How to use this document
 
@@ -31,13 +31,14 @@ This charter was prepared with an AI assistant (Claude) from the team's diagnosi
 
 **Positioning.** Become the "accessible luxury" brand of the universe in traditional outlets (TO): 100 % natural fibre on product A, a consistent price, brand advertising, recycled packaging. The price premium is earned step by step. It is not declared on day one.
 
-**Five choices (DECISION).**
+**Six choices (DECISION).**
 
 1. **A-TO is the core.** Defend its volume and its share (18.1 % in P0) before anything else. It produced 748 K€ of operating result in P0, against −15 K€ for B-MR [screen Profit/Product, P0, p.132].
 2. **Turn stock into cash.** Sell the 434,681 units of B-MR without producing more, and stop buying what the firm already holds.
 3. **Grow only on tested ground.** B-TO starts small in P2, product C stays an option, A stays out of mass retail (MR).
 4. **Buy productivity, not capacity for hoped-for sales.** Survey F in P1 and two new M1 lines for P3, both justified by the volume A already sells.
 5. **Protect cash first.** No planned overdraft, no customer discount, no dividend until results allow it.
+6. **Make responsibility part of the brand, and measure it.** Recycled packaging from P1, 100 % natural fibre on A and, once the B-MR stock is sold, on B-TO step by step, no lay-off. The CSR budgets whose effect the manual does not document (87, 88) and the irreversible one (101) are tested before they are funded (section 4.4).
 
 **Golden rule.** A sales objective never justifies an irreversible commitment before the hypothesis behind it has been tested. Each irreversible decision must pass three conditions (section 6.2).
 
@@ -132,10 +133,10 @@ From P2 the picture improves: the S contract ends, the N contract is smaller, an
 | Trait | Decisions | Rule |
 |---|---|---|
 | Premium but accessible price | 11, 31, 41 | Follow inflation first. A premium over the mean A-TO price of the other domestic firms is built only when the share holds: 0 to +3 % at P4 and +3 to +5 % at P8 in the central case, +5 % and +8 % as ambition |
-| Superior material | 14, 34 | A at 100 % N, never lowered. B-TO at 60 % N until the animator confirms whether the 10-point rule applies between channels [§3.2.2.2 p.27-28] |
+| Superior material | 14, 34 | A at 100 % N, never lowered. B-TO at 60 % N until the animator confirms whether the 10-point rule applies between channels [§3.2.2.2 p.27-28], then +10 points a quarter once the B-MR stock is sold (section 4.4) |
 | Strong brand, few discounts | 78, 12 | Advertising raised by steps of 100 K€ when the share follows, capped at 5 % of sales. Promotion on A-TO at 0.30 €, never above 0.40 € |
 | Selective distribution | 71, 75, 21 to 26 | TO first. A is not sold in MR: TO retailers threaten reprisals and "no one in the industry is able to predict the result" [§1.3.1 p.13] |
-| Responsible product | 15, 35 | Recycled packaging on A-TO from P1 and on B-TO from its launch: 2 % of net sales, can be stopped at any time [§2.6 p.23] |
+| Responsible product | 15, 35, 87, 88, 101 | Recycled packaging on A-TO from P1 and on B-TO from its launch: 2 % of net sales, can be stopped at any time [§2.6 p.23]. The other CSR levers and their conditions are in section 4.4 |
 
 The manual says the image is built from all decisions on price, advertising, promotion and quality and from their stability, and that "an image takes time to build but seconds to break" [§2.8 p.24]. Two working rules follow: one lever moved at a time, and a price that is never reversed.
 
@@ -151,11 +152,39 @@ The manual says the image is built from all decisions on price, advertising, pro
 
 ### 4.3 Where an advantage can come from
 
-The five firms start with the same product, the same price and the same costs. Three differences can be built:
+The five firms start with the same product, the same price and the same costs. Four differences can be built:
 
 - **Cost.** Survey F and new M1 lines lower the unit cost whatever the market does.
 - **Cash.** A firm that does not pay 48 % a year on an overdraft or 7.5 % to be paid early can keep investing when others have to cut.
 - **Brand consistency.** A stable price, constant quality, growing advertising and recycled packaging, on the channel where the firm is already known.
+- **Responsibility.** The packaging suppliers grant exclusivity to their client and never work for imported products [§2.6 p.23]. Natural fibre and recycled packaging separate the firm from imports, which sell A at 17.81 € against 20.60 € [screen Competition, P0, p.134].
+
+### 4.4 Corporate social responsibility (DECISION)
+
+**Why it matters.** The brief asks each team to choose a positioning, "the most ESG-friendly products" being one of the options [`2026- Strategic Audit and Planning.pdf`, p.2], and the professors stressed it. The manual calls CSR a "key focus" and "strategic elements influencing the sustainability and image" of the firms [§3.1 p.27]. A CSR indicator measures carbon footprint, water and energy, working conditions and ethics in the supply chain. "Management decisions affecting human resources, energy consumption, and supplier relations directly influence this indicator", and a high score enhances "the company's image" and strengthens "consumer loyalty" [§4.8.5 p.44]. The manual gives no formula, the P0 screens show no value of the indicator, and decisions 87 and 88 have no documented cost or effect.
+
+**The levers.** Costs are **CALC** on the central scenario (function `csr` of the model).
+
+| Lever | Decision | Rule of this charter | Cost | In the figures of section 5 |
+|---|---|---|---|---|
+| **Materials** | | | | |
+| Natural fibre on A | 14 | 100 % N, never lowered | None: already the case | Yes |
+| Natural fibre on B-TO | 34 | 60 % N while B-MR stock remains. From the quarter after the B-MR stock is sold, +10 points a quarter up to 100 %: 70 in P6, 80 in P7, 90 in P8 in the central case, 70 in P8 in the low one. A change of exactly 10 points triggers no clearance [§3.2.2.3 p.28] | 189 KU more N over P6 to P8: 198 K€ of cash, 65 K€ on the result before tax (N at 1.05 € instead of S at its stock value of 0.71 €) | No. Decided at G4 with the exit of B-MR |
+| No synthetic fibre bought | 82, 83 | S is made from petrol derivatives [§3.2.1 p.27]. The S already held is used by B only | None | Yes |
+| Recycled packaging | 15, 35 | A-TO from P1, B-TO from its launch, every period, no stop-and-go | 2 % of net sales: 936 K€ in year 1 (1.66 % of revenue), 1,204 K€ in year 2 (1.97 %) | Yes |
+| **Management** | | | | |
+| Water and solvent recycling, suitable adjustments | 87, 88 | 50 K€ each in DE2, to read their effect. From P1, 50 K€ each per quarter if the animator states their purpose or if DE2 moves the CSR indicator. Otherwise 0 | 100 K€ a quarter: 400 K€ a year before tax, 264 K€ after tax | No |
+| Social effort | 101 | 0.5 % of the payroll, once, in P2 at the earliest, if the CSR indicator is displayed. Cumulative, cannot be reduced [§4.3.2 p.41] | 18 K€ in P2, 23 K€ in P8, 143 K€ over P2 to P8 before social charges (207 K€ if they apply) | No. Exception to section 6.2 |
+| Employment | 94, 95 | No lay-off, wages followed (section 7.3). Strikes and lay-offs at 0 are objectives (section 5.2) | None | Yes |
+| Technical unemployment in P1 | 89 | 14 lines leave 41 workers on technical unemployment (7.6 %). "Significant temporary unemployment is likely to lead to social unrest" [§4.4.1.2 p.41-42], and its rate is published with each result [§4.8.1-4.8.3 p.43]. A 15th line brings it to 21 workers (3.9 %) | 60 K€ in P1: half wages of 20 workers with charges, plus the maintenance of one line | No. Chosen at G0 |
+
+**What it adds up to (CALC).** With the packaging only, as in the central case, CSR costs 2.1 M€ over the eight quarters, about 1.8 % of revenue. With every lever funded at its earliest date, 3.1 M€ before tax, plus 60 K€ if a 15th line runs in P1. The central net result then falls from 1.41 to 1.11 M€ in year 1 and from 2.72 to 2.35 M€ in year 2, below the announced central targets (≥ +1.2 and ≥ +2.5 M€). If the levers are funded at G0, the announced central targets become ≥ +1.1 M€ and ≥ +2.3 M€, and the P1 short-term loan (102) rises by 100 K€ (200 K€ with a 15th line) so that the high scenario still ends P1 with 400 K€.
+
+**Order of priority** when cash does not allow everything: (1) recycled packaging and A at 100 % N, whose effect on sales is described by the manual; (2) employment: no lay-off, technical unemployment kept low; (3) B-TO towards 100 % N once the B-MR stock is sold; (4) 87 and 88, once their effect is known; (5) social effort, the only irreversible one.
+
+**Consistency with the 4-page document.** The team's draft sets a CSR target of "top 2" in year 1 and "1st" in year 2, and funds 87 and 88 at 50 K€ each per quarter and 0.5 % of social effort in P2. This charter funds them only on evidence. To settle at G0: either the 4-page target is presented as conditional on the indicator being displayed, or the budgets are funded from P1 and the central targets are re-based as above.
+
+**Presentation angle, not a game rule.** Lowering finished-goods stock from 862 to 374 KU in year 1 (section 5.2) means less fibre and energy spent on goods that do not sell: the energy of the manufacturing lines is 1 € per unit made, indexed [§6.1.1.1.1 p.57].
 
 ## 5. Quantified objectives
 
@@ -193,14 +222,19 @@ Other assumptions: inflation of 4.5 % a quarter, the mean of the last four. Pric
 | Dividends over the year, K€ | 1,300 | 0 | 256 | 800 | 189 | 787 | 800 |
 | Share price, € | 26.76 | 25.1 | 28.0 | ≥ 30 | 26.0 | 30.0 | ≥ 34 |
 | Strikes, lay-offs | 0, 0 | 0, 0 | 0, 0 | 0, 0 | 0, 0 | 0, 0 | 0, 0 |
+| Recycled packaging, A-TO and B-TO | NO | YES | YES | YES | YES | YES | YES |
+| Quality of B-TO at year end, % N | | 60 | 60 | 60 | 70 | 90 | 100 |
+| Technical unemployment, highest quarter | 10.3 % (P-3) | 7.6 % | 7.6 % (3.9 % with a 15th line in P1) | | 4.0 % | 0 % | |
+| CSR indicator, rank among the five firms | Not displayed at P0 | | Set at G0 if displayed | Top 2 | | Set at G4 | 1st |
 
-How the levels are built. **Floor:** output of the low scenario with the plan unchanged. **Central:** output of the central scenario. For revenue and net result the announced target is the model output rounded down (56.3 and 1.41 in year 1, 61.0 and 2.72 in year 2). **Ambition:** targets of the team's 4-page draft. **Reference:** P0 for stocks and ratios, the last four quarters for flows. All model lines are **CALC**. Share price: book value per share multiplied by 0.79, the ratio observed at P0 (26.76 / 33.84). This is an **ASSUMPTION**, not a model of the game's stock market.
+How the levels are built. **Floor:** output of the low scenario with the plan unchanged. **Central:** output of the central scenario. For revenue and net result the announced target is the model output rounded down (56.3 and 1.41 in year 1, 61.0 and 2.72 in year 2). **Ambition:** targets of the team's 4-page draft. **Reference:** P0 for stocks and ratios, the last four quarters for flows. All model lines are **CALC**. Share price: book value per share multiplied by 0.79, the ratio observed at P0 (26.76 / 33.84). This is an **ASSUMPTION**, not a model of the game's stock market. CSR rows: rules and costs in section 4.4. Revenue and net result above include the recycled packaging but not the other CSR levers.
 
 ### 5.3 Reading the table
 
 - The plan can lose about 1.6 M€ in year 1 without an overdraft and with equity still at 68 % of the balance sheet. That is the risk the firm accepts.
 - A volume change of 11 % moves the year-1 result by about 3 M€ (−1.6, +1.4, +3.1 M€). This is the fixed labour cost of section 3.2.
 - When objectives conflict, the order is: cash safety, net result, share price, volume (**DECISION**).
+- Funding every CSR lever of section 4.4 at its earliest date lowers the central net result by about 0.3 M€ in year 1 and 0.4 M€ in year 2 (**CALC**).
 - The manual says the assessment compares results with "the target goals you had set for yourself" [Introduction p.5]. The central level is the one to announce.
 
 ### 5.4 What each lever is worth (CALC, central scenario unless stated)
@@ -212,7 +246,11 @@ How the levels are built. **Floor:** output of the low scenario with the plan un
 | Customer discount at 0 with bank discount, rather than 7.5 % | +0.46 M€ in year 1, +0.44 M€ in year 2 |
 | Two new M1 from P3 (703 K€) | Cash saved: 345 K€ in P3, 803 K€ by P5. Paid back in three quarters, also in the low scenario (809 K€ by P5). +1.06 M€ of net result over the game |
 | A second pair from P5 (768 K€) | 770 K€ saved by P6: paid back in two quarters. +0.73 M€ on year 2 |
-| Recycled packaging on A-TO | About 0.44 € per unit. Pays for itself above +3.4 % of A-TO sales |
+| Recycled packaging on A-TO | About 0.44 € per unit. Pays for itself above +3.4 % of A-TO sales. The suppliers estimate "at least 10 %", "not guaranteed" [§2.6 p.23] |
+| Decisions 87 and 88 at 50 K€ each from P1 | −264 K€ a year on the net result. Effect not documented |
+| Social effort 0.5 % from P2 | 18 to 23 K€ a quarter before social charges, 143 K€ over P2 to P8. Cannot be reduced |
+| B-TO from 60 to 90 % N over P6 to P8 | 198 K€ of cash, 65 K€ on the result before tax |
+| A 15th line in P1 | 60 K€. Technical unemployment from 41 to 21 workers |
 | 100 K€ more advertising | Pays for itself above 7.7 KU of additional A-TO sales in the quarter |
 | 510 KU of A produced in P1 rather than 433 | +0.09 M€ in the central scenario, −0.13 M€ in the low one. Not robust: 433 KU is kept |
 
@@ -222,7 +260,7 @@ How the levels are built. **Floor:** output of the low scenario with the plan un
 
 | Class | Decisions | Sizing rule |
 |---|---|---|
-| **Reversible next quarter** | Prices (11, 31, 41), promotion (12, 32, 43), advertising (78), production (13, 33), lines in service (89), recycled packaging (15, 35), surveys A to E and G (73, 74), bank discount (103), short-term loan (102), dividends (105), customer discount (104) | Decide on the central scenario. One lever at a time, because price and image persist [§2.2.6 p.21; §2.8 p.24] |
+| **Reversible next quarter** | Prices (11, 31, 41), promotion (12, 32, 43), advertising (78), production (13, 33), lines in service (89), recycled packaging (15, 35), budgets 87 and 88 as far as known, surveys A to E and G (73, 74), bank discount (103), short-term loan (102), dividends (105), customer discount (104) | Decide on the central scenario. One lever at a time, because price and image persist [§2.2.6 p.21; §2.8 p.24] |
 | **Costly to undo** | N contract (80, 81): about 0.2 € per unit left to deliver [§3.2.3.3 p.29]. Sales representatives hired: 40,000 € of severance each, P-3 value [§2.1.3.2 p.19]. Long-term loan (97, 98): 1 % of the capital per remaining period [§5.2.2.1.3 p.49]. Purchasing power (95): later wages index on the new base | Size on the low scenario |
 | **Irreversible** | New M1 or M2 (92, 93): cannot be resold [§3.4.4 p.34]. Sale of an original M1 (91): no second-hand purchase. Survey F: once only [§7.2.6 p.75]. Social effort (101): cannot be reduced [§4.3.2 p.41]. Quality moved by more than 10 points: the stock is cleared far below cost [§3.2.2.3 p.28] | The three conditions below |
 
@@ -238,7 +276,9 @@ How the levels are built. **Floor:** output of the low scenario with the plan un
 | N contract, 1,250 KU × 4 in P1 | The A sold last year (1,926 KU) represents 9.6 M units of N | Yes | Consumed within four quarters, even in the low scenario | Go in P1 |
 | Two new M1 ordered in P2 | Needs the D1 result, and the animator's answer on which machines run first | To recheck with P1 actuals | 3 quarters | Pending G1 |
 | B-TO at scale, product C, M2, R&D | Not observed, or no rule published | | | Small launch of B-TO only |
-| Social effort (101) | No hypothesis to test | | | No |
+| Social effort (101), 0.5 % | Rule written in the manual: human-resources decisions move the CSR indicator [§4.8.5 p.44] | Yes: 18 to 23 K€ a quarter | Cannot be measured: the return is image and loyalty, not cash | Exception below. 0.5 % once, P2 at the earliest, if the indicator is displayed |
+
+**Exception for CSR (DECISION, v0.2).** Condition 3 cannot be checked for a decision whose return is the CSR indicator and the image. The team accepts one exception: social effort capped at 0.5 % of the payroll, entered once. Any further step goes through the three conditions, with a measured effect on the indicator as condition 1.
 
 ### 6.3 Financial guardrails (DECISION)
 
@@ -265,10 +305,10 @@ How the levels are built. **Floor:** output of the low scenario with the plan un
 
 | Review | When | Evidence needed | Decisions unlocked |
 |---|---|---|---|
-| **G0** | After DE1 and DE2, Wednesday 15:30 to 17:30 | Actual production with 14 lines, cash at the end of the test, B-TO units sold, content of surveys D, E and G, the animator's answers of section 11 | Final P1 set: lines, financing, survey F, production of A |
+| **G0** | After DE1 and DE2, Wednesday 15:30 to 17:30 | Actual production with 14 lines, cash at the end of the test, B-TO units sold, content of surveys D, E and G, the CSR indicator if displayed, the animator's answers of section 11 | Final P1 set: lines, financing, survey F, production of A, budgets 87 and 88, CSR target of the 4-page document |
 | **G1** | After the D1 result, before D2 (Thursday 10:30) | A-TO sales inside the 500 to 620 KU range, cash as budgeted, price and service order of new M1 known | Order of two M1, launch size of B-TO, first advertising step |
 | **G3** | After the D3 result, before D4 (Thursday 16:00) | Three real quarters, N price list published at the end of P3, saving measured on the first two M1 | N contract for year 2, second pair of M1 |
-| **G4** | After the D4 result, year-1 review | Year-1 objectives against actuals, accounts of the five firms [§7.1 p.74], rules announced so far | Future of B-MR, product C, year-2 guardrails, objectives re-based |
+| **G4** | After the D4 result, year-1 review | Year-1 objectives against actuals, accounts of the five firms [§7.1 p.74], rules announced so far | Future of B-MR, product C, year-2 guardrails, objectives re-based, path of B-TO towards 100 % N |
 | **G6** | Before D6 (Friday 9:00) | Remaining quarters against payback | Last irreversible commitment. Nothing after it |
 
 ## 7. Functional policies (DECISION)
@@ -285,7 +325,7 @@ How the levels are built. **Floor:** output of the low scenario with the plan un
 
 ### 7.2 Production and purchasing
 
-- **Lines in service (89):** the smallest number of lines whose real capacity covers the required production. Technical unemployment stays at or below 10 % of the permanent workers: 10.3 % was reached in P-3 without a strike [screen General Infos, P-3, p.106].
+- **Lines in service (89):** the smallest number of lines whose real capacity covers the required production. Technical unemployment stays at or below 10 % of the permanent workers: 10.3 % was reached in P-3 without a strike [screen General Infos, P-3, p.106]. It is also a CSR signal (section 4.4): a 15th line in P1 is weighed at G0.
 - **Small gaps:** overtime (+20 % up to 10 % of hours) costs less than a line of seasonal staff (+50 %) [§4.4 p.41-42]. Overtime is impossible while permanent workers are temporarily unemployed, unless all the lines of the workshop run [§3.4.2.1.1 p.33].
 - **Maintenance (86):** YES every period. Without it all machines lose 5 % of capacity, with no way back [§3.4.3.2 p.34].
 - **New M1 (92):** two ordered in P2 if G1 passes, 351.5 K€ each at list price and 4.5 % inflation (**CALC**). The manual warns of rises above the index [§3.4.2.2 p.33]. A second pair ordered in P4 if G3 passes. No order after P5.
@@ -293,11 +333,12 @@ How the levels are built. **Floor:** output of the low scenario with the plan un
 - **N calendar (80, 81):** contract of 1,250 KU × 4 periods in P1 at 1.102 €, in the "1000 to 1500" bracket [screen Raw Materials, P0, p.135]: 5,510 K€ in total, 1,653 K€ including tax paid each quarter from P2 to P5 (**CALC**). Year-2 contract signed in P4. Orders are avoided in P2 and P6: the list price published at the end of the first quarter has been 28 to 39 % above the one published at the end of the previous fourth quarter, six years out of six (**CALC** on [§1.6.2 p.15-16]). A contract is never re-entered by mistake: quantities add up [§3.2.3.2 p.28].
 - **N stock with the P1 contract only (CALC):** 3,644, 2,279 and 1,599 KU at the end of P1, P2 and P3 in the central scenario, 538 KU at the end of P3 in the high one. The first delivery of the year-2 contract is needed in P4.
 - **S (82, 83):** no purchase during the game.
-- **Quality:** A at 100. B-MR entered at 50 every period, even with no production. B-TO at 60.
+- **Quality:** A at 100. B-MR entered at 50 every period, even with no production. B-TO at 60, then +10 points a quarter from the quarter after the B-MR stock is sold, up to 100 (section 4.4). Year-2 N purchases include the N this needs: about 190 KU in the central case.
 
 ### 7.3 Human resources
 
-- **Purchasing power (95) at 0 and social effort (101) at 0.** Wages already follow inflation [§4.2.1 p.40]: +6 % in P1 (**CALC**, 119.22 / 112.48). Trigger: the average worker wage of competitors, published free of charge [§4.8.4 p.43], above ours by more than 3 % (**ASSUMPTION** for the threshold), or any strike rate above 0. Then half of the gap is caught up with decision 95.
+- **Social effort (101):** 0 in P1. 0.5 % once, in P2 at the earliest, if the CSR indicator is displayed (section 4.4, exception of section 6.2).
+- **Purchasing power (95) at 0.** Wages already follow inflation [§4.2.1 p.40]: +6 % in P1 (**CALC**, 119.22 / 112.48). Trigger: the average worker wage of competitors, published free of charge [§4.8.4 p.43], above ours by more than 3 % (**ASSUMPTION** for the threshold), or any strike rate above 0. Then half of the gap is caught up with decision 95.
 - **Workers (94):** no hiring, no lay-off. Retirements reduce the headcount from 560 to 480.
 - **Survey F in P1:** 12 % off the payroll of administration and production supervision, then one more point per period [§7.2.6 p.75].
 
@@ -312,16 +353,16 @@ How the levels are built. **Floor:** output of the low scenario with the plan un
 
 | Period | A-TO sales, KU (low, central, high) | Production A + B-TO, KU | Lines and staff | Price A, € | Ads, K€ | N stock, KU | Short-term financing, M€ | Actions and conditions |
 |---|---|---|---|---:|---:|---:|---:|---|
-| **P1**, Q1 | 500, 560, 620 | 433 + 0 | 14 original. 41 workers on technical unemployment (7.6 %) | 21.80 | 400 | 3,644 | 7.1 | Survey F. N contract. Packaging on A-TO. 37 / 10 sales reps. Discount 104 at 0. No dividend |
-| **P2**, Q2 | 451, 505, 559 | 494 + 35 | 17 original. 22 seasonal | 22.78 | 500 | 2,279 | 5.6 | B-TO launched (35 KU, 60 % N). Two M1 ordered and long-term loan requested, if G1 passes |
+| **P1**, Q1 | 500, 560, 620 | 433 + 0 | 14 original. 41 workers on technical unemployment (7.6 %) | 21.80 | 400 | 3,644 | 7.1 | Survey F. N contract. Packaging on A-TO. 37 / 10 sales reps. Discount 104 at 0. No dividend. 87 and 88 at 50 K€ each if G0 confirms their effect. 15th line if chosen at G0 |
+| **P2**, Q2 | 451, 505, 559 | 494 + 35 | 17 original. 22 seasonal | 22.78 | 500 | 2,279 | 5.6 | B-TO launched (35 KU, 60 % N, recycled packaging). Two M1 ordered and long-term loan requested, if G1 passes. Social effort 0.5 % if the CSR indicator is displayed |
 | **P3**, Q3 | 344, 385, 426 | 355 + 37 | 2 new + 9 original. 9 seasonal | 23.81 | 600 | 1,599 | 2.4 | 21 % of workers on leave. Peak of B. First dividend if the rule is met |
 | **P4**, Q4 | 420, 470, 520 | 540 + 29 | 2 new + 15 original. 43 seasonal | 24.88 | 650 | 2,626 | 1.8 | Year-2 N contract. Second pair of M1 if G3 passes. Survey E. Stock built for the first-quarter peak |
-| **P5**, Q1 | 500, 577, 651 | 550 + 38 | 2 new + 15 original. 58 seasonal | 26.00 | 700 | 2,320 | 3.8 | Outcome of G4 applied: B-MR, product C, guardrails. Last irreversible commitments |
-| **P6**, Q2 | 451, 520, 587 | 508 + 52 | 2 new + 14 original. 40 seasonal | 27.17 | 700 | 2,158 | 1.6 | Subcontracting rules known (conference Thursday 17:30): compared with seasonal staff for P7 |
-| **P7**, Q3 | 344, 397, 447 | 369 + 52 | 2 new + 10 original. 61 seasonal | 28.39 | 700 | 2,695 | 0.2 | 21 % on leave. Takeover rules known (conference Friday 9:00) |
-| **P8**, Q4 | 420, 484, 546 | 526 + 38 | 2 new + 14 original. 62 seasonal | 29.67 | 700 | 1,207 | 2.3 | Finish clean: maintenance, advertising, normal stock (about 320 KU), no clearance |
+| **P5**, Q1 | 500, 577, 651 | 550 + 38 | 2 new + 15 original. 58 seasonal | 26.00 | 700 | 2,320 | 3.8 | Outcome of G4 applied: B-MR, product C, guardrails, B-TO quality path. Last irreversible commitments. Last B-MR units sold |
+| **P6**, Q2 | 451, 520, 587 | 508 + 52 | 2 new + 14 original. 40 seasonal | 27.17 | 700 | 2,158 | 1.6 | Subcontracting rules known (conference Thursday 17:30): compared with seasonal staff for P7. B-TO at 70 % N |
+| **P7**, Q3 | 344, 397, 447 | 369 + 52 | 2 new + 10 original. 61 seasonal | 28.39 | 700 | 2,695 | 0.2 | 21 % on leave. Takeover rules known (conference Friday 9:00). B-TO at 80 % N |
+| **P8**, Q4 | 420, 484, 546 | 526 + 38 | 2 new + 14 original. 62 seasonal | 29.67 | 700 | 1,207 | 2.3 | Finish clean: maintenance, advertising, normal stock (about 320 KU), no clearance. B-TO at 90 % N |
 
-All lines are **CALC** on the central scenario, except the sales range. With the second pair of M1 from P5, seasonal staff in P7 falls from 61 to 21. Year-2 N contract: about 2,600 KU × 4, at a price not known today (1.05 € assumed).
+All lines are **CALC** on the central scenario, except the sales range. The euro figures include the recycled packaging but not the other CSR levers of section 4.4. With the second pair of M1 from P5, seasonal staff in P7 falls from 61 to 21. Year-2 N contract: about 2,600 KU × 4, at a price not known today (1.05 € assumed).
 
 ## 9. P1 reference decision set
 
@@ -351,14 +392,15 @@ To be recomputed at G0 with the result of the tests. "Fixed" means set by a DECI
 | 80, 81 | Raw material N: KU per period, periods | 0, 0 | 1,250, 4 | Fixed. Quantity inside a price bracket |
 | 82, 83 | Raw material S | 0, 0 | 0, 0 | Fixed. 2,000 KU already due in P1 |
 | 86 | Maintenance contract | YES | YES | Fixed |
-| 87, 88, 96 | Recycling budget, adjustments budget, R&D, K€ | 0 | 0 | Fixed until a rule is known |
-| 89 | M1 machines operational | 17 | 14 | G0. 15 if the test shows production below 433 KU |
+| 87, 88 | Water and solvent recycling budget, budget for suitable adjustments, K€ | 0 | 0 or 50 each | G0. 50 each if the animator states their purpose or DE2 moves the CSR indicator (section 4.4) |
+| 96 | Research and development, K€ | 0 | 0 | Fixed until a rule is known |
+| 89 | M1 machines operational | 17 | 14 | G0. 15 if the test shows production below 433 KU, or to halve technical unemployment for about 60 K€ (section 4.4) |
 | 90 to 93 | M2 operational, M1 on sale, M1 and M2 bought | 0 | 0 | Fixed. M1 order in P2 |
 | 94 | Workers hired or laid off | 0 | 0 | Fixed |
 | 95 | Variation of the buying power, % | 2.00 | 0.00 | Fixed |
 | 97, 98 | Long-term loan, K€ and periods | 0, 0 | 0, 0 | Fixed. Requested in P2 for the machines |
-| 101 | Social effort, % | 0 | 0 | Fixed |
-| 102 | Short-term loan, K€ | 0 | 1,900 | G0 |
+| 101 | Social effort, % | 0 | 0 | Fixed in P1. 0.5 % from P2 at the earliest (section 4.4) |
+| 102 | Short-term loan, K€ | 0 | 1,900 | G0. +100 if 87 and 88 are funded in P1, +100 if a 15th line runs, so that the high scenario still ends P1 with 400 K€ |
 | 103 | Bills discounted by the bank, K€ | 0 | 5,400 | G0. 45 % of the low-scenario sales |
 | 104 | Discount for immediate payment, % | 7.50 | 0.00 | Fixed |
 | 105 | Dividends, K€ | 200 | 0 | Fixed |
@@ -371,7 +413,7 @@ To be recomputed at G0 with the result of the tests. "Fixed" means set by a DECI
 
 **The two test rounds.** DE1 is this set. DE2 tests the growth hypotheses of the 4-page draft. Differences with DE1: production of A 420 and B-TO 70 at 60 % N with recycled packaging, B at 23.90 €, promotion 0.20 € on A-TO and B-TO, rebate 9 % and promotion 0.60 € on B-MR, 40 and 10 sales representatives, advertising 700 K€, N at 2,000 KU × 4, 16 lines, 3 M1 ordered, R&D 150 K€, decisions 87 and 88 at 50 K€, short-term loan 1,500 K€, long-term loan 1,500 K€ over 8 periods, discount 104 at 5 %, dividends 200 K€.
 
-What to read: B-TO units sold out of 70 KU, which sets the launch size of P2. A-TO sales at the same price with 700 K€ instead of 400 K€ of advertising. The B-MR response to the rebate. Actual production with 14 and with 16 lines. Cash at the end. The other four firms also test unusual settings: the readings are signs, not elasticities.
+What to read: B-TO units sold out of 70 KU, which sets the launch size of P2. A-TO sales at the same price with 700 K€ instead of 400 K€ of advertising. The B-MR response to the rebate. Actual production with 14 and with 16 lines. Cash at the end. The CSR indicator, if it is displayed, with 87 and 88 at 50 K€ and recycled packaging on B-TO in DE2, and the rate of technical unemployment with 14 lines in DE1. The other four firms also test unusual settings: the readings are signs, not elasticities.
 
 **Condition.** DE2 is entered only if the animator confirms that the game restarts from P0 after the tests. If not, both tests use this set.
 
@@ -399,6 +441,10 @@ What to read: B-TO units sold out of 70 KU, which sets the launch size of P2. A-
 | Product C launch criteria | Published | Three conditions applied. An M2 ordered after P5 cannot pay back |
 | Reconditioning of original M1 | Offered [§3.4.5 p.35] | Cost per unit of capacity recovered compared with a new M1 (351.5 K€ for 65,000 U) |
 | Wage indexation banned in the game | Memo | Decision 95 becomes the only wage lever: follow the wages of competitors |
+| CSR indicator [results, if displayed] | Below the median of the five firms, or falling two periods in a row | Check technical unemployment and lay-offs first. Then 87 and 88 at 50 K€ each, then social effort 0.5 % if not done (section 4.4) |
+| Purpose of 87 and 88 | Stated by the animator or a memo | Effect on the CSR indicator or on demand: fund at 50 K€ each per quarter and recompute section 5.4. No effect: back to 0 |
+| B-MR stock | 0 at a quarter end, B-MR closed at G4 | B-TO quality +10 points the next quarter, then each quarter up to 100 |
+| CSR rules or rankings | Announced in the game | Logged in `RULE_UPDATES.md`. Section 4.4 and the CSR objectives re-based |
 
 ## 11. Open points, assumptions, change log
 
@@ -411,7 +457,10 @@ What to read: B-TO units sold out of 70 KU, which sets the launch size of P2. A-
 | Price of a new M1 ordered in P1 or P2 | 336.4 and 351.5 K€ (270 K€ × price index) |
 | Price bracket of an order of exactly 1,000 or 1,500 KU | Unknown. Quantities are chosen inside a bracket |
 | Do forecasts 121 to 124 concern the period of the decision or the next one? | The period of the decision |
-| Decisions 87, 88 and 96: purpose, cost, effect | Unknown. Entered at 0 |
+| Decisions 87, 88 and 96: purpose, cost, effect | Unknown. Entered at 0, except 87 and 88 at 50 K€ each in DE2 |
+| Is the CSR indicator displayed with the results, for us and for the other firms? Does it enter the automated performance score? | Not displayed at P0. Assumed to act on image and loyalty only [§4.8.5 p.44] |
+| Which decisions move the CSR indicator, and with what lag? | Human resources, energy consumption, supplier relations [§4.8.5 p.44]: lay-offs, technical unemployment, strikes, 101, 87, 88, recycled packaging, quality |
+| With B-MR closed (no stock, no production), which quality is entered in 45, and does it still constrain B-TO? | Entered equal to B-TO. No constraint once no B-MR unit is left for sale |
 | Quality field of B-MR when production is 0 | Entered at 50 |
 | Does the 10-point quality rule apply between TO and MR? | Yes. B-TO at 60 |
 | Can hiring offset retirements? | No |
@@ -432,6 +481,8 @@ What to read: B-TO units sold out of 70 KU, which sets the launch size of P2. A-
 | Share of customers paying cash at 7.5 % | 31.2 %, as in P0 | Only used to compare with the 0 % option |
 | Price of the year-2 N contract | 1.05 € per unit | Trigger at 1.20 € |
 | Share price | 79 % of book value per share | The share price targets are indicative only |
+| Effect of the CSR levers on sales | None counted (87, 88, 101, quality of B-TO), cost counted | The central case is then understated |
+| Cost of social effort | 0.5 % of salaries before social charges | 45 % more if the charges apply: 207 K€ instead of 143 K€ over P2 to P8 |
 
 **Limits of the model.** The cost formulas reproduce the P0 screens within 1 K€ (salaries 3,365, services 1,349, 980 and 366, direct labour 3,224). Demand is entirely assumed. Competitors are not modelled. Tax is simplified to 34 % of the cumulated profit of the year.
 
@@ -440,3 +491,4 @@ What to read: B-TO units sold out of 70 KU, which sets the launch size of P2. A-
 | Date | Section | Change | Reason |
 |---|---|---|---|
 | 16 Dec. 2026 | All | Version 0.1, draft for validation | First issue, before DE1 |
+| 16 Dec. 2026 | 2, 4.1, 4.3, 4.4 (new), 5.2 to 5.4, 6.1, 6.2, 6.5, 7.2, 7.3, 8 to 11 | Version 0.2: corporate social responsibility. Sixth choice, CSR levers with their costs, CSR objectives, B-TO path towards 100 % N, conditions on 87, 88 and 101, 15th line option in P1, triggers and questions. Social effort becomes an exception to condition 3 of section 6.2. Model: function `csr` | The professors stress CSR. The manual makes it a key focus [§3.1 p.27; §4.8.5 p.44] |

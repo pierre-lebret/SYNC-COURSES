@@ -1,0 +1,2029 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Mirage strategy, Universe 33, Team 05</title><style>@page { size: A4; margin: 13mm 14mm 14mm 14mm; }
+* { box-sizing: border-box; }
+:root {
+  --ink: #191919; --ink2: #3a3f47; --muted: #666666; --line: #dfe3e8;
+  --navy: #0e3d7e; --tint: #f4f7fb; --tint2: #eaf1fb;
+  --calc: #0e6b5c; --calcbg: #e3f4ef; --hyp: #8a5a00; --hypbg: #fff1d6; --dec: #0e3d7e; --decbg: #e3ecfa;
+}
+html, body { margin: 0; padding: 0; }
+body {
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  font-size: 8.7pt; line-height: 1.38; color: var(--ink);
+  -webkit-print-color-adjust: exact; print-color-adjust: exact;
+}
+h1 { font-size: 21pt; font-weight: 600; color: var(--navy); margin: 0 0 2px; letter-spacing: -0.3px; line-height: 1.1; }
+h1 + p { color: var(--ink2); font-size: 10pt; margin: 0 0 8px; }
+h1 + p + p { background: var(--tint2); border-left: 3px solid var(--navy); padding: 6px 10px; margin: 0 0 6px; }
+h2 {
+  font-size: 13pt; font-weight: 600; color: var(--navy); margin: 13px 0 6px;
+  padding-bottom: 3px; border-bottom: 1.5px solid var(--navy); break-after: avoid;
+}
+h3 { font-size: 10pt; font-weight: 600; color: var(--ink); margin: 11px 0 4px; break-after: avoid; }
+p { margin: 0 0 6px; }
+p:has(+ table), p:has(+ ul), p:has(+ ol) { break-after: avoid; }
+ul, ol { margin: 0 0 6px; padding-left: 16px; }
+li { margin: 0 0 2.5px; }
+code { font-family: Consolas, "Cascadia Mono", monospace; font-size: 7.8pt; background: var(--tint); padding: 0 2px; border-radius: 2px; }
+strong { font-weight: 600; }
+
+table { width: 100%; border-collapse: collapse; margin: 4px 0 8px; font-size: 7.9pt; line-height: 1.3; }
+thead { display: table-header-group; }
+tr { break-inside: avoid; }
+th {
+  background: var(--navy); color: #fff; font-weight: 600; text-align: left;
+  padding: 3.5px 5px; vertical-align: bottom; border: 0.5px solid var(--navy);
+}
+td { padding: 3px 5px; vertical-align: top; border: 0.5px solid var(--line); }
+tbody tr:nth-child(even) td { background: var(--tint); }
+td[style*="right"], th[style*="right"] { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+table.wide { font-size: 7.1pt; }
+table.wide th, table.wide td { padding: 2.5px 3.5px; }
+table.small { break-inside: avoid; }
+
+.ref { color: var(--muted); font-size: 0.92em; }
+.tag {
+  display: inline-block; font-size: 0.82em; font-weight: 600; letter-spacing: 0.3px;
+  padding: 0 4px; border-radius: 2px; line-height: 1.35; white-space: nowrap;
+}
+.tag.calc { color: var(--calc); background: var(--calcbg); }
+.tag.hyp { color: var(--hyp); background: var(--hypbg); }
+.tag.dec { color: var(--dec); background: var(--decbg); }
+th .tag { background: rgba(255, 255, 255, 0.18); color: #fff; }
+</style></head><body><h1>Mirage strategy</h1>
+<p>Universe 33, Team 05, firm 5. Single reference for periods P1 to P8.</p>
+<p><strong>Status: version 1.3 of 16 December 2026. Validated by the team for P1.</strong> It merges the strategy charter v0.2 and the corporate strategy v0.1 and replaces both. It takes in the documents of Quarter 1, the professor's advice and the team's guideline. This is not the 4-page "Strategic Audit and Planning" to hand in. It is the internal reference behind it.</p>
+<p><strong>Warning, 16 December 2026, 13:30.</strong> The results of the test round DE1 (period 1) contradict the demand assumptions of this version: B-MR sold 50 KU for 90 planned, A-TO 541 KU for 560, and both markets react to price far more than assumed. The cost side of the model is confirmed. This document must be re-based before the next real decision. Figures: <code>AI_CONTEXT/GAME_LOG/DE1.md</code>. Analysis: <code>RESULTAT/P1/ANALYSE_DE1.md</code>.</p>
+<p><strong>Warning, 16 December 2026, 19:45.</strong> This version was not re-based before the real decision D1. Still valid: the guideline (section 2.1), the cost model, the financial guardrails (section 6.3) and the review routine. Replaced by <code>ETAT_ACTUEL.md</code> (folder root) and by <code>DECISION/P1/DECISION_FINAL_OFFICIAL.md</code>: the portfolio (the team now specialises in product A, sold on TO and MR; B is no longer produced, its MR stock is sold off, B-TO is not launched), the prices (A at 20.60 €, B-MR at 19.00 € net), the demand assumptions, the P1 decision set of section 9 and the quantified objectives of section 5. To be rewritten once the results of the real period 1 are in.</p>
+<h2>1. How to use this document</h2>
+<p><strong>Order of authority.</strong> (1) Information received in the game, logged in <code>AI_CONTEXT/GAME_LOG/RULE_UPDATES.md</code> (rows U01 to U16 today). (2) Facts of the manual and of the P0 screens, in <code>AI_CONTEXT/</code>. (3) The professor's advice, <code>AI_CONTEXT/GAME_LOG/PROFESSOR_ADVICE.md</code>. (4) This document: the team's choices, calculations and assumptions.</p>
+<table class="small">
+<thead>
+<tr>
+<th>Mark</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code><span class="ref">[§3.4.2.2 p.33]</span></code>, <code><span class="ref">[screen Stocks, P0, p.133]</span></code>, <code><span class="ref">[U13]</span></code></td>
+<td>Fact from the manual, from a result screen, or from a row of <code>RULE_UPDATES.md</code></td>
+</tr>
+<tr>
+<td><span class="tag calc">CALC</span></td>
+<td>Computed for this document. The script is <code>STRATEGY_REVIEW/_build/model.py</code></td>
+</tr>
+<tr>
+<td><span class="tag hyp">ASSUMPTION</span></td>
+<td>A hypothesis of the team, to be replaced by an observed value as soon as there is one</td>
+</tr>
+<tr>
+<td><span class="tag dec">DECISION</span></td>
+<td>A choice of the team. It changes only at a review (section 6.4) and the change is logged in section 11.4</td>
+</tr>
+</tbody>
+</table>
+<p><strong>For an AI assistant.</strong> Before proposing decisions for a period, read <code>RULE_UPDATES.md</code>, <code>PROFESSOR_ADVICE.md</code>, the log of the last round, then this document. Check each proposal against sections 2.3 and 6. Say so when a proposal departs from a DECISION or from the professor's advice. Recompute with the screens of the period: the euro figures below rest on sales scenarios and on an inflation of 4.5 % per quarter. They are orders of magnitude, not forecasts.</p>
+<p>This document was prepared with an AI assistant (Claude) from the team's diagnosis, the team's 4-page draft, the manual and the documents of the game. The 4-page document must remain the team's own writing and must document its use of AI [<code>2026- Strategic Audit and Planning.pdf</code>, p.2].</p>
+<h2>2. The strategy on one page</h2>
+<h3>2.1 Guideline <span class="tag dec">DECISION</span></h3>
+<p>A premium brand that people can afford, in the manner of Sandro: superior material, a price that holds, few discounts, a strong social and environmental commitment. Growth every year, financed without financial risk.</p>
+<p><strong>How the team is graded</strong> (team note of 16 December): 60 % on the operating result, 40 % on the CSR result. Two consequences. The first indicator of this document is the operating result, before the net result. CSR is funded as a line of the plan, not as an option.</p>
+<h3>2.2 Six choices <span class="tag dec">DECISION</span></h3>
+<ol>
+<li><strong>Two product-channels for eight quarters: A-TO and B-MR.</strong> A-TO is the premium core. B-MR sells its stock in year 1, then is produced again in year 2. No B-TO, no A-MR, no product C.</li>
+<li><strong>Fill the lines.</strong> Labour is a fixed cost. The 18 original M1 are reconditioned in P2 (+44 % of capacity per line) and no new machine is bought.</li>
+<li><strong>Lowest cost.</strong> Survey F in P1. No seasonal staff in the quarters of paid vacation. Raw material N bought on four-period contracts.</li>
+<li><strong>Stock is now a cost.</strong> From P2 the stock pays a storage service <span class="ref">[U13]</span>. Finished goods and raw materials are kept close to need.</li>
+<li><strong>CSR is 40 % of the grade.</strong> Recycled packaging on both product-channels, budgets 87 and 88, social effort, research and development, no lay-off, every whole crew of permanent workers on a line. The amounts are calibrated on the two test rounds.</li>
+<li><strong>Cash first.</strong> No overdraft. Working capital financed by short-term credit, investment by a long-term loan. No dividend.</li>
+</ol>
+<h3>2.3 Where the professor's advice is applied</h3>
+<p>Items A0 to A9 of <code>AI_CONTEXT/GAME_LOG/PROFESSOR_ADVICE.md</code>.</p>
+<table>
+<thead>
+<tr>
+<th>Advice of the professor</th>
+<th>Answer of this document</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A1. The more a machine with fixed costs produces, the lower the unit cost</td>
+<td>Choices 1 and 2: reconditioned lines carry A and B. One more unit of A costs 8.79 € and one more unit of B 7.34 €, for prices of 21.80 € and 20.83 € net (section 3.2)</td>
+</tr>
+<tr>
+<td>A2. Calculate the cost price</td>
+<td>Unit economics of section 3.2, recomputed after each result</td>
+</tr>
+<tr>
+<td>A3. Calculate the working capital</td>
+<td>Cash budget of P1 (section 3.5). Stock value from 17.8 M€ to 9.2 M€ in year 1</td>
+</tr>
+<tr>
+<td>A4. Is a new machine worth it?</td>
+<td>No, at 550 K€ <span class="ref">[U14]</span>. Reconditioning costs 5.33 € per unit of capacity, a new M1 that replaces an original line 17.91 € (section 5.4)</td>
+</tr>
+<tr>
+<td>A5. Consistent distribution, at most two channels, no change of strategy</td>
+<td>Choice 1. The two product-channels of P0 are kept for the whole game</td>
+</tr>
+<tr>
+<td>A6. Produce at the lowest cost</td>
+<td>Choices 2, 3 and 4</td>
+</tr>
+<tr>
+<td>A7. Use surveys, but only those that improve production. Purchase contracts in advance</td>
+<td>Survey F once. Survey G from P1, at the team's request. A, B, C, D and E are not bought. N contracts of four periods in P1 and P5</td>
+</tr>
+<tr>
+<td>A8. Payroll, production cost</td>
+<td>Survey F cuts the payroll of supervision and administration by 12 % <span class="ref">[§7.2.6 p.75]</span>. Permanent workers all on the lines</td>
+</tr>
+<tr>
+<td>A9. Cash. Working capital by short-term credit, investment by long-term credit</td>
+<td>Bills discounted and short-term loan in P1. Long-term loan of 2,000 K€ for the reconditioning and the research budget (section 7.4)</td>
+</tr>
+<tr>
+<td>A0. CSR</td>
+<td>Section 4.3</td>
+</tr>
+</tbody>
+</table>
+<p>Reading retained for A5, after the team's answer: at most two product-channels, which also means one product on each of the two channels TO and MR. Reading retained for A7: "contrats d'achat en avance" are the multi-period raw material contracts (decisions 80 to 83).</p>
+<h3>2.4 Objectives in short</h3>
+<table class="small">
+<thead>
+<tr>
+<th></th>
+<th style="text-align: right;">Last 4 quarters</th>
+<th style="text-align: right;">Floor</th>
+<th style="text-align: right;">Central (announced)</th>
+<th style="text-align: right;">Ambition</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Year 1 revenue, M€</td>
+<td style="text-align: right;">40.9</td>
+<td style="text-align: right;">46.1</td>
+<td style="text-align: right;">≥ 55</td>
+<td style="text-align: right;">≥ 58</td>
+</tr>
+<tr>
+<td>Year 2 revenue, M€</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;">54.9</td>
+<td style="text-align: right;">≥ 60</td>
+<td style="text-align: right;">≥ 75</td>
+</tr>
+<tr>
+<td>Year 1 operating result, M€</td>
+<td style="text-align: right;">1.1</td>
+<td style="text-align: right;">−3.5</td>
+<td style="text-align: right;">≥ −0.3</td>
+<td style="text-align: right;">≥ +3.6</td>
+</tr>
+<tr>
+<td>Year 2 operating result, M€</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;">+3.2</td>
+<td style="text-align: right;">≥ +8.8</td>
+<td style="text-align: right;">≥ +13.8</td>
+</tr>
+<tr>
+<td>Operating result P1 to P8, M€</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;">−0.2</td>
+<td style="text-align: right;">≥ +8.5</td>
+<td style="text-align: right;">≥ +17.4</td>
+</tr>
+<tr>
+<td>Net result P1 to P8, M€</td>
+<td style="text-align: right;">−0.2</td>
+<td style="text-align: right;">−5.5</td>
+<td style="text-align: right;">≥ +1.8</td>
+<td style="text-align: right;">≥ +8.4</td>
+</tr>
+<tr>
+<td>Cash at each quarter end</td>
+<td style="text-align: right;">0, overdraft 702 K€</td>
+<td style="text-align: right;">≥ 400 K€, no overdraft</td>
+<td style="text-align: right;">same</td>
+<td style="text-align: right;">same</td>
+</tr>
+<tr>
+<td>CSR</td>
+<td style="text-align: right;">Not displayed at P0</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;">Rank set at G0</td>
+<td style="text-align: right;">1st of the five firms</td>
+</tr>
+</tbody>
+</table>
+<p>Revenue targets are those of the previous version, kept at the team's request. Floor: low scenario with the prudent response of section 6.3. Central: central scenario. Ambition: high scenario for the results, the team's 4-page draft for revenue. All results are <span class="tag calc">CALC</span>.</p>
+<p><strong>What the numbers say (<span class="tag calc">CALC</span>, section 5).</strong> Year 1 is the year that pays: survey F (596 K€), the reconditioning (1,440 K€), the CSR budgets and the new storage cost. The central scenario gives 53.6 M€ of revenue and an operating result of −0.3 M€ in year 1 (+1.8 M€ before F and the reconditioning), then 66.0 M€ and +8.9 M€ in year 2. These figures carry the price of B held at 22.40 € with no extra volume counted: a B volume 12 % higher, the break-even of that choice, adds 1.0 M€ over the game. Under the same rules, the logic of the previous version (B-MR run off then closed, no reconditioning, CSR budgets at zero) gives +3.8 M€ over the eight quarters against +8.6 M€ for this plan.</p>
+<h2>3. Starting point</h2>
+<h3>3.1 The firm at the end of P0</h3>
+<table class="small">
+<thead>
+<tr>
+<th>Item</th>
+<th>Value</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sales and operating result of P0</td>
+<td>11,576 K€ and 733 K€. Net result 254 K€</td>
+<td><span class="ref">[screen Income Statement, P0, p.129]</span></td>
+</tr>
+<tr>
+<td>Last four quarters</td>
+<td>40,890 K€ of sales, 1,139 K€ of operating result, −201 K€ of net result. <span class="tag calc">CALC</span></td>
+<td>[<code>RES_F05.XLS</code>]</td>
+</tr>
+<tr>
+<td>Finished goods</td>
+<td>A-TO 427,040 U (0.91 quarter of P0 sales). B-MR 434,681 U (4.64 quarters). 11,557 K€</td>
+<td><span class="ref">[screen Stocks, P0, p.133]</span></td>
+</tr>
+<tr>
+<td>Raw materials</td>
+<td>N 4,559 KU, 3,662 K€. S 3,708 KU, 2,622 K€, plus a last delivery of 2,000 KU in P1</td>
+<td><span class="ref">[screen Raw Materials, P0, p.135; §3.2.3.2 p.29]</span></td>
+</tr>
+<tr>
+<td>Cash</td>
+<td>0, with an overdraft of 702 K€ at twice the short-term rate</td>
+<td><span class="ref">[screen Balance Sheet, P0, p.130]</span></td>
+</tr>
+<tr>
+<td>Equity and debt</td>
+<td>Net equity 25,382 K€, 67 % of the balance sheet. Long-term debt 4,900 K€</td>
+<td><span class="ref">[p.130; screen Messages, P0, p.134]</span></td>
+</tr>
+<tr>
+<td>Means</td>
+<td>18 original M1 at 34,295 U each. 560 workers. 35 TO and 12 MR sales representatives</td>
+<td><span class="ref">[§3.4.5 p.35; screen General Infos, P0, p.133]</span></td>
+</tr>
+<tr>
+<td>Markets in P0</td>
+<td>A-TO 2,580 KU, firm 18.1 %, imports 9.5 % at 17.81 €. B-MR 605 KU, firm 15.5 %, imports 22.6 % at 17.35 €. <span class="tag calc">CALC</span></td>
+<td><span class="ref">[screen Competition, P0, p.134]</span></td>
+</tr>
+</tbody>
+</table>
+<h3>3.2 What one unit earns</h3>
+<p>P0 accounts per unit sold, in € <span class="ref">[screen Profit/Product, P0, p.132]</span>:</p>
+<table class="small">
+<thead>
+<tr>
+<th>Per unit</th>
+<th style="text-align: right;">A-TO</th>
+<th style="text-align: right;">B-MR</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Net price</td>
+<td style="text-align: right;">20.60</td>
+<td style="text-align: right;">20.83</td>
+</tr>
+<tr>
+<td>Cost of units sold</td>
+<td style="text-align: right;">12.83</td>
+<td style="text-align: right;">13.98</td>
+</tr>
+<tr>
+<td>Selling and marketing</td>
+<td style="text-align: right;">2.80</td>
+<td style="text-align: right;">3.64</td>
+</tr>
+<tr>
+<td>Contribution before administration</td>
+<td style="text-align: right;">4.97</td>
+<td style="text-align: right;">3.21</td>
+</tr>
+<tr>
+<td>Operating result after administration</td>
+<td style="text-align: right;">1.60</td>
+<td style="text-align: right;">−0.16</td>
+</tr>
+</tbody>
+</table>
+<p>These are full costs: they include the wages of the workers, which are paid whether the lines run or not. What one more unit costs in P1 is different (<span class="tag calc">CALC</span>):</p>
+<table class="small">
+<thead>
+<tr>
+<th>One more unit in P1</th>
+<th style="text-align: right;">A-TO</th>
+<th style="text-align: right;">B-MR</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Net price</td>
+<td style="text-align: right;">21.80</td>
+<td style="text-align: right;">20.83</td>
+</tr>
+<tr>
+<td>Raw material</td>
+<td style="text-align: right;">5.51 (5 N at the contract price)</td>
+<td style="text-align: right;">3.86 (3.5 N. The 3.5 S are already paid)</td>
+</tr>
+<tr>
+<td>Energy, packaging, variable costs</td>
+<td style="text-align: right;">2.15</td>
+<td style="text-align: right;">2.15</td>
+</tr>
+<tr>
+<td>Transport, promotion, commission, packaging royalty</td>
+<td style="text-align: right;">1.13</td>
+<td style="text-align: right;">1.34</td>
+</tr>
+<tr>
+<td><strong>Contribution</strong></td>
+<td style="text-align: right;"><strong>13.01</strong></td>
+<td style="text-align: right;"><strong>13.49</strong></td>
+</tr>
+</tbody>
+</table>
+<p>This is why volume moves the result, and why B-MR, which looks loss-making in the P0 accounts, is worth producing once its stock is sold: it uses lines and workers that are already paid, and synthetic fibre that is already bought.</p>
+<h3>3.3 What Quarter 1 changed</h3>
+<table>
+<thead>
+<tr>
+<th>Fact</th>
+<th>Consequence for the plan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Storage service from P2: 70 K€ plus 1 %, 2 % and 4 % of the stock value by slice <span class="ref">[U13]</span></td>
+<td>The P0 stock (17,841 K€) would cost 484 K€ a quarter (<span class="tag calc">CALC</span>). The S stock, which the previous version left unused, now costs 2 to 4 % of 4,036 K€ each quarter</td>
+</tr>
+<tr>
+<td>Reconditioning: 80 K€ per original M1, +15,000 U per quarter each, once, whole fleet, expensed at once <span class="ref">[U15]</span></td>
+<td>1,440 K€ for 270,000 U a quarter</td>
+</tr>
+<tr>
+<td>New M1 at 550 K€, M2 at 330 K€ <span class="ref">[U14]</span></td>
+<td>Twice the indexed price the previous version used (351.5 K€)</td>
+</tr>
+<tr>
+<td>Second-hand M1 at 5 K€ <span class="ref">[U07]</span></td>
+<td>An original M1 is never sold: book value 121.5 K€ <span class="ref">[§3.4.4 p.34]</span></td>
+</tr>
+<tr>
+<td>Corporate tax 42 % instead of 34 % <span class="ref">[U09]</span></td>
+<td>Net results are lower. The operating result is not affected</td>
+</tr>
+<tr>
+<td>Rates 23 % long term, 25 % short term <span class="ref">[U08]</span></td>
+<td>Bank discount at 5.6 % a quarter, short-term loan at 6.25 %, overdraft at 12.5 % (<span class="tag calc">CALC</span>, annual rate / 4)</td>
+</tr>
+<tr>
+<td>Capital increase forbidden in P1 to P3, share dealing in P1 and P2 <span class="ref">[U11, U12]</span></td>
+<td>No equity financing. Debt only</td>
+</tr>
+<tr>
+<td>Decisions 87, 88 and 96 documented, recycled packaging linked to the CSR indicator <span class="ref">[U01 to U04]</span></td>
+<td>Section 4.3</td>
+</tr>
+<tr>
+<td>Product C: R&amp;D index above 50 <span class="ref">[U05]</span></td>
+<td>Not pursued: it would be a third product-channel</td>
+</tr>
+<tr>
+<td>Possible control of industrial prices <span class="ref">[U10]</span></td>
+<td>Price rises stay at the level of inflation</td>
+</tr>
+</tbody>
+</table>
+<h3>3.4 Paid vacation and capacity</h3>
+<p>Twenty workers retire at the start of each odd quarter and cannot be replaced <span class="ref">[§3.3.2.2.2 p.31]</span>. Paid vacation takes 3.5, 4, 21 and 4.5 % of the workforce in the four quarters of a year <span class="ref">[§4.7 p.43]</span>. Workshop M always needs 200 workers and each line 20 <span class="ref">[§3.3.1 p.29]</span>.</p>
+<table class="wide">
+<thead>
+<tr>
+<th></th>
+<th style="text-align: right;">P1</th>
+<th style="text-align: right;">P2</th>
+<th style="text-align: right;">P3</th>
+<th style="text-align: right;">P4</th>
+<th style="text-align: right;">P5</th>
+<th style="text-align: right;">P6</th>
+<th style="text-align: right;">P7</th>
+<th style="text-align: right;">P8</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Permanent workers</td>
+<td style="text-align: right;">540</td>
+<td style="text-align: right;">540</td>
+<td style="text-align: right;">520</td>
+<td style="text-align: right;">520</td>
+<td style="text-align: right;">500</td>
+<td style="text-align: right;">500</td>
+<td style="text-align: right;">480</td>
+<td style="text-align: right;">480</td>
+</tr>
+<tr>
+<td>On paid vacation</td>
+<td style="text-align: right;">19</td>
+<td style="text-align: right;">22</td>
+<td style="text-align: right;">109</td>
+<td style="text-align: right;">23</td>
+<td style="text-align: right;">18</td>
+<td style="text-align: right;">20</td>
+<td style="text-align: right;">101</td>
+<td style="text-align: right;">22</td>
+</tr>
+<tr>
+<td>Lines they can serve</td>
+<td style="text-align: right;">16.1</td>
+<td style="text-align: right;">15.9</td>
+<td style="text-align: right;">10.5</td>
+<td style="text-align: right;">14.8</td>
+<td style="text-align: right;">14.1</td>
+<td style="text-align: right;">14.0</td>
+<td style="text-align: right;">9.0</td>
+<td style="text-align: right;">12.9</td>
+</tr>
+<tr>
+<td>Capacity of those lines, original M1, KU</td>
+<td style="text-align: right;">510</td>
+<td style="text-align: right;">478</td>
+<td style="text-align: right;">319</td>
+<td style="text-align: right;">447</td>
+<td style="text-align: right;">447</td>
+<td style="text-align: right;">447</td>
+<td style="text-align: right;">255</td>
+<td style="text-align: right;">383</td>
+</tr>
+<tr>
+<td>Same lines reconditioned, KU</td>
+<td style="text-align: right;">734</td>
+<td style="text-align: right;">688</td>
+<td style="text-align: right;">458</td>
+<td style="text-align: right;">642</td>
+<td style="text-align: right;">642</td>
+<td style="text-align: right;">642</td>
+<td style="text-align: right;">367</td>
+<td style="text-align: right;">550</td>
+</tr>
+<tr>
+<td>Production planned, A + B, KU</td>
+<td style="text-align: right;">433</td>
+<td style="text-align: right;">436</td>
+<td style="text-align: right;">389</td>
+<td style="text-align: right;">524</td>
+<td style="text-align: right;">650</td>
+<td style="text-align: right;">630</td>
+<td style="text-align: right;">497</td>
+<td style="text-align: right;">668</td>
+</tr>
+<tr>
+<td>Lines in service</td>
+<td style="text-align: right;">16</td>
+<td style="text-align: right;">15</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">14</td>
+<td style="text-align: right;">15</td>
+<td style="text-align: right;">14</td>
+<td style="text-align: right;">11</td>
+<td style="text-align: right;">15</td>
+</tr>
+<tr>
+<td>Seasonal workers</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">18</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">41</td>
+<td style="text-align: right;">42</td>
+</tr>
+<tr>
+<td>Technical unemployment, % of workers</td>
+<td style="text-align: right;">0.2</td>
+<td style="text-align: right;">3.4</td>
+<td style="text-align: right;">2.1</td>
+<td style="text-align: right;">3.2</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+<p><span class="tag calc">CALC</span> Lines = [workers × (1 − vacation rate) − 200] / 20 <span class="ref">[§3.5.1 p.36]</span>. Capacity = whole lines × capacity per line × 0.93. <span class="tag hyp">ASSUMPTION</span> attendance of 93 % as in P0, no hiring. Planned production and lines: central scenario.</p>
+<p>Reading. In P3 and P7 a fifth of the workers are away: the original lines they can serve make 319 and 255 KU, less than the quarter needs. The previous version answered with a stock built one quarter ahead and with seasonal staff paid 150 % <span class="ref">[§4.4.1.1 p.41]</span>. With the reconditioning, P3 is covered without any seasonal staff, and P7 with two crews of seasonal staff. The stock built in P6 for P7 is kept (section 7.2). The cost of paid vacation is also provisioned at 8.25 % of the payroll each quarter <span class="ref">[§6.1.1.3.3 p.59]</span>: the personnel expense of P3 and P7 is lower than the cash paid.</p>
+<h3>3.5 The cash position of P1</h3>
+<p>Budget of P1 in K€, central scenario. <span class="tag calc">CALC</span></p>
+<table class="small">
+<thead>
+<tr>
+<th>Receipts already written in the P0 balance sheet</th>
+<th style="text-align: right;"></th>
+<th>Payments of P1</th>
+<th style="text-align: right;"></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Collections on P0 sales</td>
+<td style="text-align: right;">9,411</td>
+<td>Overdraft and its interest</td>
+<td style="text-align: right;">790</td>
+</tr>
+<tr>
+<td>VAT refund on purchases paid in P0</td>
+<td style="text-align: right;">763</td>
+<td>Raw materials delivered in P0</td>
+<td style="text-align: right;">4,577</td>
+</tr>
+<tr>
+<td>Financial revenue</td>
+<td style="text-align: right;">30</td>
+<td>VAT on P0 sales</td>
+<td style="text-align: right;">2,315</td>
+</tr>
+<tr>
+<td></td>
+<td style="text-align: right;"></td>
+<td>Personnel</td>
+<td style="text-align: right;">4,979</td>
+</tr>
+<tr>
+<td></td>
+<td style="text-align: right;"></td>
+<td>Services, transport, duties, of which survey F 596 and budgets 87 and 88 150</td>
+<td style="text-align: right;">3,722</td>
+</tr>
+<tr>
+<td></td>
+<td style="text-align: right;"></td>
+<td>Research and development</td>
+<td style="text-align: right;">100</td>
+</tr>
+<tr>
+<td></td>
+<td style="text-align: right;"></td>
+<td>Loan repayments and long-term interest</td>
+<td style="text-align: right;">432</td>
+</tr>
+<tr>
+<td><strong>Total</strong></td>
+<td style="text-align: right;"><strong>10,204</strong></td>
+<td><strong>Total</strong></td>
+<td style="text-align: right;"><strong>16,916</strong></td>
+</tr>
+</tbody>
+</table>
+<p>The gap before financing is <strong>−6,712 K€</strong> (−6,601 in the low scenario, −6,848 in the high one). It hardly depends on P1 sales, which are collected in P2. Two causes: 4,341 K€ of P0 sales were collected early thanks to the 7.5 % discount, and P1 pays the raw materials delivered in P0 <span class="ref">[screen Cash situation, P0, p.131]</span>. Financing in section 7.4.</p>
+<h2>4. Positioning and portfolio</h2>
+<h3>4.1 Portfolio <span class="tag dec">DECISION</span></h3>
+<table class="small">
+<thead>
+<tr>
+<th>Product-channel</th>
+<th>Role</th>
+<th>Choice</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A-TO</td>
+<td>Premium core</td>
+<td>About 1,920 KU a year, share of at least 18 %. 100 % natural fibre. Price follows inflation, premium built step by step</td>
+</tr>
+<tr>
+<td>B-MR</td>
+<td>Volume on lines already paid</td>
+<td>Year 1: no production, the 435 KU in stock are sold with the P0 levers. Year 2: produced at the pace of sales, about 100 KU a quarter, at 50 % N. It uses 3.5 U of the S stock per unit</td>
+</tr>
+<tr>
+<td>B-TO, A-MR, C-TO, C-MR</td>
+<td>Excluded</td>
+<td>A third product-channel is ruled out (advice A5). A in mass retail would set the TO retailers against the firm <span class="ref">[§1.3.1 p.13]</span></td>
+</tr>
+</tbody>
+</table>
+<p>Why B stays in mass retail and does not move to traditional outlets: the stock is there and must be sold there, the B-MR market is eight times the B-TO market (605 KU against 74 KU in P0), and the government intends to favour supermarkets <span class="ref">[Telex P1, TX10]</span>. Moving B would be the change of strategy the professor warns against. What would reopen the question at G4: a B-MR contribution below 5 € per unit two quarters in a row, or imports above 35 % of the B-MR market.</p>
+<h3>4.2 Premium translated into game levers <span class="tag dec">DECISION</span></h3>
+<table class="small">
+<thead>
+<tr>
+<th>Trait</th>
+<th>Decisions</th>
+<th>Rule</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A price that holds</td>
+<td>11, 41</td>
+<td>A-TO: follow the last published inflation, rounded to 0.05 €. B-MR: held at 22.40 € in P1, then the rule of section 7.1. Never lowered. On A-TO, a premium over the mean price of the other domestic firms of 0 to +3 % at P4 and +3 to +5 % at P8, only while the share holds. No rise above inflation while a price control is announced <span class="ref">[U10]</span></td>
+</tr>
+<tr>
+<td>Superior material</td>
+<td>14, 45</td>
+<td>A at 100 % N, never lowered. B-MR at 50 % N while the S stock lasts. A step of +10 points is examined at G4</td>
+</tr>
+<tr>
+<td>Strong brand, few discounts</td>
+<td>78, 12, 43</td>
+<td>TO advertising raised by 50 K€ a quarter when the share follows, capped at 5 % of sales. Promotion 0.30 € on A-TO, 0.80 € on B-MR, rebate 7 %</td>
+</tr>
+<tr>
+<td>Responsible product</td>
+<td>15, 46</td>
+<td>Recycled packaging on both product-channels, every period</td>
+</tr>
+</tbody>
+</table>
+<p>The image is built from all decisions on price, advertising, promotion and quality and from their stability <span class="ref">[§2.8 p.24]</span>. Two working rules follow: one lever moved at a time, and a price that is never reversed.</p>
+<h3>4.3 Corporate social responsibility: 40 % of the grade <span class="tag dec">DECISION</span></h3>
+<p><strong>What is known.</strong> The results show a "CSR" tab with an overall indicator and three named components: "Waste Management and Recycling" (decision 87), "Adaptations and Accessibility" (decision 88), each from 0 to 100, and recycled packaging, whose weight is proportional to the number of product-channels activated. The same tab shows a "Research and Development Index" (decision 96). No weight is given <span class="ref">[U01 to U04]</span>. Decisions on human resources also influence the indicator <span class="ref">[§4.8.5 p.44]</span>, and the rate of technical unemployment is published with each result <span class="ref">[§4.8.1-4.8.3 p.43]</span>.</p>
+<table class="small">
+<thead>
+<tr>
+<th>Lever</th>
+<th>Decision</th>
+<th>Rule</th>
+<th>Cost (<span class="tag calc">CALC</span>, central)</th>
+<th>Effect on the operating result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Recycled packaging, A-TO and B-MR</td>
+<td>15, 46</td>
+<td>YES every period. Two product-channels out of two</td>
+<td>2 % of net sales: 1,071 K€ in year 1, 1,319 K€ in year 2</td>
+<td>Full. Of which B-MR 180 and 224 K€</td>
+</tr>
+<tr>
+<td>Recycling budget</td>
+<td>87</td>
+<td>75 K€ a quarter, recalibrated on the CSR tab</td>
+<td>300 K€ a year</td>
+<td>Full</td>
+</tr>
+<tr>
+<td>Adapted arrangements</td>
+<td>88</td>
+<td>75 K€ a quarter, recalibrated on the CSR tab</td>
+<td>300 K€ a year</td>
+<td>Full</td>
+</tr>
+<tr>
+<td>Social effort</td>
+<td>101</td>
+<td>0.5 % of the payroll, once, in P1. Cannot be reduced <span class="ref">[§4.3.2 p.41]</span></td>
+<td>25 to 32 K€ a quarter with social charges</td>
+<td>Full</td>
+</tr>
+<tr>
+<td>Employment</td>
+<td>94, 89</td>
+<td>No lay-off. Every whole crew of 20 permanent workers runs a line: technical unemployment below 4 %</td>
+<td>320 K€ over the game against a policy at 10 %</td>
+<td>Full</td>
+</tr>
+<tr>
+<td>Research and development</td>
+<td>96</td>
+<td>100 K€ a quarter from P1 to P5</td>
+<td>500 K€ of cash</td>
+<td>189 K€ over the game: amortized over 4 years <span class="ref">[U04]</span></td>
+</tr>
+<tr>
+<td>Natural fibre</td>
+<td>14</td>
+<td>A at 100 % N</td>
+<td>None</td>
+<td>None</td>
+</tr>
+</tbody>
+</table>
+<p><strong>What it adds up to <span class="tag calc">CALC</span>.</strong> About 1.8 M€ in year 1 and 2.0 M€ in year 2, packaging included and research excluded, 3.2 % of revenue. Without the budgets 87 and 88, the social effort and the research budget, the operating result of the eight quarters would be 1.6 M€ higher. That is the price of the 40 %.</p>
+<p><strong>Calibration on the two tests.</strong> The amounts that move the indicators are not given. DE1 and DE2 are entered with the same commercial decisions and two levels of CSR effort (section 9). The rule, at G0 and after each result: a component in the lower half of its 0 to 100 scale gets 25 K€ more; a component in the upper half stays where it is. Each step of 25 K€ on both budgets costs 0.2 M€ of operating result a year.</p>
+<p><strong>Why 75 K€ and not 100 (<span class="tag dec">DECISION</span>, v1.2).</strong> Nothing says which amount moves the indicators. The two budgets are fully expensed and can be changed every period: starting at 75 and raising on evidence costs less than starting at 100. The research budget stays at 100 K€: it weighs 6 K€ a quarter on the operating result per 100 K€ spent, and its benefit needs an index above 50, which a slower budget may never reach.</p>
+<p><strong>Research and development.</strong> It serves two things: the index of the CSR tab, and a cut of up to 15 % in the raw material used once the index is above 50 <span class="ref">[U04]</span>. An index above 50 is "rarely" reached in two or three periods, and up to 20 % of a period's budget can be lost. Stop rule: if the index is below 25 at the end of P3, the budget stops. Product C is not a goal.</p>
+<h2>5. Quantified objectives</h2>
+<h3>5.1 Three scenarios <span class="tag hyp">ASSUMPTION</span></h3>
+<table class="wide">
+<thead>
+<tr>
+<th>Sales in KU</th>
+<th style="text-align: right;">P1</th>
+<th style="text-align: right;">P2</th>
+<th style="text-align: right;">P3</th>
+<th style="text-align: right;">P4</th>
+<th style="text-align: right;">Year 1</th>
+<th style="text-align: right;">Year 2</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A-TO low</td>
+<td style="text-align: right;">500</td>
+<td style="text-align: right;">451</td>
+<td style="text-align: right;">344</td>
+<td style="text-align: right;">420</td>
+<td style="text-align: right;">1,715</td>
+<td style="text-align: right;">1,715</td>
+</tr>
+<tr>
+<td>A-TO central</td>
+<td style="text-align: right;">560</td>
+<td style="text-align: right;">505</td>
+<td style="text-align: right;">385</td>
+<td style="text-align: right;">470</td>
+<td style="text-align: right;">1,920</td>
+<td style="text-align: right;">1,978</td>
+</tr>
+<tr>
+<td>A-TO high</td>
+<td style="text-align: right;">620</td>
+<td style="text-align: right;">559</td>
+<td style="text-align: right;">426</td>
+<td style="text-align: right;">520</td>
+<td style="text-align: right;">2,125</td>
+<td style="text-align: right;">2,231</td>
+</tr>
+<tr>
+<td>B-MR low / central / high</td>
+<td style="text-align: right;">60 / 90 / 120</td>
+<td style="text-align: right;">70 / 100 / 130</td>
+<td style="text-align: right;">85 / 120 / 155</td>
+<td style="text-align: right;">65 / 95 / 120</td>
+<td style="text-align: right;">280 / 405 / 525</td>
+<td style="text-align: right;">280 / 425 / 545</td>
+</tr>
+</tbody>
+</table>
+<p>Central A-TO is the same quarter of last year, rounded, then +3 % in year 2. Low and high are −10.7 % and +10.7 %. B-MR central continues the 94 to 107 KU of the last two quarters, then +5 % in year 2. None of these lines is a forecast. They frame decisions.</p>
+<p>Other assumptions: inflation of 4.5 % a quarter. Price of A raised by the same rate after P1. Price of B held at 22.40 € in P1, then raised by the same rate from that level, with no extra B volume counted. Rates and tax of Quarter 1 unchanged. No sales uplift counted for recycled packaging, advertising or the CSR budgets, while their cost is counted. No saving of raw material counted for research and development.</p>
+<h3>5.2 Objectives at the end of year 1 (P4) and year 2 (P8)</h3>
+<table class="wide">
+<thead>
+<tr>
+<th>KPI</th>
+<th style="text-align: right;">Reference</th>
+<th style="text-align: right;">Floor Y1</th>
+<th style="text-align: right;">Central Y1</th>
+<th style="text-align: right;">Ambition Y1</th>
+<th style="text-align: right;">Floor Y2</th>
+<th style="text-align: right;">Central Y2</th>
+<th style="text-align: right;">Ambition Y2</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Revenue excl. tax, M€</td>
+<td style="text-align: right;">40.9</td>
+<td style="text-align: right;">46.1</td>
+<td style="text-align: right;">≥ 55 (model 53.6)</td>
+<td style="text-align: right;">≥ 58</td>
+<td style="text-align: right;">54.9</td>
+<td style="text-align: right;">≥ 60 (model 66.0)</td>
+<td style="text-align: right;">≥ 75</td>
+</tr>
+<tr>
+<td>Operating result, M€</td>
+<td style="text-align: right;">1.1</td>
+<td style="text-align: right;">−3.5</td>
+<td style="text-align: right;">−0.3</td>
+<td style="text-align: right;">+3.6</td>
+<td style="text-align: right;">+3.2</td>
+<td style="text-align: right;">+8.9</td>
+<td style="text-align: right;">+13.8</td>
+</tr>
+<tr>
+<td>Operating result before F and reconditioning, M€</td>
+<td style="text-align: right;">1.1</td>
+<td style="text-align: right;">−1.4</td>
+<td style="text-align: right;">+1.8</td>
+<td style="text-align: right;">+5.7</td>
+<td style="text-align: right;">+3.2</td>
+<td style="text-align: right;">+8.9</td>
+<td style="text-align: right;">+13.8</td>
+</tr>
+<tr>
+<td>Net result, M€</td>
+<td style="text-align: right;">−0.2</td>
+<td style="text-align: right;">−6.0</td>
+<td style="text-align: right;">−2.5</td>
+<td style="text-align: right;">+1.0</td>
+<td style="text-align: right;">+0.5</td>
+<td style="text-align: right;">+4.3</td>
+<td style="text-align: right;">+7.4</td>
+</tr>
+<tr>
+<td>A-TO sales, KU</td>
+<td style="text-align: right;">1,927</td>
+<td style="text-align: right;">1,715</td>
+<td style="text-align: right;">1,920</td>
+<td style="text-align: right;">2,125</td>
+<td style="text-align: right;">1,715</td>
+<td style="text-align: right;">1,978</td>
+<td style="text-align: right;">2,231</td>
+</tr>
+<tr>
+<td>A-TO share</td>
+<td style="text-align: right;">18.1 %</td>
+<td style="text-align: right;">≥ 17 %</td>
+<td style="text-align: right;">≥ 18 %</td>
+<td style="text-align: right;">≥ 18 %</td>
+<td style="text-align: right;">≥ 17 %</td>
+<td style="text-align: right;">≥ 18 %</td>
+<td style="text-align: right;">≥ 18 %</td>
+</tr>
+<tr>
+<td>A-TO premium on other domestic firms</td>
+<td style="text-align: right;">0 %</td>
+<td style="text-align: right;">0 %</td>
+<td style="text-align: right;">0 to +3 %</td>
+<td style="text-align: right;">+5 %</td>
+<td style="text-align: right;">0 %</td>
+<td style="text-align: right;">+3 to +5 %</td>
+<td style="text-align: right;">+8 %</td>
+</tr>
+<tr>
+<td>B-MR sales, KU</td>
+<td style="text-align: right;">220</td>
+<td style="text-align: right;">280</td>
+<td style="text-align: right;">405</td>
+<td style="text-align: right;">525</td>
+<td style="text-align: right;">280</td>
+<td style="text-align: right;">425</td>
+<td style="text-align: right;">545</td>
+</tr>
+<tr>
+<td>Finished goods at year end, KU</td>
+<td style="text-align: right;">862</td>
+<td style="text-align: right;">405</td>
+<td style="text-align: right;">318</td>
+<td style="text-align: right;">369</td>
+<td style="text-align: right;">305</td>
+<td style="text-align: right;">361</td>
+<td style="text-align: right;">414</td>
+</tr>
+<tr>
+<td>Stock value at year end, M€</td>
+<td style="text-align: right;">17.8</td>
+<td style="text-align: right;">11.6</td>
+<td style="text-align: right;">9.2</td>
+<td style="text-align: right;">9.3</td>
+<td style="text-align: right;">10.2</td>
+<td style="text-align: right;">9.1</td>
+<td style="text-align: right;">9.1</td>
+</tr>
+<tr>
+<td>Storage cost over the year, K€</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">888</td>
+<td style="text-align: right;">719</td>
+<td style="text-align: right;">629</td>
+<td style="text-align: right;">841</td>
+<td style="text-align: right;">727</td>
+<td style="text-align: right;">727</td>
+</tr>
+<tr>
+<td>R2, finished stock / quarterly sales</td>
+<td style="text-align: right;">100.4 %</td>
+<td style="text-align: right;">54 %</td>
+<td style="text-align: right;">37 %</td>
+<td style="text-align: right;">30 %</td>
+<td style="text-align: right;">32 %</td>
+<td style="text-align: right;">29 %</td>
+<td style="text-align: right;">29 %</td>
+</tr>
+<tr>
+<td>FIN007 rating (rate coefficient)</td>
+<td style="text-align: right;">7 (1.05)</td>
+<td style="text-align: right;">5 (0.95)</td>
+<td style="text-align: right;">4 (0.85)</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">4</td>
+</tr>
+<tr>
+<td>R1, equity / total liabilities</td>
+<td style="text-align: right;">67.0 %</td>
+<td style="text-align: right;">64 %</td>
+<td style="text-align: right;">71 %</td>
+<td style="text-align: right;">68 %</td>
+<td style="text-align: right;">63 %</td>
+<td style="text-align: right;">73 %</td>
+<td style="text-align: right;">75 %</td>
+</tr>
+<tr>
+<td>Short-term financing in use at year end, M€</td>
+<td style="text-align: right;">0.7</td>
+<td style="text-align: right;">7.6</td>
+<td style="text-align: right;">2.8</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">9.1</td>
+<td style="text-align: right;">1.9</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Equity at year end, M€</td>
+<td style="text-align: right;">25.4</td>
+<td style="text-align: right;">18.8</td>
+<td style="text-align: right;">22.9</td>
+<td style="text-align: right;">26.4</td>
+<td style="text-align: right;">18.6</td>
+<td style="text-align: right;">27.2</td>
+<td style="text-align: right;">33.8</td>
+</tr>
+<tr>
+<td>Strikes, lay-offs</td>
+<td style="text-align: right;">0, 0</td>
+<td style="text-align: right;">0, 0</td>
+<td style="text-align: right;">0, 0</td>
+<td style="text-align: right;">0, 0</td>
+<td style="text-align: right;">0, 0</td>
+<td style="text-align: right;">0, 0</td>
+<td style="text-align: right;">0, 0</td>
+</tr>
+<tr>
+<td>Technical unemployment, highest quarter</td>
+<td style="text-align: right;">10.3 % (P-3)</td>
+<td style="text-align: right;">≤ 10 %</td>
+<td style="text-align: right;">&lt; 4 %</td>
+<td style="text-align: right;">&lt; 4 %</td>
+<td style="text-align: right;">≤ 10 %</td>
+<td style="text-align: right;">&lt; 4 %</td>
+<td style="text-align: right;">&lt; 4 %</td>
+</tr>
+<tr>
+<td>Recycled packaging, product-channels</td>
+<td style="text-align: right;">0 of 2</td>
+<td style="text-align: right;">2 of 2</td>
+<td style="text-align: right;">2 of 2</td>
+<td style="text-align: right;">2 of 2</td>
+<td style="text-align: right;">2 of 2</td>
+<td style="text-align: right;">2 of 2</td>
+<td style="text-align: right;">2 of 2</td>
+</tr>
+<tr>
+<td>CSR indicator, rank among the five firms</td>
+<td style="text-align: right;">Not displayed at P0</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;">Set at G0</td>
+<td style="text-align: right;">Top 2</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;">Set at G4</td>
+<td style="text-align: right;">1st</td>
+</tr>
+</tbody>
+</table>
+<p>How the levels are built. <strong>Central</strong> and <strong>Ambition:</strong> central and high scenarios with the plan unchanged, except revenue, where the targets of the previous version are kept. <strong>Floor:</strong> low scenario. Its result lines use the prudent response of section 6.3. Its stock, financing, ratio and equity lines are those of the plan left unchanged, the worst case. <strong>Reference:</strong> P0 for stocks and ratios, the last four quarters for flows. All model lines are <span class="tag calc">CALC</span>.</p>
+<h3>5.3 Reading the table</h3>
+<ul>
+<li><strong>Year 1 invests, year 2 collects.</strong> In the central scenario the operating result goes from −0.3 M€ to +8.9 M€. The net result of year 1 is −2.5 M€: it also carries 1.7 M€ of financial expenses, mostly the bank discount on a P1 gap of 6.7 M€.</li>
+<li><strong>The year-1 revenue target is 1.4 M€ above the central model.</strong> The previous version reached it with B-TO, which is dropped, and with a higher price of B. The gap is about 60 KU of A-TO, or the extra B-MR volume expected from the held price, or the uplift of packaging and advertising: the model counts none of them.</li>
+<li><strong>Volume decides.</strong> A volume 11 % below the central case costs about 10 M€ of operating result over the game (+8.6 against −1.5 M€, plan unchanged). This is the fixed labour cost. It is also why the prudent response exists.</li>
+<li><strong>The firm stays solid in the low case.</strong> Equity at 18.6 M€, R1 above 60 %, no overdraft, a short-term loan of 2.0 M€ at most for a ceiling above 4.8 M€.</li>
+<li>When objectives conflict, the order is: cash safety, operating result, CSR indicator, net result, volume (<span class="tag dec">DECISION</span>).</li>
+<li>The manual says the assessment compares results with "the target goals you had set for yourself" <span class="ref">[Introduction p.5]</span>. The central level is the one to announce.</li>
+</ul>
+<h3>5.4 What each lever is worth (<span class="tag calc">CALC</span>, operating result P1 to P8)</h3>
+<table>
+<thead>
+<tr>
+<th>Lever</th>
+<th style="text-align: right;">Central</th>
+<th style="text-align: right;">Low</th>
+<th style="text-align: right;">High</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Reconditioning in P2 rather than never</td>
+<td style="text-align: right;">+3.5 M€</td>
+<td style="text-align: right;">+0.3 M€</td>
+<td style="text-align: right;">+6.1 M€</td>
+</tr>
+<tr>
+<td>Reconditioning in P3 rather than P2</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">−0.4 M€</td>
+</tr>
+<tr>
+<td>Reconditioning in P5 rather than P2</td>
+<td style="text-align: right;">−0.9 M€</td>
+<td style="text-align: right;">−0.2 M€</td>
+<td style="text-align: right;">−2.4 M€</td>
+</tr>
+<tr>
+<td>Two new M1 in P3 instead of the reconditioning</td>
+<td style="text-align: right;">−1.8 M€</td>
+<td style="text-align: right;">+0.4 M€</td>
+<td style="text-align: right;">−3.8 M€</td>
+</tr>
+<tr>
+<td>B-MR produced again in year 2 rather than closed</td>
+<td style="text-align: right;">+5.4 M€</td>
+<td style="text-align: right;">+1.8 M€</td>
+<td style="text-align: right;">+7.5 M€</td>
+</tr>
+<tr>
+<td>Price of B held at 22.40 € in P1 rather than 23.70 €, same volumes</td>
+<td style="text-align: right;">−1.1 M€</td>
+<td style="text-align: right;">−0.8 M€</td>
+<td style="text-align: right;">−1.5 M€</td>
+</tr>
+<tr>
+<td>Same, with B volume 12 % higher</td>
+<td style="text-align: right;">−0.2 M€</td>
+<td style="text-align: right;">+0.2 M€</td>
+<td style="text-align: right;">−0.2 M€</td>
+</tr>
+<tr>
+<td>Same, with B volume 20 % higher</td>
+<td style="text-align: right;">+0.6 M€</td>
+<td style="text-align: right;">+0.8 M€</td>
+<td style="text-align: right;">+0.7 M€</td>
+</tr>
+<tr>
+<td>Survey F in P1 rather than never</td>
+<td style="text-align: right;">+2.1 M€</td>
+<td style="text-align: right;">+2.1 M€</td>
+<td style="text-align: right;">+2.1 M€</td>
+</tr>
+<tr>
+<td>Survey F in P1 rather than in P2</td>
+<td style="text-align: right;">+0.4 M€</td>
+<td style="text-align: right;">+0.4 M€</td>
+<td style="text-align: right;">+0.4 M€</td>
+</tr>
+<tr>
+<td>Budgets 87 and 88 at 75 K€ each rather than 50</td>
+<td style="text-align: right;">−0.4 M€</td>
+<td style="text-align: right;">−0.4 M€</td>
+<td style="text-align: right;">−0.4 M€</td>
+</tr>
+<tr>
+<td>Budgets 87 and 88 at 75 K€ each rather than 100</td>
+<td style="text-align: right;">+0.4 M€</td>
+<td style="text-align: right;">+0.4 M€</td>
+<td style="text-align: right;">+0.4 M€</td>
+</tr>
+<tr>
+<td>Recycled packaging on B-MR</td>
+<td style="text-align: right;">−0.4 M€</td>
+<td style="text-align: right;">−0.3 M€</td>
+<td style="text-align: right;">−0.5 M€</td>
+</tr>
+<tr>
+<td>Technical unemployment below 4 % rather than up to 10 %</td>
+<td style="text-align: right;">−0.3 M€</td>
+<td style="text-align: right;">−0.7 M€</td>
+<td style="text-align: right;">−0.2 M€</td>
+</tr>
+<tr>
+<td>Research and development, 500 K€</td>
+<td style="text-align: right;">−0.2 M€</td>
+<td style="text-align: right;">−0.2 M€</td>
+<td style="text-align: right;">−0.2 M€</td>
+</tr>
+<tr>
+<td>The whole plan against the logic of the previous version</td>
+<td style="text-align: right;">+4.8 M€</td>
+<td style="text-align: right;">−0.9 M€</td>
+<td style="text-align: right;">+8.8 M€</td>
+</tr>
+<tr>
+<td>N contract of P1 at 1,100 KU a period rather than 1,250</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">+0.1 M€</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>No N order in P1, later lists rising as in the past six years</td>
+<td style="text-align: right;">−0.9 M€</td>
+<td style="text-align: right;">−0.3 M€</td>
+<td style="text-align: right;">−1.3 M€</td>
+</tr>
+</tbody>
+</table>
+<p>Reading the reconditioning. The cumulated gain turns positive in P5 in the central scenario, in P4 in the high one, in P8 in the low one. In the low scenario it gives back a little more than it cost. Capacity bought: 5.33 € per unit and per quarter, against 8.46 € for a new M1 and 17.91 € when the new M1 replaces an original line because workers are the limit.</p>
+<p>Other reference values: 100 K€ more advertising pays for itself above 7.7 KU of additional A-TO sales. Recycled packaging on A-TO pays for itself above +3.4 % of sales. A unit made by seasonal staff carries 4.61 € of labour on an original line and 3.21 € on a reconditioned one.</p>
+<h2>6. Risk control</h2>
+<h3>6.1 Reversibility <span class="tag dec">DECISION</span></h3>
+<table class="small">
+<thead>
+<tr>
+<th>Class</th>
+<th>Decisions</th>
+<th>Sizing rule</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Reversible next quarter</strong></td>
+<td>Prices, promotion, advertising, production, lines in service, recycled packaging, budgets 87, 88 and 96, survey G, bank discount, short-term loan</td>
+<td>Decide on the central scenario. One lever at a time, because price and image persist <span class="ref">[§2.2.6 p.21; §2.8 p.24]</span></td>
+</tr>
+<tr>
+<td><strong>Costly to undo</strong></td>
+<td>N contract (80, 81): about 0.2 € per unit left to deliver <span class="ref">[§3.2.3.3 p.29]</span>. Long-term loan (97, 98): 1 % of the capital per remaining period <span class="ref">[§5.2.2.1.3 p.49]</span>. Purchasing power (95)</td>
+<td>Size on the low scenario</td>
+</tr>
+<tr>
+<td><strong>Irreversible</strong></td>
+<td>Reconditioning: once, whole fleet <span class="ref">[U15]</span>. Survey F: once <span class="ref">[§7.2.6 p.75]</span>. Social effort (101): cannot be reduced. New M1: cannot be resold <span class="ref">[§3.4.4 p.34]</span>. Quality moved by more than 10 points <span class="ref">[§3.2.2.3 p.28]</span></td>
+<td>The three conditions below</td>
+</tr>
+</tbody>
+</table>
+<h3>6.2 Three conditions for an irreversible decision <span class="tag dec">DECISION</span></h3>
+<ol>
+<li>The hypothesis has been observed: in a real result, in a test round, or as a rule written by the game.</li>
+<li>The low scenario stays without overdraft, financing included.</li>
+<li>It pays back before P8 in the low scenario.</li>
+</ol>
+<table class="small">
+<thead>
+<tr>
+<th>Decision</th>
+<th>1. Observed</th>
+<th>2. Low scenario</th>
+<th>3. Payback</th>
+<th>Verdict</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Survey F in P1</td>
+<td>Rule of the manual</td>
+<td>Yes</td>
+<td>3 quarters</td>
+<td>Go in P1</td>
+</tr>
+<tr>
+<td>N contract, 1,100 KU × 4 in P1</td>
+<td>A sold 1,926 KU last year: 9.6 M units of N</td>
+<td>Yes</td>
+<td>Consumed within the year, 1,269 KU left in the low case</td>
+<td>Go in P1</td>
+</tr>
+<tr>
+<td>Social effort 0.5 % in P1</td>
+<td>Rule of the manual: human resources move the CSR indicator</td>
+<td>Yes: 25 K€ a quarter</td>
+<td>Return is the CSR indicator</td>
+<td>Go in P1. Any further step needs a measured effect</td>
+</tr>
+<tr>
+<td>Reconditioning in P2</td>
+<td>Rule of the notice. Needs the P1 result</td>
+<td>Yes, with the long-term loan</td>
+<td>P5 central, P8 low</td>
+<td>Go in P2 if the three checks of G1 pass (section 6.4)</td>
+</tr>
+<tr>
+<td>New M1, M2, product C</td>
+<td></td>
+<td></td>
+<td>Not before P8 at 550 K€</td>
+<td>No</td>
+</tr>
+</tbody>
+</table>
+<h3>6.3 Financial guardrails <span class="tag dec">DECISION</span></h3>
+<ul>
+<li><strong>No overdraft.</strong> Cash at each quarter end of at least 400 K€ in the low scenario, the reserve the manual calls necessary <span class="ref">[§5.3.1 p.53]</span>.</li>
+<li><strong>Working capital by short-term credit:</strong> bank discount first (5.6 % a quarter), then the short-term loan (6.25 %). Bank discount requested at 45 % of the low-scenario sales at most: the ceiling is 50 % of turnover <span class="ref">[§5.2.2.2.1 p.49]</span>. Short-term loan below 50 % of the stock value of the last balance sheet <span class="ref">[§5.2.2.2.2 p.50]</span>: as stocks fall, this ceiling falls too, from 8.9 M€ in P1 to about 4.2 M€ in P8 in the central case.</li>
+<li><strong>Investment by long-term credit:</strong> one loan of 2,000 K€ over 8 periods, requested in P1. Long-term debt stays below 6.2 M€ for a ceiling of 40 % of equity <span class="ref">[§5.2.2.1.1 p.48]</span>.</li>
+<li><strong>Equity at 60 % of the balance sheet or more.</strong> Short-term loan plus overdraft far below capital and reserves, the bankruptcy test <span class="ref">[§5.4 p.55]</span>.</li>
+<li><strong>Customer discount (104) at 0. Dividends at 0</strong> for the whole game: they weigh neither on the operating result nor on CSR, and they take cash.</li>
+<li><strong>Forecasts 123 and 124 entered every period.</strong> With R3 and R4 below 10, the FIN007 rating goes from 7 to 5, then 4 <span class="ref">[§5.2.2.3 p.50-51]</span>.</li>
+</ul>
+<p><strong>Prudent response <span class="tag dec">DECISION</span>.</strong> Triggered when A-TO sales are at or below the low scenario two quarters in a row, or when the short-term loan exceeds 2 M€ two quarters in a row. Budgets 87 and 88 at 50 K€ each, research budget stopped, technical unemployment accepted up to 10 %, advertising held. Worth +1.2 M€ of operating result over the game in the low scenario and +0.9 M€ in the central one (<span class="tag calc">CALC</span>). The reconditioning and survey F are not part of it: they hold in the low case.</p>
+<h3>6.4 Reviews</h3>
+<table class="small">
+<thead>
+<tr>
+<th>Review</th>
+<th>When</th>
+<th>Evidence needed</th>
+<th>Decisions unlocked</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>G0</strong></td>
+<td>After DE1 and DE2, Wednesday 15:30 to 17:30</td>
+<td>The four indicators of the CSR tab at the two levels of effort. Production with 14 and 16 lines. Cash at the end of the test. Content of survey G</td>
+<td>Final P1 set. Amounts of 87, 88 and 96. CSR target</td>
+</tr>
+<tr>
+<td><strong>G1</strong></td>
+<td>After the D1 result, before D2</td>
+<td>A-TO sales at 500 KU or more. Reconditioning price of P2 at 100 K€ per machine or less. Cash of P1 as budgeted</td>
+<td>Reconditioning in P2. If one check fails: P3, decided at G2</td>
+</tr>
+<tr>
+<td><strong>G2</strong></td>
+<td>After the D2 result</td>
+<td>B-MR stock at or below 250 KU. Storage cost as computed</td>
+<td>Stock targets. Reconditioning if postponed</td>
+</tr>
+<tr>
+<td><strong>G4</strong></td>
+<td>After the D4 result, year-1 review</td>
+<td>Year-1 objectives against actuals. Accounts of the five firms <span class="ref">[§7.1 p.74]</span>. N price list of the end of P4</td>
+<td>N contract of P5. B-MR production of year 2. Quality step on B. Objectives re-based</td>
+</tr>
+<tr>
+<td><strong>G6</strong></td>
+<td>Before D6</td>
+<td>Remaining quarters against payback</td>
+<td>Nothing irreversible after it</td>
+</tr>
+</tbody>
+</table>
+<h2>7. Functional policies <span class="tag dec">DECISION</span></h2>
+<h3>7.1 Marketing and sales</h3>
+<ul>
+<li><strong>Price of A-TO (11):</strong> 21.80 € in P1 (+5.8 %). Then the last published inflation, rounded to 0.05 €. Never lowered, one move per quarter.</li>
+<li><strong>Price of B (41):</strong> held at 22.40 € in P1 (DECISION of the team, v1.3). Reasons: 435 KU in stock that pay storage from P2, a channel where buyers watch prices <span class="ref">[§2.2.6 p.21-22]</span>, imports at 17.35 € net, a warning against price rises <span class="ref">[U10]</span>. At unchanged volume it costs 107 K€ of operating result in P1 and 1.1 M€ over the game; it pays above about 12 % more B volume, a market share going from 15.5 % to about 17.4 % (<span class="tag calc">CALC</span>). Rule after the P1 result: share at 17.4 % or more, B follows inflation from 22.40 €; below, B catches up by inflation plus one to two points a quarter. Rebate (42) at 7 %. An additional rebate of about 1 % per 100,000 U sold is granted automatically <span class="ref">[§2.2.2 p.21]</span>.</li>
+<li><strong>Promotion:</strong> A-TO 0.30 €, B-MR 0.80 €.</li>
+<li><strong>Advertising TO (78):</strong> 400 K€ in P1, to read the effect of the packaging alone. Then +50 K€ a quarter while the A-TO share is at 18 % or more: 600 K€ in P7. No MR advertising.</li>
+<li><strong>Recycled packaging (15, 46):</strong> both product-channels from P1, no stop-and-go. Its effect is incomplete in the launch period and carries over two periods after a stop <span class="ref">[§2.6 p.23]</span>.</li>
+<li><strong>Sales force (71, 75):</strong> 35 TO and 12 MR, unchanged. Both channels are kept.</li>
+<li><strong>Surveys (73, 74):</strong> F once in P1. G every period from P1: market shares, stock-outs and the potential market of the next quarter <span class="ref">[§7.2.7 p.75]</span>. It is the input of the sales forecast. A, B, C, D and E are not bought. "N" is entered in decision 73, as the entry screen asks <span class="ref">[U17]</span>.</li>
+</ul>
+<h3>7.2 Production and purchasing</h3>
+<ul>
+<li><strong>Lines in service (89):</strong> one line for every whole crew of 20 permanent workers present, and more only when the production needs it. 16 in P1. Fewer than 20 workers stay on technical unemployment.</li>
+<li><strong>Reconditioning:</strong> YES in P2, once. Not entered in a test round unless the animator confirms that the game restarts from P0.</li>
+<li><strong>Paid vacation.</strong> P3: the 10 reconditioned lines the workers can serve make 458 KU for 389 KU to produce. P7: the lines they can serve make 367 KU for about 500 KU to produce. The answer is a stock of A built in P6 (target 0.65 of the next quarter's sales instead of 0.50) and two crews of seasonal staff. Overtime (+20 % up to 10 % of hours) is used before a further seasonal line <span class="ref">[§4.4 p.41-42]</span>.</li>
+<li><strong>Stock of A.</strong> Production = sales forecast + closing target − opening stock. Closing target: 0.50 of the next quarter's sales, 0.60 at the end of P2, 0.65 at the end of P6, 0.55 at the end of P8, the eve of the peak quarter. A leaner target loses more in seasonal staff than it saves in storage (<span class="tag calc">CALC</span>: −0.5 M€).</li>
+<li><strong>B-MR.</strong> No production while the stock covers the quarter. Then production = sales + 0.35 of the next quarter − stock: about 100 KU a quarter from P5 in the central case, from P4 in the high one. Quality entered at 50 every period.</li>
+<li><strong>Maintenance (86):</strong> YES every period. Without it all machines lose 5 % of capacity, reconditioned ones included <span class="ref">[U15]</span>.</li>
+<li><strong>Machines:</strong> no purchase. No sale of an original M1.</li>
+<li><strong>N (80, 81):</strong> contract of 1,100 KU × 4 periods in P1 at 1.102 € <span class="ref">[screen Raw Materials, P0, p.135]</span>: 4,849 K€ in total. The stock of P0 (4,559 KU) covers the production of P1 and P2 and leaves 214 KU: the contract is signed in P1 for its price, not for a need of the quarter. Its size is the need of year 1 in the central case (4,351 KU) with no cushion: about 200 KU are added in P4 in the central case, 1,900 KU in the high one, at the list of the end of P3, the cheapest of the lists that follow (<span class="tag calc">CALC</span> on <span class="ref">[§1.6.2 p.15-16]</span>: lists of the end of the first, second and third quarters at +36 %, +27 % and +3 % on average over the list of the end of the previous year). Second contract of four periods in P5, about 2,850 KU a period in the central case, sized at G4 on the low case. Orders are placed in the first quarter of each year: the list published at the end of the fourth quarter has been the lowest of the year, six years out of six (<span class="tag calc">CALC</span> on <span class="ref">[§1.6.2 p.15-16]</span>). A contract is never re-entered by mistake: quantities add up <span class="ref">[§3.2.3.2 p.28]</span>. If the high case shows in P3, a one-period order covers P4.</li>
+<li><strong>S (82, 83):</strong> no purchase during the game. The 5,708 KU held are used by B: about 4,200 KU left at P8 in the central case.</li>
+</ul>
+<h3>7.3 Human resources</h3>
+<ul>
+<li><strong>Workers (94):</strong> no hiring, no lay-off. Retirements reduce the headcount from 560 to 480.</li>
+<li><strong>Purchasing power (95) at 0.</strong> Wages already follow inflation <span class="ref">[§4.2.1 p.40]</span>. Trigger: the average worker wage of competitors, published free of charge <span class="ref">[§4.8.4 p.43]</span>, above ours by more than 3 % (<span class="tag hyp">ASSUMPTION</span> for the threshold), or any strike rate above 0. Then half of the gap is caught up.</li>
+<li><strong>Social effort (101):</strong> 0.5 % in P1, once.</li>
+<li><strong>Survey F in P1:</strong> 12 % off the payroll of administration and production supervision, then one more point per period. First saving 210 K€ a quarter (<span class="tag calc">CALC</span>).</li>
+</ul>
+<h3>7.4 Finance</h3>
+<ul>
+<li><strong>P1 <span class="tag calc">CALC</span>:</strong> bank discount (103) of 5,400 K€, cost 304 K€. Short-term loan (102) of 2,300 K€, 144 K€ of interest paid in P2. Cash at the end of P1: 795, 684 and 548 K€ in the low, central and high scenarios. One package holds in all three.</li>
+<li><strong>Long-term loan (97, 98):</strong> 2,000 K€ over 8 periods, requested in P1, received in P2. It pays the reconditioning (1,440 K€) and the research budget.</li>
+<li><strong>Each period:</strong> cash budget in three scenarios before entering 102 and 103, then forecasts 123 and 124.</li>
+<li><strong>Short-term financing in use (<span class="tag calc">CALC</span>, central):</strong> 7.5, 5.3, 2.7, 2.8, 2.9, 1.6, 0.1 and 1.9 M€ from P1 to P8, all by bank discount after P1.</li>
+<li><strong>No capital increase, no share dealing.</strong></li>
+</ul>
+<h2>8. Eight-quarter roadmap, central scenario</h2>
+<table class="wide">
+<thead>
+<tr>
+<th>Period</th>
+<th>A-TO sales, KU (low, central, high)</th>
+<th style="text-align: right;">B-MR sales, KU</th>
+<th>Production A + B, KU</th>
+<th>Lines, seasonal workers</th>
+<th style="text-align: right;">Price A, €</th>
+<th style="text-align: right;">Ads, K€</th>
+<th style="text-align: right;">Stock value, M€</th>
+<th style="text-align: right;">Operating result, K€</th>
+<th>Actions and conditions</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>P1</strong>, Q1</td>
+<td>500, 560, 620</td>
+<td style="text-align: right;">90</td>
+<td>433 + 0</td>
+<td>16, 0</td>
+<td style="text-align: right;">21.80</td>
+<td style="text-align: right;">400</td>
+<td style="text-align: right;">16.1</td>
+<td style="text-align: right;">244</td>
+<td>Surveys F and G. N contract. Packaging on A-TO and B-MR. 87, 88 and 96. Social effort. Long-term loan requested. No dividend</td>
+</tr>
+<tr>
+<td><strong>P2</strong>, Q2</td>
+<td>451, 505, 559</td>
+<td style="text-align: right;">100</td>
+<td>436 + 0</td>
+<td>15, 0</td>
+<td style="text-align: right;">22.78</td>
+<td style="text-align: right;">450</td>
+<td style="text-align: right;">13.2</td>
+<td style="text-align: right;">−1,267</td>
+<td>Reconditioning if G1 passes. First storage cost</td>
+</tr>
+<tr>
+<td><strong>P3</strong>, Q3</td>
+<td>344, 385, 426</td>
+<td style="text-align: right;">120</td>
+<td>389 + 0</td>
+<td>10, 0</td>
+<td style="text-align: right;">23.81</td>
+<td style="text-align: right;">500</td>
+<td style="text-align: right;">11.0</td>
+<td style="text-align: right;">18</td>
+<td>21 % of workers on vacation. Peak of B. Research index read against 25</td>
+</tr>
+<tr>
+<td><strong>P4</strong>, Q4</td>
+<td>420, 470, 520</td>
+<td style="text-align: right;">95</td>
+<td>524 + 0</td>
+<td>14, 0</td>
+<td style="text-align: right;">24.88</td>
+<td style="text-align: right;">500</td>
+<td style="text-align: right;">9.2</td>
+<td style="text-align: right;">729</td>
+<td>Year-1 review. Stock built for the first-quarter peak</td>
+</tr>
+<tr>
+<td><strong>P5</strong>, Q1</td>
+<td>500, 577, 651</td>
+<td style="text-align: right;">95</td>
+<td>548 + 102</td>
+<td>15, 18</td>
+<td style="text-align: right;">26.00</td>
+<td style="text-align: right;">550</td>
+<td style="text-align: right;">8.4</td>
+<td style="text-align: right;">2,311</td>
+<td>N contract of year 2. B-MR produced again</td>
+</tr>
+<tr>
+<td><strong>P6</strong>, Q2</td>
+<td>451, 520, 587</td>
+<td style="text-align: right;">105</td>
+<td>518 + 112</td>
+<td>14, 0</td>
+<td style="text-align: right;">27.17</td>
+<td style="text-align: right;">550</td>
+<td style="text-align: right;">8.3</td>
+<td style="text-align: right;">2,422</td>
+<td>Stock of A built for P7. Nothing irreversible after G6</td>
+</tr>
+<tr>
+<td><strong>P7</strong>, Q3</td>
+<td>344, 397, 447</td>
+<td style="text-align: right;">125</td>
+<td>381 + 116</td>
+<td>11, 41</td>
+<td style="text-align: right;">28.39</td>
+<td style="text-align: right;">600</td>
+<td style="text-align: right;">8.5</td>
+<td style="text-align: right;">1,547</td>
+<td>21 % on vacation. Takeover rules known (conference Friday 9:00)</td>
+</tr>
+<tr>
+<td><strong>P8</strong>, Q4</td>
+<td>420, 484, 546</td>
+<td style="text-align: right;">100</td>
+<td>569 + 99</td>
+<td>15, 42</td>
+<td style="text-align: right;">29.67</td>
+<td style="text-align: right;">600</td>
+<td style="text-align: right;">9.1</td>
+<td style="text-align: right;">2,608</td>
+<td>Finish clean: maintenance, advertising, normal stock, no clearance</td>
+</tr>
+</tbody>
+</table>
+<p>All lines are <span class="tag calc">CALC</span> on the central scenario, except the sales range of A-TO.</p>
+<h2>9. P1 reference decision set</h2>
+<p>To be recomputed at G0 with the result of the tests. "Fixed" means set by a DECISION of this document. "G0" means the value depends on the tests.</p>
+<table>
+<thead>
+<tr>
+<th>N°</th>
+<th>Decision</th>
+<th style="text-align: right;">P0</th>
+<th style="text-align: right;">P1</th>
+<th>Status and reason</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>11</td>
+<td>Selling price A-TO, €</td>
+<td style="text-align: right;">20.60</td>
+<td style="text-align: right;">21.80</td>
+<td>Fixed. Follows inflation</td>
+</tr>
+<tr>
+<td>12</td>
+<td>Promotion A-TO, € per unit sold</td>
+<td style="text-align: right;">0.30</td>
+<td style="text-align: right;">0.30</td>
+<td>Fixed</td>
+</tr>
+<tr>
+<td>13</td>
+<td>Production A-TO, KU</td>
+<td style="text-align: right;">420</td>
+<td style="text-align: right;">433</td>
+<td>G0. 560 of sales + 300 of closing stock − 427 of opening stock</td>
+</tr>
+<tr>
+<td>14</td>
+<td>Quality A-TO, % of N</td>
+<td style="text-align: right;">100</td>
+<td style="text-align: right;">100</td>
+<td>Fixed</td>
+</tr>
+<tr>
+<td>15</td>
+<td>Recycled packaging A-TO</td>
+<td style="text-align: right;">NO</td>
+<td style="text-align: right;">YES</td>
+<td>Fixed. Line 015 is on the entry screen <span class="ref">[U17]</span></td>
+</tr>
+<tr>
+<td>21 to 26, 31 to 35</td>
+<td>A-MR, B-TO</td>
+<td style="text-align: right;">0, NO</td>
+<td style="text-align: right;">0, NO</td>
+<td>Fixed. Excluded</td>
+</tr>
+<tr>
+<td>41</td>
+<td>Selling price B-MR, €</td>
+<td style="text-align: right;">22.40</td>
+<td style="text-align: right;">22.40</td>
+<td>Fixed for P1. Held, then the rule of section 7.1</td>
+</tr>
+<tr>
+<td>42</td>
+<td>Rebate to supermarkets, %</td>
+<td style="text-align: right;">7.00</td>
+<td style="text-align: right;">7.00</td>
+<td>Fixed</td>
+</tr>
+<tr>
+<td>43</td>
+<td>Promotion B-MR, € per unit sold</td>
+<td style="text-align: right;">0.80</td>
+<td style="text-align: right;">0.80</td>
+<td>Fixed</td>
+</tr>
+<tr>
+<td>44</td>
+<td>Production B-MR, KU</td>
+<td style="text-align: right;">120</td>
+<td style="text-align: right;">0</td>
+<td>Fixed. 4.64 quarters in stock</td>
+</tr>
+<tr>
+<td>45</td>
+<td>Quality B-MR, % of N</td>
+<td style="text-align: right;">50</td>
+<td style="text-align: right;">50</td>
+<td>Fixed</td>
+</tr>
+<tr>
+<td>46</td>
+<td>Recycled packaging B-MR</td>
+<td style="text-align: right;">NO</td>
+<td style="text-align: right;">YES</td>
+<td>G0</td>
+</tr>
+<tr>
+<td>51 to 55, 61 to 66</td>
+<td>C-TO, C-MR</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td>Not on the entry screen of P1 <span class="ref">[U17]</span></td>
+</tr>
+<tr>
+<td>71, 75</td>
+<td>Sales representatives TO, MR</td>
+<td style="text-align: right;">35, 12</td>
+<td style="text-align: right;">35, 12</td>
+<td>Fixed</td>
+</tr>
+<tr>
+<td>72, 76</td>
+<td>Commission TO, bonus MR</td>
+<td style="text-align: right;">0.50 %, 600 €</td>
+<td style="text-align: right;">0.50 %, 600 €</td>
+<td>Fixed</td>
+</tr>
+<tr>
+<td>73</td>
+<td>Surveys A to D</td>
+<td style="text-align: right;">ABC</td>
+<td style="text-align: right;">N</td>
+<td>Fixed. Advice A7. The entry screen reads "or N" <span class="ref">[U17]</span></td>
+</tr>
+<tr>
+<td>74</td>
+<td>Surveys E to G</td>
+<td style="text-align: right;">NO</td>
+<td style="text-align: right;">FG</td>
+<td>Fixed. F never entered twice</td>
+</tr>
+<tr>
+<td>78, 79</td>
+<td>Advertising TO, MR, K€</td>
+<td style="text-align: right;">400, 0</td>
+<td style="text-align: right;">400, 0</td>
+<td>Fixed</td>
+</tr>
+<tr>
+<td>80, 81</td>
+<td>Raw material N: KU per period, periods</td>
+<td style="text-align: right;">0, 0</td>
+<td style="text-align: right;">1,100, 4</td>
+<td>Fixed. Quantity inside the 1,000 to 1,500 bracket, no cushion (section 7.2)</td>
+</tr>
+<tr>
+<td>82, 83</td>
+<td>Raw material S</td>
+<td style="text-align: right;">0, 0</td>
+<td style="text-align: right;">0, 0</td>
+<td>Fixed. 2,000 KU already due in P1</td>
+</tr>
+<tr>
+<td>86</td>
+<td>Maintenance contract</td>
+<td style="text-align: right;">YES</td>
+<td style="text-align: right;">YES</td>
+<td>Fixed</td>
+</tr>
+<tr>
+<td>87, 88</td>
+<td>Recycling budget, adapted arrangements, K€</td>
+<td style="text-align: right;">0, 0</td>
+<td style="text-align: right;">75, 75</td>
+<td>Fixed for P1. Raised by 25 K€ if the component is in the lower half of its scale</td>
+</tr>
+<tr>
+<td>No number</td>
+<td>Recondition original M1</td>
+<td style="text-align: right;">N</td>
+<td style="text-align: right;">N</td>
+<td>Fixed in P1. YES in P2 if G1 passes. Line without number in the Production block <span class="ref">[U17]</span></td>
+</tr>
+<tr>
+<td>89</td>
+<td>M1 machines operational</td>
+<td style="text-align: right;">17</td>
+<td style="text-align: right;">16</td>
+<td>G0. One line per whole crew of permanent workers</td>
+</tr>
+<tr>
+<td>90 to 93</td>
+<td>M2 operational, M1 on sale, M1 and M2 bought</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td>Fixed</td>
+</tr>
+<tr>
+<td>94</td>
+<td>Workers hired or laid off</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td>Fixed</td>
+</tr>
+<tr>
+<td>95</td>
+<td>Variation of the buying power, %</td>
+<td style="text-align: right;">2.00</td>
+<td style="text-align: right;">0.00</td>
+<td>Fixed</td>
+</tr>
+<tr>
+<td>96</td>
+<td>Research and development, K€</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">100</td>
+<td>G0</td>
+</tr>
+<tr>
+<td>97, 98</td>
+<td>Long-term loan, K€ and periods</td>
+<td style="text-align: right;">0, 0</td>
+<td style="text-align: right;">2,000, 8</td>
+<td>Fixed. Received in P2</td>
+</tr>
+<tr>
+<td>101</td>
+<td>Social effort, %</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0.5</td>
+<td>G0</td>
+</tr>
+<tr>
+<td>102</td>
+<td>Short-term loan, K€</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">2,300</td>
+<td>G0. So that the high scenario still ends P1 above 400 K€</td>
+</tr>
+<tr>
+<td>103</td>
+<td>Bills discounted by the bank, K€</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">5,400</td>
+<td>G0. 45 % of the low-scenario sales</td>
+</tr>
+<tr>
+<td>104</td>
+<td>Discount for immediate payment, %</td>
+<td style="text-align: right;">7.50</td>
+<td style="text-align: right;">0.00</td>
+<td>Fixed</td>
+</tr>
+<tr>
+<td>105</td>
+<td>Dividends, K€</td>
+<td style="text-align: right;">200</td>
+<td style="text-align: right;">0</td>
+<td>Fixed</td>
+</tr>
+<tr>
+<td>106 to 108</td>
+<td>Early repayment, capital increase</td>
+<td style="text-align: right;">NO, 0</td>
+<td style="text-align: right;">NO, 0</td>
+<td>Fixed. Capital increase forbidden <span class="ref">[U12]</span></td>
+</tr>
+<tr>
+<td>121, 122</td>
+<td>Pre-tax sales and result planned, K€</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;">14,083 and about −340</td>
+<td>G0. Central scenario, with the financing of section 7.4</td>
+</tr>
+<tr>
+<td>123, 124</td>
+<td>Collections and disbursements planned, K€</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;">17,904 and 17,220</td>
+<td>G0. 10,204 + 5,400 + 2,300, and 16,916 + 304</td>
+</tr>
+<tr>
+<td>131 to 135</td>
+<td>Shares</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td>Fixed. Forbidden in P1 and P2 <span class="ref">[U11]</span>. 135 is our own share <span class="ref">[U16]</span></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Commitments taken in P1:</strong> the N contract (4,849 K€ over four quarters), survey F (596 K€), the long-term loan (2,000 K€) and the social effort. Everything else can be changed in P2.</p>
+<p><strong>The two test rounds.</strong> Same commercial decisions in both, so that the CSR tab is read on one change only.</p>
+<table class="small">
+<thead>
+<tr>
+<th></th>
+<th>DE1, low effort</th>
+<th>DE2, high effort</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>87 and 88, K€ each</td>
+<td>50</td>
+<td>150</td>
+</tr>
+<tr>
+<td>96, K€</td>
+<td>0</td>
+<td>300</td>
+</tr>
+<tr>
+<td>Recycled packaging</td>
+<td>A-TO only</td>
+<td>A-TO and B-MR</td>
+</tr>
+<tr>
+<td>Lines in service (89)</td>
+<td>14: 41 workers on technical unemployment, 7.6 %</td>
+<td>16: none</td>
+</tr>
+<tr>
+<td>Social effort (101)</td>
+<td>0</td>
+<td>0.5 %</td>
+</tr>
+<tr>
+<td>Reconditioning</td>
+<td>NO</td>
+<td>YES, only if the animator confirms that the game restarts from P0</td>
+</tr>
+</tbody>
+</table>
+<p>What to read: the four indicators of the CSR tab and the overall CSR indicator at the two levels. A-TO and B-MR units sold. Actual production with 14 and 16 lines. Cash at the end. With the reconditioning in DE2, the capacity displayed and the number of workers a reconditioned line needs. The other four firms also test unusual settings: the readings are signs, not elasticities.</p>
+<p><strong>Condition.</strong> If the animator does not confirm that the game restarts from P0 after the tests, both tests use the P1 reference set and the reconditioning stays at NO.</p>
+<h2>10. Triggers and responses</h2>
+<table>
+<thead>
+<tr>
+<th>Signal</th>
+<th>Threshold</th>
+<th>Response</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A-TO sales</td>
+<td>At or below the low scenario two quarters in a row</td>
+<td>Prudent response of section 6.3</td>
+</tr>
+<tr>
+<td>A-TO market share <span class="ref">[screen Competition; survey G]</span></td>
+<td>Below 17 % two periods in a row</td>
+<td>Hold the price. Promotion up to 0.40 €, one advertising step. Last resort: raise the price by less than inflation</td>
+</tr>
+<tr>
+<td>A competitor cuts its A-TO price</td>
+<td>Any</td>
+<td>No reaction in the first period. Then the rule above</td>
+</tr>
+<tr>
+<td>A-TO closing stock</td>
+<td>Above 0.75 quarter of next-quarter central sales</td>
+<td>Lower the next production. Quality is never touched</td>
+</tr>
+<tr>
+<td>B-MR market share after the P1 result <span class="ref">[screen Competition; survey G]</span></td>
+<td>17.4 % or more, or below</td>
+<td>At or above: B follows inflation from 22.40 €. Below: B catches up by inflation plus one to two points a quarter</td>
+</tr>
+<tr>
+<td>B-MR stock</td>
+<td>Above 250 KU at the end of P2</td>
+<td>Rebate +1 to +2 points, then promotion +0.20 €, one change at a time. Each quarter of delay costs storage</td>
+</tr>
+<tr>
+<td>B-MR contribution per unit</td>
+<td>Below 5 € two quarters in a row</td>
+<td>No production in year 2. Question of section 4.1 reopened at G4</td>
+</tr>
+<tr>
+<td>Imports on B-MR</td>
+<td>Above 35 % of the market</td>
+<td>Same</td>
+</tr>
+<tr>
+<td>Total stock value</td>
+<td>Above 12 M€ at the end of P3</td>
+<td>Next N delivery reduced by a one-period adjustment, production of A cut to the stock target</td>
+</tr>
+<tr>
+<td>Cash before financing</td>
+<td>Worse than budget by more than 1 M€, or a short-term loan above 2 M€ two quarters in a row</td>
+<td>Prudent response. No new spending</td>
+</tr>
+<tr>
+<td>Reconditioning price in the P2 notice</td>
+<td>Above 100 K€ per machine</td>
+<td>Payback recomputed. Above 150 K€: decided at G4 only</td>
+</tr>
+<tr>
+<td>Reconditioned line</td>
+<td>Needs more than 20 workers, or new decision absent from the screen</td>
+<td>Recompute section 3.4 before entering YES</td>
+</tr>
+<tr>
+<td>Each component of the CSR tab</td>
+<td>In the lower half of its scale, or below the median of the five firms</td>
+<td>One step of 25 K€ on the budget concerned. Technical unemployment checked first</td>
+</tr>
+<tr>
+<td>Research and development index</td>
+<td>Below 25 at the end of P3</td>
+<td>Budget stopped</td>
+</tr>
+<tr>
+<td>Technical unemployment</td>
+<td>4 % of permanent workers or more</td>
+<td>One more line in service</td>
+</tr>
+<tr>
+<td>Worker wage of competitors</td>
+<td>Above ours by more than 3 %</td>
+<td>Decision 95: half of the gap</td>
+</tr>
+<tr>
+<td>Strike rate</td>
+<td>Above 0</td>
+<td>Decision 95 reviewed at once</td>
+</tr>
+<tr>
+<td>Price of the N contract of P5</td>
+<td>Above 1.20 € per unit in the bracket chosen</td>
+<td>Cover two quarters only</td>
+</tr>
+<tr>
+<td>Base rates of the memo</td>
+<td>Short-term rate above 30 %</td>
+<td>Part of the short-term need moved to a long-term loan, requested one quarter ahead</td>
+</tr>
+<tr>
+<td>Inflation of the quarter</td>
+<td>Outside 3 to 6 %</td>
+<td>All euro objectives re-based</td>
+</tr>
+<tr>
+<td>Price control</td>
+<td>Announced as a rule</td>
+<td>Prices follow the rule. Premium objectives suspended</td>
+</tr>
+<tr>
+<td>Subcontracting, takeover bids</td>
+<td>Rules announced (conferences Thursday 17:30 and Friday 9:00)</td>
+<td>No dependence on a competitor for A. No bid</td>
+</tr>
+</tbody>
+</table>
+<h2>11. Review routine, open points, change log</h2>
+<h3>11.1 Five checks before each submission</h3>
+<ol>
+<li><strong>Replace the opening position.</strong> Read the rules of the quarter and the result screens. Reconcile cash, debts, orders, stocks and headcount.</li>
+<li><strong>Rebuild demand and contribution.</strong> Prices, promotions and sales of the five firms and of imports. Separate stock-outs, season and price effects.</li>
+<li><strong>Balance physical flows by product-channel.</strong> Opening stock + production − sales = closing stock. Check raw materials, workers present after paid vacation, lines.</li>
+<li><strong>Run cash through the next two quarters</strong> in the three scenarios, then enter 102, 103, 123 and 124.</li>
+<li><strong>One person enters, a second checks against the live screen.</strong> Units: KU for production and raw materials, K€ for budgets and loans, letters for surveys. Record the decision, its reason and what would reverse it.</li>
+</ol>
+<p>After each result, one line per objective: target, actual, probable cause, change decided. This is the material of the debriefing.</p>
+<h3>11.2 To ask the animator, and what is assumed meanwhile</h3>
+<table>
+<thead>
+<tr>
+<th>Question</th>
+<th>Assumed until answered</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Does the game restart from P0 after DE1 and DE2?</td>
+<td>No: reconditioning at NO in both tests</td>
+</tr>
+<tr>
+<td>Does the operating result count as a total over the eight quarters, or at the end? How is the CSR result measured?</td>
+<td>Total over the game. Overall CSR indicator at the end</td>
+</tr>
+<tr>
+<td>Does a reconditioned line still need 20 workers?</td>
+<td>20 workers</td>
+</tr>
+<tr>
+<td>Line 074 of the entry screen reads "Coded Studies (E..H)" <span class="ref">[U17]</span>. What is survey H?</td>
+<td>Not ordered</td>
+</tr>
+<tr>
+<td>Short-term capacity "by 60 %" of inventories <span class="ref">[U06]</span>: instead of 50 %, or in addition?</td>
+<td>50 %</td>
+</tr>
+<tr>
+<td>Do 23 % and 25 % apply to loans of P1? Is the tax rate 42 % from P1?</td>
+<td>Yes to both</td>
+</tr>
+<tr>
+<td>Storage service: computed on the stock at the end of the period, paid in the period?</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Can hiring offset retirements?</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Price bracket of an order of exactly 1,000 or 1,500 KU</td>
+<td>Unknown. Quantities are chosen inside a bracket</td>
+</tr>
+<tr>
+<td>Do forecasts 121 to 124 concern the period of the decision or the next one?</td>
+<td>The period of the decision</td>
+</tr>
+<tr>
+<td>Is interest charged on the 2,000 K€ loan at 18 %?</td>
+<td>Not counted. If charged, about 56 K€ more in P1</td>
+</tr>
+</tbody>
+</table>
+<h3>11.3 Assumptions register and limits</h3>
+<table>
+<thead>
+<tr>
+<th>Assumption</th>
+<th>Value used</th>
+<th>If it is wrong</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Inflation</td>
+<td>4.5 % per quarter</td>
+<td>Euro objectives are re-based</td>
+</tr>
+<tr>
+<td>A-TO volume</td>
+<td>560 KU in P1, range 500 to 620</td>
+<td>±11 % of volume is about ±10 M€ of operating result over the game</td>
+</tr>
+<tr>
+<td>B-MR volume</td>
+<td>90 to 125 KU a quarter</td>
+<td>Without B-MR in year 2 the central operating result loses 5.4 M€</td>
+</tr>
+<tr>
+<td>Extra B-MR volume from the price held at 22.40 €</td>
+<td>None counted</td>
+<td>Break-even at +12 % of volume. +20 % adds 1.8 M€ over the game</td>
+</tr>
+<tr>
+<td>Sales uplift from packaging, advertising, CSR</td>
+<td>None counted</td>
+<td>The central case is then understated</td>
+</tr>
+<tr>
+<td>Raw material saved by research and development</td>
+<td>None counted</td>
+<td>Same</td>
+</tr>
+<tr>
+<td>Attendance</td>
+<td>93 %</td>
+<td>Capacity of section 3.4 recomputed</td>
+</tr>
+<tr>
+<td>Reconditioning</td>
+<td>80 K€ per machine in P2, 20 workers per line</td>
+<td>Triggers of section 10</td>
+</tr>
+<tr>
+<td>Price of the N contract of P5</td>
+<td>1.05 € per unit</td>
+<td>Trigger at 1.20 €</td>
+</tr>
+<tr>
+<td>Budgets 87 and 88</td>
+<td>75 K€ each per quarter</td>
+<td>0.2 M€ a year per step of 25 K€ on both</td>
+</tr>
+<tr>
+<td>Cost of social effort</td>
+<td>0.5 % of salaries, with social charges</td>
+<td>31 % less if the charges do not apply</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Limits of the model.</strong> The cost formulas reproduce the P0 screens within 1 K€, the storage example of the telex and the capacity example of the reconditioning notice. Demand is entirely assumed. Competitors are not modelled. After P1, production is planned on the sales of the scenario itself: a real forecast error adds stock or stock-outs. Tax is 42 % of the cumulated profit of the year. The CSR indicator is not modelled: only its cost is.</p>
+<h3>11.4 Change log</h3>
+<table class="small">
+<thead>
+<tr>
+<th>Date</th>
+<th>Change</th>
+<th>Reason</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>16 Dec. 2026</td>
+<td>Versions 0.1 and 0.2 of the charter, version 0.1 of the corporate strategy</td>
+<td>First issues, before the documents of Quarter 1</td>
+</tr>
+<tr>
+<td>16 Dec. 2026</td>
+<td><strong>Version 1.0.</strong> The two documents merged into this one. Two product-channels only: B-TO and product C dropped, B-MR produced again in year 2. Reconditioning in P2 instead of two new M1. Storage cost, tax 42 %, rates 23 and 25 %, new machine prices in the model. CSR budgets inside the plan, with a calibration on the tests. Surveys reduced to F and G. Long-term loan of 2,000 K€. No dividend. Operating result as first objective. Paid vacation table. Year-1 result targets re-based, revenue targets kept</td>
+<td>Documents of Quarter 1 (U01 to U16). Professor's advice (A0 to A9). Team notes of 16 December: grade 60 % operating result and 40 % CSR, paid vacation, market survey from the start, premium guideline with financial safety</td>
+</tr>
+<tr>
+<td>16 Dec. 2026</td>
+<td><strong>Version 1.1.</strong> N contract of P1 reduced from 1,250 to 1,100 KU a period. All figures recomputed</td>
+<td>The N stock already covers P1 and P2. The 1,250 KU held a cushion of about 650 KU that was not justified. Same price bracket, 661 K€ less commitment, lower short-term financing in P2 to P4</td>
+</tr>
+<tr>
+<td>16 Dec. 2026</td>
+<td><strong>Version 1.2.</strong> Budgets 87 and 88 at 75 K€ each instead of 100. Research budget kept at 100 K€. Calibration by steps of 25 K€. All figures recomputed</td>
+<td>Decision of the team. No amount is documented; the two budgets are fully expensed and reversible each period</td>
+</tr>
+<tr>
+<td>16 Dec. 2026</td>
+<td><strong>Version 1.3.</strong> Price of B-MR held at 22.40 € in P1 instead of 23.70 €. Rule on the market share for the following quarters. All figures recomputed, with no extra volume counted</td>
+<td>Decision of the team: large stock, storage cost from P2, price-sensitive channel. Break-even at about 12 % more B volume</td>
+</tr>
+</tbody>
+</table></body></html>

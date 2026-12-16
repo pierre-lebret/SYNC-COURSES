@@ -381,6 +381,52 @@ def year(rows, y, key):
     return sum(r[key] for r in rows if (r["t"] - 1) // 4 == y - 1)
 
 
+# --------------------------------------------------------------------------- 6. CSR levers (section 4.4)
+S_VALUE_P1 = (2622.0 + 1414.0) / (3707.5 + 2000.0)   # EUR per unit of S after the last delivery of P1
+
+
+def csr(rows, tax=0.34):
+    """Cost of the CSR levers, K-EUR. Only the recycled packaging is inside the scenario figures."""
+    pack = {y: year(rows, y, "royalties") for y in (1, 2)}
+    rev = {y: year(rows, y, "sales_ht") for y in (1, 2)}
+    # B-TO towards 100 % N, +10 points a quarter from the quarter after the B-MR stock is sold [§3.2.2.2 p.27-28]
+    empty = [r["t"] for r in rows if r["t"] > 1 and r["stockBM"] == 0]
+    start = empty[0] + 1 if empty and empty[0] < 8 else None
+    steps = {t: min(4, t - start + 1) for t in range(start, 9)} if start else {}
+    extra_n = sum(r["prodBT"] * 7 * 0.10 * steps[r["t"]] for r in rows if r["t"] in steps)   # KU of N
+    n_price = ASSUMPTIONS["y2_N_contract_price"]
+    path = dict(first_period=start, quality={t: 60 + 10 * s for t, s in steps.items()},
+                extra_n_ku=round(extra_n), cash=round(extra_n * n_price),
+                result_before_tax=round(extra_n * (n_price - S_VALUE_P1)))
+    # decisions 87 and 88 at 50 K-EUR each per quarter (effect not documented)
+    budgets = dict(per_quarter=100, pre_tax_year=400, net_year=round(400 * (1 - tax)))
+    # social effort 0.5 % of the payroll from P2, cumulative and irreversible [§4.3.2 p.41]
+    payroll = {r["t"]: r["pers_cash"] / (1 + SOCIAL) for r in rows}
+    effort = {t: 0.005 * payroll[t] for t in range(2, 9)}
+    social = dict(p2=round(effort[2], 1), p8=round(effort[8], 1), total_p2_p8=round(sum(effort.values())),
+                  total_if_charged=round(sum(effort.values()) * (1 + SOCIAL)))
+    # a 15th line in P1: 20 workers back at work instead of technical unemployment (50 % wage), plus maintenance
+    r1 = rows[0]
+    line15 = dict(unemp_14=round(r1["unemp"], 1), unemp_15=round(r1["unemp"] - 20, 1),
+                  rate_14=round(r1["unemp"] / workers_at(1) * 100, 1),
+                  rate_15=round((r1["unemp"] - 20) / workers_at(1) * 100, 1),
+                  cost=round(20 * 0.5 * r1["w"] * (1 + SOCIAL) + 9 * r1["ci"]))
+    # every lever funded: packaging, 87 and 88 over 8 quarters, social effort P2-P8, B-TO path
+    all_in = sum(pack.values()) + 8 * budgets["per_quarter"] + sum(effort.values()) + path["result_before_tax"]
+    # levers outside the scenario figures (87, 88 from P1, social effort from P2, B-TO path): effect on net result
+    extra = {1: 400 + sum(effort[t] for t in (2, 3, 4)),
+             2: 400 + sum(effort[t] for t in (5, 6, 7, 8)) + path["result_before_tax"]}
+    net = {y: year(rows, y, "net") for y in (1, 2)}
+    pre = {y: year(rows, y, "pretax") for y in (1, 2)}
+    # tax is 34 % of the profit of the year, nothing when the year makes a loss
+    tax_saved = {y: tax * (max(0.0, pre[y]) - max(0.0, pre[y] - extra[y])) for y in (1, 2)}
+    return dict(packaging=pack, packaging_share={y: round(pack[y] / rev[y] * 100, 2) for y in (1, 2)},
+                bto_path=path, budgets_87_88=budgets, social_effort=social, line15_p1=line15,
+                all_levers_8q_before_tax=round(all_in),
+                net_with_all_levers={y: round(net[y] - extra[y] + tax_saved[y]) for y in (1, 2)},
+                net_without=net)
+
+
 def summary(rows):
     s = {}
     for y in (1, 2):
@@ -522,5 +568,10 @@ if __name__ == "__main__":
                                  packaging_breakeven_pct=round(be_pack * 100, 1),
                                  ads_breakeven_ku_per_100k=round(be_ads, 1),
                                  seasonal_labour_per_unit=round(seasonal_unit, 2), detail=mc)
+    for name in ("central", "low"):
+        c = csr(runs[name])
+        print(f"\nCSR LEVERS ({name})", c)
+        res[f"csr_{name}"] = c
+
     (HERE / "model_output.json").write_text(json.dumps(res, indent=1), encoding="utf-8")
     print("\nwritten:", HERE / "model_output.json")

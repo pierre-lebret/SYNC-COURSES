@@ -1,6 +1,195 @@
 # État actuel — fichier de reprise
 
-Dernière mise à jour : **17 décembre 2026, 00:20** (nuit du jour 1 au jour 2 : résultats complets de la vraie P1 lus, documents de la période 3 reçus en avance, jeu D2 préparé et révisé, document stratégique de 4 pages réécrit depuis P0). À mettre à jour après chaque jeu de décisions et après chaque résultat.
+Dernière mise à jour : **17 décembre 2026, 22:50** (résultats de la vraie P5 et documents du trimestre 6 lus, modèle recalé, **analyse avant D6 écrite ; aucun jeu D6 n'est encore préparé**). À mettre à jour après chaque jeu de décisions et après chaque résultat.
+
+## 0. État au 17 décembre 2026 à 22:50 — ce bloc prévaut sur tout ce qui suit
+
+**Où en est le jeu.**
+
+- **La vraie P5 est jouée et ses résultats sont lus** (publiés à 22:02). Export des décisions : `DECISION/P5/DECISION_P5_OFFICIAL.XLS` ; fichier D5 aligné (10 lignes saisies autrement que préparé [N37]). Résultats : `RESULTAT/P5/RESULTAT_P5_OFFICIAL.XLS`, `RESULTAT_P5_COMPLET.pdf`, transcrits dans `AI_CONTEXT/GAME_LOG/P5.md` section 4 ; analyse `RESULTAT/P5/ANALYSE_P5_REEL.md`.
+- **Les documents du trimestre 6 sont lus** : newsletter, telex TX60A à TX64, manuel des offres publiques d'achat, notice du label Mir'EcoCert. Texte : `AI_CONTEXT/GAME_LOG/P6.md` ; règles U109 à U128.
+- **L'analyse avant D6 est écrite** : `DECISION/P6/ANALYSE_DOCUMENTS_P6.md` (documents, position d'ouverture, demande, problème de P7, leviers chiffrés, trois plans de production, onze décisions à trancher, cinq questions pour l'animateur).
+- **D6 est à déposer vendredi 18/12 à 9:00.** Aucun jeu n'est écrit : l'équipe décide d'abord la stratégie [N38]. Préparation de 8:30 à 9:00 ; conférence sur les OPA à 9:00.
+
+**Résultats des cinq périodes.**
+
+| | P1 | P2 | P3 | P4 | P5 |
+|---|---:|---:|---:|---:|---:|
+| Chiffre d'affaires, K€ | 18 362 | 21 268 | 24 435 | 19 539 | 26 471 |
+| Résultat opérationnel, K€ | 1 052 | 1 194 | 3 540 | 1 244 | 3 832 |
+| Résultat net, K€ | 287 | 293 | 1 969 | 514 | 2 316 |
+| Trésorerie de fin, K€ | 1 202 | 685 | 24 | 6 124 | 2 288 |
+| Indicateur RSE | 57,32 | 63,48 | 67,52 | 73,58 | 78,09 |
+| Indice R&D | 11,83 | 29,46 | 47,58 | 53,27 | 55,26 |
+| Cours de l'action, € | 26,95 | 27,54 | 32,46 | 34,48 | 43,27 |
+| Part de marché en valeur | 17,01 % | 16,11 % | 17,45 % | 13,69 % | 16,78 % |
+
+**D5 telle que saisie** (l'export prévaut ; les 82 lignes sont dans `P5.md` section 3). Par rapport au fichier préparé : qualité de B-TO 70 ; qualité de C-MR 40 ; publicité 400 en TO et 400 en MR ; 105 embauches ; R&D 500 ; prévisions arrondies.
+
+**Position d'ouverture de P6** [`P5.md` section 4] : stock de produits finis 121 KU (A-TO 52, B-TO 15, C-TO 40, C-MR 14) ; fibre N 3 098 KU et fibre S 1 193 KU, plus 6 200 KU de N et 2 100 KU de S livrés en P6 par les trois contrats ; 705 ouvriers ; **26 lignes M1 (1 407 KU théoriques) et 3 lignes M2 (180 KU)** ; trésorerie 2 288 K€ dont 1 800 placés ; emprunt long de 4 000 K€ reçu en P6 ; créances clients 28 765 K€ ; à payer en P6 : fibre 13 074 K€, TVA 5 294 K€, machines 1 980 K€ ; taux 9,5 % et 10 %, coefficient 0,75.
+
+**Ce que P5 a appris** (détail : `RESULTAT/P5/ANALYSE_P5_REEL.md`).
+
+- Le produit C s'est vendu à 67 KU sur 120 produits (lancement) ; la firme 2 l'a lancé en même temps, à 52,00 €. C rapporte quand même 1 843 K€ de résultat. Le module C du modèle est validé (coût de C-TO : 20,48 €).
+- Pour la première fois, nous avons du stock (121 KU) et plus de capacité que de demande. B-MR reste en rupture (43 %).
+- RSE +6,1 % : recyclage +19,8 % (087 = 350), RH +8,0 %, écologie +6,6 %, adaptations −3,9 % à budget constant.
+- L'indice R&D suit l'actif net (le professeur avait raison [A12]) : environ 290 K€ par trimestre pour tenir. La baisse de fibre (0,2 % par point au-dessus de 50) vaut aussi pour C.
+- Impôt 34 % ; congés payés 3,5 % ; TVA sur achats remboursée d'avance (25 % en P5, 50 % en P6).
+
+**Ce que les documents de P6 apportent** (détail : `DECISION/P6/ANALYSE_DOCUMENTS_P6.md`).
+
+- **Label Mir'EcoCert** [U127] : cinq conditions, toutes remplies en fin de P5 ; A-MR est exactement à la qualité minimale de 30.
+- **Délocalisation** [U120, U121] : A à 14,75 ou 15,25 €, B à 16,75 ou 17,25 €, comptant, firme 0 ; qualité et quota non donnés. **Sous-traitance** entre firmes [U122]. Sans intérêt en P6.
+- **OPA à partir de P7** [U123, U124] : une offre décidée en D7 aboutit avec les résultats de P8 ; 450 K€ de frais sur le résultat opérationnel pour l'initiateur. Lignes 109 et 110 de l'export.
+- **Trimestre annoncé « très dur »** [U119] : grèves probables, campagne GreenWarriors ; quota d'imports rétabli [U125].
+- Fibre N à 1,67-2,09 € au tarif de P6 (nos contrats : 1,482 et 1,334 €).
+
+**Les trois constats qui commandent D6.**
+
+1. **Surcapacité** : 26 M1 pour environ 1 270 à 1 310 KU de demande ; 3 M2 pour environ 90 KU de C. La troisième M2 et le second contrat de fibre N, proposés par l'IA en D5, étaient trop larges : 3 800 à 4 400 KU de N en stock fin P6.
+2. **P7 est le goulot** : 21 % de congés payés, 19,7 lignes servies avec 750 ouvriers, il manque 300 à 450 KU. Moyens : stock constitué en P6, heures supplémentaires, étude H, saisonniers (à éviter : note RH et label).
+3. **Étude H** : calcul à +975 à +2 330 K€ de résultat opérationnel en P6, environ 5 M€ d'ici P8, pour 10 760 K€ taxes comprises. Écartée par l'équipe en P4 [N33] ; offre à confirmer auprès de l'animateur.
+
+**Décisions à trancher par l'équipe pour D6** (tableau complet avec l'avis de l'IA : section 9 de l'analyse) : étude H ; plan de production (A au plus juste, B 26 M1 en heures normales, C avec heures supplémentaires) ; prix et remise de C ; demande du label et qualité d'A-MR ; qualité de B-MR ; R&D ; budgets RSE et salaires ; publicité ; financement et dividende.
+
+**Questions pour l'animateur, vendredi avant 9:00** : offre et prix de l'étude H en P6, saisie « GH » ; qualité et quota des produits délocalisés ; label à qualité 30 exactement ; poids des OPA dans la note ; grèves de P6.
+
+**Modèle.** `STRATEGY_REVIEW/_build/mirage_model.py`, version du 17/12 à 22:50 : vérifié sur P1 à P5 (résultat opérationnel à −3, −9, −2, −31 et −5 K€) ; états `P5R_STATE` (réel) et `P6_STATE` (ouverture). Scénarios de P6 : `STRATEGY_REVIEW/_build/p6_preview_1712.py`, résultats repris dans l'analyse. `build_d5.py` a écrit le fichier D5 ; il n'existe pas encore de `build_d6.py`.
+
+**Fichiers périmés ou à corriger.** `CLAUDE.md` cite `_build/p2_real_calc.py` : le modèle en vigueur est `mirage_model.py`. `AI_CONTEXT/00_START_HERE.md` : paragraphe d'état du 16/12 (les lignes de routage pour P4 à P6 sont ajoutées). Les blocs « 0 bis » (17:25, avant D5) et « 0 ter » (15:05, avant D4) ci-dessous sont gardés pour l'historique.
+
+## 0 bis. État au 17 décembre 2026 à 17:25 (avant D5 ; remplacé par le bloc 0 pour tout ce qui diffère)
+
+**Où en est le jeu.**
+
+- **La vraie P4 est jouée et ses résultats sont lus** (publiés à 16:40). Export des décisions : `DECISION/P4/DECISION_P4_OFFICIAL.XLS` ; fichier D4 aligné (écarts : prévisions 121, 122, 124 seulement). Résultats : `RESULTAT/P4/RESULTAT_P4_OFFICIAL.XLS`, `RESULTAT_P4_COMPLET.pdf`, transcrits dans `AI_CONTEXT/GAME_LOG/P4.md` section 4 ; analyse `RESULTAT/P4/ANALYSE_P4_REEL.md`.
+- **Les documents du trimestre 5 sont lus** : texte `AI_CONTEXT/GAME_LOG/P5.md`, règles U96 à U108, analyse `DECISION/P5/ANALYSE_DOCUMENTS_P5.md`.
+- **D5 est préparée (17:10)** : `DECISION/P5/DECISION_FINAL_OFFICIAL.md` et son PDF, 82 lignes, 27 changent par rapport à P4 ; les lignes ne sont pas recopiées ici [N12]. **Préparée sans tour de questions, faute de temps** : les choix de l'équipe y sont marqués « proposition de l'IA » (section 1 du fichier). Générée par `STRATEGY_REVIEW/_build/build_d5.py`.
+- **À faire dès que l'équipe a saisi** : déposer l'export dans `DECISION/P5/DECISION_P5_OFFICIAL.XLS`, aligner le fichier D5 dessus, noter les choix réellement faits dans `PROFESSOR_ADVICE.md` (N34 les donne comme proposés).
+
+**Résultats des quatre périodes.**
+
+| | P1 | P2 | P3 | P4 |
+|---|---:|---:|---:|---:|
+| Chiffre d'affaires, K€ | 18 362 | 21 268 | 24 435 | 19 539 |
+| Résultat opérationnel, K€ | 1 052 | 1 194 | 3 540 | 1 244 |
+| Résultat net, K€ | 287 | 293 | 1 969 | 514 |
+| Trésorerie de fin, K€ | 1 202 | 685 | 24 | 6 124 |
+| Indicateur RSE | 57,32 | 63,48 | 67,52 | 73,58 |
+| Indice R&D | 11,83 | 29,46 | 47,58 | 53,27 |
+| Cours de l'action, € | 26,95 | 27,54 | 32,46 | 34,48 |
+| Part de marché en valeur | 17,01 % | 16,11 % | 17,45 % | 13,69 % |
+
+**Position d'ouverture de P5** [`P4.md` section 4] : aucun stock de produits finis ; fibre N 2 823 KU (plus 3 100 KU du contrat de P4 livrés en P5, P6, P7), fibre S 722 KU ; 620 ouvriers, 20 départs en retraite en P5 ; **22 lignes M1 (1 147 KU théoriques) et 2 lignes M2 (120 KU)** ; **produit C autorisé** ; trésorerie 6 124 K€ dont 5 600 placés ; créances clients 23 447 K€ ; fournisseurs 8 137 K€, TVA 3 908 K€, machines 2 376 K€ à payer en P5 ; dette long terme 5 375 K€ ; taux 14 %, coefficient 0,75 ; escompte plafonné à 40 % des créances.
+
+**Les 6 124 K€ ne sont pas un excédent.** Calcul du modèle : sans financement, la fin de P5 serait vers −1 840 K€ avec le jeu D5.
+
+**Consignes de l'équipe pour D5 [N34, N35, N36, A11, A12]** : priorité à C-TO (conseil du professeur rapporté par l'équipe) ; embaucher pour les machines neuves ; production adaptée à la saison et aux ruptures de P4 ; plus de machines et de moyens de vente ; spécialisation TO ; trésorerie de fin de période entre 500 et 1 000 K€ ; RSE +2 à +4 % ; préparer P6 à P8.
+
+**Le jeu D5 proposé, en bref** (le détail et les 82 lignes sont dans le fichier) : production de 1 315 KU (A-TO 770, A-MR 195, B-TO 115, B-MR 115, C-TO 80, C-MR 40) sur 24 lignes, 110 embauches ; C à 55,00 € catalogue, 50,05 € net en MR (remise 9 %), qualité 100 ; 4 M1 et 1 M2 commandées pour P6 ; second contrat de fibre N et contrat de fibre S sur quatre périodes ; 40 vendeurs TO, publicité 650 et 200 ; +2 % de salaires, 087 = 350, R&D 800 ; escompte 3 000 ; emprunt long de 4 000 demandé pour P6 ; dividende 200 ; pas de rachat d'actions (135 = 0, option 22500 écrite dans le fichier). Attendu au central : chiffre d'affaires 30 332, résultat opérationnel 5 676, résultat net 3 537, trésorerie de fin 693 K€. **Version du fichier : 17:27**, relue par quatre vérificateurs indépendants (règles, faisabilité, RSE et R&D, rachat d'actions : aucun point bloquant ; 094 porté de 105 à 110). Versions précédentes : 17:10, 17:17, 17:24, après les demandes [N35] (RSE +10 à 20 % sur trois notes, R&D, rachat d'actions) et [N36] (C-MR). Tout en TO donnait 4 913 K€ de résultat opérationnel au central.
+
+**Ce que la P4 a appris** (détail : `RESULTAT/P4/ANALYSE_P4_REEL.md`).
+
+- Tout vendu. Ruptures : 3,15 % en A-TO, 317,57 % en B-MR. Les marchés manquent d'offre : 506 KU non servis en A-TO, 918 KU en B-MR [Study G(2), P4].
+- Le produit C est très rentable : la firme 4 le vend 54,00 € en TO ; coût calculé vers 20,60 €. Le marché est petit (375 KU de potentiel) et en rupture.
+- Au-dessus de 50, chaque point d'indice R&D retire 0,2 % de fibre à A et B (une observation [U97]).
+- RSE : les deux notes les plus basses sont « Ecological impact (machines) » 55,95 et « Waste management and recycling » 63,66.
+- Congés payés de P4 : 1,1 % et non 4,5 % ; présence 95,4 %.
+- La firme 4 s'envole (cours 54,11 €, 27,9 % du marché) ; F1, F2, F3 reculent.
+
+**Points ouverts.**
+
+- Étude H : non reprise en D5 ; offre et prix de P5 inconnus. Enjeu calculé : de l'ordre de 1,5 M€ de résultat opérationnel par trimestre.
+- Partage de C entre TO et MR : à ajuster en D6 selon les ventes et les ruptures de P5.
+- Financement de P6 : environ 13 070 K€ de fibre et 1 980 K€ de machines à payer.
+- **Rachat d'actions** : l'équipe veut racheter 3 à 5 % de ses actions quand la trésorerie le permet [N35, U103] ; non fait en D5 faute de trésorerie ; unité de la ligne 135 à vérifier à l'écran.
+- Le professeur indique que l'indice R&D se déprécie [A12] : garder un budget à chaque période.
+- **RSE, lecture des quatre périodes** (calcul, non documenté par le jeu ; détail `RESULTAT/P4/ANALYSE_P4_REEL.md` section 3.4) : chaque note fait la moitié du chemin vers une cible fixée par les décisions du trimestre. La note RH dépend surtout de l'absence de saisonniers : garder une marge d'ouvriers. Attendu en P5 : recyclage +10 à +18 %, RH environ +6 %, impact écologique +3 à +13 %.
+- 095 : 2.00 dans le fichier, repli 1.00 (même effet sur la RSE, 75 K€ de moins par trimestre) ; à lire dans l'export.
+- Label Mir'EcoCert, contrats de produits finis [U106], effort social (101, 0.50 saisi en P1, cumulatif et acquis [§4.3.2 p.41]) : non utilisés en D5.
+- Calendrier de vendredi : conférence sur les offres publiques d'achat à 9:00.
+
+**Modèle.** `STRATEGY_REVIEW/_build/mirage_model.py`, version de 17:10 : vérifié sur P1 à P4 (résultat opérationnel à 3, 9, 2 et 31 K€ près) ; module du produit C ajouté sans vérification ; état `P5_STATE`. Copie de la version de 15:00 : aucune dans le dépôt. `build_d3.py` et `build_d4.py` ne tournent plus tels quels avec cette version.
+
+**Fichiers périmés ou à corriger.** `CLAUDE.md` cite `_build/p2_real_calc.py` : le modèle en vigueur est `mirage_model.py`. `AI_CONTEXT/00_START_HERE.md` : paragraphe d'état du 16/12. Le bloc « 0 bis » ci-dessous décrit l'état de 15:05 (avant D4).
+
+## 0 ter. État au 17 décembre 2026 à 15:05 (avant D4 ; remplacé par le bloc 0 pour tout ce qui diffère)
+
+**Où en est le jeu.**
+
+- **La vraie P3 est jouée et ses résultats sont lus.** Fichier D3 aligné sur l'export : `DECISION/P3/DECISION_FINAL_OFFICIAL.md` ; export `DECISION/P3/DECISION_P3_OFFICIAL.XLS`. Résultats : `RESULTAT/P3/RESULTAT_P3_OFFICIAL.XLS`, `RESULTAT_P3_COMPLET.pdf`, analyse `RESULTAT/P3/ANALYSE_P3_REEL.md`, transcription `AI_CONTEXT/GAME_LOG/P3.md`, règles U79 à U86.
+- **Les documents du trimestre 4 sont lus** : texte `AI_CONTEXT/GAME_LOG/P4.md`, règles U87 à U95, analyse `DECISION/P4/ANALYSE_DOCUMENTS_P4.md`.
+- **D4 est préparée, à déposer jeudi 17/12 à 16:00** : `DECISION/P4/DECISION_FINAL_OFFICIAL.md` et son PDF, 82 lignes, 23 changent par rapport à P3 ; les lignes ne sont pas recopiées ici [N12]. Choix de l'équipe [N33] : pas d'étude H en P4 ; A à 21,00 € et B à 21,50 € ; R&D 800 K€ ; 4 machines M1 et 2 machines M2 commandées (livrées et payées en P5) ; contrat de fibre N de 3 100 KU × 4 périodes à 1,482 € ; 10 % d'heures supplémentaires au plus (937 KU) ; salaires +2 % ; budgets RSE 250 et 150 ; dividende 200 K€. Résultat attendu au scénario central (calcul) : chiffre d'affaires 19 539 K€, résultat opérationnel 1 389, résultat net 610, trésorerie de fin environ 6 057 K€ (sans escompte ; elle paiera en P5 les machines, 2 376 K€, et la fibre, 8 136 K€). **P4 sera sous P3** : capacité de 937 KU, plus de stock à vendre, plus de reprise de congés payés, fibre plus chère. Fichier vérifié par cinq vérificateurs indépendants (workflow du 17/12 à 15:32). Suite : D5 à 17:30 ; D6 vendredi à 9:00, D7 à 10:30, D8 à 12:00.
+
+**Résultats des trois périodes.**
+
+| | P1 | P2 | P3 |
+|---|---:|---:|---:|
+| Chiffre d'affaires, K€ | 18 362 | 21 268 | 24 435 |
+| Résultat opérationnel, K€ | 1 052 | 1 194 | 3 540 |
+| Résultat net, K€ | 287 | 293 | 1 969 |
+| Trésorerie de fin, K€ | 1 202 | 685 | 24 |
+| Indicateur RSE | 57,32 | 63,48 | 67,52 |
+| Indice R&D | 11,83 | 29,46 | 47,58 |
+| Cours de l'action, € | 26,95 | 27,54 | 32,46 |
+| Part de marché en valeur | 17,01 % | 16,11 % | 17,45 % |
+
+**Position d'ouverture de P4** [`P3.md`] : stock de produits finis 20 KU de A-TO seulement ; fibre N 1 445 KU (plus 2 100 KU livrés en P4, dernière livraison du contrat), fibre S 1 962 KU ; 620 ouvriers ; 18 lignes M1 reconditionnées (887 KU théoriques) ; trésorerie 24 K€ ; créances clients 26 822 K€ à encaisser en P4 ; dette à long terme 6 038 K€ ; plafonds 1 831 K€ à court terme et 10 601 K€ à long terme ; coefficient sur les taux 0,75 ; taux de P4 : 17 % à long terme, 18 % à court terme.
+
+**Choix de l'équipe en vigueur [N24 à N32].**
+
+| Sujet | Choix en vigueur | Référence |
+|---|---|---|
+| Objectifs | Chiffre d'affaires, résultat net, R&D, RSE, cours de l'action en hausse à chaque période ; pas de résultat net négatif ; trésorerie de fin vers 500 K€ ; surveiller la concurrence | N24, N27 |
+| Portefeuille | A-TO, A-MR, B-TO, B-MR, tous produits | N26 |
+| Qualités | A-TO 100 ; A-MR 30 (paliers suspendus) ; B-TO 60 ; B-MR 40 | N29, N30 |
+| Prix | A 20,60 € depuis P0 ; B 21,00 € ; remises MR 15 % et 7,3 % | N7 |
+| R&D | 1 800 K€ en P3 (cumul 3 000 K€) ; à régler en P4 pour passer 50 ; C visé en P5 | N26 |
+| Machines | Reconditionnement fait en P2. Aucune M1 ni M2 commandée en P3 | N26 |
+| Ouvriers | 620 depuis P3 | N26 |
+| Publicité | 450 K€ en TO, 150 K€ en MR en P3 | N25, N31 |
+| Budgets RSE | 087 = 200, 088 = 125 en P3 | — |
+| Fibre N | Contrat de l'année 2 à signer en D4 | N20 |
+
+**Ce que la P3 a appris** (détail : `RESULTAT/P3/ANALYSE_P3_REEL.md`).
+
+- Trois couples sur quatre ont vendu tout leur stock ; le pic de saison de B a eu lieu (+32 % en B-TO, +40 % en B-MR).
+- **La firme 4 vend déjà le produit C** (64 KU à 56,00 € en TO, 36 KU à 51,52 € net en MR), a 920 ouvriers et 25,65 % du marché. F1, F2 et F3 reculent.
+- **Les heures supplémentaires au-delà de 10 % coûtent environ trois fois l'heure normale** (loi empirique, deux points) : ne pas dépasser 10 %.
+- La composante RH de la RSE a monté malgré 11 % de saisonniers.
+- Indice R&D : il croît comme le cumul dépensé à la puissance 0,52 ; 600 à 1 000 K€ en P4 doivent suffire pour passer 50.
+
+**Ce que les documents de P4 apportent** (détail : `DECISION/P4/ANALYSE_DOCUMENTS_P4.md`).
+
+- **Étude H** [U94] : ateliers M à 100 ouvriers au lieu de 200, 10 à 25 % de matière en moins, environ 11 000 K€ taxes comprises payés dans le trimestre, une seule fois.
+- Catastrophe nucléaire sur une région de coton [U92] et guerre du pétrole [U89] : hausses probables des fibres N et S.
+- Quota d'imports gelé à 20 % en P4 [U91] ; plafond d'escompte renégocié pour P5 [U88] ; TVA sur achats rendue plus tôt à partir de P5 [U90].
+
+**Premiers calculs pour D4** (modèle de 15:00 ; demande estimée, hypothèse) :
+
+| P4, 10 % d'heures supplémentaires | Chiffre d'affaires, K€ | Résultat opérationnel, K€ | Résultat net, K€ |
+|---|---:|---:|---:|
+| Prix inchangés | 19 320 | 1 687 | 807 |
+| Prix relevés d'environ 2 % (A 21,00 ; B 21,50 ; remises 13 % et 6,3 %) | 19 635 | 2 141 | 1 107 |
+| Prix relevés et étude H (gain de matière de 17,5 %) | 19 635 | 3 238 | 1 831 |
+
+La capacité (852 KU en heures normales, 937 KU à 10 % d'heures supplémentaires) est sous la demande estimée (environ 1 350 KU à prix inchangés). La P3 avait vendu 250 KU de stock et profité de la reprise de congés payés : le chiffre d'affaires de P4 sera sous celui de P3 sans heures supplémentaires chères.
+
+**Pour D5 (jeudi 17:30)** : lire l'indice R&D et l'autorisation de produire C ; si oui, prix, qualité, production et promotion de C, 090 = 2 ; 089 = 22 ; environ 105 embauches pour les 6 lignes neuves ; commande de fibre S (il en restera environ 714 KU) ; étude H à rediscuter (les machines neuves donnent un poste aux 100 ouvriers libérés) ; plafonds d'emprunt et d'escompte de P5 ; ne pas ressaisir 080 et 081.
+
+**Ce que l'IA ne sait pas, à lui dire en début de session.**
+
+1. D4 a-t-elle été saisie telle que préparée ? Déposer l'export dans `DECISION/P4/DECISION_P4_OFFICIAL.XLS`.
+2. Les résultats de P4 : `RESULTAT/P4/RESULTAT_P4_OFFICIAL.XLS` et `RESULTAT_P4_COMPLET.pdf`.
+3. Ce qui est dit aux conférences (coût de revient à 13:45, sous-traitance à 17:30, OPA vendredi à 9:00).
+
+**Modèle de calcul.** `STRATEGY_REVIEW/_build/mirage_model.py` (17/12 à 15:00) : `period(état, décisions, demande)`, états d'ouverture de P1 à P4, étude H, commandes de fibre, machines M1 neuves. Écart sur le résultat opérationnel avec les ventes réelles : −3 K€ en P1, −9 K€ en P2, −2 K€ en P3. Ce qu'il ne contient pas encore : le produit C et les machines M2 ; une loi de demande (les ventes restent des scénarios). `build_d3.py` a écrit le fichier D3 avec la version de 11:50 du modèle et ne tourne plus avec celle de 15:00.
+
+**Fichiers périmés ou absents.**
+
+- `AI_CONTEXT/00_START_HERE.md` : paragraphe d'état du 16/12. `CLAUDE.md` cite `_build/p2_real_calc.py` : le modèle à jour est `mirage_model.py`.
+- `DECISION/P3/ANALYSE_DOCUMENTS_P3.md` : aperçu de P3 dépassé.
+- Absents de cette copie du dossier : `UNIVERS_33_FIRM_5_STRATEGIC_DOCUMENT.txt` (il reste le `.docx` et le `.pdf` dans `STRATEGY_REVIEW/`), `STRATEGY_REVIEW/MIRAGE_STRATEGY_U33_T05.md`, `model.py`, `build_pdf.py`.
 
 Ce fichier dit où en est le jeu, ce que l'équipe a décidé et ce qui reste ouvert. Il contient des choix de l'équipe et des calculs : ce n'est pas une fiche de faits comme celles de `AI_CONTEXT/`. Là où il contredit `STRATEGY_REVIEW/MIRAGE_STRATEGY_U33_T05.md`, c'est lui qui vaut (section 9).
 

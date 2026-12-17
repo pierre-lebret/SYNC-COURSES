@@ -107,3 +107,12 @@ Questions 29 and 30 were put to the team on 16 December and answered "OUI" (`GAM
 48. **Capital increase in period 3.** Telex TX31 of Quarter 3 restates the ceiling of 20 % of the initial capital; the erratum of Quarter 1 forbids capital increases during periods 1, 2 and 3 (U12, U65). Is it open in period 3?
 49. **"Pénurie" of raw material N.** The note of Quarter 3 speaks of "le spectre d'une prochaine pénurie" (U62). Can the quantities ordered be limited by the supplier, and does a running contract stay served?
 50. **Borrowing capacity of periods 3 and 4.** The note of Quarter 3 says 60 % of stocks and 60 % of equity (U61). Does it bound the loans of period 3, or those of period 4 as the earlier notes did?
+
+## Raised by the results of period 5 and the documents of Quarter 6 (17 December 2026, 22:50)
+
+51. **Survey H in period 6.** The notice of Quarter 4 offers the reorganisation of workshops M "on the decision form" and gives "value for P4: about 11,000 K€ including taxes" (U94). No document of Quarters 5 and 6 mentions it. Is the offer still open in period 6, at which price, and can "GH" be entered in line 074 so that survey G is kept?
+52. **Delocalised products.** Telex TX60A speaks of "conditions of quality and quantity indicated before" and of a yearly limit "set by decree" (U120, U121). What is the quality (percentage of N) of the delocalised products A and B, and what is the yearly limit?
+53. **Mir'EcoCert label.** Does a quality of exactly 30 % meet "a minimum quality of 30%" (U127)? Does the label carry a cost? Is it granted on the indicators of the period of the request?
+54. **Take-over bids.** A bid decided in period 7 is settled with the results of period 8 (U124). Does it count in the grading, for the initiator and for the target? Do the shares a firm holds in itself (U103) count in the majority?
+55. **Strikes of period 6.** The newsletter announces "important stoppages of work" (U119). Do they hit every firm in period 6, whatever its wages and social effort?
+

@@ -1,7 +1,7 @@
 # Decisions Firm 5 — P1 — APRÈS ANALYSE DE L'ESSAI DE1
 
 - Univers 33, équipe 05, firme 5
-- Rédigé le 16/12/2026 après le résultat de l'essai DE1 (`RESULTAT/P1/ANALYSE_DE1.md`). Révisé le même jour : A à 20.60, remise de B à 15.20, prêt court terme à 3000
+- Rédigé le 16/12/2026 après le résultat de l'essai DE1 (`JOUR_1_TEST/RESULTAT_TEST/DE1/ANALYSE_DE1.md`). Révisé le même jour : A à 20.60, remise de B à 15.20, prêt court terme à 3000
 - Question posée : avec ce que nous savons maintenant, quelles décisions aurions-nous prises en période 1 ?
 - Le jeu repart de la période 0 avant D1 : ce fichier est donc aussi la base de la vraie décision D1 (17:30), à revoir avec le résultat de DE2
 - Calculs : `STRATEGY_REVIEW/_build/p1_calc.py`, qui reproduit le résultat de DE1 à 1 K€ près

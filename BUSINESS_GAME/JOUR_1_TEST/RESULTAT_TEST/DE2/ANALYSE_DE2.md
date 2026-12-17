@@ -72,7 +72,7 @@ Ce n'est pas la baisse de prix en elle-même qui a échoué, c'est une baisse be
 
 ## 4. Ce que cela change pour la vraie période 1
 
-Le plan est dans `DECISION/P1/DECISIONS_POST_ANALYSE.md`.
+Le plan est dans `JOUR_1_TEST/DECISION_TEST/DE1/DECISIONS_POST_ANALYSE.md`.
 
 | Point du plan | Ce que DE2 en dit | Conclusion |
 |---|---|---|

@@ -119,7 +119,7 @@ Total other expenses: 1 070 + 829 + 297 = 2 196 [§6.5.2.4 p.70].
 - Periods 0, 4 and 8: "the allocation is always 8.25 % of the payroll expenses". "The balance, divided by the wage costs, determines the rate of paid vacation of the periods 0, 4 and 8. This balance also constitutes the recovery of the period." If an advance remains in the balance sheet after charging the allocation, no leave is granted in periods 0, 4 and 8, and the following periods begin with a non-balanced advance account [§6.1.1.3.5 p.60].
 
 ### Corporate tax [§6.1.1.5.3 p.61]
-- Rate 50 % at the beginning of the game; 34 % in period 1. **Game update:** 42 % announced instead (`../GAME_LOG/RULE_UPDATES.md` U09).
+- Rate 50 % at the beginning of the game; 34 % in period 1. **Game update:** 42 % announced instead (`../GAME_LOG/RULE_UPDATES.md` U09); 34 % applied in the result of the real period 1 (U51).
 - In case of gains the tax is paid during the period as a down payment on annual taxation; in case of losses no tax is due.
 - At the end of the fiscal year (periods 0, 4 and 8) the annual profit is calculated; an overpayment is refunded, first as a reduction of the last payment, then as a reimbursement shown as exceptional revenue.
 - Period 0: refund of 18 K€, shown in exceptional revenues and in collections as "TAX REFUND" [§6.1.2.3.3 p.62].

@@ -2,16 +2,16 @@
 
 - Game period played: 1
 - Round: DE1. The schedule gives "Uploading of DE1" at 12:00 and "Results analysis of DE1" at 12:30 on Wednesday 16 December [`NOTE PERSONNEL BUSINESS GAME/02 - PLANNING.md`]. The result pages are headed "Résultats - U33 F5 Periode 1" and dated 16/12/2026 13:09:46
-- Source of the results: `RESULTAT/P1/U33 F5 - MIRAGE.pdf`, 11 pages, printed from `https://besoft.fr/ngen/results.php?p=1`
+- Source of the results: `JOUR_1_TEST/RESULTAT_TEST/DE1/U33 F5 - MIRAGE.pdf`, 11 pages, printed from `https://besoft.fr/ngen/results.php?p=1`
 - The game restarts from period 0 before D1 (17:30) [`RULE_UPDATES.md` U26]: this round is a rehearsal. Not recorded: whether DE2 (15:00) plays period 2 from this state
 - Documents of the quarter (memo, telex, notices): `P1.md`
-- Analysis of these results by the team's assistant: `RESULTAT/P1/ANALYSE_DE1.md`. Decisions the assistant would take for period 1 knowing these results: `DECISION/P1/DECISIONS_POST_ANALYSE.md`. This file holds the figures only
+- Analysis of these results by the team's assistant: `JOUR_1_TEST/RESULTAT_TEST/DE1/ANALYSE_DE1.md`. Decisions the assistant would take for period 1 knowing these results: `JOUR_1_TEST/DECISION_TEST/DE1/DECISIONS_POST_ANALYSE.md`. This file holds the figures only
 
 Vocabulary of the result pages: they are in French. **CT** (circuit traditionnel) is TO, **GS** (grandes surfaces) is MR. A-CT = A-TO, B-GS = B-MR. KE = K€.
 
 ## 1. Decisions entered
 
-Source: `DECISION/P1/DECISIONS_FINAL.md`. The result pages confirm the values marked ✓.
+Source: `JOUR_1_TEST/DECISION_TEST/DE1/DECISIONS_FINAL.md`. The result pages confirm the values marked ✓.
 
 | N° | Decision | Value | Seen in the results |
 |---|---|---:|---|
@@ -289,4 +289,4 @@ The simple mean of the five components is 58,97; the page prints 57,87. The page
 
 ## 3. Notes of the team
 
-See `RESULTAT/P1/ANALYSE_DE1.md`.
+See `JOUR_1_TEST/RESULTAT_TEST/DE1/ANALYSE_DE1.md`.

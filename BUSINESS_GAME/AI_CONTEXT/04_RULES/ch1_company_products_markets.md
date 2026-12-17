@@ -79,7 +79,7 @@ Scope: facts stated in the Introduction (p.2-6) and chapter 1 (p.10-16) of the m
 - From period 1 a research firm offers a more detailed assessment of potential markets (survey G, [§7.2.7 p.75]).
 
 ## 1.4 Foreign competition [§1.4 p.14]
-- Tariff measures protect local businesses. Producers from developing countries are the main foreign competitors, with lower manufacturing costs, especially labor.
+- Tariff measures protect local businesses. Producers from developing countries are the main foreign competitors, with lower manufacturing costs, especially labor. **Game update:** Quarter 2: the import quota on textile products is doubled and "would double once more over the next period"; discriminatory customs duties are to be lifted within 6 months; average prices of imports "on a decreasing slope" (`../GAME_LOG/RULE_UPDATES.md` U44). Quarter 3: "vive augmentation des importations" (U63).
 - Each period, average prices charged by importers and quantities sold are communicated [§7.1 p.74].
 - Access to new markets outside the current economic area remains limited in the short term.
 
@@ -87,7 +87,7 @@ Scope: facts stated in the Introduction (p.2-6) and chapter 1 (p.10-16) of the m
 - Clearance sales happen when quality is changed and existing stock must be cleared. They are triggered by manufacturing decisions, held exclusively on foreign markets, and do not disrupt full-price domestic sales [§1.5.1 p.14].
 - The firm never offers clearance sales on the domestic market but can make temporary and important discounts; this can affect demand when returning to a normal price if the operation is misunderstood [§1.5.1 p.14].
 - If old-quality stock remains after such a discount operation and the firm still decides, in the following period, to produce a quality different by more than 10 percentage points, the residual balance is put on sale in external markets under the conditions of §3.2.2.3. "It may be economically worthwhile to organize one's own domestic sales rather than operate sales in external markets, at least in the short term." [§1.5.1 p.14]
-- Sub-contracting or cooperation agreements between direct competitors are liable to prosecution unless the authorities decree a structural and deep crisis; "this is not the situation in period 0". The account statements can cope with this eventuality [§1.5.2 p.15].
+- Sub-contracting or cooperation agreements between direct competitors are liable to prosecution unless the authorities decree a structural and deep crisis; "this is not the situation in period 0". The account statements can cope with this eventuality [§1.5.2 p.15]. **Game update:** telex of Quarter 2: the government "was considering an adjustment of the right to compete. Rival firms might be authorized to work together through subcontracting". Not a rule yet (`../GAME_LOG/RULE_UPDATES.md` U46).
 
 ## 1.6 General economic environment
 - The sector is affected by inflation, raw material prices and interest rates. The State can modify regulation; trade unions and consumer associations can file lawsuits [§1.6 p.15].

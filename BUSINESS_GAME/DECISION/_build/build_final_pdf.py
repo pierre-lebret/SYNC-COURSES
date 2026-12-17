@@ -1,6 +1,8 @@
-"""Build DECISION/<period>/DECISIONS_FINAL.pdf from DECISIONS_FINAL.md.
+"""Build the PDF of a decision file of DECISION/<period>/ from its Markdown.
 
-Usage: python DECISION/_build/build_final_pdf.py P1 [DECISIONS_POST_ANALYSE]
+Usage: python DECISION/_build/build_final_pdf.py P1 DECISION_FINAL_OFFICIAL
+The second argument is the file name without extension (default: DECISIONS_FINAL, the name used in the test rounds,
+whose files are now in JOUR_1_TEST/DECISION_TEST/).
 Needs the packages markdown and playwright (Chromium). The Markdown file is the reference.
 """
 import sys

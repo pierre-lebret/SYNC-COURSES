@@ -2,6 +2,14 @@
 
 Requires openpyxl. Refuses to overwrite any existing deliverable.
 Run from any directory: python DECISION/_build/build_templates.py
+
+Note of 16 December 2026, evening: the deliverables were completed by hand after generation.
+- The export of the game holds 82 lines, 17 more than the 65 of the entry screen of P1 transcribed below
+  (PRODUCT C 051-066, "Apply for EcoCert Label (Y/N)", 109, 110, 136-138; AI_CONTEXT/GAME_LOG/RULE_UPDATES.md U34).
+  They were added to TEMPLATE_DECISION.md and to P2..P8/DECISIONS.md in a section of their own.
+- README.md was rewritten, P1/DECISIONS.md moved to JOUR_1_TEST/DECISION_TEST/DE1/, and the P1 tab of the workbook
+  holds the values entered in the game.
+Do not run this script again without porting these changes: it would recreate the 65-line version.
 """
 
 from collections import Counter

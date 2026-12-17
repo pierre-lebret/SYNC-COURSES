@@ -34,7 +34,7 @@ Other values that apply to this round come from the result of DE1 (`DE1.md`): ra
 
 ## 2. Decisions entered
 
-The team did not keep the decisions it entered. They differ from `DECISION/P2/DECISIONS_FINAL.md`. What the result pages show:
+The team did not keep the decisions it entered. They differ from `JOUR_1_TEST/DECISION_TEST/DE2/DECISIONS_FINAL.md`. What the result pages show:
 
 | Decision | Value read in the results | Where |
 |---|---|---|
@@ -53,7 +53,7 @@ The team did not keep the decisions it entered. They differ from `DECISION/P2/DE
 
 ## 3. Results received
 
-Source: `RESULTAT/P2/U33 F5 - MIRAGE - P2.pdf`, 10 pages, "Résultats - U33 F5 Periode 2", 16/12/2026 16:02:48. Analysis: `RESULTAT/P2/ANALYSE_DE2.md`. The team uses this round to read the competitors only: its own decisions of DE2 are not a basis for the real game.
+Source: `JOUR_1_TEST/RESULTAT_TEST/DE2/U33 F5 - MIRAGE - P2.pdf`, 10 pages, "Résultats - U33 F5 Periode 2", 16/12/2026 16:02:48. Analysis: `JOUR_1_TEST/RESULTAT_TEST/DE2/ANALYSE_DE2.md`. The team uses this round to read the competitors only: its own decisions of DE2 are not a basis for the real game.
 
 ### 3.1 Accounts
 

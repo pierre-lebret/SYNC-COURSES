@@ -34,7 +34,7 @@ Scope: facts stated in chapter 2 (p.17-25). References are `[§section p.page]`.
 ## 2.2 Pricing, discounts, sale refusal
 - Catalogue price identical on TO and MR for an identical product; justified discounts only on MR, and "it is obvious that the latter expects this discount"; no legal maximum for the discount [§2.2.1 p.20].
 - With a discount on MR, "everything will proceed as if the selling price offered on this product-channel was the net price. It is not necessarily the actual transfer price, or net-net price" [§2.2.1 p.20].
-- Additional rebates beyond certain quantities are granted to supermarkets by the trade association in the firm's name, equally for all competitors: around 1 percent per hundred thousand units sold of a given product, with probably a threshold; calculated quarterly [§2.2.2 p.21].
+- Additional rebates beyond certain quantities are granted to supermarkets by the trade association in the firm's name, equally for all competitors: around 1 percent per hundred thousand units sold of a given product, with probably a threshold; calculated quarterly [§2.2.2 p.21]. **Game update:** observed in the real period 1: nothing added with 91 764 units sold (A MR), one point added with 161 413 units sold (B MR) (`../GAME_LOG/RULE_UPDATES.md` U36).
 - Sale refusal: products in stock for a channel cannot be refused for sale. The firm is not compelled to manufacture for a given channel [§2.2.3 p.21].
 - Margins at resale: TO price roughly double the purchase price without VAT; MR one and a half times the net purchase price without VAT; rates much less homogeneous among supermarket brands. No conclusive trend of distributors using the products at zero margin [§2.2.4 p.21].
 

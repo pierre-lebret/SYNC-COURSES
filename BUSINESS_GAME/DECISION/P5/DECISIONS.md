@@ -1,6 +1,6 @@
 # Decisions Firm 5 — P5
 
-Sources : [capture 1](../P1/image.png) et [capture 2](../P1/image%20copy.png), écran P1.
+Sources : écran de saisie de P1 (65 lignes, captures du 16/12 à 11:03, `RULE_UPDATES.md` U17) et export des décisions du jeu (`DECISION/P1/DECISION_P1_OFFICIAL.XLS`, 82 lignes, U34). Les valeurs saisies en P1 sont dans `DECISION/P1/DECISION_FINAL_OFFICIAL.md`.
 
 - Statut : à préparer
 - Saisi par :
@@ -122,10 +122,36 @@ L’historique P-3 à P0 est fixe ; il ne représente pas les quatre périodes p
 | 134 | Purch/Sale Shares F4 (Nb) | 0 | 0 | 0 | 0 |  |  |
 | 135 | Purch/Sale Shares F5 (Nb) | 0 | 0 | 0 | 0 |  |  |
 
-## Évolutions du formulaire
+## Lignes de l'export absentes de l'écran de P1 (17 lignes)
 
-`Recondition original M1` n’a pas de numéro sur la capture. Aucun champ PRODUCT C n’y figure.
-Ajouter ici les nouveaux champs réellement affichés lors de cette période, avec leur source.
+L'export des décisions du jeu compte **82 lignes** : les 65 des tableaux ci-dessus et les 17 ci-dessous [`AI_CONTEXT/GAME_LOG/RULE_UPDATES.md` U34]. Un jeu de décisions officiel (`DECISION_FINAL_OFFICIAL.md`) les reprend toutes, une par une, dans l'ordre de l'export : PRODUCT C après PRODUCT B, la ligne EcoCert en fin de bloc CSR, 109 et 110 après 108, 136 à 138 après 135. Aucune ligne n'est sautée ni regroupée.
+
+Valeur identique de P-3 à P1 pour chacune de ces lignes. Dire dans les notes si la ligne est à l'écran de saisie de la période.
+
+| N° | Libellé de l'export | Bloc | P-3 à P1 | P5 — décision | Notes |
+|---|---|---|---:|---|---|
+| 051 | C TO Cat. Price (E/Unity) | PRODUCT C | 0.00 |  |  |
+| 052 | Promotion (E/Unity) | PRODUCT C | 0.00 |  |  |
+| 053 | Production (KU) | PRODUCT C | 0 |  |  |
+| 054 | Produced Quality (%) | PRODUCT C | 0 |  |  |
+| 055 | Recy. Packaging(Y/N) | PRODUCT C | -N- |  |  |
+| 061 | C MR Cat. Price (E/Unity) | PRODUCT C | 0.00 |  |  |
+| 062 | Rebate MR (%) | PRODUCT C | 0.00 |  |  |
+| 063 | Promotion (E/Unity) | PRODUCT C | 0.00 |  |  |
+| 064 | Production (KU) | PRODUCT C | 0 |  |  |
+| 065 | Produced Quality (%) | PRODUCT C | 0 |  |  |
+| 066 | Recy. Packaging(Y/N) | PRODUCT C | -N- |  |  |
+| — | Apply for EcoCert Label (Y/N) | CSR | -N- |  |  |
+| 109 | No Firm to buy | FINANCES & STK MKT | 0 |  |  |
+| 110 | Offered Price (E) | FINANCES & STK MKT | 0.00 |  |  |
+| 136 | Purch/Sale Shares F6 (Nb) | PURCHASE OR SALE OF STOCKS | 0 |  |  |
+| 137 | Purch/Sale Shares F7 (Nb) | PURCHASE OR SALE OF STOCKS | 0 |  |  |
+| 138 | Purch/Sale Shares F8 (Nb) | PURCHASE OR SALE OF STOCKS | 0 |  |  |
+
+## Autres évolutions du formulaire
+
+`Recondition original M1` et `Apply for EcoCert Label (Y/N)` n'ont pas de numéro.
+Ajouter ici tout nouveau champ affiché lors de cette période, avec sa source.
 
 | N° à l’écran | Nouveau libellé et unité | Décision | Source / note |
 |---|---|---|---|

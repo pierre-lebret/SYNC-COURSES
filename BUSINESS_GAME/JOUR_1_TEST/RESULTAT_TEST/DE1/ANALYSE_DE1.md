@@ -2,7 +2,7 @@
 
 Univers 33, firme 5. Résultats du 16/12/2026 à 13:09, source `U33 F5 - MIRAGE.pdf` (11 pages). Chiffres bruts transcrits dans `AI_CONTEXT/GAME_LOG/DE1.md`. Ce fichier-ci est l'analyse : il contient des calculs et des interprétations, signalés comme tels.
 
-**Nature du tour.** C'est le résultat de la décision d'essai DE1 (dépôt à 12:00). DE2 est à déposer à 15:00 et la première vraie décision, D1, à 17:30. Le jeu repart de la période 0 avant D1 (confirmé par l'équipe le 16/12) : rien de ce tour n'est acquis, sauf ce qu'il nous a appris. Les décisions que j'en tire pour la période 1 sont dans `DECISION/P1/DECISIONS_POST_ANALYSE.md`.
+**Nature du tour.** C'est le résultat de la décision d'essai DE1 (dépôt à 12:00). DE2 est à déposer à 15:00 et la première vraie décision, D1, à 17:30. Le jeu repart de la période 0 avant D1 (confirmé par l'équipe le 16/12) : rien de ce tour n'est acquis, sauf ce qu'il nous a appris. Les décisions que j'en tire pour la période 1 sont dans `JOUR_1_TEST/DECISION_TEST/DE1/DECISIONS_POST_ANALYSE.md`.
 
 Vocabulaire des écrans : CT = circuit traditionnel (TO), GS = grandes surfaces (MR).
 

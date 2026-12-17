@@ -17,7 +17,7 @@ Scope: facts stated in chapter 3 (p.26-37). References are `[§section p.page]`.
 
 ### Quality [§3.2.2 p.27-28]
 - The firm sets the percentage of N per product unit; the rest is S [§3.2.2.1 p.27].
-- A variation of 10 percentage points per period is the most the public accepts without considering the product changed. It is forbidden to sell under the same brand two products of identical nature whose quality differs by more than 10 percentage points [§3.2.2.2 p.27-28].
+- A variation of 10 percentage points per period is the most the public accepts without considering the product changed. It is forbidden to sell under the same brand two products of identical nature whose quality differs by more than 10 percentage points [§3.2.2.2 p.27-28]. **Game update:** the software accepted A TO at quality 100 with A MR at quality 0 in the test round DE2 and at quality 20 in the real period 1 (`../GAME_LOG/RULE_UPDATES.md` U32, U35). Whether the rule applies between the TO and MR versions is not stated (`../05_KNOWN_ISSUES.md` F).
 - Example of the manual: quality 0 percent and quality 10 percent are reputed identical; quality 11 percent is not [§3.2.2.2 p.28].
 - Beyond 10 points, the existing stock is sold off by a discounter, at a price likely far below manufacturing cost. A change of precisely 10 points does not trigger clearance sales [§3.2.2.3 p.28].
 - Period 0: A is entirely N; B is half N and half S [§3.2.2.3 p.28].

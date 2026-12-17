@@ -92,10 +92,10 @@ Fixed wages and payrolls vary with the wage index of the company. The commission
 - Measures the company's commitment to socially responsible and environmentally friendly management: carbon footprint, natural resources (water, energy), working conditions, ethics in the supply chain.
 - "A high CSR score enhance the company's image and strengthen consumer loyalty while limiting risks associated with unsustainable practices."
 - "Management decisions affecting human resources, energy consumption, and supplier relations directly influence this indicator." No formula is given.
-- **Game update:** components named in Quarter 1: indicators "Waste Management and Recycling" (decision 87) and "Adaptations and Accessibility" (decision 88), and recycled packaging; weights not provided; results in a "CSR" tab (`../GAME_LOG/RULE_UPDATES.md` U01 to U03).
+- **Game update:** components named in Quarter 1: indicators "Waste Management and Recycling" (decision 87) and "Adaptations and Accessibility" (decision 88), and recycled packaging; weights not provided; results in a "CSR" tab (`../GAME_LOG/RULE_UPDATES.md` U01 to U03). Five components printed; values of the real period 1 and of the test round DE1 in U53 and U19.
 
 ### R&D indicator [§4.8.6 p.44]
 - Evaluates the level of investment in innovation and the development of new technologies or products; influenced by efforts in researching new production techniques, new products and improvements to existing products.
 - "Particularly crucial for accessing products requiring a high level of innovation, such as product C."
 - No formula is given.
-- **Game update:** "Research and Development Index", 0 to 100, fed by decision 96; thresholds and effects in `../GAME_LOG/RULE_UPDATES.md` U04, U05.
+- **Game update:** "Research and Development Index", 0 to 100, fed by decision 96; thresholds and effects in `../GAME_LOG/RULE_UPDATES.md` U04, U05. Index observed: 8,37 after 100 K€, 12,41 after 100 + 100 K€ (test rounds), 11,83 after 200 K€ (real period 1) (U20, U31, U53).

@@ -2,7 +2,7 @@
 
 Points the manual leaves open or contradicts. Each line gives where the manual stops. Write the answer in `GAME_LOG/RULE_UPDATES.md`, with the time and who gave it.
 
-Status on 16 December 2026, after the documents of Quarter 1: questions 1, 2, 10 and 11 are answered; 3, 4 and 7 are partly answered. The answer is given after each of them. Questions raised by those documents and by the professor's advice are at the end. Update of 16 December, 19:45: question 5 is answered; question 18 decides the quality of A-MR; question 35 is new.
+Status on 16 December 2026, after the documents of Quarter 1: questions 1, 2, 10 and 11 are answered; 3, 4 and 7 are partly answered. The answer is given after each of them. Questions raised by those documents and by the professor's advice are at the end. Update of 16 December, 19:45: question 5 is answered; question 18 decides the quality of A-MR; question 35 is new. Update of 16 December, 21:50, after the real period 1 and the documents of Quarter 2: question 35 is answered (089 = 18 accepted, U35); question 18 is still open and A-MR was entered at quality 20; questions 36 to 43 are new, and 36 to 39 matter for the decision D2 of Thursday 10:30. Update of 16 December, 22:50, after the result pages of the real period 1: question 37 is answered (8 778 and 5 784 K€, U49); question 24 is answered (fee on the catalogue price of the units sold, U52); question 23 is answered for period 1 (34 %, U51); questions 36, 38, 39 and 44 to 46 are the ones to put to the animator on Thursday morning.
 
 ## Before the first decision
 
@@ -29,7 +29,7 @@ Status on 16 December 2026, after the documents of Quarter 1: questions 1, 2, 10
 15. **Catalogue price on two channels.** The manual forbids a different catalogue price for an identical product on TO and MR [§2.2.1 p.20]. Does the software block it, or is it sanctioned afterwards, and how?
 16. **FIN007 rating.** The thresholds of R3 and R4 are 10 and 33 with no unit [§5.2.2.3.4 p.51], and the screen shows "Quality of cash in forecasts" in percentages [screen Messages, p.134]. Percentage of what? Which period's ratios set the coefficient applied to a loan, and does a long term loan requested in period 1 and received in period 2 get it?
 17. **Retirements.** "You cannot replace workers who retire" [§3.3.2.2.2 p.31], while decision 94 hires workers [p.95]. Can hiring offset the 20 retirements of the odd quarters?
-18. **Quality on two channels.** It is forbidden to sell under the same brand two products of identical nature whose quality differs by more than 10 percentage points [§3.2.2.2 p.27-28]. Does this apply between A-TO and A-MR (decisions 14 and 25), or only over time within one product-channel? Observed in the test round DE2: A-MR produced at quality 0 with A-TO at 100 (`GAME_LOG/RULE_UPDATES.md` U32). Applied meanwhile by the team in D1: the manual, decision 025 = 90 (`GAME_LOG/PROFESSOR_ADVICE.md` N10).
+18. **Quality on two channels.** It is forbidden to sell under the same brand two products of identical nature whose quality differs by more than 10 percentage points [§3.2.2.2 p.27-28]. Does this apply between A-TO and A-MR (decisions 14 and 25), or only over time within one product-channel? Observed in the test round DE2: A-MR produced at quality 0 with A-TO at 100 (`GAME_LOG/RULE_UPDATES.md` U32). Applied meanwhile by the team in D1: the manual, decision 025 = 90 (`GAME_LOG/PROFESSOR_ADVICE.md` N10). **Update, real period 1:** the value entered in the game was 20, not 90, and the software accepted it (`GAME_LOG/RULE_UPDATES.md` U35). Whether the team meant it is not recorded. See question 39.
 19. **Raw material price grid.** Which column applies to an order of exactly 1000, 1500, 2000, 2500 or 3000 KU per period [screen Raw Materials, p.135]?
 20. **Financial expenses.** The printed screens show one total per period (194 in period -1, 411 in period 0 [p.120, p.129]) without the breakdown between loan interest, overdraft interest and the discount for immediate payment. Do they include interest on the 2 000 K€ loan at 18 % [§5.2.2.1.1 p.48-49]?
 
@@ -60,3 +60,50 @@ Questions 29 and 30 were put to the team on 16 December and answered "OUI" (`GAM
 ## Raised before the real decision D1 (16 December 2026)
 
 35. **Decision 089 with 18 machines.** The firm owns 18 M1 machines [§3.3.1 p.30]. End of period 0: 560 workers [§4.1.1 p.39]; 20 retire at the beginning of each odd quarter [§3.3.2.2.2 p.31]; each machine in service needs 20 workers and workshop M 200 [§3.3.1 p.29]. Does the entry screen accept 089 = 18, the missing workers being covered by seasonal staff [§3.3.2.1 p.30]?
+
+**Answered** (`GAME_LOG/RULE_UPDATES.md` U35): the export of the decisions of the real period 1 shows 089 = 18.
+
+## Raised by the real period 1 and the documents of Quarter 2 (16 December 2026, evening)
+
+36. **Reconditioning and machines in period 2.** The notice of Quarter 1 gave "The price offered for the current quarter is €80,000" and "This price may change in subsequent quarters" [MirageService Reconditioning P1]. No notice of Quarter 2 is among the documents received (U47). What is the price of the reconditioning in period 2, and the price of new M1 and M2 machines?
+
+    **To ask first on Thursday 17 December, before the upload of D2 at 10:30** (the answer changes line "Recondition original M1" of D2: `../DECISION/P2/DECISION_FINAL_OFFICIAL.md`, section 10).
+
+    Wording to say, in French:
+
+    > « Bonjour. Une question sur le reconditionnement des machines M1 d'origine. Le manuel, page 35, paragraphe 3.4.5, dit que les détails de mise en œuvre sont donnés dans la documentation du trimestre. L'avis MirageService du trimestre 1 donnait 80 000 € par machine "pour le trimestre en cours", en précisant que ce prix pouvait changer aux trimestres suivants. Pour la période 2, nous n'avons reçu aucun avis, et l'écran de saisie n'affiche aucun prix à côté de la ligne "Recondition original M1". Si nous saisissons YES en période 2, quel prix par machine nous sera facturé ? Et connaît-on celui de la période 3 ? »
+
+    Short form: « Le reconditionnement des M1 est-il toujours à 80 000 € par machine en période 2, comme dans l'avis du trimestre 1 ? »
+
+    What to show:
+
+    | Document | Where | Passage |
+    |---|---|---|
+    | Manual, printed page 35, §3.4.5, last paragraph before "3.5. Determination of the production target" | `BLACKBOARD_CONTENT/MIRAGE_MANUAL_SPLIT/03 - Chapter 3 - Purchases, manufacturing.pdf`, 10th page of the file | "A research laboratory has developed a "reconditioning" process that could enable the original M1 machines still in operation at your company to recover a significant portion of their lost production capacity. If this process becomes available on an industrial scale, you will find the results of the study and the details of its implementation in the simulation's quarterly documentation." |
+    | Notice MirageService of Quarter 1, point 3 "Cost of the intervention" | `BLACKBOARD_CONTENT/P1 EN - Mirage Service Reconditioning.pdf` | "The price offered for the current quarter is €80,000 per original M1 machine still owned at the time of the intervention. This price may change in subsequent quarters depending on economic conditions and the terms offered by the supplier." |
+    | Same notice, point 4 "Decision procedure" | same file | "By selecting YES, the company accepts the intervention on its entire eligible fleet at the pricing terms applicable to the period." |
+    | Entry screen of period 2 | Game platform | Line "Recondition original M1", with no price |
+
+    The manual of the folder is the English edition; in another edition the section number 3.4.5 is the reference.
+37. **Borrowing capacity usable in period 2.** The newsletter of Quarter 2 says "by 80% of the value of inventories" and "by 80% of the shareholders' equity" [MirageNews P2 p.2]. In the test game the result of period 1 printed 60 % and 50 %, and the 80 % appeared on the result of period 2 (U18, U29). Which percentage bounds the loans entered in period 2?
+38. **"Apply for EcoCert Label (Y/N)".** The line is in the decision export (U34) and the CSR tab prints "Label Mir'EcoCert (impact à P+1)" (U19). What are the conditions, the cost and the effect? Is it the certification of telex TX20, "granted for a period of 2 years"? See question 32.
+39. **Quality of A on the two channels.** In the real period 1 the software accepted A TO at 100 and A MR at 20 (U35). Is this allowed by the rule of 10 points [§3.2.2.2 p.27-28]? See question 18.
+40. **Import quota.** Telex TX24 says the quota is doubled and will double again "over the next period, and so forth". What is the quota in units, and does it apply by product and by channel?
+41. **Credit regulation.** Telex TX25 says strict measures are considered. Would they lower the capacities printed on the screen "Messages"?
+42. **Subcontracting.** Telex TX26 says rival firms "might be authorized to work together". From which period, and with which decisions? (Conference of Thursday 17:30.)
+43. **Lines 109, 110 and 136 to 138 of the decision export** ("No Firm to buy", "Offered Price (E)", shares of firms 6 to 8). When do they become usable? (Conference of Friday 9:00 for takeovers; the universe has 5 firms.)
+
+**Answered** (`GAME_LOG/RULE_UPDATES.md` U49): the result of the real period 1 prints a short term capacity of 8 778 K€ and a long term capacity of 5 784 K€ for period 2 (question 37).
+
+## Raised by the result pages of the real period 1 (16 December 2026, 22:50)
+
+44. **Corporate tax after period 1.** The result of period 1 applies 34 % (U51), the rate of the manual for period 1 [§6.1.1.5.3 p.61]; telex TX17 announced 42 %. Which rate applies in periods 2 to 8?
+45. **Research and Development Index.** 8,37 for 100 K€, 11,83 for 200 K€, 12,41 for 100 + 100 K€ (U53). Does the index follow the cumulated budget, and is there a decay from one period to the next? See question 27.
+46. **"Ethical human resources management".** 55,47 with 7,2 % of seasonal staff, 62,68 with none in a test round (U53). Do seasonal staff, overtime and hiring enter this component of the CSR indicator? See question 33.
+47. **Survey G, line "POTENTIAL".** 939 KU for A in MR against 318 sold by the five firms (U56). Period described, and with or without the imports? See question 34.
+
+## Raised by the documents of Quarter 3, received in advance (16 December 2026, 23:10)
+
+48. **Capital increase in period 3.** Telex TX31 of Quarter 3 restates the ceiling of 20 % of the initial capital; the erratum of Quarter 1 forbids capital increases during periods 1, 2 and 3 (U12, U65). Is it open in period 3?
+49. **"Pénurie" of raw material N.** The note of Quarter 3 speaks of "le spectre d'une prochaine pénurie" (U62). Can the quantities ordered be limited by the supplier, and does a running contract stay served?
+50. **Borrowing capacity of periods 3 and 4.** The note of Quarter 3 says 60 % of stocks and 60 % of equity (U61). Does it bound the loans of period 3, or those of period 4 as the earlier notes did?

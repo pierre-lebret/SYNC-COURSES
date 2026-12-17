@@ -79,6 +79,7 @@ Sources: sheet p.92-93, history p.98. The MR blocks have one more line than the 
 
 ### Recycled packaging (15, 26, 35, 46, 55, 66)
 - **Game update:** available from period 1 for products A and B; the notice names decisions 026/046 only; contributes to the overall CSR indicator in proportion to the number of product-channels activated (`GAME_LOG/RULE_UPDATES.md` U03).
+- **Game update:** fee charged in the real period 1: 2 % of the catalogue price on the units sold, on both channels (`GAME_LOG/RULE_UPDATES.md` U52).
 - A supplier designs and provides recycled packaging for a fee of 2 % of the Net Sales Price (excluding tax). The suppliers "estimate that such an initiative could increase sales by at least 10%"; "the impact is not guaranteed" [§2.6 p.23].
 - Decided per product-channel. No duration clause; can be terminated or renewed at any time [§2.6 p.23].
 - Royalties are paid at the time of sale. When used, all quantities offered for sale in that product-channel count as sold with recycled packaging, initial stock included. The commercial impact "will not be fully realized in the launch period". If the contract is not renewed, sales of that period are free of royalties, even for initial stocks that may be in recycled packaging, and the commercial effect "would partially carry over to two periods" [§2.6 p.23].
@@ -179,6 +180,7 @@ Sources: sheet p.94-95, history p.99. There are no decisions 84 and 85.
 - Without a contract, the capacity of all M1 and M2 machines is, in the following period, 95 % of that of the previous period, whether they operated or not [§3.4.3.2 p.34; §3.4.3.1 p.34].
 
 ### 87 and 88 — not documented in the manual
+- **Game update:** in the result pages both budgets are inside the line "Other direct costs" of the production cost (`GAME_LOG/RULE_UPDATES.md` U52).
 - **Game update:** both are documented by the MirageInfo notice of Quarter 1. 87 "Recycling Budget": awareness campaigns and training, indicator "Waste Management and Recycling". 88 "Adapted Arrangements": quality of work life and inclusion, indicator "Adaptations and Accessibility". Both in K€, paid and expensed in the period, both enter the overall CSR indicator (`GAME_LOG/RULE_UPDATES.md` U01, U02).
 - The manual contains no rule, cost or effect for "Water and Solvent Recycling Budget" (87) or "Budget for Suitable Adjustments" (88). They appear only on the sheet [p.94] and in the history with 0 [p.99]. See `06_QUESTIONS_FOR_ANIMATOR.md` and `GAME_LOG/RULE_UPDATES.md`.
 
@@ -188,10 +190,11 @@ Sources: sheet p.94-95, history p.99. There are no decisions 84 and 85.
 - All machines in service actually operate during the quarter [§3.4.1 p.32].
 - If machines of the same type have different productivity and are not all in service, "the service order launch would decrease productivity" [§3.4.2.3 p.33].
 - Period 0: 18 M1 machines owned, total capacity 617 310 units in normal hours; no M2 workshop [§3.3.1 p.30].
+- **Game update:** in the real period 1 the entry screen accepted 18 M1 machines in service with 540 workers (`GAME_LOG/RULE_UPDATES.md` U35).
 
 ### Sale of original M1 machines (91)
 - Only the old M1 machines owned in period 0 can be sold. Newly bought M1 machines and M2 machines cannot be resold. Second-hand machines cannot be bought [§3.4.4 p.34].
-- The price is given by the memo on the economic situation (60 000 Euros per unit in the period 0 memo [p.90]). **Game update:** 5 k€ per machine in the telex of Quarter 1 (`GAME_LOG/RULE_UPDATES.md` U07). Paid in cash. The machine sold still runs during the quarter of the sale. Not subject to VAT [§3.4.4 p.34-35].
+- The price is given by the memo on the economic situation (60 000 Euros per unit in the period 0 memo [p.90]). **Game update:** 5 k€ per machine in the telex of Quarter 1, 10 k€ in the telex of Quarter 2, 20 K€ in the telex of Quarter 3 (`GAME_LOG/RULE_UPDATES.md` U07, U39, U66). Paid in cash. The machine sold still runs during the quarter of the sale. Not subject to VAT [§3.4.4 p.34-35].
 - A sale at a price different from the residual value generates a gain or a loss, treated as short term and subject to standard corporate tax. Residual book value of an M1 machine in period 0: 121 500 € [§3.4.4 p.34-35; §6.2.1.1 p.62].
 
 ### Purchase of new machines (92, 93)
@@ -252,15 +255,15 @@ Sources: sheet p.95, history p.99.
 
 ### Long term loan (97, 98)
 - "Only available one period after having been requested." Duration up to eight periods [§5.2.2.1.1 p.48; §5.2.2.1.2 p.49].
-- Total long term loans cannot exceed 40 % of the equity capital of the last published balance sheet; the maximum appears on screen 11 "MESSAGES" [§5.2.2.1.1 p.48]. Displayed at the end of period 0: "Loan Capacity in T+1 to be received in T+2" 5,253 [screen Messages, P0, p.134].
+- Total long term loans cannot exceed 40 % of the equity capital of the last published balance sheet; the maximum appears on screen 11 "MESSAGES" [§5.2.2.1.1 p.48]. Displayed at the end of period 0: "Loan Capacity in T+1 to be received in T+2" 5,253 [screen Messages, P0, p.134]. **Game update:** newsletters: "by 40% of the shareholders' equity" in Quarter 1, "by 80%" in Quarter 2. Printed in the test game: 50 % of equity less the long term debt at the end of period 1, 80 % at the end of period 2 (`GAME_LOG/RULE_UPDATES.md` U06, U18, U29, U38). Printed at the end of the real period 1, for period 2: 5 784 (U49). Note of Quarter 3: "à hauteur de 60% des capitaux propres" (U61).
 - Principal repaid in proportion to the duration, with a grace period: repayment starts one period after receiving the loan. Interest is charged each period on the outstanding principal [§5.2.2.1.2 p.49]. "A constant fraction of the loan principal is repaid each period in proportion to the duration of the loan." [§6.2.2.2.1 p.64]
 - No more than four long term loans at once, in addition to the initial exceptional loan. One is already running: 2 000 K€ borrowed in period -3 at 18 % per year, with six periods of reimbursement remaining in period 0 [§5.2.2.1.4 p.49; §5.2.2.1.1 p.48-49].
 - Initial exceptional loan: 4 million euros over 10 years, 100 000 Euros of capital per quarter, 10 % per year, which the manual writes as "2.5% per quarter on the outstanding amounts owed"; it cannot be prepaid [§5.2.2.1.1 p.48].
-- Basic rates are annual and given at the beginning of each period by the memo [§5.2.2 p.48]. Period 0 memo: 22 % long term, 24 % short term [p.90].
+- Basic rates are annual and given at the beginning of each period by the memo [§5.2.2 p.48]. Period 0 memo: 22 % long term, 24 % short term [p.90]. **Game update:** period 1: 23 % long term, 25 % short term; period 2: 21 % long term, 23 % short term; period 3: 19 % long term, 21 % short term (`GAME_LOG/RULE_UPDATES.md` U08, U37, U60).
 - From period 2 (introduced in period 1), short and long term rates are multiplied by the FIN007 bonus / premium [§5.2.2 p.48; §5.2.2.3.4 p.51].
 
 ### Short term loan (102)
-- Loan for one quarter, available immediately upon request, repaid the next quarter. Limited to 50 % of the stocks of finished goods and raw materials of the last published balance sheet; the maximum appears on screen 11 "MESSAGES" [§5.2.2.2.2 p.50; §6.2.2.2.2 p.64]. Displayed at the end of period 0: "ST Loan Capacity in T+1 (KE)" 8,921 [screen Messages, P0, p.134]. **Game update:** the newsletter of Quarter 1 asks banks to increase the short term debt capacity "by 60% of the value of inventories" and the long term one "by 40% of the shareholders' equity"; basic rates 23 % long term and 25 % short term in telex TX17 (`GAME_LOG/RULE_UPDATES.md` U06, U08).
+- Loan for one quarter, available immediately upon request, repaid the next quarter. Limited to 50 % of the stocks of finished goods and raw materials of the last published balance sheet; the maximum appears on screen 11 "MESSAGES" [§5.2.2.2.2 p.50; §6.2.2.2.2 p.64]. Displayed at the end of period 0: "ST Loan Capacity in T+1 (KE)" 8,921 [screen Messages, P0, p.134]. **Game update:** the newsletter of Quarter 1 asks banks to increase the short term debt capacity "by 60% of the value of inventories" and the long term one "by 40% of the shareholders' equity"; basic rates 23 % long term and 25 % short term in telex TX17 (`GAME_LOG/RULE_UPDATES.md` U06, U08). Newsletter of Quarter 2: "by 80% of the value of inventories", and a telex warns of possible "strict measures of credit regulation" (U38, U45). Printed in the test game: 60 % of the stocks at the end of period 1, 80 % at the end of period 2 (U18, U29). Printed at the end of the real period 1, for period 2: 8 778 (U49). Note of Quarter 3: "à hauteur de 60% de la valeur des stocks" (U61).
 - If total short term bank debt (short term loan and overdraft) exceeds the equity capital (registered capital and reserves) of the last published balance sheet, the overdraft is terminated and the company is declared bankrupt [§5.2.2.2.3 p.50; §5.4 p.55].
 
 ### Bank discount of bills (103)
@@ -272,6 +275,7 @@ Sources: sheet p.95, history p.99.
 
 ### Dividends (105)
 - A total amount shared between all shareholders. Limit for period Q: "a maximum of 10 % of the provisions which appear in the last balance sheet (published at the end of period Q-1), increased or decreased by the result of the corresponding period (Q-1)". Paid during the quarter they are declared [§5.1.1.1.4 p.46].
+- **Game update:** telex of Quarter 3: the dividends of one period cannot exceed 10 % of "Capitaux propres + réserves" of the beginning of the period (`GAME_LOG/RULE_UPDATES.md` U65).
 - Not an expense of the financial year; does not appear in the income statement [§5.1.1.1.4 p.47]. The reserves account is reduced by dividends decided in the period [§6.2.2.1.3 p.64].
 
 ### Early repayment (106)
@@ -306,6 +310,10 @@ Source: sheet p.96. The history table shows no values for these lines [p.99].
 | 131 to 135 | Number of shares of firm 1 (…5) bought or sold | U (positive = purchase, negative = sale) | 0 |
 
 Source: sheet p.96, history p.99.
+
+**Game update:** share dealing opens in period 3 for the shares of competing firms: at most 15 % of the shares of the target firm per period, and not more than half of the free float of a firm sold at once (`GAME_LOG/RULE_UPDATES.md` U65).
+
+**Game update:** the decision export of the game lists 82 lines. Beyond the lines of this sheet it carries 136 to 138 ("Purch/Sale Shares F6" to "F8"), 109 "No Firm to buy", 110 "Offered Price (E)" and, in the CSR block, "Apply for EcoCert Label (Y/N)" without number. No document states their rules (`GAME_LOG/RULE_UPDATES.md` U34).
 
 - Sheet warning: "Transactions on company shares are forbidden by the ruling regulation in the game. Thoroughly check that all compulsory procedures have been undertaken before entering your figures." [p.96]
 - "In period 1, these operations are not authorized by the M.C.S.E.O. They should be starting from period 3 onwards." [§5.3.2 p.53] "In period 1 and 2 stock purchasing is forbidden" under penalty [§5.3.2.1 p.54].

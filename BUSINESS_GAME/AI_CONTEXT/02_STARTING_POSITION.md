@@ -58,7 +58,7 @@ Scope: values read in the manual and on the result screens of period 0. Facts on
 - Workshop M has unlimited capacity and needs no replacement [§3.3.1 p.30].
 - A maintenance contract was signed in each of periods -3 to 0 [p.99].
 - Initial capacity of these M1 machines was 65,000 units each; the manual attributes the lower capacity to a lack of maintenance before period -3 and to past floods [§3.4.5 p.35].
-- Residual book value of an M1 machine in period 0: 121 500 € [§3.4.4 p.34]. Second hand price in the period 0 memo: 60 000 Euros per unit [p.90]. **Game update:** 5 k€ per machine in Quarter 1 (`GAME_LOG/RULE_UPDATES.md` U07).
+- Residual book value of an M1 machine in period 0: 121 500 € [§3.4.4 p.34]. Second hand price in the period 0 memo: 60 000 Euros per unit [p.90]. **Game update:** 5 k€ per machine in Quarter 1, 10 k€ in Quarter 2, 20 K€ in Quarter 3 (`GAME_LOG/RULE_UPDATES.md` U07, U39, U66).
 - New machines, values of period -3 (prices vary with the general price index). M1 machine: price 270 000 €, capacity 65 000 units. M2 machine: price 160 000 €, capacity 60 000 units per period [§3.4.2.2 p.33]. **Game update:** orders of period 1 at €550,000 (M1) and €330,000 (M2); reconditioning of the original M1 offered at €80,000 per machine (`GAME_LOG/RULE_UPDATES.md` U14, U15).
 
 ## 4. Raw materials
@@ -119,7 +119,7 @@ Scope: values read in the manual and on the result screens of period 0. Facts on
 
 - Results of the previous periods: profit 18 in period -3, loss 305 in period -2, loss 168 in period -1 [screens Income Statement, p.102, 111, 120].
 - The income tax refund of 18 comes from the losses of the year; it also appears in the collections [§6.1.2.3.3 p.62; screen Cash situation, p.131].
-- Corporate tax rate: 50 % at the beginning of the game, 34 % in period 1 [§6.1.1.5.3 p.61]. **Game update:** "the rate will fall from 50% to 42%" (`GAME_LOG/RULE_UPDATES.md` U09).
+- Corporate tax rate: 50 % at the beginning of the game, 34 % in period 1 [§6.1.1.5.3 p.61]. **Game update:** "the rate will fall from 50% to 42%" (`GAME_LOG/RULE_UPDATES.md` U09); 34 % applied in the result of the real period 1 (U51).
 
 ### Unit figures of period 0 [screens Operating/Product and Profit/Product, p.132]
 
@@ -155,7 +155,7 @@ Detail [screen Detail of Balance Sheet, p.131]: capital 15,000; reserves 10,128;
 - Net cash at the end of period 0: 0, with an overdraft of 702. Net cash at the end of period -1: 147 [screen Cash situation, p.131].
 - Total cash in 14,258; total cash out 15,108 [screen Cash situation, p.131].
 - The overdraft is automatic, repayable the following quarter, at twice the normal rate of a short term loan [§5.2.2.2.3 p.50].
-- Basic annual rates of the period 0 memo: 22 % long term, 24 % short term [p.90].
+- Basic annual rates of the period 0 memo: 22 % long term, 24 % short term [p.90]. **Game update:** 23 % and 25 % in period 1, 21 % and 23 % in period 2, 19 % and 21 % in period 3 (`GAME_LOG/RULE_UPDATES.md` U08, U37, U60).
 - Long term debt: 4,900 [screen Balance Sheet, p.130]. Two loans are running [§5.2.2.1.1 p.48-49; §5.2.2.1.4 p.49]:
   - the initial exceptional loan of 4 million euros over 10 years, 100 000 Euros of capital per quarter, 10 % per year (written by the manual as "2.5% per quarter on the outstanding amounts owed"), which cannot be prepaid;
   - a 2 000 K€ loan over 8 periods borrowed in period -3 at 18 % per year, with six periods of reimbursement remaining in period 0.

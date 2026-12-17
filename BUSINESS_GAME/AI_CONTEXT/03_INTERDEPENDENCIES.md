@@ -49,7 +49,7 @@ The brief of the assignment names this chain: "an increase in your production ca
 - The quality decision is the percentage of N per unit; the rest is S [§3.2.2.1 p.27]. N is the natural material giving good quality; S is synthetic, less costly, giving significantly inferior quality, with repercussions on demand in the short to long run [§3.2.1 p.27].
 - If stock is insufficient for the required production, spot purchases are made automatically at a markup of 50 % of the highest catalogue price of the quarter, payable immediately [§3.2.3 p.28; §3.2.3.4 p.29].
 - The quantities of a contract "automatically arrive at the beginning of each of the periods covered in the contract", without a new order [§3.2.3.2 p.28]. Surplus raw material cannot be resold [§3.2.3.2 p.28].
-- Raw materials and finished goods do not become obsolete and cause no physical storage cost; financing the stock can be costly [§5.2.1.1 p.47]. **Game update:** from period 2, "Inventory management" service: 70 K€ fixed plus 1 %, 2 % and 4 % of the end-of-period value of raw material and finished product stocks by slice (0 to 6 000, 6 000 to 12 000, beyond 12 000 K€) (`GAME_LOG/RULE_UPDATES.md` U13).
+- Raw materials and finished goods do not become obsolete and cause no physical storage cost; financing the stock can be costly [§5.2.1.1 p.47]. **Game update:** from period 2, "Inventory management" service: 70 K€ fixed plus 1 %, 2 % and 4 % of the end-of-period value of raw material and finished product stocks by slice (0 to 6 000, 6 000 to 12 000, beyond 12 000 K€) (`GAME_LOG/RULE_UPDATES.md` U13). Reminder sent in Quarter 2 (U40); 201 K€ charged in the test game for a stock of 9 532 K€ (U28).
 
 ## 3. Activity → costs that follow volume (values of period -3)
 
@@ -99,8 +99,8 @@ Only raw materials, new machines and finished goods are subject to VAT, at 20 % 
 
 ## 6. Stocks → borrowing capacity and rating
 
-- Short term loan ceiling: 50 % of the stocks of finished goods and raw materials of the last published balance sheet [§5.2.2.2.2 p.50]. **Game update:** newsletter of Quarter 1, "by 60% of the value of inventories"; not stated whether it replaces or adds to the 50 % (`GAME_LOG/RULE_UPDATES.md` U06).
-- Long term loan ceiling: total long term loans not above 40 % of the equity capital of the last published balance sheet [§5.2.2.1.1 p.48].
+- Short term loan ceiling: 50 % of the stocks of finished goods and raw materials of the last published balance sheet [§5.2.2.2.2 p.50]. **Game update:** newsletter of Quarter 1, "by 60% of the value of inventories"; not stated whether it replaces or adds to the 50 % (`GAME_LOG/RULE_UPDATES.md` U06). Newsletter of Quarter 2: "by 80%" (U38). Printed in the test game: 60 % of the stocks at the end of period 1, 80 % at the end of period 2 (U18, U29).
+- Long term loan ceiling: total long term loans not above 40 % of the equity capital of the last published balance sheet [§5.2.2.1.1 p.48]. **Game update:** newsletter of Quarter 2: "by 80% of the shareholders' equity" (`GAME_LOG/RULE_UPDATES.md` U38). Printed in the test game: 50 % of equity less the long term debt at the end of period 1, 80 % at the end of period 2 (U18, U29).
 - If total short term bank debt (short term loan and overdraft) exceeds equity capital (registered capital and reserves) of the last published balance sheet, the overdraft is terminated and the company is declared bankrupt [§5.2.2.2.3 p.50; §5.4 p.55].
 - In case of a shortage of finished goods, customers can turn to competitors "but once they resort to your rivals, they do not always return" [§5.2.1.1 p.48].
 
@@ -149,7 +149,7 @@ The FIN007 notation is the sum of the four partial ratings.
 ## 8. Result → tax → reserves → dividends → share
 
 - The result of a period is the net profit or loss after corporate tax; it is added to reserves the following quarter. Reserves are reduced by dividends decided in the period [§6.2.2.1.3 p.64; §6.2.2.1.5 p.64].
-- Corporate tax: 50 % at the beginning of the game, 34 % in period 1. **Game update:** 42 % announced instead (`GAME_LOG/RULE_UPDATES.md` U09). Gains on the sale of machines or shares are short term and taxed at the standard rate [§6.1.1.5.3 p.61; §3.4.4 p.35; §5.3.2.3 p.54].
+- Corporate tax: 50 % at the beginning of the game, 34 % in period 1. **Game update:** 42 % announced instead (`GAME_LOG/RULE_UPDATES.md` U09); 34 % applied in the result of the real period 1 (U51). Gains on the sale of machines or shares are short term and taxed at the standard rate [§6.1.1.5.3 p.61; §3.4.4 p.35; §5.3.2.3 p.54].
 - Dividend ceiling: see decision 105 in `01_DECISIONS.md` [§5.1.1.1.4 p.46].
 - The share value "results from the real value of the company, its past financial results, its distributed dividends as well as the interaction between the supply and demand of that share" [§5.1.1.1.2 p.46].
 - A capital increase is possible only if the share price is not below the nominal value of 20 €, and a successful one lowers the rate through dilution [§5.2.3.1 p.51; §5.2.3.2 p.52].

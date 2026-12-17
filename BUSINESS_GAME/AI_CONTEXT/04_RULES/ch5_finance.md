@@ -28,7 +28,7 @@ Five types of products: long term loans (lasting more than a quarter), short ter
 - The firm can freely define its storage policy for raw materials and finished goods. It cannot change the credit duration given by suppliers or granted to customers; it can offer a discount for immediate payment.
 
 ### Inventory [§5.2.1.1 p.47-48]
-- No additional cost for physical storage; goods and materials do not become obsolete. **Game update:** storage costs from period 2 (`../GAME_LOG/RULE_UPDATES.md` U13). "The financing of stock can be costly."
+- No additional cost for physical storage; goods and materials do not become obsolete. **Game update:** storage costs from period 2 (`../GAME_LOG/RULE_UPDATES.md` U13; reminder in Quarter 2, U40). "The financing of stock can be costly."
 - Shortage of raw materials: forced spot purchases at a surplus cost of 50 % of the highest catalogue price of the quarter, payable immediately.
 - Shortage of finished goods: customers can turn to competitors and "do not always return"; such instances negatively affect customer loyalty.
 

@@ -1,6 +1,6 @@
 # État actuel — fichier de reprise
 
-Dernière mise à jour : **17 décembre 2026, 22:50** (résultats de la vraie P5 et documents du trimestre 6 lus, modèle recalé, **analyse avant D6 écrite ; aucun jeu D6 n'est encore préparé**). À mettre à jour après chaque jeu de décisions et après chaque résultat.
+Dernière mise à jour : **18 décembre 2026, 00:05** (résultats de la vraie P5 et documents du trimestre 6 lus, modèle recalé, analyse avant D6 écrite, **jeu D6 préparé**). À mettre à jour après chaque jeu de décisions et après chaque résultat.
 
 ## 0. État au 17 décembre 2026 à 22:50 — ce bloc prévaut sur tout ce qui suit
 
@@ -9,7 +9,8 @@ Dernière mise à jour : **17 décembre 2026, 22:50** (résultats de la vraie P5
 - **La vraie P5 est jouée et ses résultats sont lus** (publiés à 22:02). Export des décisions : `DECISION/P5/DECISION_P5_OFFICIAL.XLS` ; fichier D5 aligné (10 lignes saisies autrement que préparé [N37]). Résultats : `RESULTAT/P5/RESULTAT_P5_OFFICIAL.XLS`, `RESULTAT_P5_COMPLET.pdf`, transcrits dans `AI_CONTEXT/GAME_LOG/P5.md` section 4 ; analyse `RESULTAT/P5/ANALYSE_P5_REEL.md`.
 - **Les documents du trimestre 6 sont lus** : newsletter, telex TX60A à TX64, manuel des offres publiques d'achat, notice du label Mir'EcoCert. Texte : `AI_CONTEXT/GAME_LOG/P6.md` ; règles U109 à U128.
 - **L'analyse avant D6 est écrite** : `DECISION/P6/ANALYSE_DOCUMENTS_P6.md` (documents, position d'ouverture, demande, problème de P7, leviers chiffrés, trois plans de production, onze décisions à trancher, cinq questions pour l'animateur).
-- **D6 est à déposer vendredi 18/12 à 9:00.** Aucun jeu n'est écrit : l'équipe décide d'abord la stratégie [N38]. Préparation de 8:30 à 9:00 ; conférence sur les OPA à 9:00.
+- **D6 est préparée (17/12 à 23:50, ajustée le 18/12 à 00:05 [N41]), à déposer vendredi 18/12 à 9:00** : `DECISION/P6/DECISION_FINAL_OFFICIAL.md` et son PDF, 82 lignes, 31 changent par rapport à P5 ; les lignes ne sont pas recopiées ici [N12]. Générée par `STRATEGY_REVIEW/_build/build_d6.py`. Exigences de l'équipe [N39] et réponses aux quatre questions [N40] appliquées.
+- **À faire dès que l'équipe a saisi** : déposer l'export dans `DECISION/P6/DECISION_P6_OFFICIAL.XLS`, aligner le fichier D6 dessus. Conférence sur les OPA vendredi à 9:00.
 
 **Résultats des cinq périodes.**
 
@@ -50,7 +51,9 @@ Dernière mise à jour : **17 décembre 2026, 22:50** (résultats de la vraie P5
 2. **P7 est le goulot** : 21 % de congés payés, 19,7 lignes servies avec 750 ouvriers, il manque 300 à 450 KU. Moyens : stock constitué en P6, heures supplémentaires, étude H, saisonniers (à éviter : note RH et label).
 3. **Étude H** : calcul à +975 à +2 330 K€ de résultat opérationnel en P6, environ 5 M€ d'ici P8, pour 10 760 K€ taxes comprises. Écartée par l'équipe en P4 [N33] ; offre à confirmer auprès de l'animateur.
 
-**Décisions à trancher par l'équipe pour D6** (tableau complet avec l'avis de l'IA : section 9 de l'analyse) : étude H ; plan de production (A au plus juste, B 26 M1 en heures normales, C avec heures supplémentaires) ; prix et remise de C ; demande du label et qualité d'A-MR ; qualité de B-MR ; R&D ; budgets RSE et salaires ; publicité ; financement et dividende.
+**Le jeu D6 en bref** (le détail et les 82 lignes sont dans le fichier). Exigences de l'équipe [N39, A13] : produire plus et monter le stock de produits finis ; investir dans des machines et dans la matière ; label Mir'EcoCert ; RSE +5 à 10 % sur quatre notes ; R&D 290 ; rachat de 5 % de nos actions ; pas d'étude H ni de délocalisation ; qualités à 35 au moins ; trésorerie de fin entre 400 et 1 000 K€. Traduction : production de 1 519 KU (A-TO 615, A-MR 215, B-TO 180, B-MR 395, C-TO 70, C-MR 44) sur 26 M1 et 2 M2 à 4,9 % d'heures supplémentaires, 92 embauches ; A-MR à la qualité 35 ; label demandé ; C à 55,00 € avec remise MR de 12 % ; 45 vendeurs TO, publicité 440 + 440 (500 + 500 choisis, puis ramenés à 440 [N41]) ; 095 = 3.00, 101 = 0.50, 087 = 400, 088 = 250, 096 = 290 ; 4 M1 commandées pour P7 ; fibre S 600 KU sur 2 périodes, aucune fibre N ; 135 = 37500 ; escompte 3 900 ; emprunt long de 1 500 pour P7 ; dividende 200.
+
+**Attendu en P6** (modèle, ventes en hypothèse, aucun effet compté pour la publicité, les vendeurs, la remise de C-MR et le label) : central chiffre d'affaires 30 320, résultat opérationnel 4 268, résultat net 2 497 (+7,8 % sur P5), trésorerie 915, stock de produits finis 278 KU ; bas (−15 %) 25 865 / 2 977 / 1 645 / 1 541 ; haut (+10 %) 33 169 / 5 141 / 3 073 / 493. Avec la politique sociale et commerciale de P5, le résultat opérationnel central serait de 4 667 K€ : les choix de P6 coûtent 399 K€ tant qu'ils ne font pas vendre plus. Le rachat d'actions ne retire qu'environ 26 K€ au résultat net ; il prend environ 1 875 K€ de trésorerie.
 
 **Questions pour l'animateur, vendredi avant 9:00** : offre et prix de l'étude H en P6, saisie « GH » ; qualité et quota des produits délocalisés ; label à qualité 30 exactement ; poids des OPA dans la note ; grèves de P6.
 
